@@ -62,7 +62,7 @@
     'hero.os':    { en: 'No account · Nothing sent by default', ar: 'بدون حساب · لا يُرسل شيء افتراضياً' },
     'hero.ios':   { en: 'iPhone beta (TestFlight)', ar: 'آيفون تجريبي (TestFlight)' },
 
-    'more.features': { en: 'Show all eleven features', ar: 'اعرض المزايا الإحدى عشرة' },
+    'more.features': { en: 'Show all twelve features', ar: 'اعرض المزايا الاثنتي عشرة' },
     'more.cloud':    { en: 'Show all nine services', ar: 'اعرض الخدمات التسع' },
     'more.modes':    { en: 'Show the full comparison', ar: 'اعرض المقارنة كاملة' },
     'more.less':     { en: 'Show less', ar: 'اعرض أقل' },
@@ -307,6 +307,7 @@
     'foot.releases':{ en: 'Releases', ar: 'الإصدارات' },
     'foot.community':{ en: 'Community', ar: 'المجتمع' },
     'foot.license': { en: 'License', ar: 'الرخصة' },
+    'foot.orca':    { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
     'foot.privacy': { en: 'Privacy', ar: 'الخصوصية' },
     'foot.terms':   { en: 'Terms', ar: 'الشروط' },
     'foot.made':    { en: 'Made with ♥ for the 3D printing community · Built with the help of AI', ar: 'صُنع بحب لمجتمع الطباعة ثلاثية الأبعاد · بُني بمساعدة الذكاء الاصطناعي' }

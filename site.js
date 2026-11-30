@@ -46,6 +46,7 @@
     'foot.community':{ en: 'Community', ar: 'المجتمع' },
     'foot.license':  { en: 'License', ar: 'الرخصة' },
     'foot.sponsor':  { en: 'Sponsor', ar: 'ادعم المشروع' },
+    'foot.orca':     { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
     'foot.privacy':  { en: 'Privacy', ar: 'الخصوصية' },
     'foot.terms':    { en: 'Terms', ar: 'الشروط' },
     'foot.made':     { en: 'Made with ♥ for the 3D printing community · Built with the help of AI', ar: 'صُنع بحب لمجتمع الطباعة ثلاثية الأبعاد · بُني بمساعدة الذكاء الاصطناعي' },
