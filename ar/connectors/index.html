@@ -91,7 +91,7 @@
     <div class="cx-grid cx-2">
       <div class="cx-card">
         <h3>Send a slice to Khayt</h3>
-        <p>Send the plate you just sliced to the <strong>From slicer</strong> inbox on your Mac, with the print time and grams. Khayt reads both from the file itself. Nothing becomes a job and no print starts until you open the inbox and decide what it is.</p>
+        <p>Send the plate you just sliced to the <strong>From slicer</strong> inbox on your shop’s computer, with the print time and grams. Khayt reads both from the file itself. Nothing becomes a job and no print starts until you open the inbox and decide what it is.</p>
       </div>
       <div class="cx-card">
         <h3>Your queue, in a Khayt tab</h3>
@@ -106,8 +106,8 @@
       <h2 class="cx-h2">Three steps, one number to check</h2>
     </div>
     <ol class="cx-grid cx-3 cx-steps">
-      <li class="cx-card"><h3>On the Mac</h3><p>Open <strong>Connected apps</strong> in the sidebar, under Floor, and click <strong>Pair a slicer</strong>. The Mac listens for two minutes.</p></li>
-      <li class="cx-card"><h3>In OrcaSlicer</h3><p>Open the Khayt tab in Orca, type the address the Mac shows, and click Pair.</p></li>
+      <li class="cx-card"><h3>In Khayt</h3><p>Open <strong>Connected apps</strong> in the sidebar (under Floor on the Mac, under Production on Windows and Linux) and click <strong>Pair a slicer</strong>. Khayt listens for two minutes.</p></li>
+      <li class="cx-card"><h3>In OrcaSlicer</h3><p>Open the Khayt tab in Orca, type the address Khayt shows, and click Pair.</p></li>
       <li class="cx-card"><h3>Check the number</h3><p>Both screens show the same 6-digit number. If they match, click <strong>Numbers match — approve</strong>. If not, deny.</p></li>
     </ol>
     </div>
@@ -118,14 +118,14 @@
           <span class="eyebrow">Install</span>
           <h2 class="cx-h2">Get the plugin</h2>
         </div>
-        <p class="cx-p">Needs OrcaSlicer 2.5.1 or later, and Khayt for Mac on the same network. The plugin is open source under the MIT licence: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
+        <p class="cx-p">Needs OrcaSlicer 2.5.1 or later, and Khayt for Mac, Windows or Linux on the same network. The plugin is open source under the MIT licence: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
         <div class="cx-pending">
           <p class="cx-pending-k">DRAFT: steps 2 to 4 were checked in a real OrcaSlicer 2.5.1 run on 19 Nov 2026. Step 1 waits for the plugin’s first release.</p>
           <ol class="cx-install">
             <li>Download the plugin file (.whl) from the plugin’s releases on GitHub.</li>
             <li>In OrcaSlicer, install it with <strong>Install local plugin</strong>. Orca asks nothing at this step.</li>
             <li>Turn sending on: in <strong>Prepare</strong>, open the process settings, switch <strong>Advanced</strong> on, then under <strong>Others</strong> set <strong>Slicing Pipeline Plugin</strong> to <strong>Khayt: send to inbox</strong>. Until you do, nothing is sent.</li>
-            <li>Pair it with your Mac: the three steps above. At the first Pair, Orca asks once to allow network access to your Mac’s address. Choose <strong>Allow</strong>, not Full access: the plugin needs only that one address.</li>
+            <li>Pair it with Khayt: the three steps above. At the first Pair, Orca asks once to allow network access to your Khayt computer’s address. Choose <strong>Allow</strong>, not Full access: the plugin needs only that one address.</li>
           </ol>
         </div>
       </div>
@@ -137,7 +137,7 @@
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Job titles, prices, costs and notes</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Your book, and your LAN PIN</span></li>
         </ul>
-        <p class="cx-note">The Mac keeps the plugin’s key in its Keychain. What the slicer sends stays on your Mac, in the From slicer folder beside your book, and none of it goes to Khayt Cloud. Pairing is on Khayt for Mac only.</p>
+        <p class="cx-note">Khayt keeps the plugin’s key on the computer you paired, in the system’s protected storage. What the slicer sends stays on that computer, in a From slicer folder outside your book, and none of it goes to Khayt Cloud.</p>
       </div>
     </div>
   </div>
@@ -153,7 +153,7 @@
     <div class="cx-grid cx-2">
       <div class="cx-card">
         <h3>أرسل الملف المقطّع إلى خيط</h3>
-        <p>أرسل اللوح الذي قطّعته للتو إلى صندوق <strong>«من برنامج التقطيع»</strong> على جهاز ماك، مع مدة الطباعة والغرامات. يقرأ خيط الاثنين من الملف نفسه. ولا يصبح شيء عملًا ولا تبدأ طباعة حتى تفتح الصندوق وتقرر ما هو.</p>
+        <p>أرسل اللوح الذي قطّعته للتو إلى صندوق <strong>«من برنامج التقطيع»</strong> على حاسوب متجرك، مع مدة الطباعة والغرامات. يقرأ خيط الاثنين من الملف نفسه. ولا يصبح شيء عملًا ولا تبدأ طباعة حتى تفتح الصندوق وتقرر ما هو.</p>
       </div>
       <div class="cx-card">
         <h3>قائمة أعمالك في تبويب خيط</h3>
@@ -168,8 +168,8 @@
       <h2 class="cx-h2">ثلاث خطوات، ورقم واحد تتحقق منه</h2>
     </div>
     <ol class="cx-grid cx-3 cx-steps">
-      <li class="cx-card"><h3>على جهاز ماك</h3><p>افتح <strong>التطبيقات المتصلة</strong> في الشريط الجانبي تحت «الورشة»، وانقر <strong>إقران برنامج تقطيع</strong>. ينتظر جهاز ماك دقيقتين.</p></li>
-      <li class="cx-card"><h3>في OrcaSlicer</h3><p>افتح تبويب خيط في Orca، واكتب العنوان الذي يعرضه جهاز ماك، ثم انقر «إقران».</p></li>
+      <li class="cx-card"><h3>في خيط</h3><p>افتح <strong>التطبيقات المتصلة</strong> في الشريط الجانبي (تحت «الورشة» على جهاز ماك، وتحت «الإنتاج» على ويندوز ولينكس)، وانقر <strong>إقران برنامج تقطيع</strong>. ينتظر خيط دقيقتين.</p></li>
+      <li class="cx-card"><h3>في OrcaSlicer</h3><p>افتح تبويب خيط في Orca، واكتب العنوان الذي يعرضه خيط، ثم انقر «إقران».</p></li>
       <li class="cx-card"><h3>تحقق من الرقم</h3><p>تعرض الشاشتان الرقم نفسه المكوّن من ٦ خانات. إن تطابقا فانقر <strong>الرقمان متطابقان — موافقة</strong>، وإلا فارفض.</p></li>
     </ol>
     </div>
@@ -180,14 +180,14 @@
           <span class="eyebrow">التثبيت</span>
           <h2 class="cx-h2">احصل على الإضافة</h2>
         </div>
-        <p class="cx-p">يحتاج OrcaSlicer 2.5.1 أو أحدث، وخيط لجهاز ماك على الشبكة نفسها. الإضافة مفتوحة المصدر بترخيص MIT: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
+        <p class="cx-p">يحتاج OrcaSlicer 2.5.1 أو أحدث، وخيط لماك أو ويندوز أو لينكس على الشبكة نفسها. الإضافة مفتوحة المصدر بترخيص MIT: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
         <div class="cx-pending">
           <p class="cx-pending-k">مسودة: جُرّبت الخطوات من ٢ إلى ٤ في تشغيل فعلي لـ OrcaSlicer 2.5.1 في ١٩ نوفمبر ٢٠٢٦. والخطوة ١ تنتظر أول إصدار للإضافة.</p>
           <ol class="cx-install">
             <li>نزّل ملف الإضافة (.whl) من إصدارات الإضافة على GitHub.</li>
             <li>في OrcaSlicer ثبّته من <strong>Install local plugin</strong>. لا يسألك Orca شيئًا في هذه الخطوة.</li>
             <li>شغّل الإرسال: في <strong>Prepare</strong> افتح إعدادات المعالجة، وفعّل <strong>Advanced</strong>، ثم من <strong>Others</strong> اختر في <strong>Slicing Pipeline Plugin</strong> الخيار <strong>Khayt: send to inbox</strong>. وقبل ذلك لا يُرسل شيء.</li>
-            <li>اقرنه بجهاز ماك: الخطوات الثلاث أعلاه. وعند أول إقران يسألك Orca مرة واحدة أن تسمح بالوصول إلى عنوان جهاز ماك عبر الشبكة. اختر <strong>Allow</strong> لا Full access، فالإضافة لا تحتاج إلا ذلك العنوان.</li>
+            <li>اقرنه بخيط: الخطوات الثلاث أعلاه. وعند أول إقران يسألك Orca مرة واحدة أن تسمح بالوصول إلى عنوان حاسوب خيط عبر الشبكة. اختر <strong>Allow</strong> لا Full access، فالإضافة لا تحتاج إلا ذلك العنوان.</li>
           </ol>
         </div>
       </div>
@@ -199,7 +199,7 @@
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>عناوين الأعمال والأسعار والتكاليف والملاحظات</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>دفترك، ورمز الشبكة المحلية</span></li>
         </ul>
-        <p class="cx-note">يحفظ جهاز ماك مفتاح الإضافة في سلسلة المفاتيح. وما يرسله برنامج التقطيع يبقى على جهازك، في مجلد «من برنامج التقطيع» بجانب دفترك، ولا يذهب شيء منه إلى سحابة خيط. الاقتران متاح في خيط لجهاز ماك فقط.</p>
+        <p class="cx-note">يحفظ خيط مفتاح الإضافة على الحاسوب الذي قرنته، في التخزين المحمي للنظام. وما يرسله برنامج التقطيع يبقى على ذلك الحاسوب، في مجلد «من برنامج التقطيع» خارج دفترك، ولا يذهب شيء منه إلى سحابة خيط.</p>
       </div>
     </div>
   </div>
