@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-for-orcaslicer',
+    date: '2026-11-30',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt for OrcaSlicer: slice, and it is in your inbox',
+      ar: 'خيط لبرنامج OrcaSlicer: قطّع، فيصل الملف إلى صندوقك'
+    },
+    d: {
+      en: 'A plugin for OrcaSlicer sends the plate you just sliced straight to Khayt, with its print time and grams, and shows your queue in a tab. It pairs on your own network, on Mac, Windows and Linux, and never sees a customer.',
+      ar: 'إضافة لبرنامج OrcaSlicer ترسل اللوح الذي قطّعته للتو مباشرة إلى خيط، مع مدة الطباعة والغرامات، وتعرض قائمة أعمالك في تبويب. تقترن عبر شبكتك أنت، على ماك وويندوز ولينكس، ولا ترى أي عميل أبداً.'
+    },
+    m: {
+      en: 'Khayt for OrcaSlicer sends the plate you sliced straight to your shop’s inbox and shows your queue in a tab. It pairs on your own network.',
+      ar: 'خيط لبرنامج OrcaSlicer يرسل اللوح الذي قطّعته مباشرة إلى صندوق مطبعتك، ويعرض قائمة أعمالك في تبويب. ويقترن عبر شبكتك أنت.'
+    }
+  },
+  {
     slug: 'khayt-4-11',
     date: '2026-11-20',
     tag: { en: 'Update', ar: 'تحديث' },
