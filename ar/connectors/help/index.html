@@ -85,11 +85,11 @@
   <div class="wrap">
    <div class="post-in">
     <div class="post-body policy" data-lang="en" hidden>
-      <p class="policy-tldr"><strong>Before this ships:</strong> <span class="cx-draft">DRAFT. Pairing a slicer is switched off in current Khayt releases, and the OrcaSlicer plugin is not released. Check every step against the shipped app and plugin before this page goes out.</span></p>
+      <p class="policy-tldr"><strong>Before this ships:</strong> <span class="cx-draft">DRAFT until launch day. Check every step against the shipped apps and plugin before this page goes out. The Windows and Linux names and the “Accept files from slicers” steps come from the desktop lane’s launch frames and wait for its end-to-end run.</span></p>
 
       <h2>Before you start</h2>
       <ul>
-        <li>Khayt for Mac. Pairing a slicer is not in the Windows or Linux app.</li>
+        <li>Khayt for Mac, Windows or Linux. The steps below name the Mac’s screens; what differs on Windows and Linux is <a href="#windows-linux-en">listed after them</a>.</li>
         <li>The LAN server on, with <strong>Listen on all network interfaces (LAN)</strong> turned on, in Settings → Online. Off, the Mac answers only itself and no slicer can reach it.</li>
         <li>OrcaSlicer 2.5.1 or later with the Khayt plugin installed, on a computer on the same network as the Mac.</li>
         <li>You are the shop’s owner or a manager. Others can’t pair or remove a slicer.</li>
@@ -105,6 +105,19 @@
       </ol>
       <h3>If the numbers are different, deny</h3>
       <p>Click <strong>Deny</strong>. Different numbers mean the request did not come straight from your slicer, so something else on the network may be in between. Don’t approve it to see what happens. Deny, check that the slicer is on your own network, and pair again. One click of Pair a slicer allows three tries; after that, click it again.</p>
+
+      <h2 id="windows-linux-en">On Windows and Linux</h2>
+      <p>The steps are the same. A few names differ:</p>
+      <ul>
+        <li>Connected apps is in the sidebar under <strong>Production</strong>, and the button is <strong>Pair a slicer…</strong>. The dialog shows <strong>This computer’s address</strong>, which is the address to type in OrcaSlicer, and how much time is left.</li>
+        <li>When a slicer asks, Khayt says <strong>“name” wants to pair</strong> and <strong>Check that the slicer shows the same number.</strong> The buttons are <strong>Deny</strong> and <strong>Numbers match: approve</strong>.</li>
+        <li>The LAN server is in <strong>Settings ▸ Connections</strong>: turn on <strong>Enable LAN REST API</strong> and <strong>Listen on all network interfaces (LAN)</strong>. It also needs a LAN PIN of at least 8 characters. You never type that PIN into the slicer.</li>
+        <li>To remove a slicer, click <strong>Sign out…</strong> next to it.</li>
+        <li>The inbox is a From slicer folder in Khayt’s own data folder on this computer, not beside your book. A file can be up to 1 GB, and Khayt refuses one when the disk has too little room left for it.</li>
+      </ul>
+
+      <h2 id="accept-files-en">Send files without the plugin</h2>
+      <p>A slicer that can upload to an OctoPrint print host can send to the same inbox without the plugin. It only sends files: it shows no queue. On the Connected apps screen, turn on <strong>Accept files from slicers</strong>. Khayt then shows this computer’s address and a key. In the slicer, set the printer’s host type to OctoPrint, and enter that address and, as the API key, that key. Khayt takes only G-code files, of at most 1 GB, only from your own network, and it never starts a print, even if the slicer asks to print after the upload. <strong>New key…</strong> gives you a new key.</p>
 
       <h2>What a paired slicer can and can’t see</h2>
       <p>It may send slices to the From slicer inbox and see the job queue: job numbers, stages and machines only, never titles or customers. Alongside the jobs it sees your machines and whether each is in use, the shop’s name, and how many files wait in the inbox. It can never read your book, customers, prices or settings, and it never sees your LAN PIN. Its key opens the slicer’s own routes and nothing else, and the Mac keeps that key in its Keychain, not in your book.</p>
@@ -143,7 +156,7 @@
 
       <h2>قبل أن تبدأ</h2>
       <ul>
-        <li>خيط لجهاز ماك. إقران برنامج التقطيع غير موجود في تطبيق ويندوز أو لينكس.</li>
+        <li>خيط لماك أو ويندوز أو لينكس. الخطوات أدناه تذكر شاشات جهاز ماك؛ وما يختلف على ويندوز ولينكس <a href="#windows-linux-ar">مذكور بعدها</a>.</li>
         <li>خادم الشبكة المحلية مشغّل، مع تفعيل <strong>الاستماع على جميع واجهات الشبكة (LAN)</strong>، في الإعدادات ← الشبكة. وإن كان متوقفًا فلا يجيب جهاز ماك إلا نفسه ولا يصل إليه أي برنامج تقطيع.</li>
         <li>OrcaSlicer 2.5.1 أو أحدث مع إضافة خيط مثبّتة، على جهاز متصل بالشبكة نفسها التي عليها جهاز ماك.</li>
         <li>أن تكون مالك المتجر أو مديرًا فيه. لا يستطيع غيرهما إقران برنامج تقطيع أو إزالته.</li>
@@ -159,6 +172,19 @@
       </ol>
       <h3>إن اختلف الرقمان فارفض</h3>
       <p>انقر <strong>رفض</strong>. اختلاف الرقمين يعني أن الطلب لم يأتِ من برنامج التقطيع مباشرة، فقد يكون شيء آخر على الشبكة في المنتصف. لا توافق لترى ما يحدث. ارفض، وتأكد أن برنامج التقطيع على شبكتك أنت، ثم أعد الإقران. تتيح النقرة الواحدة على «إقران برنامج تقطيع» ثلاث محاولات، وبعدها انقرها من جديد.</p>
+
+      <h2 id="windows-linux-ar">على ويندوز ولينكس</h2>
+      <p>الخطوات نفسها. وتختلف بعض الأسماء:</p>
+      <ul>
+        <li>«التطبيقات المتصلة» في الشريط الجانبي تحت <strong>«الإنتاج»</strong>، والزر هو <strong>«إقران برنامج تقطيع…»</strong>. ويعرض مربع الحوار <strong>«عنوان هذا الحاسوب»</strong>، وهو العنوان الذي تكتبه في OrcaSlicer، والوقت المتبقي.</li>
+        <li>حين يطلب برنامج تقطيع الإقران، يعرض خيط اسمه ويطلب منك أن تتحقق من أن برنامج التقطيع يعرض الرقم نفسه. والزران هما <strong>«رفض»</strong> و<strong>«الرقمان متطابقان: موافقة»</strong>.</li>
+        <li>خادم الشبكة المحلية في <strong>«الإعدادات» ▸ «الاتصالات»</strong>: شغّل <strong>«تفعيل واجهة LAN REST API»</strong> و<strong>«الاستماع على جميع واجهات الشبكة (LAN)»</strong>. ويحتاج أيضًا إلى رمز PIN للشبكة المحلية من 8 خانات على الأقل. ولا تكتب هذا الرمز في برنامج التقطيع أبدًا.</li>
+        <li>لإزالة برنامج تقطيع، انقر <strong>«تسجيل الخروج…»</strong> بجانبه.</li>
+        <li>الصندوق مجلد «من برنامج التقطيع» داخل مجلد بيانات خيط على هذا الحاسوب، لا بجانب دفترك. ويصل حجم الملف إلى 1 غيغابايت، ويرفض خيط الملف إن لم يبقَ في القرص متّسع كافٍ له.</li>
+      </ul>
+
+      <h2 id="accept-files-ar">إرسال الملفات دون الإضافة</h2>
+      <p>برنامج التقطيع القادر على الرفع إلى خادم طباعة من نوع OctoPrint يستطيع الإرسال إلى الصندوق نفسه دون الإضافة. وهو يرسل الملفات فقط، ولا يعرض قائمة الأعمال. في شاشة «التطبيقات المتصلة»، شغّل <strong>«قبول الملفات من برامج التقطيع»</strong>. فيعرض خيط عنوان هذا الحاسوب ومفتاحًا. وفي برنامج التقطيع، اجعل نوع خادم الطابعة OctoPrint، وأدخل ذلك العنوان، وأدخل ذلك المفتاح في خانة مفتاح API. ولا يأخذ خيط إلا ملفات G-code، بحجم 1 غيغابايت على الأكثر، ومن شبكتك أنت فقط، ولا يبدأ طباعة أبدًا، حتى لو طلب برنامج التقطيع الطباعة بعد الرفع. و<strong>«مفتاح جديد…»</strong> يعطيك مفتاحًا جديدًا.</p>
 
       <h2>ما يراه برنامج التقطيع المقترن وما لا يراه</h2>
       <p>يمكنه إرسال الملفات المقطّعة إلى صندوق «من برنامج التقطيع» ورؤية قائمة الأعمال: أرقام الأعمال ومراحلها والآلات فقط، دون العناوين أو العملاء. ويرى مع الأعمال آلاتك وحالة كل منها، واسم المتجر، وعدد الملفات المنتظرة في الصندوق. ولا يمكنه أبدًا قراءة دفترك أو عملائك أو أسعارك أو إعداداتك، ولا يرى رمز الشبكة المحلية أبدًا. ومفتاحه لا يفتح إلا مسارات برنامج التقطيع، ويحفظه جهاز ماك في سلسلة المفاتيح لا في دفترك.</p>
