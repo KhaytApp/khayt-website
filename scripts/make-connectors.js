@@ -37,6 +37,7 @@ const LIST = path.join(ROOT, 'connectors', 'index.json');
 const FEED = 'https://khaytapp.com/connectors/';
 const PLUGIN_ID = 'com.khaytapp.orca';
 
+const floor = v => String(v || '').replace(/^>=\s*/, '').trim();
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /** The plugin's row, checked against the file beside it; null when there is none yet. */
@@ -59,9 +60,10 @@ function release() {
     version: String(row.version),
     size: row.size,
     sha256: row.sha256,
-    host: String(row.hostVersion || '').replace(/^>=\s*/, ''),
-    mac: need.mac ? String(need.mac) : '',
-    desktop: need.desktop ? String(need.desktop) : '',
+    // The row may say ">=4.13.0" or "4.13.0": both mean "this or later" here.
+    host: floor(row.hostVersion),
+    mac: floor(need.mac),
+    desktop: floor(need.desktop),
   };
 }
 

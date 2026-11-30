@@ -106,9 +106,10 @@
       <h2 id="windows-linux-en">On Windows and Linux</h2>
       <p>The steps are the same. A few names differ:</p>
       <ul>
-        <li>Connected apps is in the sidebar under <strong>Production</strong>, and the button is <strong>Pair a slicer…</strong>. The dialog shows <strong>This computer’s address</strong>, which is the address to type in OrcaSlicer, and how much time is left.</li>
+        <li>Connected apps is in the sidebar under <strong>Production</strong>. At the top of it, turn on <strong>Accept files from slicers</strong>: one switch covers both pairing and sending without the plugin, and <strong>Pair a slicer…</strong> stays greyed out until it is on.</li>
+        <li>The Pair a slicer dialog shows <strong>This computer’s address</strong> and how much time is left. That is the address to type in OrcaSlicer: the computer’s address on your network, <span dir="ltr">http://&lt;IP&gt;:3219</span> unless you changed the port.</li>
         <li>When a slicer asks, Khayt says <strong>“name” wants to pair</strong> and <strong>Check that the slicer shows the same number.</strong> The buttons are <strong>Deny</strong> and <strong>Numbers match: approve</strong>.</li>
-        <li>The LAN server is in <strong>Settings ▸ Connections</strong>: turn on <strong>Enable LAN REST API</strong> and <strong>Listen on all network interfaces (LAN)</strong>. It also needs a LAN PIN of at least 8 characters. You never type that PIN into the slicer.</li>
+        <li>Turning the switch on starts Khayt’s LAN server listening on your network and, if your shop has no LAN PIN, makes an 8-digit one. You never type that PIN into the slicer. Turning the switch off stops the server again, unless a phone is paired or online intake is on. The server’s own settings are in <strong>Settings ▸ Connections</strong>.</li>
         <li>To remove a slicer, click <strong>Sign out…</strong> next to it.</li>
         <li>The inbox is a From slicer folder in Khayt’s own data folder on this computer, not beside your book. A file can be up to 1 GB, and Khayt refuses one when the disk has too little room left for it.</li>
       </ul>
@@ -173,9 +174,10 @@
       <h2 id="windows-linux-ar">على ويندوز ولينكس</h2>
       <p>الخطوات نفسها. وتختلف بعض الأسماء:</p>
       <ul>
-        <li>«التطبيقات المتصلة» في الشريط الجانبي تحت <strong>«الإنتاج»</strong>، والزر هو <strong>«إقران برنامج تقطيع…»</strong>. ويعرض مربع الحوار <strong>«عنوان هذا الحاسوب»</strong>، وهو العنوان الذي تكتبه في OrcaSlicer، والوقت المتبقي.</li>
+        <li>«التطبيقات المتصلة» في الشريط الجانبي تحت <strong>«الإنتاج»</strong>. وفي أعلاها، شغّل <strong>«قبول الملفات من برامج التقطيع»</strong>: مفتاح واحد يشمل الإقران والإرسال دون الإضافة معًا، ويبقى زر <strong>«إقران برنامج تقطيع…»</strong> معطّلًا حتى تشغّله.</li>
+        <li>يعرض مربع حوار الإقران <strong>«عنوان هذا الحاسوب»</strong> والوقت المتبقي. وهذا هو العنوان الذي تكتبه في OrcaSlicer: عنوان الحاسوب على شبكتك، <span dir="ltr">http://&lt;IP&gt;:3219</span> ما لم تغيّر المنفذ.</li>
         <li>حين يطلب برنامج تقطيع الإقران، يعرض خيط اسمه ويطلب منك أن تتحقق من أن برنامج التقطيع يعرض الرقم نفسه. والزران هما <strong>«رفض»</strong> و<strong>«الرقمان متطابقان: موافقة»</strong>.</li>
-        <li>خادم الشبكة المحلية في <strong>«الإعدادات» ▸ «الاتصالات»</strong>: شغّل <strong>«تفعيل واجهة LAN REST API»</strong> و<strong>«الاستماع على جميع واجهات الشبكة (LAN)»</strong>. ويحتاج أيضًا إلى رمز PIN للشبكة المحلية من 8 خانات على الأقل. ولا تكتب هذا الرمز في برنامج التقطيع أبدًا.</li>
+        <li>تشغيل المفتاح يبدأ خادم الشبكة المحلية في خيط بالاستماع على شبكتك، وإن لم يكن لمتجرك رمز PIN للشبكة المحلية أنشأ رمزًا من 8 أرقام. ولا تكتب هذا الرمز في برنامج التقطيع أبدًا. وإيقاف المفتاح يوقف الخادم من جديد، ما لم يكن هناك هاتف مقترن أو كان الاستقبال عبر الإنترنت مشغّلًا. وإعدادات الخادم نفسها في <strong>«الإعدادات» ▸ «الاتصالات»</strong>.</li>
         <li>لإزالة برنامج تقطيع، انقر <strong>«تسجيل الخروج…»</strong> بجانبه.</li>
         <li>الصندوق مجلد «من برنامج التقطيع» داخل مجلد بيانات خيط على هذا الحاسوب، لا بجانب دفترك. ويصل حجم الملف إلى 1 غيغابايت، ويرفض خيط الملف إن لم يبقَ في القرص متّسع كافٍ له.</li>
       </ul>
