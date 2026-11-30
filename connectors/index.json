@@ -1,0 +1,6 @@
+{
+  "_placeholder": "Seed only, not signed, and never served: the deploy refuses it. Turki replaces this file on his Mac with the output of the Khayt app's scripts/sign-connector.js (the signed list with the Khayt for OrcaSlicer row), which also puts the plugin file beside it. Never edit the real one by hand.",
+  "khaytIndex": 1,
+  "serial": 0,
+  "entries": []
+}

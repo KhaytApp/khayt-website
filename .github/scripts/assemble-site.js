@@ -59,6 +59,13 @@ const DIRS = [
   { dir: 'fonts/', ext: ['.woff2', '.css', '.txt'] },   // .txt = the OFL licences
   { dir: 'screenshots/', ext: ['.png', '.webp'] },
   { dir: 'video/', ext: ['.mp4'] },
+  // connectors/ holds three things. The pages (/connectors/, /connectors/help/).
+  // The signed list the apps poll once a day (index.json) and the signed
+  // manifests it names: static JSON, which GitHub Pages sends as
+  // application/json with an ETag and no cookies. And the slicer plugin's
+  // file (.whl), whose sha256 is in a signed row of that list:
+  // check-connectors.js refuses any .whl the list does not name.
+  { dir: 'connectors/', ext: ['.html', '.json', '.whl'] },
 ];
 
 // ---- What it does not -------------------------------------------------------
