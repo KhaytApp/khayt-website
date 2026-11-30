@@ -33,7 +33,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=b12fd8941d">
+<link rel="stylesheet" href="/styles.css?v=e115ed02b2">
 </head>
 <body class="page" dir="rtl">
 
@@ -117,7 +117,7 @@
       </ul>
 
       <h2 id="accept-files-en">Send files without the plugin</h2>
-      <p>A slicer that can upload to an OctoPrint print host can send to the same inbox without the plugin. It only sends files: it shows no queue. On the Connected apps screen, turn on <strong>Accept files from slicers</strong>. Khayt then shows this computer’s address and a key. In the slicer, set the printer’s host type to OctoPrint, and enter that address and, as the API key, that key. Khayt takes only G-code files, of at most 1 GB, only from your own network, and it never starts a print, even if the slicer asks to print after the upload. <strong>New key…</strong> gives you a new key.</p>
+      <p>A slicer that can upload to an OctoPrint print host can send to the same inbox without the plugin. It only sends files: it shows no queue. On the Connected apps screen, turn on <strong>Accept files from slicers</strong>. Khayt then shows this computer’s address and a key. In the slicer, set the printer’s host type to OctoPrint, and enter that address and, as the API key, that key. Khayt’s LAN server has to be on and listening on your network. Khayt takes only G-code files, of at most 1 GB, and it never starts a print, even if the slicer asks to print after the upload. <strong>New key…</strong> gives you a new key.</p>
 
       <h2>What a paired slicer can and can’t see</h2>
       <p>It may send slices to the From slicer inbox and see the job queue: job numbers, stages and machines only, never titles or customers. Alongside the jobs it sees your machines and whether each is in use, the shop’s name, and how many files wait in the inbox. It can never read your book, customers, prices or settings, and it never sees your LAN PIN. Its key opens the slicer’s own routes and nothing else, and the Mac keeps that key in its Keychain, not in your book.</p>
@@ -184,7 +184,7 @@
       </ul>
 
       <h2 id="accept-files-ar">إرسال الملفات دون الإضافة</h2>
-      <p>برنامج التقطيع القادر على الرفع إلى خادم طباعة من نوع OctoPrint يستطيع الإرسال إلى الصندوق نفسه دون الإضافة. وهو يرسل الملفات فقط، ولا يعرض قائمة الأعمال. في شاشة «التطبيقات المتصلة»، شغّل <strong>«قبول الملفات من برامج التقطيع»</strong>. فيعرض خيط عنوان هذا الحاسوب ومفتاحًا. وفي برنامج التقطيع، اجعل نوع خادم الطابعة OctoPrint، وأدخل ذلك العنوان، وأدخل ذلك المفتاح في خانة مفتاح API. ولا يأخذ خيط إلا ملفات G-code، بحجم 1 غيغابايت على الأكثر، ومن شبكتك أنت فقط، ولا يبدأ طباعة أبدًا، حتى لو طلب برنامج التقطيع الطباعة بعد الرفع. و<strong>«مفتاح جديد…»</strong> يعطيك مفتاحًا جديدًا.</p>
+      <p>برنامج التقطيع القادر على الرفع إلى خادم طباعة من نوع OctoPrint يستطيع الإرسال إلى الصندوق نفسه دون الإضافة. وهو يرسل الملفات فقط، ولا يعرض قائمة الأعمال. في شاشة «التطبيقات المتصلة»، شغّل <strong>«قبول الملفات من برامج التقطيع»</strong>. فيعرض خيط عنوان هذا الحاسوب ومفتاحًا. وفي برنامج التقطيع، اجعل نوع خادم الطابعة OctoPrint، وأدخل ذلك العنوان، وأدخل ذلك المفتاح في خانة مفتاح API. ويجب أن يكون خادم الشبكة المحلية في خيط مشغّلًا ويستمع على شبكتك. ولا يأخذ خيط إلا ملفات G-code، بحجم 1 غيغابايت على الأكثر، ولا يبدأ طباعة أبدًا، حتى لو طلب برنامج التقطيع الطباعة بعد الرفع. و<strong>«مفتاح جديد…»</strong> يعطيك مفتاحًا جديدًا.</p>
 
       <h2>ما يراه برنامج التقطيع المقترن وما لا يراه</h2>
       <p>يمكنه إرسال الملفات المقطّعة إلى صندوق «من برنامج التقطيع» ورؤية قائمة الأعمال: أرقام الأعمال ومراحلها والآلات فقط، دون العناوين أو العملاء. ويرى مع الأعمال آلاتك وحالة كل منها، واسم المتجر، وعدد الملفات المنتظرة في الصندوق. ولا يمكنه أبدًا قراءة دفترك أو عملائك أو أسعارك أو إعداداتك، ولا يرى رمز الشبكة المحلية أبدًا. ومفتاحه لا يفتح إلا مسارات برنامج التقطيع، ويحفظه جهاز ماك في سلسلة المفاتيح لا في دفترك.</p>

@@ -45,7 +45,7 @@ check('JavaScript parses', () => {
     'blog/posts.js', 'scripts/prerender.js', 'scripts/check-site.js',
     'scripts/check-links.js', 'scripts/pages.js', 'scripts/stamp-posts.js',
     'scripts/stamp-sitemap.js', 'scripts/make-feed.js', 'scripts/new-post.js',
-    'scripts/make-webp.js', 'scripts/make-fonts.js', 'scripts/make-releases.js', 'scripts/sync-static-text.js', 'scripts/make-ar.js', 'scripts/make-ar-pages.js', 'scripts/csp.js', 'scripts/color-scheme.js', 'scripts/stamp-assets.js', 'scripts/check-freshness.js'];
+    'scripts/make-webp.js', 'scripts/make-fonts.js', 'scripts/make-releases.js', 'scripts/sync-static-text.js', 'scripts/make-ar.js', 'scripts/make-ar-pages.js', 'scripts/make-connectors.js', 'scripts/csp.js', 'scripts/color-scheme.js', 'scripts/stamp-assets.js', 'scripts/check-freshness.js'];
   for (const f of files) execFileSync(process.execPath, ['--check', f]);
   return files.length + ' files';
 });
@@ -513,6 +513,17 @@ check('Policy sections are numbered and cross-referenced correctly', () => {
   }
   if (!checked) throw new Error('found no policy pages to check — the selector is wrong, not the pages');
   return checked + ' sections, ' + refs + ' checked cross-reference(s)';
+});
+
+check('The plugin download on /connectors/ matches the signed list', () => {
+  // The file name, size and SHA-256 on the page are never typed: they come
+  // from the plugin's row in connectors/index.json. A page that disagrees
+  // with the list would send people to check a file against the wrong hash.
+  try {
+    return execFileSync(process.execPath, ['scripts/make-connectors.js', '--check'], { stdio: 'pipe' }).toString().trim().replace(/^.*\(/, '').replace(/\)$/, '');
+  } catch (e) {
+    throw new Error('stale. Run `node scripts/make-connectors.js`, then `node scripts/make-ar-pages.js`, and commit the result.');
+  }
 });
 
 check('Every page carries the same nav', () => {
