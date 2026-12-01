@@ -790,6 +790,22 @@ check('releases.json is a usable release list', () => {
   return releases.length + ' releases, newest stable ' + stable.tag;
 });
 
+check('The design-token file round-trips styles.css', () => {
+  // .design-sync/package/styles/khayt.css is generated from styles.css for the
+  // design system. Its extractor once wrote a file with most tokens missing
+  // and nothing noticed, so its tests run here: every token, light and dark,
+  // against the stylesheet and against its hand-written fallback values.
+  try {
+    execFileSync(process.execPath, ['--test', '.design-sync/test-extract-tokens.mjs'], { stdio: 'pipe' });
+  } catch (e) {
+    const out = String(e.stdout || '') + String(e.stderr || '');
+    const why = (out.match(/AssertionError[^\n]*\n?[^\n]*/) || [''])[0].replace(/\s+/g, ' ').trim();
+    throw new Error('node --test .design-sync/test-extract-tokens.mjs failed' + (why ? ': ' + why : '') +
+      '\nIf styles.css changed, run `node .design-sync/extract-tokens.mjs` and commit the result.');
+  }
+  return 'light, dark and deep';
+});
+
 check('Focus and reduced-motion rules exist', () => {
   // There were none in 45KB of CSS: keyboard users got the UA default outline
   // on custom dark buttons, and nineteen transitions ran regardless.
