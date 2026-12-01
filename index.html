@@ -629,7 +629,7 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
           <span class="meta-chip" data-i18n="ip.tf">Requires TestFlight</span>
           <span class="meta-chip" data-i18n="ip.req">iOS 27 or later</span>
           <span class="meta-chip" data-i18n="ip.pair">Pairs with your Mac or PC</span>
-          <span class="meta-chip" data-i18n="ip.langs">English &amp; Arabic</span>
+          <span class="meta-chip" data-i18n="ip.langs">9 languages</span>
         </div>
       </div>
     </div>
@@ -713,7 +713,7 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
 
 <script src="data.js?v=72d2ff713e"></script>
 <script src="render.js?v=ac1ec3bc99"></script>
-<script src="app.js?v=63d7cd604d"></script>
+<script src="app.js?v=9e9de45c58"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
