@@ -72,7 +72,7 @@
 :root {
   --ink:        light-dark(#101417, #eaf2fb);
   --ink-soft:   light-dark(#3f464d, #b3c8de);
-  --muted:      light-dark(#697079, #8aa4c2);
+  --muted:      light-dark(#606872, #8aa4c2);
   --paper:      light-dark(#ffffff, #06182f);
   --paper-2:    light-dark(#f6f8f8, #081e38);
   --paper-3:    light-dark(#eef1f1, #0d2444);
@@ -146,7 +146,7 @@
 /* Before light-dark(): the same values, picked by the system scheme. */
 @supports not (color: light-dark(#fff, #000)) {
   :root {
-    --ink: #101417; --ink-soft: #3f464d; --muted: #697079;
+    --ink: #101417; --ink-soft: #3f464d; --muted: #606872;
     --paper: #ffffff; --paper-2: #f6f8f8; --paper-3: #eef1f1; --card: #ffffff;
     --brand-2: #11509c; --brand-ink: #216dca; --navy-ink: #0a2a50;
     --tint: rgba(33,109,202,0.10); --tint-2: rgba(33,109,202,0.16);
@@ -367,7 +367,7 @@ body[dir="rtl"] .hero-rbg { border-radius: 0 26px 26px 0; inset: 14px 8px -40px 
 .feat-ico svg { width: 21px; height: 21px; }
 .feat h3 { font-family: var(--font-display); font-size: 18.5px; font-weight: 700; letter-spacing: -0.015em; }
 .feat p { color: var(--muted); font-size: 14px; margin-top: 8px; line-height: 1.5; text-wrap: pretty; }
-.feat .num { position: absolute; top: 16px; inset-inline-end: 18px; font-family: var(--font-mono); font-size: 12px; color: var(--muted); font-weight: 600; } /* readable (Turki, option B, Figma 49:408): 5.0:1 light, 6.9:1 dark; still aria-hidden, as the number only counts the cards */
+.feat .num { position: absolute; top: 16px; inset-inline-end: 18px; font-family: var(--font-mono); font-size: 12px; color: var(--muted); font-weight: 600; } /* readable (Turki, option B, Figma 49:408): 5.6:1 light, 6.9:1 dark; still aria-hidden, as the number only counts the cards */
 .plat { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
 .feat p.plat { margin-top: 14px; }
 /* The newest card leads, across the whole row, so the nine below stay a 3×3. */
@@ -1186,7 +1186,7 @@ body.deep .section.paper {
   --card:       #ffffff;
   --ink:        #101417;
   --ink-soft:   #3f464d;
-  --muted:      #697079;
+  --muted:      #606872;
   --brand-2:    #11509c;
   --line:       rgba(16,20,23,0.10);
   --line-soft:  rgba(16,20,23,0.06);
@@ -1199,7 +1199,7 @@ body.deep .section.paper {
     --card:     light-dark(#ffffff, #0d2444);
     --ink:      light-dark(#101417, #eaf2fb);
     --ink-soft: light-dark(#3f464d, #b3c8de);
-    --muted:    light-dark(#697079, #8aa4c2);
+    --muted:    light-dark(#606872, #8aa4c2);
     --brand-2:  light-dark(#11509c, #6fb0ff);
     --line:     light-dark(rgba(16,20,23,0.10), rgba(255,255,255,0.11));
     --line-soft: light-dark(rgba(16,20,23,0.06), rgba(255,255,255,0.07));
