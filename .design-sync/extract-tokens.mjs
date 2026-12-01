@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================
-   Derive the design system's token files from styles.css.
+   Derive the design system's token file from styles.css.
    ------------------------------------------------------------
    The site's stylesheet is the source of truth for Khayt's colour, type and
    spacing — it carries the reasoning for each value in comments, and it is
@@ -9,25 +9,97 @@
    system cannot drift from the site the way a hand-maintained duplicate
    would. Re-run it whenever styles.css changes:
 
-     node .design-sync/extract-tokens.mjs
+     node .design-sync/extract-tokens.mjs           # write
+     node .design-sync/extract-tokens.mjs --check   # exit 1 if the file is stale
 
-   It writes design-system/styles/*.css, which are generated files.
+   It writes .design-sync/package/styles/khayt.css, a generated file.
+
+   Light and dark. Since dark mode, each colour token in styles.css is one
+   declaration, `light-dark(LIGHT, DARK)`. A design tool reading tokens does
+   not evaluate that, so this file states both sets plainly:
+
+     :root { … }                                  the light values
+     @media (prefers-color-scheme: dark) { :root { … } }
+                                                  only the tokens that differ
+     body.deep { … }                              the services page's navy
+
+   The first version of this script took "the first `:root {`" as the token
+   block. Dark mode put a three-line `:root { color-scheme … }` in front of
+   it, and from then on the script wrote a file with almost every token
+   missing, and nothing said so. The block is now found by what it holds
+   (`--ink`), every light-dark() is resolved, and test-extract-tokens.mjs
+   checks the result against styles.css's own plain-value fallback block.
    ============================================================ */
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = path.resolve(import.meta.dirname, '..');   // the website repo root
-const PKG = path.join(import.meta.dirname, 'package');  // the converter-only DS package
-const css = fs.readFileSync(path.join(ROOT, 'styles.css'), 'utf8');
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(HERE, '..');               // the website repo root
+const PKG = path.join(HERE, 'package');              // the converter-only DS package
+export const OUT_FILE = path.join(PKG, 'styles', 'khayt.css');
 
-// Pull one selector's declaration block, comments and all.
-function block(selector) {
-  const start = css.indexOf(selector + ' {');
-  if (start === -1) throw new Error(`could not find "${selector}" in styles.css`);
-  const open = css.indexOf('{', start);
-  const end = css.indexOf('\n}', open);
-  if (end === -1) throw new Error(`could not find the end of "${selector}"`);
-  return css.slice(open + 1, end).replace(/^\n/, '');
+/** Every top-level `selector { … }` block's body, comments and all. */
+export function blocks(css, selector) {
+  const out = [];
+  let from = 0;
+  for (;;) {
+    const start = css.indexOf('\n' + selector + ' {', from);
+    if (start === -1) break;
+    const open = css.indexOf('{', start);
+    const end = css.indexOf('\n}', open);
+    if (end === -1) throw new Error(`could not find the end of "${selector}"`);
+    out.push(css.slice(open + 1, end).replace(/^\n/, ''));
+    from = end;
+  }
+  return out;
+}
+
+/** The one block of `selector` that declares `--ink`: the token block. */
+export function tokenBlock(css, selector) {
+  const hit = blocks(css, selector).filter(b => /^\s*--ink\s*:/m.test(b));
+  if (hit.length !== 1) throw new Error(`expected one "${selector}" block declaring --ink in styles.css, found ${hit.length}`);
+  return hit[0];
+}
+
+/** Split `a, b` at the top-level comma (commas inside rgba(…) do not count). */
+function splitTop(args) {
+  let depth = 0;
+  for (let i = 0; i < args.length; i++) {
+    const c = args[i];
+    if (c === '(') depth++;
+    else if (c === ')') depth--;
+    else if (c === ',' && depth === 0) return [args.slice(0, i).trim(), args.slice(i + 1).trim()];
+  }
+  throw new Error(`light-dark() without two arguments: ${args}`);
+}
+
+/** Replace every light-dark(A, B) in `text` with A (which = 0) or B (which = 1). */
+export function resolve(text, which) {
+  let out = '';
+  let i = 0;
+  for (;;) {
+    const at = text.indexOf('light-dark(', i);
+    if (at === -1) return out + text.slice(i);
+    out += text.slice(i, at);
+    let depth = 0;
+    let j = at + 'light-dark'.length;
+    for (; j < text.length; j++) {
+      if (text[j] === '(') depth++;
+      else if (text[j] === ')' && --depth === 0) break;
+    }
+    if (j === text.length) throw new Error('unclosed light-dark( in styles.css');
+    out += resolve(splitTop(text.slice(at + 'light-dark('.length, j))[which], which);
+    i = j + 1;
+  }
+}
+
+/** `--name: value;` declarations of a block, in order. Comments are skipped. */
+export function declarations(body) {
+  const bare = body.replace(/\/\*[\s\S]*?\*\//g, '');
+  const out = [];
+  for (const m of bare.matchAll(/(--[a-z0-9-]+)\s*:\s*([^;]+);/g)) out.push([m[1], m[2].trim().replace(/\s+/g, ' ')]);
+  return out;
 }
 
 // Only the custom properties: the deep block also carries background/color,
@@ -48,40 +120,60 @@ const FONTS_IMPORT = `/* Generated by .design-sync/extract-tokens.mjs — do not
 @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Almarai:wght@700;800&display=swap');
 `;
 
-const header = name => `/* Generated by .design-sync/extract-tokens.mjs from styles.css — do not edit.
-   ${name} */\n`;
-
-const out = path.join(PKG, 'styles');
-fs.mkdirSync(out, { recursive: true });
-
 /* One flat stylesheet, not a file of @imports.
    The converter treats cfg.cssEntry as the design system's compiled CSS and
    copies it to the bundle root as _ds_bundle.css. An @import-only file breaks
    there (its relative paths no longer resolve) and is rejected as a stub, so
    the tokens are concatenated in load order instead. The remote font @import
    has to lead: CSS requires @import before any rule. */
-const flat = [
-  `/* Generated by .design-sync/extract-tokens.mjs from styles.css — do not edit.
+export function build(css) {
+  const root = tokenBlock(css, ':root');
+  const light = resolve(root, 0);
+  // Dark: only what differs, as plain declarations (the reasoning is in the
+  // light block's comments, which are not repeated).
+  const lightDecl = new Map(declarations(light));
+  const dark = declarations(resolve(root, 1)).filter(([k, v]) => lightDecl.get(k) !== v);
+  const width = Math.max(...dark.map(([k]) => k.length)) + 1;
+  const darkBody = dark.map(([k, v]) => `    ${(k + ':').padEnd(width)} ${v};`).join('\n');
+  return [
+    `/* Generated by .design-sync/extract-tokens.mjs from styles.css — do not edit.
    Khayt's design foundations: colour, type and spacing, straight from the
    stylesheet the live site renders from. Re-run the script after changing
    styles.css. */`,
-  FONTS_IMPORT,
-  `/* ---- Khayt on paper: the default surface the site is written on. ---- */`,
-  ':root {\n' + block(':root') + '\n}',
-  `/* ---- The deep treatment: the same token NAMES re-pointed onto navy.
+    FONTS_IMPORT,
+    `/* ---- Khayt on paper: the light scheme, the default surface. ---- */`,
+    ':root {\n' + light + '\n}',
+    `/* ---- Khayt at night: the dark scheme. Only the tokens whose value differs.
+   On the site each of these is one light-dark(LIGHT, DARK) declaration that
+   follows the system, or the visitor's own choice. ---- */`,
+    '@media (prefers-color-scheme: dark) {\n  :root {\n' + darkBody + '\n  }\n}',
+    `/* ---- The deep treatment: the same token NAMES re-pointed onto navy.
    Applied by putting class="deep" on <body> — services.html is the one page
    that does. Anything reading these tokens flips with it, which is why the
    site's cards, tables and buttons needed no dark variants of their own. ---- */`,
-  'body.deep {\n' + customPropsOnly(block('body.deep')) + '\n}',
-].join('\n\n') + '\n';
-
-fs.writeFileSync(path.join(out, 'khayt.css'), flat);
-
-// The split files are gone: one flat sheet is what the converter consumes.
-for (const stale of ['fonts.css', 'tokens.css', 'tokens-deep.css']) {
-  const f = path.join(out, stale);
-  if (fs.existsSync(f)) fs.rmSync(f);
+    'body.deep {\n' + customPropsOnly(tokenBlock(css, 'body.deep')) + '\n}',
+  ].join('\n\n') + '\n';
 }
 
-const props = (flat.match(/^\s*--[a-z0-9-]+\s*:/gm) || []).length;
-console.log('.design-sync/package/styles/khayt.css —', props, 'custom properties,', flat.length, 'bytes');
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const flat = build(fs.readFileSync(path.join(ROOT, 'styles.css'), 'utf8'));
+  const props = (flat.match(/^\s*--[a-z0-9-]+\s*:/gm) || []).length;
+  const rel = path.relative(ROOT, OUT_FILE);
+  if (process.argv.includes('--check')) {
+    const now = fs.existsSync(OUT_FILE) ? fs.readFileSync(OUT_FILE, 'utf8') : '';
+    if (now !== flat) {
+      console.error(rel + ' is stale: run node .design-sync/extract-tokens.mjs');
+      process.exit(1);
+    }
+    console.log(rel + ' is up to date — ' + props + ' declarations');
+  } else {
+    fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
+    fs.writeFileSync(OUT_FILE, flat);
+    // The split files are gone: one flat sheet is what the converter consumes.
+    for (const stale of ['fonts.css', 'tokens.css', 'tokens-deep.css']) {
+      const f = path.join(path.dirname(OUT_FILE), stale);
+      if (fs.existsSync(f)) fs.rmSync(f);
+    }
+    console.log(rel + ' — ' + props + ' declarations, ' + flat.length + ' bytes');
+  }
+}
