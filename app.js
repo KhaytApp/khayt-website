@@ -201,7 +201,7 @@
     'ip.join.b': { en: 'Open this link on your iPhone', ar: 'افتح هذا الرابط على الآيفون' },
     'ip.req':    { en: 'iOS 27 or later', ar: 'iOS 27 أو أحدث' },
     'ip.pair':   { en: 'Pairs with your Mac or PC', ar: 'يقترن بماك أو الحاسوب' },
-    'ip.langs':  { en: 'English & Arabic', ar: 'العربية والإنجليزية' },
+    'ip.langs':  { en: '9 languages', ar: '9 لغات' },
 
     'ext.badge': { en: 'New', ar: 'جديد' },
     'ext.h':     { en: 'Save to Khayt, for your browser', ar: '«احفظ في خيط» لمتصفحك' },
