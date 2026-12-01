@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-13',
+    date: '2026-12-01',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.13 and Mac beta.44: right head, proof on video',
+      ar: 'خيط 4.13 وماك beta.44: الرأس الصحيح، وإثبات بالفيديو'
+    },
+    d: {
+      en: 'Slice & print now goes to the right printer and the head that holds the filament, a print’s time-lapse can be kept as proof, each printer shows how often its prints come out right, and a job is never made twice. In the Mac beta, the Windows and Linux app and the iPhone beta.',
+      ar: '«قطّع واطبع» يذهب الآن إلى الطابعة الصحيحة والرأس الذي يحمل الخيط، ويمكن حفظ الفيديو المتسارع للطباعة كإثبات، وتعرض كل طابعة كم مرة تنجح طباعاتها، ولا يُنشأ الطلب مرتين أبداً. في نسخة ماك التجريبية، وتطبيق ويندوز ولينكس، ونسخة الآيفون التجريبية.'
+    },
+    m: {
+      en: 'Khayt 4.13 and Mac beta.44: Slice & print picks the right printer and head, a time-lapse kept as proof, and a success rate for each printer.',
+      ar: 'خيط 4.13 وماك beta.44: «قطّع واطبع» يختار الطابعة والرأس الصحيحين، وفيديو متسارع يُحفظ كإثبات، ومعدل نجاح لكل طابعة.'
+    }
+  },
+  {
     slug: 'khayt-for-orcaslicer',
     date: '2026-11-30',
     tag: { en: 'Release', ar: 'إصدار' },
