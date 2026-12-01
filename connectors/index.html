@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="../khayt-apple-icon.png">
 <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="../styles.css?v=e115ed02b2">
+<link rel="stylesheet" href="../styles.css?v=2f50abc43d">
 </head>
 <body class="page">
 
@@ -103,28 +103,49 @@
       <h2 class="cx-h2">Three steps, one number to check</h2>
     </div>
     <ol class="cx-grid cx-3 cx-steps">
-      <li class="cx-card"><h3>In Khayt</h3><p>Open <strong>Connected apps</strong> in the sidebar (under Floor on the Mac, under Production on Windows and Linux) and click <strong>Pair a slicer</strong>. Khayt listens for two minutes.</p></li>
-      <li class="cx-card"><h3>In OrcaSlicer</h3><p>Open the Khayt tab in Orca, type the address Khayt shows, and click Pair.</p></li>
-      <li class="cx-card"><h3>Check the number</h3><p>Both screens show the same 6-digit number. If they match, click <strong>Numbers match — approve</strong>. If not, deny.</p></li>
+      <li class="cx-card"><h3>In Khayt</h3><p>Open <strong>Connected apps</strong> in the sidebar (under Floor on the Mac, under Production on Windows and Linux). Turn on <strong>Accept files from slicers</strong>, then click <strong>Pair a slicer</strong>. Khayt listens for two minutes.</p></li>
+      <li class="cx-card"><h3>In OrcaSlicer</h3><p>Open the Khayt tab in Orca. Pick the computer running Khayt, or type the address Khayt shows, and click Pair.</p></li>
+      <li class="cx-card"><h3>Check the number</h3><p>Both screens show the same 6-digit number. If they match, approve in Khayt. If not, deny.</p></li>
     </ol>
+    </div>
+
+    <div class="cx-block">
+    <div class="cx-head">
+      <span class="eyebrow">In the app</span>
+      <h2 class="cx-h2">What it looks like</h2>
+    </div>
+    <div class="cx-grid cx-3 cx-shots">
+      <figure class="cx-card cx-shot">
+        <!-- SHOT 1: replace this div with the <picture> (PNG + WebP, -en / -ar) from the Mac lane -->
+        <div class="cx-shot-wait">DRAFT: screenshot to come from the release build</div>
+        <figcaption>Connected apps, with Accept files from slicers on and a slicer paired.</figcaption>
+      </figure>
+      <figure class="cx-card cx-shot">
+        <!-- SHOT 2: replace this div with the <picture> (PNG + WebP, -en / -ar) from the Mac lane -->
+        <div class="cx-shot-wait">DRAFT: screenshot to come from the release build</div>
+        <figcaption>Pairing: the same 6-digit number on both screens, then approve.</figcaption>
+      </figure>
+      <figure class="cx-card cx-shot">
+        <!-- SHOT 3: replace this div with the <picture> (PNG + WebP, -en / -ar) from the Mac lane -->
+        <div class="cx-shot-wait">DRAFT: screenshot to come from the release build</div>
+        <figcaption>The From slicer inbox: take a file into your library, a job or a quote.</figcaption>
+      </figure>
+    </div>
     </div>
 
     <div class="cx-split">
       <div>
         <div class="cx-head">
           <span class="eyebrow">Install</span>
-          <h2 class="cx-h2">Get the plugin</h2>
+          <h2 class="cx-h2" id="get-en">Get the plugin</h2>
         </div>
         <p class="cx-p">Needs OrcaSlicer 2.5.1 or later, and Khayt for Mac, Windows or Linux on the same network. The plugin is open source under the MIT licence: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
-        <div class="cx-pending">
-          <p class="cx-pending-k">DRAFT: steps 2 to 4 were checked in a real OrcaSlicer 2.5.1 run on 19 Nov 2026. Step 1 waits for the plugin’s first release.</p>
-          <ol class="cx-install">
+        <ol class="cx-install">
             <li>Download the plugin file (.whl) below.</li>
             <li>In OrcaSlicer, install it with <strong>Install local plugin</strong>. Orca asks nothing at this step.</li>
             <li>Turn sending on: in <strong>Prepare</strong>, open the process settings, switch <strong>Advanced</strong> on, then under <strong>Others</strong> set <strong>Slicing Pipeline Plugin</strong> to <strong>Khayt: send to inbox</strong>. Until you do, nothing is sent.</li>
-            <li>Pair it with Khayt: the three steps above. At the first Pair, Orca asks once to allow network access to your Khayt computer’s address. Choose <strong>Allow</strong>, not Full access: the plugin needs only that one address.</li>
-          </ol>
-        </div>
+            <li>Pair it with Khayt: the three steps above, starting with the Accept files from slicers switch. At the first Pair, Orca asks once to allow network access to your Khayt computer’s address. Choose <strong>Allow</strong>, not Full access: the plugin needs only that one address.</li>
+        </ol>
         <!-- DOWNLOAD:en:START -->
         <div class="cx-get cx-get-off">
           <span class="cx-dl" aria-disabled="true">No download yet</span>
@@ -171,28 +192,49 @@
       <h2 class="cx-h2">ثلاث خطوات، ورقم واحد تتحقق منه</h2>
     </div>
     <ol class="cx-grid cx-3 cx-steps">
-      <li class="cx-card"><h3>في خيط</h3><p>افتح <strong>التطبيقات المتصلة</strong> في الشريط الجانبي (تحت «الورشة» على جهاز ماك، وتحت «الإنتاج» على ويندوز ولينكس)، وانقر <strong>إقران برنامج تقطيع</strong>. ينتظر خيط دقيقتين.</p></li>
-      <li class="cx-card"><h3>في OrcaSlicer</h3><p>افتح تبويب خيط في Orca، واكتب العنوان الذي يعرضه خيط، ثم انقر «إقران».</p></li>
-      <li class="cx-card"><h3>تحقق من الرقم</h3><p>تعرض الشاشتان الرقم نفسه المكوّن من ٦ خانات. إن تطابقا فانقر <strong>الرقمان متطابقان — موافقة</strong>، وإلا فارفض.</p></li>
+      <li class="cx-card"><h3>في خيط</h3><p>افتح <strong>التطبيقات المتصلة</strong> في الشريط الجانبي (تحت «الورشة» على جهاز ماك، وتحت «الإنتاج» على ويندوز ولينكس). شغّل <strong>قبول الملفات من برامج التقطيع</strong>، ثم انقر <strong>إقران برنامج تقطيع</strong>. ينتظر خيط دقيقتين.</p></li>
+      <li class="cx-card"><h3>في OrcaSlicer</h3><p>افتح تبويب خيط في Orca. اختر الحاسوب الذي يشغّل خيط، أو اكتب العنوان الذي يعرضه خيط، ثم انقر «إقران».</p></li>
+      <li class="cx-card"><h3>تحقق من الرقم</h3><p>تعرض الشاشتان الرقم نفسه المكوّن من 6 خانات. إن تطابقا فوافق في خيط، وإلا فارفض.</p></li>
     </ol>
+    </div>
+
+    <div class="cx-block">
+    <div class="cx-head">
+      <span class="eyebrow">في التطبيق</span>
+      <h2 class="cx-h2">كيف يبدو</h2>
+    </div>
+    <div class="cx-grid cx-3 cx-shots">
+      <figure class="cx-card cx-shot">
+        <!-- SHOT 1: replace this div with the <picture> (PNG + WebP, -en / -ar) from the Mac lane -->
+        <div class="cx-shot-wait">مسودة: لقطة الشاشة تأتي من الإصدار</div>
+        <figcaption>«التطبيقات المتصلة»، ومفتاح «قبول الملفات من برامج التقطيع» مشغّل وبرنامج تقطيع مقترن.</figcaption>
+      </figure>
+      <figure class="cx-card cx-shot">
+        <!-- SHOT 2: replace this div with the <picture> (PNG + WebP, -en / -ar) from the Mac lane -->
+        <div class="cx-shot-wait">مسودة: لقطة الشاشة تأتي من الإصدار</div>
+        <figcaption>الإقران: الرقم نفسه من 6 خانات على الشاشتين، ثم الموافقة.</figcaption>
+      </figure>
+      <figure class="cx-card cx-shot">
+        <!-- SHOT 3: replace this div with the <picture> (PNG + WebP, -en / -ar) from the Mac lane -->
+        <div class="cx-shot-wait">مسودة: لقطة الشاشة تأتي من الإصدار</div>
+        <figcaption>صندوق «من برنامج التقطيع»: خذ الملف إلى مكتبتك أو إلى عمل أو عرض سعر.</figcaption>
+      </figure>
+    </div>
     </div>
 
     <div class="cx-split">
       <div>
         <div class="cx-head">
           <span class="eyebrow">التثبيت</span>
-          <h2 class="cx-h2">احصل على الإضافة</h2>
+          <h2 class="cx-h2" id="get-ar">احصل على الإضافة</h2>
         </div>
         <p class="cx-p">يحتاج OrcaSlicer 2.5.1 أو أحدث، وخيط لماك أو ويندوز أو لينكس على الشبكة نفسها. الإضافة مفتوحة المصدر بترخيص MIT: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
-        <div class="cx-pending">
-          <p class="cx-pending-k">مسودة: جُرّبت الخطوات من ٢ إلى ٤ في تشغيل فعلي لـ OrcaSlicer 2.5.1 في ١٩ نوفمبر ٢٠٢٦. والخطوة ١ تنتظر أول إصدار للإضافة.</p>
-          <ol class="cx-install">
+        <ol class="cx-install">
             <li>نزّل ملف الإضافة (.whl) من الأسفل.</li>
             <li>في OrcaSlicer ثبّته من <strong>Install local plugin</strong>. لا يسألك Orca شيئًا في هذه الخطوة.</li>
             <li>شغّل الإرسال: في <strong>Prepare</strong> افتح إعدادات المعالجة، وفعّل <strong>Advanced</strong>، ثم من <strong>Others</strong> اختر في <strong>Slicing Pipeline Plugin</strong> الخيار <strong>Khayt: send to inbox</strong>. وقبل ذلك لا يُرسل شيء.</li>
-            <li>اقرنه بخيط: الخطوات الثلاث أعلاه. وعند أول إقران يسألك Orca مرة واحدة أن تسمح بالوصول إلى عنوان حاسوب خيط عبر الشبكة. اختر <strong>Allow</strong> لا Full access، فالإضافة لا تحتاج إلا ذلك العنوان.</li>
-          </ol>
-        </div>
+            <li>اقرنه بخيط: الخطوات الثلاث أعلاه، بدءًا بمفتاح «قبول الملفات من برامج التقطيع». وعند أول إقران يسألك Orca مرة واحدة أن تسمح بالوصول إلى عنوان حاسوب خيط عبر الشبكة. اختر <strong>Allow</strong> لا Full access، فالإضافة لا تحتاج إلا ذلك العنوان.</li>
+        </ol>
         <!-- DOWNLOAD:ar:START -->
         <div class="cx-get cx-get-off">
           <span class="cx-dl" aria-disabled="true">لا تنزيل بعد</span>

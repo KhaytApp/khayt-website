@@ -1530,6 +1530,12 @@ body.deep .frame { background: transparent; }
 .cx-sha-k { font-family: var(--font-mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
 .cx-sha code { display: flex; flex-wrap: wrap; gap: 4px 10px; font-family: var(--font-mono); font-size: 13.5px; color: var(--ink); }
 body[dir="rtl"] .cx-sha-k { letter-spacing: 0; text-transform: none; }
+/* Screenshots (Figma: "Launch — Connectors: screenshots block 1440", 62:542). */
+.cx-shot { margin: 0; padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+.cx-shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.cx-shot figcaption { color: var(--ink-soft); font-size: 14.5px; line-height: 1.5; text-wrap: pretty; }
+/* A slot whose picture has not arrived. The deploy refuses a page that still has one. */
+.cx-shot-wait { aspect-ratio: 16 / 10; display: grid; place-items: center; padding: 12px; text-align: center; border: 2px dashed var(--amber); border-radius: 10px; color: var(--amber); font-family: var(--font-mono); font-size: 12.5px; line-height: 1.5; }
 .cx-note { margin-top: 16px; color: var(--muted); font-size: 14px; line-height: 1.55; text-wrap: pretty; }
 @media (max-width: 900px) { .cx-3, .cx-split { grid-template-columns: 1fr; } }
 @media (max-width: 680px) { .cx-2 { grid-template-columns: 1fr; } .cx-card, .cx-never { padding: 22px; } }

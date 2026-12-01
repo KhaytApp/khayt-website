@@ -116,6 +116,19 @@ for (const f of unclassified) {
   problems.push('not classified — add it to SERVED (FILES/DIRS) or NOT_SERVED in ' +
     path.relative(ROOT, __filename) + ': ' + f);
 }
+// A served page must not carry a DRAFT marker: a banner saying a page is not
+// final (cx-draft, cx-pending) or a screenshot slot whose picture has not
+// arrived (cx-shot-wait). They are for pull requests, where a page is built
+// before the release it describes. Reaching khaytapp.com with one would
+// publish "DRAFT" to visitors, so the deploy stops instead. To assemble
+// locally while drafts remain, for a link check, pass --allow-drafts.
+const DRAFT_MARKS = /class="[^"]*\b(cx-draft|cx-pending|cx-shot-wait)\b/;
+if (!process.argv.includes('--allow-drafts')) {
+  for (const f of files.filter(f => served(f) && f.endsWith('.html'))) {
+    const m = fs.readFileSync(path.join(ROOT, f), 'utf8').match(DRAFT_MARKS);
+    if (m) problems.push('still has a DRAFT marker (' + m[1] + '): ' + f);
+  }
+}
 const cname = fs.readFileSync(path.join(ROOT, 'CNAME'), 'utf8').trim();
 if (cname !== 'khaytapp.com') problems.push('CNAME is "' + cname + '", expected "khaytapp.com"');
 
