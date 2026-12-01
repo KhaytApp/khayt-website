@@ -106,7 +106,7 @@
 
       <h2 id="switch-en">What the switch does</h2>
       <p><strong>Accept files from slicers</strong> is one switch for both ways in: a paired slicer, and <a href="#accept-files-en">sending without the plugin</a>. While it is off, Pair a slicer is greyed out and Khayt answers no slicer. Turning it off stops every slicer sending, and turning it on again needs no new pairing.</p>
-      <p>Turning it on starts Khayt’s network server if it was not running. Turning it off stops that server only if this switch started it and nothing else uses it: paired phones, online quote requests, store or carrier webhooks, or API tokens.</p>
+      <p>Turning it on starts Khayt’s network server if it was not running. Turning it off stops slicers sending files, and nothing else: Khayt keeps its network server running if your paired phones, online quote requests, store or carrier webhooks, or API tokens use it. The server stops only if this switch started it and nothing else uses it.</p>
 
       <h2 id="accept-files-en">Send files without the plugin</h2>
       <p>A slicer that can upload to an OctoPrint print host can send to the same inbox without the plugin. It only sends files: it shows no queue. With <strong>Accept files from slicers</strong> on, Khayt shows this computer’s address and an OctoPrint key. Only the key’s last four characters show until you click <strong>Show</strong>; <strong>Copy</strong> copies it, and <strong>New key…</strong> replaces it. In the slicer, add a printer host of type OctoPrint, and enter that address and, as the API key, that key.</p>
@@ -172,7 +172,7 @@
 
       <h2 id="switch-ar">ماذا يفعل المفتاح</h2>
       <p><strong>«قبول الملفات من برامج التقطيع»</strong> مفتاح واحد للطريقتين معًا: برنامج التقطيع المقترن، و<a href="#accept-files-ar">الإرسال دون الإضافة</a>. وما دام متوقفًا يبقى «إقران برنامج تقطيع» معطّلًا ولا يجيب خيط أي برنامج تقطيع. وإيقافه يوقف إرسال كل برامج التقطيع، وتشغيله من جديد لا يحتاج إلى إقران جديد.</p>
-      <p>وتشغيله يبدأ خادم خيط على الشبكة إن لم يكن يعمل. وإيقافه يوقف ذلك الخادم فقط إن كان هذا المفتاح هو الذي شغّله ولم يكن شيء آخر يستخدمه: الهواتف المقترنة، أو طلبات العروض عبر الرابط، أو إشعارات المتاجر أو شركات الشحن، أو رموز API.</p>
+      <p>وتشغيله يبدأ خادم خيط على الشبكة إن لم يكن يعمل. وإيقافه يوقف إرسال برامج التقطيع للملفات، ولا شيء غير ذلك: فيُبقي خيط خادمه على الشبكة يعمل إن كانت هواتفك المقترنة، أو طلبات العروض عبر الرابط، أو إشعارات المتاجر أو شركات الشحن، أو رموز API تستخدمه. ولا يتوقف الخادم إلا إن كان هذا المفتاح هو الذي شغّله ولم يكن شيء آخر يستخدمه.</p>
 
       <h2 id="accept-files-ar">إرسال الملفات دون الإضافة</h2>
       <p>برنامج التقطيع القادر على الرفع إلى خادم طباعة من نوع OctoPrint يستطيع الإرسال إلى الصندوق نفسه دون الإضافة. وهو يرسل الملفات فقط، ولا يعرض قائمة الأعمال. وحين يكون <strong>«قبول الملفات من برامج التقطيع»</strong> مشغّلًا، يعرض خيط عنوان هذا الحاسوب ومفتاح OctoPrint. ولا تظهر من المفتاح إلا آخر أربع خانات حتى تنقر <strong>«إظهار»</strong>؛ و<strong>«نسخ»</strong> ينسخه، و<strong>«مفتاح جديد…»</strong> يستبدله. وفي برنامج التقطيع، أضف خادم طابعة من نوع OctoPrint، وأدخل ذلك العنوان، وأدخل ذلك المفتاح في خانة مفتاح API.</p>
