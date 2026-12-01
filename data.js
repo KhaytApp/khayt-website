@@ -24,7 +24,7 @@
 
   /* ---------- The features, in the order they are numbered ---------- */
   DATA.features = [
-    { t: { en: 'New: Khayt for OrcaSlicer', ar: 'جديد: خيط لبرنامج OrcaSlicer' }, d: { en: 'Slice in OrcaSlicer and send the plate straight to your shop’s inbox. See your queue in a Khayt tab. It pairs on your own network and never sees your customers.', ar: 'قطّع في OrcaSlicer وأرسل اللوح مباشرة إلى صندوق مطبعتك. وشاهد قائمة أعمالك في تبويب خيط. يقترن عبر شبكتك أنت، ولا يرى عملاءك أبداً.' },
+    { t: { en: 'New: Khayt for OrcaSlicer', ar: 'جديد: خيط لبرنامج OrcaSlicer' }, d: { en: 'Slice in OrcaSlicer and send the plate straight to your shop’s inbox. See your queue in a Khayt tab. It pairs on your own network and never sees your customers.', ar: 'قطّع في OrcaSlicer وأرسل اللوح مباشرة إلى صندوق مطبعتك. وشاهد قائمة طلباتك في تبويب خيط. يقترن عبر شبكتك أنت، ولا يرى عملاءك أبداً.' },
       // l: a link under the text. href is relative to the home page, so the same
       // value reaches /connectors/ from / and /ar/connectors/ from /ar/.
       l: { href: 'connectors/', t: { en: 'See how it works', ar: 'شاهد كيف يعمل' } },
