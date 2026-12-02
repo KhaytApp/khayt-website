@@ -208,7 +208,19 @@ function build(file, en) {
     if (p.endsWith('/') && t && !t.endsWith('/')) t += '/';
     return a + pages.arHref(t + rest) + '"';
   });
-  if (/\ssrcset="/.test(html)) throw new Error(`make-ar-pages: ${file}: has a srcset, which this does not rewrite yet`);
+  // srcset: a comma-separated list of "url descriptor". Each url gets the same
+  // treatment as a src. A screenshot has no Arabic page of its own, so arHref
+  // only makes it root-absolute; the copy under /ar/ would otherwise ask for
+  // /ar/screenshots/…, which does not exist. A url with a comma in it (a data:
+  // URL) cannot be split this way and is refused rather than mangled.
+  html = html.replace(/(\ssrcset=")([^"]+)"/g, (m, a, list) => {
+    if (/data:|https?:/.test(list)) throw new Error(`make-ar-pages: ${file}: a srcset with an absolute or data: URL is not rewritten yet`);
+    return a + list.split(',').map(part => {
+      const [url, ...desc] = part.trim().split(/\s+/);
+      let t = url.startsWith('/') ? url.slice(1) : path.posix.normalize(path.posix.join(dir, url));
+      return [pages.arHref(t), ...desc].join(' ');
+    }).join(', ') + '"';
+  });
 
   // The Arabic share card (node scripts/make-og.js --ar).
   html = html.replace(/https:\/\/khaytapp\.com\/og-image\.png/g, 'https://khaytapp.com/og-image-ar.png');

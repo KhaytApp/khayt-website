@@ -1532,6 +1532,9 @@ body.deep .frame { background: transparent; }
 body[dir="rtl"] .cx-sha-k { letter-spacing: 0; text-transform: none; }
 /* Screenshots (Figma: "Launch — Connectors: screenshots block 1440", 62:542). */
 .cx-shot { margin: 0; padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+/* The first picture is a whole screen and takes the full row; the two sheets share the next.
+   At a third of the row each, the text in them was too small to read. */
+.cx-shots .cx-shot:first-child { grid-column: 1 / -1; }
 .cx-shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
 .cx-shot figcaption { color: var(--ink-soft); font-size: 14.5px; line-height: 1.5; text-wrap: pretty; }
 /* A slot whose picture has not arrived. The deploy refuses a page that still has one. */
