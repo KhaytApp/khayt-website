@@ -10,12 +10,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Almarai:wght@700;800&display=swap');
 
 
-/* ---- Khayt on paper: the default surface the site is written on. ---- */
+/* ---- Khayt on paper: the light scheme, the default surface. ---- */
 
 :root {
   --ink:        #101417;
   --ink-soft:   #3f464d;
-  --muted:      #697079;
+  --muted:      #606872;
   --paper:      #ffffff;
   --paper-2:    #f6f8f8;
   --paper-3:    #eef1f1;
@@ -34,25 +34,32 @@
      would have spent the one hue that means "printing" on links and buttons.
 
      Ratios are against white paper, which is what this page is.            */
-  --brand:      #216dca;   /* bright accent          5.12:1 on white       */
-  --brand-2:    #11509c;   /* deeper, for link text  7.92:1 on white       */
-  --ink-panel:  #0a2a50;   /* THE ICON'S OWN NAVY, unaltered               */
+  --brand:      #216dca;   /* bright accent FILL     5.12:1 under white    */
+  --brand-2:    #11509c; /* link text  7.92 / 7.1:1     */
+  /* --brand as TEXT or an icon: 3.4:1 on dark paper, so it lightens there.  */
+  --brand-ink:  #216dca;
+  --ink-panel:  #0a2a50;   /* THE ICON'S OWN NAVY, unaltered — a FILL      */
+  /* The navy as TEXT on a light surface; on dark paper it would vanish.     */
+  --navy-ink:   #0a2a50;
   --on-brand:   #ffffff;   /* ink on a brand fill    5.12:1                */
   --tint:       rgba(33,109,202,0.10);
   --tint-2:     rgba(33,109,202,0.16);
-  --wash:       #eef4fc;   /* pale panel wash                              */
+  --wash:       #eef4fc;   /* pale panel wash           */
   --wash-2:     #d6e4f5;
   /* The filament, kept sparing — and darkened, because it is drawn as TEXT
      on .cl-ver.beta and #df6011 is 3.61:1 on white, under what AA asks of
      body copy. #be520e was not enough either: on the chip's own 10% tint it
      is 4.17:1 (khayt-cloud #177 found the same on its tint). #ad4a0b is
      4.84:1 on the tint and 5.58:1 on white.                               */
-  --amber:      #ad4a0b;   /* warm secondary, sparing  5.58:1 on white     */
+  /* On dark paper #ad4a0b is under 3:1, so as text it becomes the thread
+     orange there, 8.5:1. Where it is a FILL under white text (the services
+     page's primary button) that rule names #ad4a0b itself. */
+  --amber:      #ad4a0b; /* sparing  5.58 / 8.5:1     */
   --live:       #1bb55c;   /* the DOT fill — decorative, any ratio is fine */
   /* --live is 2.69:1 on white, which is under what AA asks of the 12px
      assurance lines on the download cards. Same problem --amber already had
      and the same fix: keep the hue, darken it for text only. 4.62:1.        */
-  --live-ink:   #0d7a3c;   /* the green as TEXT        4.62:1 on white     */
+  --live-ink:   #0d7a3c; /* green as TEXT 4.62 / 8.6:1 */
 
   --line:       rgba(16,20,23,0.10);
   --line-soft:  rgba(16,20,23,0.06);
@@ -61,15 +68,53 @@
   --shadow-md:  0 10px 28px rgba(16,28,36,0.09), 0 3px 10px rgba(16,28,36,0.06);
   --shadow-lg:  0 40px 90px rgba(10,42,80,0.20), 0 12px 30px rgba(10,42,80,0.10);
 
-  --font-display: "Archivo", system-ui, sans-serif;
-  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-display: "Archivo", "Archivo Fallback", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", "Hanken Fallback", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --font-ar: "IBM Plex Sans Arabic", "Hanken Grotesk", sans-serif;
+  --font-ar: "IBM Plex Sans Arabic", "Plex Arabic Fallback", "Hanken Grotesk", "Hanken Fallback", sans-serif;
   --font-wordmark: "Almarai", "IBM Plex Sans Arabic", sans-serif;
+  /* One "ch" of the body face, pinned. A measure written as 74ch is read from
+     whatever font is on screen, and until the webfont arrives that is the
+     system fallback, whose "0" is ~12% wider: every centred column (a post,
+     a policy) drew 83px wider, then jumped narrower when the font swapped in,
+     a layout shift of up to 0.22 on desktop. calc(N * var(--ch)) is the width
+     the webfont's ch gives, from the first paint. It is a custom property, so
+     its em resolves at each use, against that element's own font size. */
+  --ch: 0.56em;          /* Hanken Grotesk's "0" */
 
   --maxw: 1220px;
   --pad: clamp(20px, 5vw, 60px);
   --radius: 16px;
+}
+
+/* ---- Khayt at night: the dark scheme. Only the tokens whose value differs.
+   On the site each of these is one light-dark(LIGHT, DARK) declaration that
+   follows the system, or the visitor's own choice. ---- */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink:       #eaf2fb;
+    --ink-soft:  #b3c8de;
+    --muted:     #8aa4c2;
+    --paper:     #06182f;
+    --paper-2:   #081e38;
+    --paper-3:   #0d2444;
+    --card:      #0d2444;
+    --brand-2:   #6fb0ff;
+    --brand-ink: #6fb0ff;
+    --navy-ink:  #eaf2fb;
+    --tint:      rgba(111,176,255,0.10);
+    --tint-2:    rgba(111,176,255,0.26);
+    --wash:      #0a2a50;
+    --wash-2:    #123056;
+    --amber:     #f2a541;
+    --live-ink:  #2fd07a;
+    --line:      rgba(255,255,255,0.11);
+    --line-soft: rgba(255,255,255,0.07);
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.30), 0 2px 6px rgba(0,0,0,0.20);
+    --shadow-md: 0 10px 28px rgba(0,0,0,0.34), 0 3px 10px rgba(0,0,0,0.22);
+    --shadow-lg: 0 40px 90px rgba(0,0,0,0.46), 0 12px 30px rgba(0,0,0,0.30);
+  }
 }
 
 /* ---- The deep treatment: the same token NAMES re-pointed onto navy.
