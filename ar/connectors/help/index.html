@@ -100,7 +100,7 @@
         <li>In Khayt, click <strong>Pair a slicer</strong>. For the next two minutes a slicer on your network may ask to pair.</li>
         <li>In OrcaSlicer, open the <strong>Khayt</strong> tab. Type the address Khayt shows, exactly: it is that computer’s address on your network, <span dir="ltr">http://&lt;IP&gt;:3219</span> unless you changed the port. Click <strong>Pair</strong>.</li>
         <li>Khayt says which slicer is asking and from which address. Check that this is your slicer. Both screens now show a 6-digit number.</li>
-        <li>If the two numbers are the same, approve with the <strong>Numbers match</strong> button. The slicer then appears under Paired slicers.</li>
+        <li>If the two numbers are the same, approve in Khayt; on the Mac the button reads <strong>Numbers match — approve</strong>. The slicer then appears under Paired slicers.</li>
       </ol>
       <h3>If the numbers are different, deny</h3>
       <p>Click <strong>Deny</strong>. Different numbers mean the request did not come straight from your slicer, so something else on the network may be in between. Don’t approve it to see what happens. Deny, check that the slicer is on your own network, and pair again. One click of Pair a slicer allows three tries; after that, click it again.</p>
@@ -111,10 +111,10 @@
 
       <h2 id="accept-files-en">Send files without the plugin</h2>
       <p>A slicer that can upload to an OctoPrint print host can send to the same inbox without the plugin. It only sends files: it shows no queue. With <strong>Accept files from slicers</strong> on, Khayt shows this computer’s address and an OctoPrint key: the two things a slicer asks for when you give it an OctoPrint host.</p>
-      <p>Khayt takes only G-code files, of at most 1 GB, and it never starts a print, even if the slicer asks to print after the upload.</p>
+      <p>Khayt takes only sliced files (G-code, binary G-code and a sliced .gcode.3mf plate), of at most 1 GB, and it never starts a print, even if the slicer asks to print after the upload.</p>
 
       <h2>What a paired slicer can and can’t see</h2>
-      <p>It may send slices to the From slicer inbox and see the job queue: job numbers, stages and machines only, never titles or customers. Alongside the jobs it sees your machines and whether each is in use, the shop’s name, and how many files wait in the inbox. It can never read your book, customers, prices or settings, and it never sees your LAN PIN. Its key opens the slicer’s own routes and nothing else. Khayt keeps that key on this computer, in the system’s protected storage (the Keychain on the Mac), not in your book.</p>
+      <p>It may send slices to the From slicer inbox and see the job queue: job numbers, stages and machines only, never titles or customers. Alongside the jobs it sees your machines and whether each is active or out for service, the shop’s name, and how many files wait in the inbox. It can never read your book, customers, prices or settings, and it never sees your LAN PIN. Its key opens the slicer’s own routes and nothing else. Khayt keeps that key on this computer, in the system’s protected storage (the Keychain on the Mac), not in your book.</p>
 
       <h2>The From slicer inbox</h2>
       <p>What a slicer sends waits in the From slicer inbox on the Connected apps screen, with the slicer’s own weight and print time, which slicer sent it, and what the slicer asked for (a quote, a job, a print). For each file you choose:</p>
@@ -126,7 +126,7 @@
       <p>The inbox is a folder on this computer, outside your book: beside the book on the Mac, in Khayt’s own data folder on Windows and Linux. Khayt doesn’t sync it or send it anywhere.</p>
 
       <h2>Remove a paired slicer</h2>
-      <p>On the Connected apps screen, click <strong>Sign out…</strong> next to the slicer, and confirm. It stops sending to this computer at once. To use it again, pair it again. The files it already sent stay in your inbox. Changing the LAN PIN also signs out every paired slicer, together with paired phones.</p>
+      <p>On the Connected apps screen, click <strong>Sign out…</strong> next to the slicer, and confirm. It stops sending to this computer at once. To use it again, pair it again. The files it already sent stay in your inbox. Changing the LAN PIN does not sign a slicer out; it signs out phones that paired with the PIN.</p>
 
       <h2>Troubleshooting</h2>
       <h3>Pair a slicer is greyed out</h3>
@@ -144,7 +144,7 @@
       <h3>Pairing stopped because the network server stopped</h3>
       <p>Turn Accept files from slicers off and on again, then click Pair a slicer.</p>
       <h3>On the Mac: the LAN PIN couldn’t be read from the Keychain</h3>
-      <p>Nothing was paired. Set the LAN PIN again in Settings → Online, then pair the slicer. Setting the PIN signs out paired phones and slicers, so pair those again too.</p>
+      <p>Nothing was paired. Set the LAN PIN again in Settings → Online, then pair the slicer. Setting the PIN signs out phones that paired with it, so pair those again. Paired slicers stay paired.</p>
       <h3>The slicer says the inbox is full</h3>
       <p>100 files are waiting. Open Connected apps in Khayt, take or discard some in the From slicer inbox, and send again.</p>
     </div>
@@ -164,7 +164,7 @@
         <li>في خيط، انقر <strong>«إقران برنامج تقطيع»</strong>. خلال الدقيقتين التاليتين يستطيع برنامج تقطيع على شبكتك أن يطلب الإقران.</li>
         <li>في OrcaSlicer، افتح تبويب <strong>خيط</strong>. اكتب العنوان الذي يعرضه خيط كما هو تمامًا: وهو عنوان ذلك الحاسوب على شبكتك، <span dir="ltr">http://&lt;IP&gt;:3219</span> ما لم تغيّر المنفذ. ثم انقر <strong>«إقران»</strong>.</li>
         <li>يذكر خيط برنامج التقطيع الذي يطلب والعنوان الذي جاء منه. تأكد أنه برنامج التقطيع الخاص بك. وتعرض الشاشتان الآن رقمًا من 6 خانات.</li>
-        <li>إن كان الرقمان متطابقين فوافق بزر <strong>«الرقمان متطابقان»</strong>. ويظهر البرنامج بعدها تحت «برامج التقطيع المقترنة».</li>
+        <li>إن كان الرقمان متطابقين فوافق في خيط؛ والزر على جهاز ماك هو <strong>«الرقمان متطابقان — موافقة»</strong>. ويظهر البرنامج بعدها تحت «برامج التقطيع المقترنة».</li>
       </ol>
       <h3>إن اختلف الرقمان فارفض</h3>
       <p>انقر <strong>«رفض»</strong>. اختلاف الرقمين يعني أن الطلب لم يأتِ من برنامج التقطيع مباشرة، فقد يكون شيء آخر على الشبكة في المنتصف. لا توافق لترى ما يحدث. ارفض، وتأكد أن برنامج التقطيع على شبكتك أنت، ثم أعد الإقران. تتيح النقرة الواحدة على «إقران برنامج تقطيع» ثلاث محاولات، وبعدها انقرها من جديد.</p>
@@ -175,10 +175,10 @@
 
       <h2 id="accept-files-ar">إرسال الملفات دون الإضافة</h2>
       <p>برنامج التقطيع القادر على الرفع إلى خادم طباعة من نوع OctoPrint يستطيع الإرسال إلى الصندوق نفسه دون الإضافة. وهو يرسل الملفات فقط، ولا يعرض قائمة الطلبات. وحين يكون <strong>«قبول الملفات من برامج التقطيع»</strong> مشغّلًا، يعرض خيط عنوان هذا الحاسوب ومفتاح OctoPrint: وهما ما يطلبه برنامج التقطيع حين تعطيه خادم OctoPrint.</p>
-      <p>ولا يأخذ خيط إلا ملفات G-code، بحجم 1 غيغابايت على الأكثر، ولا يبدأ طباعة أبدًا، حتى لو طلب برنامج التقطيع الطباعة بعد الرفع.</p>
+      <p>ولا يأخذ خيط إلا الملفات المقطَّعة (G-code، وG-code الثنائي، ولوح ‎.gcode.3mf مقطَّع)، بحجم 1 غيغابايت على الأكثر، ولا يبدأ طباعة أبدًا، حتى لو طلب برنامج التقطيع الطباعة بعد الرفع.</p>
 
       <h2>ما يراه برنامج التقطيع المقترن وما لا يراه</h2>
-      <p>يمكنه إرسال الملفات المقطّعة إلى صندوق «من برنامج التقطيع» ورؤية قائمة الطلبات: أرقام الطلبات ومراحلها والآلات فقط، دون العناوين أو العملاء. ويرى مع الطلبات آلاتك وحالة كل منها، واسم المتجر، وعدد الملفات المنتظرة في الصندوق. ولا يمكنه أبدًا قراءة دفترك أو عملائك أو أسعارك أو إعداداتك، ولا يرى رمز الشبكة المحلية أبدًا. ومفتاحه لا يفتح إلا مسارات برنامج التقطيع. ويحفظ خيط ذلك المفتاح على هذا الحاسوب، في التخزين المحمي للنظام (سلسلة المفاتيح على جهاز ماك)، لا في دفترك.</p>
+      <p>يمكنه إرسال الملفات المقطّعة إلى صندوق «من برنامج التقطيع» ورؤية قائمة الطلبات: أرقام الطلبات ومراحلها والآلات فقط، دون العناوين أو العملاء. ويرى مع الطلبات آلاتك وهل كل منها عاملة أم خارج الخدمة، واسم المتجر، وعدد الملفات المنتظرة في الصندوق. ولا يمكنه أبدًا قراءة دفترك أو عملائك أو أسعارك أو إعداداتك، ولا يرى رمز الشبكة المحلية أبدًا. ومفتاحه لا يفتح إلا مسارات برنامج التقطيع. ويحفظ خيط ذلك المفتاح على هذا الحاسوب، في التخزين المحمي للنظام (سلسلة المفاتيح على جهاز ماك)، لا في دفترك.</p>
 
       <h2>صندوق «من برنامج التقطيع»</h2>
       <p>ينتظر ما يرسله برنامج التقطيع في صندوق «من برنامج التقطيع» في شاشة «التطبيقات المتصلة»، بالوزن وزمن الطباعة كما حسبهما البرنامج، واسم البرنامج الذي أرسله، وما طلبه (عرض سعر أو طلب أو طباعة). ولكل ملف تختار:</p>
@@ -190,7 +190,7 @@
       <p>والصندوق مجلد على هذا الحاسوب، خارج دفترك: بجانب الدفتر على جهاز ماك، وداخل مجلد بيانات خيط على ويندوز ولينكس. ولا يزامنه خيط ولا يرسله إلى أي مكان.</p>
 
       <h2>إزالة برنامج تقطيع مقترن</h2>
-      <p>في شاشة «التطبيقات المتصلة»، انقر <strong>«تسجيل الخروج…»</strong> بجانب البرنامج، وأكّد. فيتوقف عن الإرسال إلى هذا الحاسوب فورًا. ولاستخدامه مجددًا، اقرنه من جديد. والملفات التي أرسلها تبقى في صندوقك. وتغيير رمز الشبكة المحلية يسجّل خروج كل برامج التقطيع المقترنة أيضًا، مع الهواتف المقترنة.</p>
+      <p>في شاشة «التطبيقات المتصلة»، انقر <strong>«تسجيل الخروج…»</strong> بجانب البرنامج، وأكّد. فيتوقف عن الإرسال إلى هذا الحاسوب فورًا. ولاستخدامه مجددًا، اقرنه من جديد. والملفات التي أرسلها تبقى في صندوقك. وتغيير رمز الشبكة المحلية لا يسجّل خروج برنامج التقطيع؛ بل يسجّل خروج الهواتف التي اقترنت بالرمز.</p>
 
       <h2>حل المشكلات</h2>
       <h3>زر «إقران برنامج تقطيع» غير متاح</h3>
@@ -208,7 +208,7 @@
       <h3>توقف الإقران لأن خادم الشبكة توقف</h3>
       <p>أوقف «قبول الملفات من برامج التقطيع» ثم شغّله من جديد، ثم انقر «إقران برنامج تقطيع».</p>
       <h3>على جهاز ماك: تعذّرت قراءة رمز الشبكة المحلية من سلسلة المفاتيح</h3>
-      <p>لم يُقرن شيء. عيّن رمز الشبكة المحلية مجددًا في الإعدادات ← الشبكة، ثم أقرِن برنامج التقطيع. وتعيين الرمز يسجّل خروج الهواتف وبرامج التقطيع المقترنة، فأعد إقرانها أيضًا.</p>
+      <p>لم يُقرن شيء. عيّن رمز الشبكة المحلية مجددًا في الإعدادات ← الشبكة، ثم أقرِن برنامج التقطيع. وتعيين الرمز يسجّل خروج الهواتف التي اقترنت به، فأعد إقرانها. وتبقى برامج التقطيع المقترنة مقترنة.</p>
       <h3>يقول برنامج التقطيع إن الصندوق ممتلئ</h3>
       <p>ينتظر 100 ملف. افتح «التطبيقات المتصلة» في خيط، وخذ بعضها أو تجاهله في صندوق «من برنامج التقطيع»، ثم أعد الإرسال.</p>
     </div>

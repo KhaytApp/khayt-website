@@ -113,7 +113,7 @@
 
         <h2>What it does</h2>
         <p><strong>It sends the slice.</strong> When you slice a plate, the plugin sends it to the <strong>From slicer</strong> inbox in Khayt, with the print time and the grams of filament. Khayt reads both from the file itself. Nothing becomes a job and no print starts on its own: you open the inbox and choose to add the file to your library, start a job or start a quote, or discard it.</p>
-        <p><strong>It shows your queue.</strong> A Khayt tab in OrcaSlicer lists your open jobs: the job number, its stage, the machine, and the name of the file you sent for it. It also shows your machines and whether each is in use.</p>
+        <p><strong>It shows your queue.</strong> A Khayt tab in OrcaSlicer lists your open jobs: the job number, its stage, the machine, and the name of the file you sent for it. It also shows your machines and whether each is active or out for service.</p>
 
         <h2>Pair it once, and check one number</h2>
         <p>The slicer and Khayt have to be on the same network. In Khayt, open <strong>Connected apps</strong>, turn on <strong>Accept files from slicers</strong> and click <strong>Pair a slicer</strong>. In OrcaSlicer, type the address Khayt shows. Both screens then show a 6-digit number. If the two numbers match, approve. If they differ, deny: something else on the network is in between.</p>
@@ -128,7 +128,7 @@
         <p>OrcaSlicer does not check a plugin’s file itself, so we publish the file’s SHA-256 in a list that Khayt signs, and the page shows it beside the download. The plugin is open source under the MIT licence, at <a href="https://github.com/KhaytApp/khayt-orca" target="_blank" rel="noopener">github.com/KhaytApp/khayt-orca</a>.</p>
 
         <h2>Without the plugin</h2>
-        <p>Khayt can also accept a file from a slicer that knows how to upload to an OctoPrint print host. With the same <strong>Accept files from slicers</strong> switch on, give the slicer the address and key Khayt shows, and its files arrive in the same inbox. It is off until you turn it on, it takes G-code only, and it never starts a print. This way sends files only; the queue tab needs the plugin.</p>
+        <p>Khayt can also accept a file from a slicer that knows how to upload to an OctoPrint print host. With the same <strong>Accept files from slicers</strong> switch on, give the slicer the address and key Khayt shows, and its files arrive in the same inbox. It is off until you turn it on, it takes sliced files only, and it never starts a print. This way sends files only; the queue tab needs the plugin.</p>
 
         <h2>What comes next</h2>
         <p>This first version works on your own network. Sending from outside the shop, and connectors for other apps such as couriers and online stores, are built but not switched on yet. They will be switched on only once the privacy policy describes them.</p>
@@ -138,7 +138,7 @@
 
         <h2>ماذا تفعل</h2>
         <p><strong>ترسل الملف المقطَّع.</strong> حين تقطّع لوحاً، ترسله الإضافة إلى صندوق <strong>«من برنامج التقطيع»</strong> في خيط، مع مدة الطباعة وغرامات الخيط. ويقرأ خيط الاثنين من الملف نفسه. ولا يصبح شيء طلباً ولا تبدأ طباعة من تلقاء نفسها: تفتح الصندوق وتختار أن تضيف الملف إلى مكتبتك، أو تبدأ طلباً أو عرض سعر، أو تتجاهله.</p>
-        <p><strong>تعرض قائمة طلباتك.</strong> تبويب خيط داخل OrcaSlicer يسرد طلباتك المفتوحة: رقم الطلب، ومرحلته، والآلة، واسم الملف الذي أرسلته له. ويعرض أيضاً آلاتك وهل كلٌّ منها مشغول.</p>
+        <p><strong>تعرض قائمة طلباتك.</strong> تبويب خيط داخل OrcaSlicer يسرد طلباتك المفتوحة: رقم الطلب، ومرحلته، والآلة، واسم الملف الذي أرسلته له. ويعرض أيضاً آلاتك وهل كلٌّ منها عاملة أم خارج الخدمة.</p>
 
         <h2>اقرنها مرة واحدة، وتحقّق من رقم واحد</h2>
         <p>يجب أن يكون برنامج التقطيع وخيط على الشبكة نفسها. في خيط، افتح <strong>«التطبيقات المتصلة»</strong>، وشغّل <strong>«قبول الملفات من برامج التقطيع»</strong>، ثم انقر <strong>«إقران برنامج تقطيع»</strong>. وفي OrcaSlicer، اكتب العنوان الذي يعرضه خيط. فتعرض الشاشتان رقماً من 6 خانات. فإن تطابق الرقمان فوافق. وإن اختلفا فارفض: فهناك شيء آخر على الشبكة بينهما.</p>
@@ -153,7 +153,7 @@
         <p>ولا يتحقق OrcaSlicer من ملف الإضافة بنفسه، ولذلك ننشر بصمة SHA-256 للملف في قائمة يوقّعها خيط، وتعرضها الصفحة بجانب التنزيل. والإضافة مفتوحة المصدر بترخيص MIT، على <a href="https://github.com/KhaytApp/khayt-orca" target="_blank" rel="noopener">github.com/KhaytApp/khayt-orca</a>.</p>
 
         <h2>دون الإضافة</h2>
-        <p>يستطيع خيط أيضاً أن يقبل ملفاً من برنامج تقطيع يعرف كيف يرفع إلى خادم طباعة من نوع OctoPrint. والمفتاح نفسه، <strong>«قبول الملفات من برامج التقطيع»</strong>، يكفي: أعطِ برنامج التقطيع العنوان والمفتاح اللذين يعرضهما خيط، فتصل ملفاته إلى الصندوق نفسه. وهو متوقّف حتى تشغّله، ولا يأخذ إلا ملفات G-code، ولا يبدأ طباعة أبداً. وهذه الطريقة ترسل الملفات فقط؛ أمّا تبويب قائمة الطلبات فيحتاج إلى الإضافة.</p>
+        <p>يستطيع خيط أيضاً أن يقبل ملفاً من برنامج تقطيع يعرف كيف يرفع إلى خادم طباعة من نوع OctoPrint. والمفتاح نفسه، <strong>«قبول الملفات من برامج التقطيع»</strong>، يكفي: أعطِ برنامج التقطيع العنوان والمفتاح اللذين يعرضهما خيط، فتصل ملفاته إلى الصندوق نفسه. وهو متوقّف حتى تشغّله، ولا يأخذ إلا الملفات المقطَّعة، ولا يبدأ طباعة أبداً. وهذه الطريقة ترسل الملفات فقط؛ أمّا تبويب قائمة الطلبات فيحتاج إلى الإضافة.</p>
 
         <h2>ما التالي</h2>
         <p>هذا الإصدار الأول يعمل على شبكتك أنت. أمّا الإرسال من خارج المطبعة، والموصِّلات لتطبيقات أخرى مثل شركات الشحن والمتاجر الإلكترونية، فمبنية لكنها لم تُشغَّل بعد. ولن تُشغَّل إلا حين تصفها سياسة الخصوصية.</p>
