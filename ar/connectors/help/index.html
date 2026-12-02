@@ -85,8 +85,6 @@
   <div class="wrap">
    <div class="post-in">
     <div class="post-body policy" data-lang="en" hidden>
-      <p class="policy-tldr"><strong>Before this ships:</strong> <span class="cx-draft">DRAFT until launch day. Three things on this page are written from the apps’ designs and code, not yet from a released build: the Windows steps (no run with a real OrcaSlicer on Windows yet), picking the computer running Khayt in the plugin instead of typing its address, and the OctoPrint host steps inside OrcaSlicer. Check each against the release, then delete this note.</span></p>
-
       <h2>Before you start</h2>
       <ul>
         <li>Khayt for Mac 4.0.0-beta.44 or later, or Khayt for Windows or Linux 4.13.0 or later.</li>
@@ -96,13 +94,13 @@
 
       <h2>Set it up, step by step</h2>
       <ol>
-        <li>In Khayt, open <strong>Connected apps</strong> in the sidebar. On the Mac it is under Floor; on Windows and Linux it is under Production.</li>
+        <li>In Khayt, open <strong>Connected apps</strong> in the sidebar (on the Mac it is under Floor).</li>
         <li>Turn on <strong>Accept files from slicers</strong>. Khayt starts its network server so that a slicer can reach it, makes an 8-digit LAN PIN if your shop has none, and shows this computer’s address. You never type that PIN into the slicer.</li>
         <li>In OrcaSlicer, <a href="/ar/connectors/#get-en">install the plugin and turn sending on</a>.</li>
         <li>In Khayt, click <strong>Pair a slicer</strong>. For the next two minutes a slicer on your network may ask to pair.</li>
-        <li>In OrcaSlicer, open the <strong>Khayt</strong> tab. Pick the computer running Khayt, or type the address Khayt shows, exactly: it is that computer’s address on your network, <span dir="ltr">http://&lt;IP&gt;:3219</span> unless you changed the port. Click <strong>Pair</strong>.</li>
+        <li>In OrcaSlicer, open the <strong>Khayt</strong> tab. Type the address Khayt shows, exactly: it is that computer’s address on your network, <span dir="ltr">http://&lt;IP&gt;:3219</span> unless you changed the port. Click <strong>Pair</strong>.</li>
         <li>Khayt says which slicer is asking and from which address. Check that this is your slicer. Both screens now show a 6-digit number.</li>
-        <li>If the two numbers are the same, approve: the button is <strong>Numbers match — approve</strong> on the Mac and <strong>Numbers match: approve</strong> on Windows and Linux. The slicer then appears under Paired slicers.</li>
+        <li>If the two numbers are the same, approve with the <strong>Numbers match</strong> button. The slicer then appears under Paired slicers.</li>
       </ol>
       <h3>If the numbers are different, deny</h3>
       <p>Click <strong>Deny</strong>. Different numbers mean the request did not come straight from your slicer, so something else on the network may be in between. Don’t approve it to see what happens. Deny, check that the slicer is on your own network, and pair again. One click of Pair a slicer allows three tries; after that, click it again.</p>
@@ -112,7 +110,7 @@
       <p>Turning it on starts Khayt’s network server if it was not running. Turning it off stops slicers sending files, and nothing else: Khayt keeps its network server running if your paired phones, online quote requests, store or carrier webhooks, or API tokens use it. The server stops only if this switch started it and nothing else uses it.</p>
 
       <h2 id="accept-files-en">Send files without the plugin</h2>
-      <p>A slicer that can upload to an OctoPrint print host can send to the same inbox without the plugin. It only sends files: it shows no queue. With <strong>Accept files from slicers</strong> on, Khayt shows this computer’s address and an OctoPrint key. Only the key’s last four characters show until you click <strong>Show</strong>; <strong>Copy</strong> copies it, and <strong>New key…</strong> replaces it. In the slicer, add a printer host of type OctoPrint, and enter that address and, as the API key, that key.</p>
+      <p>A slicer that can upload to an OctoPrint print host can send to the same inbox without the plugin. It only sends files: it shows no queue. With <strong>Accept files from slicers</strong> on, Khayt shows this computer’s address and an OctoPrint key: the two things a slicer asks for when you give it an OctoPrint host.</p>
       <p>Khayt takes only G-code files, of at most 1 GB, and it never starts a print, even if the slicer asks to print after the upload.</p>
 
       <h2>What a paired slicer can and can’t see</h2>
@@ -139,7 +137,7 @@
       <ul>
         <li>Put both computers on the same Wi‑Fi or network. A guest network often keeps devices apart.</li>
         <li>Type the address exactly as Khayt shows it, port included.</li>
-        <li>If a firewall is on, allow Khayt to accept incoming connections: on the Mac, System Settings → Network → Firewall; on Windows, allow Khayt on private networks when Windows asks.</li>
+        <li>If a firewall is on, allow Khayt to accept incoming connections: on the Mac, System Settings → Network → Firewall.</li>
       </ul>
       <h3>The slicer says pairing is closed</h3>
       <p>Pairing is open for two minutes after you click Pair a slicer, and closes once a slicer is approved. Click Pair a slicer again and repeat the steps. The same applies if Khayt says no slicer paired in time, or that pairing stopped after 3 tries that weren’t approved.</p>
@@ -151,8 +149,6 @@
       <p>100 files are waiting. Open Connected apps in Khayt, take or discard some in the From slicer inbox, and send again.</p>
     </div>
     <div class="post-body policy" data-lang="ar">
-      <p class="policy-tldr"><strong>قبل النشر:</strong> <span class="cx-draft">مسودة حتى يوم الإطلاق. ثلاثة أمور في هذه الصفحة مكتوبة من تصاميم التطبيقات وشيفرتها، لا من إصدار منشور بعد: خطوات ويندوز (لم تُجرَّب بعد مع OrcaSlicer حقيقي على ويندوز)، واختيار الحاسوب الذي يشغّل خيط من الإضافة بدل كتابة عنوانه، وخطوات خادم OctoPrint داخل OrcaSlicer. تُراجع كلٌّ منها على الإصدار، ثم تُحذف هذه الملاحظة.</span></p>
-
       <h2>قبل أن تبدأ</h2>
       <ul>
         <li>خيط لماك <span dir="ltr">4.0.0-beta.44</span> أو أحدث، أو خيط لويندوز أو لينكس <span dir="ltr">4.13.0</span> أو أحدث.</li>
@@ -162,13 +158,13 @@
 
       <h2>الإعداد خطوة بخطوة</h2>
       <ol>
-        <li>في خيط، افتح <strong>«التطبيقات المتصلة»</strong> في الشريط الجانبي. على جهاز ماك تجدها تحت «الورشة»، وعلى ويندوز ولينكس تحت «الإنتاج».</li>
+        <li>في خيط، افتح <strong>«التطبيقات المتصلة»</strong> في الشريط الجانبي (على جهاز ماك تجدها تحت «الورشة»).</li>
         <li>شغّل <strong>«قبول الملفات من برامج التقطيع»</strong>. فيبدأ خيط خادمه على الشبكة ليصل إليه برنامج التقطيع، وينشئ رمز PIN للشبكة المحلية من 8 أرقام إن لم يكن لمتجرك رمز، ويعرض عنوان هذا الحاسوب. ولا تكتب هذا الرمز في برنامج التقطيع أبدًا.</li>
         <li>في OrcaSlicer، <a href="/ar/connectors/#get-ar">ثبّت الإضافة وشغّل الإرسال</a>.</li>
         <li>في خيط، انقر <strong>«إقران برنامج تقطيع»</strong>. خلال الدقيقتين التاليتين يستطيع برنامج تقطيع على شبكتك أن يطلب الإقران.</li>
-        <li>في OrcaSlicer، افتح تبويب <strong>خيط</strong>. اختر الحاسوب الذي يشغّل خيط، أو اكتب العنوان الذي يعرضه خيط كما هو تمامًا: وهو عنوان ذلك الحاسوب على شبكتك، <span dir="ltr">http://&lt;IP&gt;:3219</span> ما لم تغيّر المنفذ. ثم انقر <strong>«إقران»</strong>.</li>
+        <li>في OrcaSlicer، افتح تبويب <strong>خيط</strong>. اكتب العنوان الذي يعرضه خيط كما هو تمامًا: وهو عنوان ذلك الحاسوب على شبكتك، <span dir="ltr">http://&lt;IP&gt;:3219</span> ما لم تغيّر المنفذ. ثم انقر <strong>«إقران»</strong>.</li>
         <li>يذكر خيط برنامج التقطيع الذي يطلب والعنوان الذي جاء منه. تأكد أنه برنامج التقطيع الخاص بك. وتعرض الشاشتان الآن رقمًا من 6 خانات.</li>
-        <li>إن كان الرقمان متطابقين فوافق: الزر هو <strong>«الرقمان متطابقان — موافقة»</strong> على جهاز ماك و<strong>«الرقمان متطابقان: موافقة»</strong> على ويندوز ولينكس. ويظهر البرنامج بعدها تحت «برامج التقطيع المقترنة».</li>
+        <li>إن كان الرقمان متطابقين فوافق بزر <strong>«الرقمان متطابقان»</strong>. ويظهر البرنامج بعدها تحت «برامج التقطيع المقترنة».</li>
       </ol>
       <h3>إن اختلف الرقمان فارفض</h3>
       <p>انقر <strong>«رفض»</strong>. اختلاف الرقمين يعني أن الطلب لم يأتِ من برنامج التقطيع مباشرة، فقد يكون شيء آخر على الشبكة في المنتصف. لا توافق لترى ما يحدث. ارفض، وتأكد أن برنامج التقطيع على شبكتك أنت، ثم أعد الإقران. تتيح النقرة الواحدة على «إقران برنامج تقطيع» ثلاث محاولات، وبعدها انقرها من جديد.</p>
@@ -178,7 +174,7 @@
       <p>وتشغيله يبدأ خادم خيط على الشبكة إن لم يكن يعمل. وإيقافه يوقف إرسال برامج التقطيع للملفات، ولا شيء غير ذلك: فيُبقي خيط خادمه على الشبكة يعمل إن كانت هواتفك المقترنة، أو طلبات العروض عبر الرابط، أو إشعارات المتاجر أو شركات الشحن، أو رموز API تستخدمه. ولا يتوقف الخادم إلا إن كان هذا المفتاح هو الذي شغّله ولم يكن شيء آخر يستخدمه.</p>
 
       <h2 id="accept-files-ar">إرسال الملفات دون الإضافة</h2>
-      <p>برنامج التقطيع القادر على الرفع إلى خادم طباعة من نوع OctoPrint يستطيع الإرسال إلى الصندوق نفسه دون الإضافة. وهو يرسل الملفات فقط، ولا يعرض قائمة الطلبات. وحين يكون <strong>«قبول الملفات من برامج التقطيع»</strong> مشغّلًا، يعرض خيط عنوان هذا الحاسوب ومفتاح OctoPrint. ولا تظهر من المفتاح إلا آخر أربع خانات حتى تنقر <strong>«إظهار»</strong>؛ و<strong>«نسخ»</strong> ينسخه، و<strong>«مفتاح جديد…»</strong> يستبدله. وفي برنامج التقطيع، أضف خادم طابعة من نوع OctoPrint، وأدخل ذلك العنوان، وأدخل ذلك المفتاح في خانة مفتاح API.</p>
+      <p>برنامج التقطيع القادر على الرفع إلى خادم طباعة من نوع OctoPrint يستطيع الإرسال إلى الصندوق نفسه دون الإضافة. وهو يرسل الملفات فقط، ولا يعرض قائمة الطلبات. وحين يكون <strong>«قبول الملفات من برامج التقطيع»</strong> مشغّلًا، يعرض خيط عنوان هذا الحاسوب ومفتاح OctoPrint: وهما ما يطلبه برنامج التقطيع حين تعطيه خادم OctoPrint.</p>
       <p>ولا يأخذ خيط إلا ملفات G-code، بحجم 1 غيغابايت على الأكثر، ولا يبدأ طباعة أبدًا، حتى لو طلب برنامج التقطيع الطباعة بعد الرفع.</p>
 
       <h2>ما يراه برنامج التقطيع المقترن وما لا يراه</h2>
@@ -205,7 +201,7 @@
       <ul>
         <li>ضع الحاسوبين على شبكة Wi‑Fi أو شبكة واحدة. شبكة الضيوف كثيرًا ما تفصل بين الأجهزة.</li>
         <li>اكتب العنوان كما يعرضه خيط تمامًا، مع رقم المنفذ.</li>
-        <li>إن كان جدار حماية مفعّلًا، فاسمح لخيط باستقبال الاتصالات الواردة: على جهاز ماك من إعدادات النظام ← الشبكة ← جدار الحماية؛ وعلى ويندوز اسمح لخيط على الشبكات الخاصة حين يسألك ويندوز.</li>
+        <li>إن كان جدار حماية مفعّلًا، فاسمح لخيط باستقبال الاتصالات الواردة: على جهاز ماك من إعدادات النظام ← الشبكة ← جدار الحماية.</li>
       </ul>
       <h3>يقول برنامج التقطيع إن الإقران مغلق</h3>
       <p>يبقى الإقران مفتوحًا دقيقتين بعد النقر على «إقران برنامج تقطيع»، ويُغلق بعد الموافقة على برنامج. انقر «إقران برنامج تقطيع» من جديد وأعد الخطوات. وكذلك إن قال خيط إنه لم يقترن أي برنامج تقطيع في الوقت المحدد، أو إن الإقران توقف بعد 3 محاولات لم تتم الموافقة عليها.</p>
