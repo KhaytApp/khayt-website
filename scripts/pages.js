@@ -17,7 +17,7 @@ const FLAT = ['index.html', 'services.html', '404.html', 'success.html', 'cancel
 // ar/ is the site in Arabic: the home page (scripts/make-ar.js) and a copy of
 // every sub-page in AR_SOURCES below (scripts/make-ar-pages.js), at the same
 // path under /ar/.
-const DIRS = ['ar', 'ar/blog', 'ar/connectors', 'ar/connectors/help', 'ar/privacy', 'ar/terms', 'blog', 'connectors', 'connectors/help', 'privacy', 'terms'];
+const DIRS = ['ar', 'ar/blog', 'ar/connectors', 'ar/connectors/help', 'ar/privacy', 'ar/terms', 'blog', 'connectors', 'connectors/help', 'privacy', 's', 'terms'];
 
 module.exports = function pages() {
   const out = [...FLAT];
@@ -37,7 +37,7 @@ module.exports = function pages() {
 // (lib/main/payment-links.js in the app repo), and for as long as they existed
 // a customer who had just paid landed on "page not found". All four are
 // noindex, carry no canonical, and stay out of the sitemap.
-module.exports.NOINDEX = new Set(['404.html', 'success.html', 'cancel.html', 'failure.html']);
+module.exports.NOINDEX = new Set(['404.html', 'success.html', 'cancel.html', 'failure.html', 's/index.html']);
 
 // The English sub-pages that have an Arabic copy at ar/<same path>, written by
 // scripts/make-ar-pages.js: services, the blog and every post, and the two
