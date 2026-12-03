@@ -13,7 +13,7 @@
     'nav.languages': { en: 'Languages', ar: 'اللغات' },
     'nav.oss':       { en: 'Source available', ar: 'المصدر متاح' },
     'nav.download':  { en: 'Download', ar: 'تحميل' },
-    'nav.services':  { en: 'Services', ar: 'الخدمات' },
+    'nav.services':  { en: 'Pricing', ar: 'الأسعار' },
     'nav.blog':      { en: 'Blog', ar: 'المدوّنة' },
 
     'meta.title': {
@@ -62,7 +62,7 @@
     'hero.os':    { en: 'No account · Nothing sent by default', ar: 'بدون حساب · لا يُرسل شيء افتراضياً' },
     'hero.ios':   { en: 'iPhone beta (TestFlight)', ar: 'آيفون تجريبي (TestFlight)' },
 
-    'more.features': { en: 'Show all eleven features', ar: 'اعرض المزايا الإحدى عشرة' },
+    'more.features': { en: 'Show all twelve features', ar: 'اعرض المزايا الاثنتي عشرة' },
     'more.cloud':    { en: 'Show all nine services', ar: 'اعرض الخدمات التسع' },
     'more.modes':    { en: 'Show the full comparison', ar: 'اعرض المقارنة كاملة' },
     'more.less':     { en: 'Show less', ar: 'اعرض أقل' },
@@ -169,7 +169,7 @@
     'faq.q3':   { en: 'Khayt is free. How is it paid for?', ar: 'خيط مجاني، فكيف يُموَّل؟' },
     'faq.a3':   { en: 'The app is free to use and will stay free. Khayt Cloud is an optional paid service — sync between devices, team members, customer pages and an encrypted cloud library — and it is free while it is in beta. The cloud plans and sponsors pay for Khayt’s development. You never need the cloud to run your shop.', ar: 'التطبيق مجاني وسيبقى مجانياً. أما سحابة خيط فخدمة مدفوعة اختيارية — مزامنة بين الأجهزة، وأعضاء فريق، وصفحات للعملاء، ومكتبة سحابية مشفّرة — وهي مجانية ما دامت تجريبية. ومن خطط السحابة والداعمين يُموَّل تطوير خيط. ولن تحتاج إلى السحابة لتدير مطبعتك أبداً.' },
     'faq.q4':   { en: 'Do the Mac and Windows apps do the same things?', ar: 'هل يفعل تطبيق الماك وتطبيق ويندوز الأشياء نفسها؟' },
-    'faq.a4':   { en: 'Mostly. Both read the same shop book with the same rules, and the feature cards above say where one app has something the other does not have yet. On the Mac only, for now: the quote form for your website, Khayt Vault and sending files from your slicer. On Windows and Linux only, for now: buy-now-pay-later links and HueForge pictures for the Snapmaker U1.', ar: 'في معظمها. كلاهما يقرأ دفتر المطبعة نفسه بالقواعد نفسها، وبطاقات المزايا أعلاه تذكر ما يوجد في تطبيق ولم يصل إلى الآخر بعد. على ماك وحده حالياً: نموذج التسعير لموقعك، وخزنة خيط، وإرسال الملفات من برنامج التقطيع. وعلى ويندوز ولينكس وحدهما حالياً: روابط الدفع الآجل، وصور HueForge لطابعة Snapmaker U1.' },
+    'faq.a4':   { en: 'Mostly. Both read the same shop book with the same rules, and the feature cards above say where one app has something the other does not have yet. On the Mac only, for now: the quote form for your website and Khayt Vault. On Windows and Linux only, for now: buy-now-pay-later links and HueForge pictures for the Snapmaker U1.', ar: 'في معظمها. كلاهما يقرأ دفتر المطبعة نفسه بالقواعد نفسها، وبطاقات المزايا أعلاه تذكر ما يوجد في تطبيق ولم يصل إلى الآخر بعد. على ماك وحده حالياً: نموذج التسعير لموقعك، وخزنة خيط. وعلى ويندوز ولينكس وحدهما حالياً: روابط الدفع الآجل، وصور HueForge لطابعة Snapmaker U1.' },
     'faq.q5':   { en: 'Which printers does it talk to?', ar: 'مع أي طابعات يتواصل؟' },
     'faq.a5':   { en: 'OctoPrint, Klipper (through Moonraker), Bambu Lab, PrusaLink, Duet, Repetier and Elegoo. Their temperature and progress show in the queue, and when a print finishes Khayt reads what the printer reported, so the next quote is costed from real use.', ar: 'OctoPrint وKlipper (عبر Moonraker) وBambu Lab وPrusaLink وDuet وRepetier وElegoo. تظهر حرارتها وتقدّمها في قائمة الإنتاج، وحين تنتهي الطباعة يقرأ تطبيق خيط ما أبلغت عنه الطابعة، فتُحسب تكلفة العرض التالي من الاستخدام الفعلي.' },
     'faq.q6':   { en: 'Is there an iPhone app?', ar: 'هل يوجد تطبيق للآيفون؟' },
@@ -307,6 +307,7 @@
     'foot.releases':{ en: 'Releases', ar: 'الإصدارات' },
     'foot.community':{ en: 'Community', ar: 'المجتمع' },
     'foot.license': { en: 'License', ar: 'الرخصة' },
+    'foot.orca':    { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
     'foot.privacy': { en: 'Privacy', ar: 'الخصوصية' },
     'foot.terms':   { en: 'Terms', ar: 'الشروط' },
     'foot.made':    { en: 'Made with ♥ for the 3D printing community · Built with the help of AI', ar: 'صُنع بحب لمجتمع الطباعة ثلاثية الأبعاد · بُني بمساعدة الذكاء الاصطناعي' }
