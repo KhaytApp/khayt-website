@@ -57,7 +57,11 @@
         // hearing "zero one" before each heading.
         '<span class="num" aria-hidden="true">' + n + '</span>' +
         '<div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + f.i + '</svg></div>' +
-        '<h3>' + esc(f.t[lang]) + '</h3><p>' + esc(f.d[lang]) + '</p>' + plats(f.p, lang) + '</article>';
+        '<h3>' + esc(f.t[lang]) + '</h3><p>' + esc(f.d[lang]) + '</p>' +
+        // An optional link under the text (f.l). The arrow is decoration and
+        // is turned by CSS in Arabic, so it is not part of the link's name.
+        (f.l ? '<p class="feat-link"><a href="' + esc(f.l.href) + '">' + esc(f.l.t[lang]) + '<span class="arr" aria-hidden="true"> →</span></a></p>' : '') +
+        plats(f.p, lang) + '</article>';
     }
     return html;
   };
