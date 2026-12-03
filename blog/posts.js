@@ -21,7 +21,7 @@
   root.KHAYT_POSTS = [
   {
     slug: 'khayt-4-13',
-    date: '2026-12-01',
+    date: '2026-12-03',
     tag: { en: 'Release', ar: 'إصدار' },
     t: {
       en: 'Khayt 4.13 and Mac beta.44: right head, proof on video',
@@ -38,7 +38,7 @@
   },
   {
     slug: 'khayt-for-orcaslicer',
-    date: '2026-11-30',
+    date: '2026-12-03',
     tag: { en: 'Release', ar: 'إصدار' },
     t: {
       en: 'Khayt for OrcaSlicer: slice, and it is in your inbox',
