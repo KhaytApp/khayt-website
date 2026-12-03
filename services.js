@@ -156,7 +156,13 @@
      publishing it is that nobody meets it as a surprise later. */
   V.plans = function (D, L, cycle, cur) {
     var annual = cycle === 'annual';
-    var sym = cur === 'SAR' ? 'SAR ' : '$';
+    // One way to write a riyal price in Arabic, the way the app and the
+    // invoice preview on the home page do: the figure, then «ر.س». English
+    // keeps "SAR 25".
+    var money = function (n) {
+      if (cur !== 'SAR') return esc('$' + n);
+      return L === 'ar' ? esc(n) + '<span class="cur">ر.س</span>' : esc('SAR ' + n);
+    };
     var html = '';
 
     for (var i = 0; i < D.plans.length; i++) {
@@ -184,7 +190,7 @@
       html += '<article class="' + cls + '">' +
         '<div class="plan-top"><h3>' + esc(p.label[L]) + '</h3>' + badge + '</div>' +
         '<p class="plan-tag">' + esc(p.tagline[L]) + '</p>' +
-        '<p class="plan-price"><span class="' + (strike ? 'amt struck' : 'amt') + '">' + esc(sym + amount) + '</span>' +
+        '<p class="plan-price"><span class="' + (strike ? 'amt struck' : 'amt') + '">' + money(amount) + '</span>' +
         '<span class="per">' + esc(period) + '</span></p>' +
         '<p class="plan-now' + (isFree ? ' free' : '') + '">' +
         esc(isFree ? str('sv.plans.freeNow', L) : str('sv.plans.betaNow', L)) + '</p>' +

@@ -13,7 +13,7 @@
     'nav.languages': { en: 'Languages', ar: 'اللغات' },
     'nav.oss':       { en: 'Source available', ar: 'المصدر متاح' },
     'nav.download':  { en: 'Download', ar: 'تحميل' },
-    'nav.services':  { en: 'Services', ar: 'الخدمات' },
+    'nav.services':  { en: 'Pricing', ar: 'الأسعار' },
     'nav.blog':      { en: 'Blog', ar: 'المدوّنة' },
 
     'meta.title': {

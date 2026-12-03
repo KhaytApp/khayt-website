@@ -27,7 +27,7 @@
     'nav.cloud':     { en: 'Cloud', ar: 'السحابة' },
     'nav.whatsnew':  { en: "What's New", ar: 'الجديد' },
     'nav.languages': { en: 'Languages', ar: 'اللغات' },
-    'nav.services':  { en: 'Services', ar: 'الخدمات' },
+    'nav.services':  { en: 'Pricing', ar: 'الأسعار' },
     'nav.blog':      { en: 'Blog', ar: 'المدوّنة' },
     'nav.download':  { en: 'Download', ar: 'تحميل' },
     'nav.menu':      { en: 'Menu', ar: 'القائمة' },
