@@ -20,6 +20,57 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-13',
+    date: '2026-12-03',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.13 and Mac beta.44: right head, proof on video',
+      ar: 'خيط 4.13 وماك beta.44: الرأس الصحيح، وإثبات بالفيديو'
+    },
+    d: {
+      en: 'Slice & print now goes to the right printer and the head that holds the filament, a print’s time-lapse can be kept as proof, each printer shows how often its prints come out right, and a job is never made twice. In the Mac beta, the Windows and Linux app and the iPhone beta.',
+      ar: '«قطّع واطبع» يذهب الآن إلى الطابعة الصحيحة والرأس الذي يحمل الخيط، ويمكن حفظ الفيديو المتسارع للطباعة كإثبات، وتعرض كل طابعة كم مرة تنجح طباعاتها، ولا يُنشأ الطلب مرتين أبداً. في نسخة ماك التجريبية، وتطبيق ويندوز ولينكس، ونسخة الآيفون التجريبية.'
+    },
+    m: {
+      en: 'Khayt 4.13 and Mac beta.44: Slice & print picks the right printer and head, a time-lapse kept as proof, and a success rate for each printer.',
+      ar: 'خيط 4.13 وماك beta.44: «قطّع واطبع» يختار الطابعة والرأس الصحيحين، وفيديو متسارع يُحفظ كإثبات، ومعدل نجاح لكل طابعة.'
+    }
+  },
+  {
+    slug: 'khayt-for-orcaslicer',
+    date: '2026-12-03',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt for OrcaSlicer: slice, and it is in your inbox',
+      ar: 'خيط لبرنامج OrcaSlicer: قطّع، فيصل الملف إلى صندوقك'
+    },
+    d: {
+      en: 'A plugin for OrcaSlicer sends the plate you just sliced straight to Khayt, with its print time and grams, and shows your queue in a tab. It pairs on your own network, on Mac, Windows and Linux, and never sees a customer.',
+      ar: 'إضافة لبرنامج OrcaSlicer ترسل اللوح الذي قطّعته للتو مباشرة إلى خيط، مع مدة الطباعة والغرامات، وتعرض قائمة طلباتك في تبويب. تقترن عبر شبكتك أنت، على ماك وويندوز ولينكس، ولا ترى أي عميل أبداً.'
+    },
+    m: {
+      en: 'Khayt for OrcaSlicer sends the plate you sliced straight to your shop’s inbox and shows your queue in a tab. It pairs on your own network.',
+      ar: 'خيط لبرنامج OrcaSlicer يرسل اللوح الذي قطّعته مباشرة إلى صندوق مطبعتك، ويعرض قائمة طلباتك في تبويب. ويقترن عبر شبكتك أنت.'
+    }
+  },
+  {
+    slug: 'khayt-4-11',
+    date: '2026-11-20',
+    tag: { en: 'Update', ar: 'تحديث' },
+    t: {
+      en: 'Khayt 4.11: one job page, costs counted once',
+      ar: 'خيط 4.11: صفحة واحدة للمهمة وتكاليف تُحسب مرة'
+    },
+    d: {
+      en: 'Since 3 November: the Windows and Linux app went from 4.2 to 4.11, the Mac beta from 19 to 42, and the iPhone gained printer care and finished-print photos. Labour is counted once, printers read busy when they are busy, and only the right people can send a print. Plus what we are working on next.',
+      ar: 'منذ 3 نوفمبر: انتقل تطبيق ويندوز ولينكس من 4.2 إلى 4.11، والنسخة التجريبية للماك من 19 إلى 42، واكتسب الآيفون العناية بالطابعات وصور الطبعات المنتهية. العمالة تُحسب مرة واحدة، والطابعة المشغولة تظهر مشغولة، ولا يرسل طبعة إلا من يحق له. وما نعمل عليه بعد ذلك.'
+    },
+    m: {
+      en: 'Khayt 4.11 and Mac beta.42: a job page, labour counted once, printers read correctly, role checks on sending, and what comes next.',
+      ar: 'خيط 4.11 والإصدار التجريبي 42 للماك: صفحة للمهمة، والعمالة تُحسب مرة، وحالة الطابعات صحيحة، والصلاحيات عند الإرسال، وما التالي.'
+    }
+  },
+  {
     slug: 'version-4',
     date: '2026-11-03',
     tag: { en: 'Update', ar: 'تحديث' },

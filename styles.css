@@ -12,14 +12,71 @@
    .cmp-hint[hidden] below was the same bug patched one element at a time. */
 [hidden] { display: none !important; }
 
+/* ---------- Fallbacks sized like the webfonts ----------
+   Until Archivo and Hanken Grotesk arrive (font-display: swap), text is drawn
+   in a fallback. Unadjusted, that fallback is up to 13% narrower than
+   Archivo 900, so a heading laid out in it wraps differently and the page
+   moves when the webfont swaps in (CLS 0.10 on a phone, a post title losing
+   a line). These faces are Arial, scaled so the same text takes the same
+   width, with the webfont's ascent and descent, one per weight the site uses.
+   Measured in Chrome over the site's own headings and body copy, as laid-out
+   text (canvas measureText disagreed by up to 2.5%): the webfont's
+   width / Arial's at the weight the browser would pick (Arial has no 500, so
+   500 is matched to Arial Regular), and the webfont's font box divided by
+   that size-adjust. Where Arial is not installed (Android) local() finds
+   nothing and the stack goes on to system-ui, as before. */
+@font-face { font-family: "Archivo Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 101.49%; ascent-override: 86.51%; descent-override: 20.69%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Fallback"; font-weight: 800; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 105.4%; ascent-override: 83.3%; descent-override: 19.92%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Fallback"; font-weight: 900; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 110.87%; ascent-override: 79.19%; descent-override: 18.94%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 400; src: local("Arial"), local("ArialMT"); size-adjust: 100.95%; ascent-override: 99.06%; descent-override: 30.02%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 500; src: local("Arial"), local("ArialMT"); size-adjust: 102.92%; ascent-override: 97.16%; descent-override: 29.44%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 600; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 96.49%; ascent-override: 103.64%; descent-override: 31.4%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 96.93%; ascent-override: 103.17%; descent-override: 31.26%; line-gap-override: 0%; }
+
+/* The same for the Arabic face, from Tahoma, which carries Arabic on both
+   macOS and Windows. Only the Arabic ranges: Latin in an Arabic page goes on
+   to the Hanken fallback below it in --font-ar. Without it the Arabic
+   fallback was ~6% narrower than IBM Plex Sans Arabic, and every list item
+   on /ar/privacy/ gained a line when the font arrived (CLS 0.13 on a phone).
+   The sizes are measured on Arabic TEXT RUNS only, grouped by the weight
+   each is drawn at, over every Arabic page: the first sizes were measured on
+   whole paragraphs, whose Latin, digits and spaces are not this face's, and
+   left the Arabic itself ~6% too wide (/ar/blog/version-4 still moved 0.11
+   on a phone). Now within 0.05% of Plex at each weight. */
+@font-face { font-family: "Plex Arabic Fallback"; font-weight: 400; src: local("Tahoma"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 88.47%; ascent-override: 122.62%; descent-override: 46.90%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Arabic Fallback"; font-weight: 500; src: local("Tahoma"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 92.69%; ascent-override: 117.06%; descent-override: 44.77%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Arabic Fallback"; font-weight: 600; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 80.52%; ascent-override: 134.77%; descent-override: 51.54%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Arabic Fallback"; font-weight: 700; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 83.26%; ascent-override: 130.31%; descent-override: 49.84%; line-gap-override: 0%; }
+/* ── LIGHT AND DARK ─────────────────────────────────────────────────────
+   The site follows the visitor's system scheme, and the moon/sun button in
+   the nav (site.js) can pin the other one for this site. The pin lives in a
+   <meta name="color-scheme"> that an inline script in every <head> sets
+   before the first paint (scripts/color-scheme.js writes both), so a pinned
+   page never flashes the wrong scheme. CSS reads that meta, not a class: if
+   no script runs, the meta stays "light dark" and the system decides.
+
+   Each colour token is light-dark(LIGHT, DARK), so one declaration serves
+   both schemes and nothing below has to know which is on. The dark values
+   are the services page's (body.deep), already measured there: ink 15.8:1,
+   ink-soft 9.2:1, muted 5.9:1, brand-2 7.1:1 on #06182f. Designed in Figma
+   gOsfKt1QtHxY5GCUhJ3Rsm, the "— Dark" frames, from the same variables.
+
+   A browser without light-dark() (Safari before 17.5, Chrome before 123)
+   gets plain values from the @supports block after this one, following the
+   system scheme through the media query; only the manual pin is lost. */
 :root {
-  --ink:        #101417;
-  --ink-soft:   #3f464d;
-  --muted:      #697079;
-  --paper:      #ffffff;
-  --paper-2:    #f6f8f8;
-  --paper-3:    #eef1f1;
-  --card:       #ffffff;
+  color-scheme: light dark;
+  &:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
+  &:has(> head > meta[name="color-scheme"][content="dark"]) { color-scheme: dark; }
+}
+:root {
+  --ink:        light-dark(#101417, #eaf2fb);
+  --ink-soft:   light-dark(#3f464d, #b3c8de);
+  --muted:      light-dark(#606872, #8aa4c2);
+  --paper:      light-dark(#ffffff, #06182f);
+  --paper-2:    light-dark(#f6f8f8, #081e38);
+  --paper-3:    light-dark(#eef1f1, #0d2444);
+  --card:       light-dark(#ffffff, #0d2444);
 
   /* ── THE MARK'S OWN COLOURS ──────────────────────────────────────────
      Khayt's icon is a chrome nozzle extruding one loop of filament in the
@@ -34,42 +91,83 @@
      would have spent the one hue that means "printing" on links and buttons.
 
      Ratios are against white paper, which is what this page is.            */
-  --brand:      #216dca;   /* bright accent          5.12:1 on white       */
-  --brand-2:    #11509c;   /* deeper, for link text  7.92:1 on white       */
-  --ink-panel:  #0a2a50;   /* THE ICON'S OWN NAVY, unaltered               */
+  --brand:      #216dca;   /* bright accent FILL     5.12:1 under white    */
+  --brand-2:    light-dark(#11509c, #6fb0ff); /* link text  7.92 / 7.1:1     */
+  /* --brand as TEXT or an icon: 3.4:1 on dark paper, so it lightens there.  */
+  --brand-ink:  light-dark(#216dca, #6fb0ff);
+  --ink-panel:  #0a2a50;   /* THE ICON'S OWN NAVY, unaltered — a FILL      */
+  /* The navy as TEXT on a light surface; on dark paper it would vanish.     */
+  --navy-ink:   light-dark(#0a2a50, #eaf2fb);
   --on-brand:   #ffffff;   /* ink on a brand fill    5.12:1                */
-  --tint:       rgba(33,109,202,0.10);
-  --tint-2:     rgba(33,109,202,0.16);
-  --wash:       #eef4fc;   /* pale panel wash                              */
-  --wash-2:     #d6e4f5;
+  --tint:       light-dark(rgba(33,109,202,0.10), rgba(111,176,255,0.10));
+  --tint-2:     light-dark(rgba(33,109,202,0.16), rgba(111,176,255,0.26));
+  --wash:       light-dark(#eef4fc, #0a2a50);   /* pale panel wash           */
+  --wash-2:     light-dark(#d6e4f5, #123056);
   /* The filament, kept sparing — and darkened, because it is drawn as TEXT
      on .cl-ver.beta and #df6011 is 3.61:1 on white, under what AA asks of
      body copy. #be520e was not enough either: on the chip's own 10% tint it
      is 4.17:1 (khayt-cloud #177 found the same on its tint). #ad4a0b is
      4.84:1 on the tint and 5.58:1 on white.                               */
-  --amber:      #ad4a0b;   /* warm secondary, sparing  5.58:1 on white     */
+  /* On dark paper #ad4a0b is under 3:1, so as text it becomes the thread
+     orange there, 8.5:1. Where it is a FILL under white text (the services
+     page's primary button) that rule names #ad4a0b itself. */
+  --amber:      light-dark(#ad4a0b, #f2a541); /* sparing  5.58 / 8.5:1     */
   --live:       #1bb55c;   /* the DOT fill — decorative, any ratio is fine */
   /* --live is 2.69:1 on white, which is under what AA asks of the 12px
      assurance lines on the download cards. Same problem --amber already had
      and the same fix: keep the hue, darken it for text only. 4.62:1.        */
-  --live-ink:   #0d7a3c;   /* the green as TEXT        4.62:1 on white     */
+  --live-ink:   light-dark(#0d7a3c, #2fd07a); /* green as TEXT 4.62 / 8.6:1 */
 
-  --line:       rgba(16,20,23,0.10);
-  --line-soft:  rgba(16,20,23,0.06);
+  --line:       light-dark(rgba(16,20,23,0.10), rgba(255,255,255,0.11));
+  --line-soft:  light-dark(rgba(16,20,23,0.06), rgba(255,255,255,0.07));
 
-  --shadow-sm:  0 1px 2px rgba(16,28,36,0.06), 0 2px 6px rgba(16,28,36,0.05);
-  --shadow-md:  0 10px 28px rgba(16,28,36,0.09), 0 3px 10px rgba(16,28,36,0.06);
-  --shadow-lg:  0 40px 90px rgba(10,42,80,0.20), 0 12px 30px rgba(10,42,80,0.10);
+  --shadow-sm:  0 1px 2px light-dark(rgba(16,28,36,0.06), rgba(0,0,0,0.30)), 0 2px 6px light-dark(rgba(16,28,36,0.05), rgba(0,0,0,0.20));
+  --shadow-md:  0 10px 28px light-dark(rgba(16,28,36,0.09), rgba(0,0,0,0.34)), 0 3px 10px light-dark(rgba(16,28,36,0.06), rgba(0,0,0,0.22));
+  --shadow-lg:  0 40px 90px light-dark(rgba(10,42,80,0.20), rgba(0,0,0,0.46)), 0 12px 30px light-dark(rgba(10,42,80,0.10), rgba(0,0,0,0.30));
 
-  --font-display: "Archivo", system-ui, sans-serif;
-  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-display: "Archivo", "Archivo Fallback", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", "Hanken Fallback", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --font-ar: "IBM Plex Sans Arabic", "Hanken Grotesk", sans-serif;
+  --font-ar: "IBM Plex Sans Arabic", "Plex Arabic Fallback", "Hanken Grotesk", "Hanken Fallback", sans-serif;
   --font-wordmark: "Almarai", "IBM Plex Sans Arabic", sans-serif;
+  /* One "ch" of the body face, pinned. A measure written as 74ch is read from
+     whatever font is on screen, and until the webfont arrives that is the
+     system fallback, whose "0" is ~12% wider: every centred column (a post,
+     a policy) drew 83px wider, then jumped narrower when the font swapped in,
+     a layout shift of up to 0.22 on desktop. calc(N * var(--ch)) is the width
+     the webfont's ch gives, from the first paint. It is a custom property, so
+     its em resolves at each use, against that element's own font size. */
+  --ch: 0.56em;          /* Hanken Grotesk's "0" */
 
   --maxw: 1220px;
   --pad: clamp(20px, 5vw, 60px);
   --radius: 16px;
+}
+/* Before light-dark(): the same values, picked by the system scheme. */
+@supports not (color: light-dark(#fff, #000)) {
+  :root {
+    --ink: #101417; --ink-soft: #3f464d; --muted: #606872;
+    --paper: #ffffff; --paper-2: #f6f8f8; --paper-3: #eef1f1; --card: #ffffff;
+    --brand-2: #11509c; --brand-ink: #216dca; --navy-ink: #0a2a50;
+    --tint: rgba(33,109,202,0.10); --tint-2: rgba(33,109,202,0.16);
+    --wash: #eef4fc; --wash-2: #d6e4f5; --amber: #ad4a0b; --live-ink: #0d7a3c;
+    --line: rgba(16,20,23,0.10); --line-soft: rgba(16,20,23,0.06);
+    --shadow-sm: 0 1px 2px rgba(16,28,36,0.06), 0 2px 6px rgba(16,28,36,0.05);
+    --shadow-md: 0 10px 28px rgba(16,28,36,0.09), 0 3px 10px rgba(16,28,36,0.06);
+    --shadow-lg: 0 40px 90px rgba(10,42,80,0.20), 0 12px 30px rgba(10,42,80,0.10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #eaf2fb; --ink-soft: #b3c8de; --muted: #8aa4c2;
+      --paper: #06182f; --paper-2: #081e38; --paper-3: #0d2444; --card: #0d2444;
+      --brand-2: #6fb0ff; --brand-ink: #6fb0ff; --navy-ink: #eaf2fb;
+      --tint: rgba(111,176,255,0.10); --tint-2: rgba(111,176,255,0.26);
+      --wash: #0a2a50; --wash-2: #123056; --amber: #f2a541; --live-ink: #2fd07a;
+      --line: rgba(255,255,255,0.11); --line-soft: rgba(255,255,255,0.07);
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.30); --shadow-md: 0 10px 28px rgba(0,0,0,0.34);
+      --shadow-lg: 0 40px 90px rgba(0,0,0,0.46);
+    }
+  }
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -80,7 +178,7 @@ body {
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
   line-height: 1.55; overflow-x: hidden;
 }
-body[dir="rtl"] { font-family: var(--font-ar); }
+body[dir="rtl"] { font-family: var(--font-ar); --ch: 0.5562em; /* IBM Plex Sans Arabic's "0" */ }
 a { color: inherit; text-decoration: none; }
 img, svg { display: block; max-width: 100%; }
 ::selection { background: var(--brand); color: var(--on-brand); }
@@ -100,7 +198,7 @@ body[dir="rtl"] .eyebrow { letter-spacing: 0; }
   font-size: clamp(31px, 4.6vw, 52px); text-wrap: balance;
 }
 body[dir="rtl"] .h2, body[dir="rtl"] .hero h1 { letter-spacing: -0.01em; }
-.lede { font-size: clamp(16.5px, 1.5vw, 19px); color: var(--muted); max-width: 56ch; text-wrap: pretty; }
+.lede { font-size: clamp(16.5px, 1.5vw, 19px); color: var(--muted); max-width: calc(56 * var(--ch)); text-wrap: pretty; }
 
 /* ===================== BUTTONS ===================== */
 .btn {
@@ -142,12 +240,26 @@ body[dir="rtl"] .h2, body[dir="rtl"] .hero h1 { letter-spacing: -0.01em; }
 .btn svg, .lang-toggle svg, .nav-right svg { flex: none; }
 .nav-links a:hover { background: var(--paper-3); color: var(--ink); }
 .nav-right { margin-inline-start: auto; display: flex; align-items: center; gap: 10px; }
-.lang-toggle {
+.lang-toggle, .theme-toggle {
   font-family: var(--font-mono); font-size: 12.5px; font-weight: 600;
   border: 1px solid var(--line); background: var(--card); color: var(--ink-soft);
   padding: 7px 12px; border-radius: 8px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; transition: border-color .15s, color .15s;
 }
-.lang-toggle:hover { border-color: var(--brand); color: var(--ink); }
+.lang-toggle:hover, .theme-toggle:hover { border-color: var(--brand); color: var(--ink); }
+/* The scheme button shows where it would take you: a moon on a light page,
+   a sun on a dark one, with the label to match. Both are in the markup and
+   CSS picks, so it stays right when the system flips with no script. */
+.theme-toggle { padding: 7px; justify-content: center; }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .when-dark { display: none; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle .when-light { display: none; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle :is(svg.when-dark) { display: block; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle :is(span.when-dark) { display: inline; }
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-toggle .when-light { display: none; }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-toggle svg.when-dark { display: block; }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-toggle span.when-dark { display: inline; }
+}
 .nav-burger { display: none; width: 42px; height: 38px; border: 1px solid var(--line); background: var(--card); border-radius: 9px; cursor: pointer; place-items: center; }
 .nav-burger span, .nav-burger span::before, .nav-burger span::after { content: ""; display: block; width: 17px; height: 2px; background: var(--ink); border-radius: 2px; position: relative; transition: .2s; }
 .nav-burger span::before { position: absolute; top: -5px; } .nav-burger span::after { position: absolute; top: 5px; }
@@ -187,17 +299,17 @@ body[dir="rtl"] .h2, body[dir="rtl"] .hero h1 { letter-spacing: -0.01em; }
 .hero h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.04em; line-height: 0.94; font-size: clamp(46px, 6.6vw, 80px); margin: 22px 0 0; text-wrap: balance; }
 .hero h1 .hl { color: var(--brand-2); }
 .hero h1 .ar { font-family: var(--font-ar); font-weight: 700; letter-spacing: 0; }
-.hero .sub { font-size: clamp(17px, 1.7vw, 19px); color: var(--ink-soft); margin: 20px 0 0; max-width: 44ch; text-wrap: pretty; }
-.hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; max-width: 42ch; }
+.hero .sub { font-size: clamp(17px, 1.7vw, 19px); color: var(--ink-soft); margin: 20px 0 0; max-width: calc(44 * var(--ch)); text-wrap: pretty; }
+.hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; max-width: calc(42 * var(--ch)); }
 .hero-pills span { font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--ink-soft); background: var(--paper-2); border: 1px solid var(--line); border-radius: 100px; padding: 6px 12px; }
 /* The native Mac app is the headline announcement on this page, and it was a
    <p class="sub"> with an inline negative margin — grey body copy crashing into
    the pill row above it, with no link affordance but a trailing arrow. */
-.hero-mac { margin-top: 20px; max-width: 46ch; }
+.hero-mac { margin-top: 20px; max-width: calc(46 * var(--ch)); }
 .hero-mac a { display: inline-flex; align-items: baseline; gap: 8px; font-size: 15px; line-height: 1.5;
   color: var(--brand-2); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--tint-2);
   padding-bottom: 2px; transition: border-color .15s, color .15s; }
-.hero-mac a:hover { color: var(--ink-panel); border-bottom-color: var(--brand); }
+.hero-mac a:hover { color: var(--navy-ink); border-bottom-color: var(--brand); }
 .hero-mac .tag { font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; letter-spacing: .06em;
   text-transform: uppercase; color: var(--on-brand); background: var(--brand); border-radius: 4px;
   padding: 2px 6px; align-self: center; flex: none; }
@@ -242,7 +354,7 @@ body[dir="rtl"] .hero-rbg { border-radius: 0 26px 26px 0; inset: 14px 8px -40px 
 .gallery-cap { display: flex; align-items: flex-start; gap: 16px; margin-top: 22px; max-width: 1080px; margin-inline: auto; }
 .gallery-cap .bar { width: 3px; align-self: stretch; background: var(--brand); border-radius: 3px; flex: none; margin-top: 2px; }
 .gallery-cap h3 { font-family: var(--font-display); font-size: clamp(20px, 2.4vw, 26px); font-weight: 800; letter-spacing: -0.02em; }
-.gallery-cap p { color: var(--muted); font-size: 15.5px; margin-top: 4px; text-wrap: pretty; max-width: 74ch; }
+.gallery-cap p { color: var(--muted); font-size: 15.5px; margin-top: 4px; text-wrap: pretty; max-width: calc(74 * var(--ch)); }
 
 /* ===================== FEATURES ===================== */
 .feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 42px; }
@@ -255,14 +367,19 @@ body[dir="rtl"] .hero-rbg { border-radius: 0 26px 26px 0; inset: 14px 8px -40px 
 .feat-ico svg { width: 21px; height: 21px; }
 .feat h3 { font-family: var(--font-display); font-size: 18.5px; font-weight: 700; letter-spacing: -0.015em; }
 .feat p { color: var(--muted); font-size: 14px; margin-top: 8px; line-height: 1.5; text-wrap: pretty; }
-.feat .num { position: absolute; top: 16px; inset-inline-end: 18px; font-family: var(--font-mono); font-size: 11px; color: var(--line); font-weight: 600; }
+.feat .num { position: absolute; top: 16px; inset-inline-end: 18px; font-family: var(--font-mono); font-size: 12px; color: var(--muted); font-weight: 600; } /* readable (Turki, option B, Figma 49:408): 5.6:1 light, 6.9:1 dark; still aria-hidden, as the number only counts the cards */
 .plat { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
 .feat p.plat { margin-top: 14px; }
+/* A link under a card's text (Figma: Launch — Home entry, 61:474). */
+.feat p.feat-link { margin-top: 6px; }
+.feat p.feat-link a { color: var(--brand-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.feat p.feat-link a:hover { text-decoration-thickness: 2px; }
+body[dir="rtl"] .feat p.feat-link .arr { display: inline-block; transform: scaleX(-1); }
 /* The newest card leads, across the whole row, so the nine below stay a 3×3. */
 .feat-wide { grid-column: 1 / -1; }
 .plat-note { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; color: var(--muted); font-size: 14px; }
 .plat-note .plat { margin-top: 0; }
-.feat-wide p { max-width: 80ch; }
+.feat-wide p { max-width: calc(80 * var(--ch)); }
 .plat-i { font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); }
 
 /* New-in-3.0 beta cards */
@@ -300,7 +417,7 @@ body[dir="rtl"] .hero-rbg { border-radius: 0 26px 26px 0; inset: 14px 8px -40px 
 /* Costing card — a file becomes a set of figures */
 .mk-quote { margin-top: 16px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 13px; padding: 14px; }
 .mk-drop { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border: 1.5px dashed var(--brand); border-radius: 10px; background: var(--tint); }
-.mk-drop .fi { width: 28px; height: 28px; border-radius: 8px; background: var(--brand-2); color: #fff; display: grid; place-items: center; flex: none; }
+.mk-drop .fi { width: 28px; height: 28px; border-radius: 8px; background: #11509c; background: light-dark(#11509c, #216dca); color: #fff; display: grid; place-items: center; flex: none; }
 .mk-drop .fi svg { width: 15px; height: 15px; }
 .mk-drop .fn { font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--ink); }
 .mk-drop .fs { margin-inline-start: auto; font-family: var(--font-mono); font-size: 10.5px; color: var(--ink-soft); }
@@ -608,7 +725,7 @@ body[dir="rtl"] .dl-link:hover .arr { transform: translateX(-3px); }
 .modes-elsewhere .btn { flex: 0 0 auto; }
 
 .modes-compare { margin-top: 52px; }
-.modes-compare-head { max-width: 62ch; margin-bottom: 22px; }
+.modes-compare-head { max-width: calc(62 * var(--ch)); margin-bottom: 22px; }
 .modes-compare-head h3 { font-size: clamp(21px, 2.2vw, 26px); font-weight: 800; letter-spacing: -0.015em; color: var(--ink); font-family: 'Archivo', system-ui, sans-serif; }
 .modes-compare-head p { margin-top: 10px; font-size: 15px; color: var(--muted); line-height: 1.55; }
 
@@ -652,7 +769,9 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
 .cmp thead th { background: var(--paper); text-align: center; vertical-align: bottom; padding: 18px 12px 16px; border-bottom: 1px solid var(--line); }
 .cmp thead th.cmp-feat { border-bottom: 1px solid var(--line); }
 .cmp-chip { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .01em; color: var(--ink-soft); background: var(--paper-2); border: 1px solid var(--line); padding: 6px 14px; border-radius: 999px; white-space: nowrap; }
-.cmp thead th.cmp-col-hl .cmp-chip { color: #fff; background: var(--brand-2); border-color: var(--brand-2); box-shadow: 0 3px 10px rgba(10,125,143,0.25); }
+.cmp thead th.cmp-col-hl .cmp-chip { color: #fff; background: #11509c; border-color: #11509c;
+  /* a FILL under white: --brand-2 lightens to link-blue in the dark scheme */
+  background: light-dark(#11509c, #216dca); border-color: light-dark(#11509c, #216dca); box-shadow: 0 3px 10px rgba(10,125,143,0.25); }
 
 /* Featured (Professional) column */
 .cmp .cmp-col-hl { background: rgba(17,174,195,0.055); }
@@ -723,7 +842,7 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
   background: var(--ink); color: var(--paper);
 }
 .mn-h { font-family: var(--font-display); font-weight: 800; font-size: 21px; margin: 0; }
-.mn-p { margin: 13px 0 0; color: var(--ink-soft); font-size: 15px; line-height: 1.62; max-width: 70ch; }
+.mn-p { margin: 13px 0 0; color: var(--ink-soft); font-size: 15px; line-height: 1.62; max-width: calc(70 * var(--ch)); }
 .mn-warn { color: var(--ink); font-weight: 500; }
 .mn-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 18px; }
 .mn-dl { background: var(--card); min-width: 280px; }
@@ -742,7 +861,7 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
 @media (max-width: 640px) { .ip-shots img { width: 62vw; } }
 .beta-fine { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); }
 .beta-fine a { color: var(--brand-2); }
-.mn-road { margin: 16px 0 0; color: var(--muted); font-size: 13.5px; line-height: 1.6; max-width: 70ch; }
+.mn-road { margin: 16px 0 0; color: var(--muted); font-size: 13.5px; line-height: 1.6; max-width: calc(70 * var(--ch)); }
 @media (max-width: 640px) {
   .mac-native { padding: 20px 18px; }
   .mn-dl { min-width: 0; width: 100%; }
@@ -765,10 +884,19 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
   outline-offset: 3px;
   border-radius: 6px;
 }
-/* On the dark fills the brand blue is not separable from the surface, so the
-   ring goes white there and the offset does the separating. */
-.btn-primary:focus-visible, .tab[aria-selected="true"]:focus-visible,
-.theme-chip.on:focus-visible, .dl-channel button.on:focus-visible {
+/* On the navy bands (and the nav that sits on them) the brand blue ring is
+   as low as 2.8:1 against the surface (#0a2a50), under the 3:1 a focus
+   indicator needs, so the ring there takes the light blue the bands already
+   use for links: 7.8:1 to 9.7:1 across the navy shades. */
+:is(.hero, .trust, .flow-section, .beta-section, .dl, .footer, .page-head, body:is(.home, .page) .nav)
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline-color: #9cc2f2;
+}
+/* A filled control on a navy band: the ring goes white and the offset does
+   the separating. Only on the bands: on white paper a white ring is
+   invisible, so a filled control there keeps the brand ring above (5.1:1). */
+:is(.hero, .trust, .flow-section, .beta-section, .dl, .footer, .page-head, body:is(.home, .page) .nav)
+  :is(.btn-primary, .tab[aria-selected="true"], .theme-chip.on, .dl-channel button.on):focus-visible {
   outline-color: #fff; outline-offset: 2px;
   box-shadow: 0 0 0 4px rgba(33,109,202,0.55);
 }
@@ -845,7 +973,7 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
 .page-head { padding-block: clamp(96px, 11vw, 150px) clamp(24px, 3vw, 40px); background: var(--paper); }
 .page-head h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.035em;
   line-height: 1.02; font-size: clamp(38px, 5.4vw, 64px); margin: 18px 0 0; text-wrap: balance; }
-.page-head .lede { margin-top: 20px; font-size: clamp(17px, 1.6vw, 19px); color: var(--ink-soft); max-width: 62ch; }
+.page-head .lede { margin-top: 20px; font-size: clamp(17px, 1.6vw, 19px); color: var(--ink-soft); max-width: calc(62 * var(--ch)); }
 .section.tight { padding-block: clamp(28px, 4vw, 48px); }
 .section.alt { background: var(--paper-2); border-block: 1px solid var(--line); }
 .nav-links a.here { color: var(--ink); background: var(--paper-3); }
@@ -863,10 +991,10 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
   background: var(--brand); color: var(--on-brand); }
 .promise-mark svg { width: 24px; height: 24px; }
 .promise h2 { font-family: var(--font-display); font-size: clamp(19px, 2.2vw, 24px); font-weight: 800; letter-spacing: -0.02em; }
-.promise p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; margin-top: 9px; text-wrap: pretty; max-width: 74ch; }
+.promise p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; margin-top: 9px; text-wrap: pretty; max-width: calc(74 * var(--ch)); }
 @media (max-width: 560px) { .promise { flex-direction: column; gap: 14px; } }
 
-.fineprint { margin-top: 20px; color: var(--muted); font-size: 13.5px; line-height: 1.6; max-width: 88ch; text-wrap: pretty; }
+.fineprint { margin-top: 20px; color: var(--muted); font-size: 13.5px; line-height: 1.6; max-width: calc(88 * var(--ch)); text-wrap: pretty; }
 
 /* The sends table reuses .cmp wholesale — it only needs its own column widths
    and left-aligned body cells, since .cmp centres its tick columns. */
@@ -932,11 +1060,11 @@ body[dir="rtl"] .cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset
 .post-meta .tag { color: var(--brand-2); background: var(--tint); border-radius: 999px; padding: 3px 10px; letter-spacing: .04em; }
 .post-card h2 { font-family: var(--font-display); font-size: clamp(20px, 2.4vw, 26px); font-weight: 800;
   letter-spacing: -0.025em; margin-top: 12px; color: var(--ink); text-wrap: balance; }
-.post-card p { color: var(--muted); font-size: 15px; line-height: 1.6; margin-top: 9px; max-width: 76ch; text-wrap: pretty; }
+.post-card p { color: var(--muted); font-size: 15px; line-height: 1.6; margin-top: 9px; max-width: calc(76 * var(--ch)); text-wrap: pretty; }
 .post-card .more { display: inline-block; margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--brand-2); }
 
 .post { padding-block: clamp(96px, 11vw, 140px) clamp(48px, 6vw, 80px); }
-.post-in { max-width: 74ch; margin-inline: auto; }
+.post-in { max-width: calc(74 * var(--ch)); margin-inline: auto; }
 .post-in h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.035em; line-height: 1.06;
   font-size: clamp(32px, 4.4vw, 50px); margin: 16px 0 0; text-wrap: balance; }
 .post-body { margin-top: 30px; }
@@ -955,8 +1083,8 @@ body[dir="rtl"] .cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset
   color: var(--ink-soft); font-size: 16.5px; line-height: 1.65; }
 .post-back { display: inline-block; font-family: var(--font-mono); font-size: 12.5px; font-weight: 600;
   color: var(--brand-2); text-decoration: none; letter-spacing: .03em; }
-.post-back:hover { color: var(--ink-panel); }
-.post-foot { max-width: 74ch; margin: 48px auto 0; padding-top: 26px; border-top: 1px solid var(--line);
+.post-back:hover { color: var(--navy-ink); }
+.post-foot { max-width: calc(74 * var(--ch)); margin: 48px auto 0; padding-top: 26px; border-top: 1px solid var(--line);
   display: flex; gap: 14px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
 
 /* The "New since you last looked" section summarises a release the blog
@@ -964,12 +1092,12 @@ body[dir="rtl"] .cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset
 .wn-more { margin-top: 18px; }
 .wn-more a { font-size: 15px; font-weight: 600; color: var(--brand-2); text-decoration: none;
   border-bottom: 1px solid var(--tint-2); padding-bottom: 2px; transition: border-color .15s, color .15s; }
-.wn-more a:hover { color: var(--ink-panel); border-bottom-color: var(--brand); }
+.wn-more a:hover { color: var(--navy-ink); border-bottom-color: var(--brand); }
 
 /* Blog index footer: the feed link, then the note. */
 .blog-foot { margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--line);
   display: flex; align-items: center; gap: 22px; flex-wrap: wrap; justify-content: space-between; }
-.blog-foot .fineprint { margin-top: 0; flex: 1 1 34ch; }
+.blog-foot .fineprint { margin-top: 0; flex: 1 1 calc(34 * var(--ch)); }
 .feed-link { display: inline-flex; align-items: center; gap: 9px; flex: none;
   font-family: var(--font-mono); font-size: 12.5px; font-weight: 600; letter-spacing: .02em;
   color: var(--ink-soft); text-decoration: none;
@@ -1045,13 +1173,13 @@ body.deep .nav { background: rgba(6,24,47,0.82); backdrop-filter: blur(18px) sat
 body.deep .nav.scrolled { background: rgba(6,24,47,0.94); }
 body.deep .btn-ghost { background: rgba(255,255,255,0.06); color: var(--ink); border-color: var(--line); }
 body.deep .btn-ghost:hover { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.28); }
-body.deep .btn-primary { background: var(--amber); color: #fff; }
+body.deep .btn-primary { background: #ad4a0b; color: #fff; }
 body.deep .btn-primary:hover { background: #a8460b; }
 body.deep .nav-burger { background: rgba(255,255,255,0.06); border-color: var(--line); }
 body.deep .nav-burger span, body.deep .nav-burger span::before, body.deep .nav-burger span::after { background: var(--ink); }
 body.deep .nav-links a:hover { background: rgba(255,255,255,0.09); }
-body.deep .lang-toggle { background: transparent; color: var(--ink-soft); border-color: var(--line); }
-body.deep .lang-toggle:hover { color: var(--ink); border-color: rgba(255,255,255,0.4); }
+body.deep :is(.lang-toggle, .theme-toggle) { background: transparent; color: var(--ink-soft); border-color: var(--line); }
+body.deep :is(.lang-toggle, .theme-toggle):hover { color: var(--ink); border-color: rgba(255,255,255,0.4); }
 
 /* One section stays on paper on purpose: the table of what each service sends
    is the page's plainest claim, and it is set in the plain light the rest of
@@ -1063,11 +1191,25 @@ body.deep .section.paper {
   --card:       #ffffff;
   --ink:        #101417;
   --ink-soft:   #3f464d;
-  --muted:      #697079;
+  --muted:      #606872;
   --brand-2:    #11509c;
   --line:       rgba(16,20,23,0.10);
   --line-soft:  rgba(16,20,23,0.06);
   --live-ink:   #0d7a3c;
+  /* …in the light scheme. In the dark one it is the page around it. */
+  @supports (color: light-dark(#fff, #000)) {
+    --paper:    light-dark(#f4f6f8, #081e38);
+    --paper-2:  light-dark(#ffffff, #0d2444);
+    --paper-3:  light-dark(#eef1f1, #0d2444);
+    --card:     light-dark(#ffffff, #0d2444);
+    --ink:      light-dark(#101417, #eaf2fb);
+    --ink-soft: light-dark(#3f464d, #b3c8de);
+    --muted:    light-dark(#606872, #8aa4c2);
+    --brand-2:  light-dark(#11509c, #6fb0ff);
+    --line:     light-dark(rgba(16,20,23,0.10), rgba(255,255,255,0.11));
+    --line-soft: light-dark(rgba(16,20,23,0.06), rgba(255,255,255,0.07));
+    --live-ink: light-dark(#0d7a3c, #2fd07a);
+  }
   background: var(--paper);
   color: var(--ink);
 }
@@ -1107,6 +1249,9 @@ body[dir="rtl"] .plan-badge { font-family: var(--font-ar); letter-spacing: 0; te
 .plan-price .amt { font-family: var(--font-display); font-weight: 900; font-size: 40px; letter-spacing: -0.03em; line-height: 1; color: var(--ink); }
 /* Struck through, not hidden: the figure is the point. */
 .plan-price .amt.struck { text-decoration: line-through; text-decoration-thickness: 3px; text-decoration-color: #f2882f; }
+/* The riyal sign after an Arabic price: a unit, not part of the figure.
+   inline-block keeps the struck price's line on the figure alone. */
+.plan-price .amt .cur { display: inline-block; font-family: var(--font-ar); font-size: .5em; font-weight: 700; letter-spacing: 0; margin-inline-start: .25em; }
 .plan-price .per { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
 body[dir="rtl"] .plan-price .per { font-family: var(--font-ar); }
 .plan-now {
@@ -1335,6 +1480,72 @@ body.deep .cmp thead th.cmp-col-hl .cmp-chip { background: var(--brand); border-
    show as a sliver wherever the picture does not reach the corner. */
 body.deep .frame { background: transparent; }
 
+/* ---------- Connectors (/connectors/) ----------
+   Figma: gOsfKt1QtHxY5GCUhJ3Rsm, "Connectors — Desktop 1440" and its Dark
+   twin. Cards, numbered steps, and a wash panel for what never leaves Khayt.
+   Every colour is a token, so the page turns with the scheme. */
+.cx .wrap { display: flex; flex-direction: column; gap: clamp(56px, 6vw, 72px); }
+.cx-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px; }
+.cx-block { display: flex; flex-direction: column; }
+.cx-head .eyebrow { color: var(--brand-ink); }
+.cx-h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(26px, 3vw, 36px); letter-spacing: -0.02em; line-height: 1.1; color: var(--ink); text-wrap: balance; }
+.cx-grid { display: grid; gap: 20px; margin: 0; padding: 0; list-style: none; }
+.cx-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cx-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cx-card { background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px; }
+.cx-card h3 { font-family: var(--font-display); font-size: 21px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+.cx-card p { margin-top: 10px; color: var(--ink-soft); font-size: 16px; line-height: 1.6; text-wrap: pretty; }
+.cx-card strong { color: var(--ink); font-weight: 700; }
+.cx-steps { counter-reset: cx; }
+.cx-steps > li { counter-increment: cx; }
+.cx-steps > li::before { content: counter(cx); display: grid; place-items: center; width: 32px; height: 32px; margin-bottom: 14px;
+  border-radius: 50%; background: var(--brand); color: var(--on-brand); font-family: var(--font-mono); font-size: 14px; font-weight: 600; }
+.cx-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.cx-p { color: var(--ink-soft); font-size: 16px; line-height: 1.6; text-wrap: pretty; }
+.cx-p a { color: var(--brand-2); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--tint-2); }
+.cx-p a:hover { border-bottom-color: var(--brand); }
+.cx-install { margin: 18px 0 0; padding-inline-start: 22px; color: var(--ink-soft); font-size: 16px; line-height: 1.6; }
+/* DRAFT: loud on purpose, so the tentative steps cannot ship unnoticed.
+   Delete .cx-pending (and the wrapper) once the first release confirms them. */
+.cx-pending { margin-top: 18px; padding: 14px 16px; border: 2px dashed var(--amber); border-radius: 10px; }
+.cx-pending-k { color: var(--amber); font-family: var(--font-mono); font-size: 12.5px; line-height: 1.5; }
+.cx-pending .cx-install { margin-top: 10px; }
+.cx-install li + li { margin-top: 8px; }
+.cx-never { background: var(--wash); border: 1px solid var(--wash-2); border-radius: var(--radius); padding: 26px 28px; }
+.cx-never .eyebrow { color: var(--brand-ink); }
+.cx-never-t { margin-top: 12px; font-family: var(--font-display); font-size: 21px; font-weight: 700; line-height: 1.3; color: var(--ink); text-wrap: balance; }
+.cx-never ul { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.cx-never li { display: flex; gap: 10px; align-items: flex-start; color: var(--ink-soft); font-size: 16px; line-height: 1.5; }
+.cx-never li svg { flex: none; margin-top: 4px; color: var(--amber); }
+/* DRAFT banner on the help page: delete with the draft. */
+.cx-draft { color: var(--amber); font-weight: 600; }
+/* The plugin's download, written by scripts/make-connectors.js from the signed list
+   (Figma: "Plugins — Trust blocks 1440", 59:474, signed download). */
+.cx-get { margin-top: 18px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper-2); display: flex; flex-direction: column; gap: 10px; }
+.cx-get-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.cx-dl { display: inline-flex; font-weight: 600; font-size: 15px; padding: 11px 20px; border-radius: 999px; background: var(--brand); color: var(--on-brand, #fff); text-decoration: none; }
+.cx-dl:hover { filter: brightness(1.08); }
+.cx-dl:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.cx-get-off .cx-dl { align-self: flex-start; background: var(--paper-3); color: var(--muted); }
+.cx-get-meta { color: var(--muted); font-size: 14px; }
+.cx-get-k { color: var(--ink-soft); font-size: 14px; line-height: 1.55; text-wrap: pretty; overflow-wrap: anywhere; }
+.cx-sha { display: flex; flex-direction: column; gap: 4px; }
+.cx-sha-k { font-family: var(--font-mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.cx-sha code { display: flex; flex-wrap: wrap; gap: 4px 10px; font-family: var(--font-mono); font-size: 13.5px; color: var(--ink); }
+body[dir="rtl"] .cx-sha-k { letter-spacing: 0; text-transform: none; }
+/* Screenshots (Figma: "Launch — Connectors: screenshots block 1440", 62:542). */
+.cx-shot { margin: 0; padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+/* The first picture is a whole screen and takes the full row; the two sheets share the next.
+   At a third of the row each, the text in them was too small to read. */
+.cx-shots .cx-shot:first-child { grid-column: 1 / -1; }
+.cx-shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.cx-shot figcaption { color: var(--ink-soft); font-size: 14.5px; line-height: 1.5; text-wrap: pretty; }
+/* A slot whose picture has not arrived. The deploy refuses a page that still has one. */
+.cx-shot-wait { aspect-ratio: 16 / 10; display: grid; place-items: center; padding: 12px; text-align: center; border: 2px dashed var(--amber); border-radius: 10px; color: var(--amber); font-family: var(--font-mono); font-size: 12.5px; line-height: 1.5; }
+.cx-note { margin-top: 16px; color: var(--muted); font-size: 14px; line-height: 1.55; text-wrap: pretty; }
+@media (max-width: 900px) { .cx-3, .cx-split { grid-template-columns: 1fr; } }
+@media (max-width: 680px) { .cx-2 { grid-template-columns: 1fr; } .cx-card, .cx-never { padding: 22px; } }
+
 /* ---------- Policy pages (/privacy, /terms) ---------- */
 /* These reuse .post-body wholesale — a policy is an article, and a second set
    of prose rules would be a second set to keep in step. Only two things are
@@ -1413,6 +1624,10 @@ body.deep .frame { background: transparent; }
 .flow-section .lede, .beta-section .lede, .dl .lede { color: var(--on-dark-soft); }
 .flow-section .eyebrow, .beta-section .eyebrow, .dl .eyebrow, .hero .eyebrow { color: var(--thread); }
 .beta-section .lede a, .dl .lede a, .dl-note a, .footer a { color: #9cc2f2; }
+/* A link inside a sentence needs more than its colour to stand out: #9cc2f2
+   against the #b9c7d8 text around it is 1.07:1 (WCAG 1.4.1 asks 3:1, or a
+   second cue). The underline is that cue. */
+.beta-section .lede a, .dl .lede a, .dl-note a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---- nav: sits on the navy hero ---- */
 body:is(:has(.hero), :has(.page-head)) .nav { background: transparent; border-color: transparent; }
@@ -1422,8 +1637,8 @@ body:is(.home, .page) .nav .brand { color: var(--on-dark); }
 body:is(.home, .page) .nav .brand .ar { color: var(--thread); }
 body:is(.home, .page) .nav-links a { color: var(--on-dark-soft); }
 body:is(.home, .page) .nav-links a:hover { background: rgba(255,255,255,0.08); color: var(--on-dark); }
-body:is(.home, .page) .nav .lang-toggle { color: var(--on-dark-soft); border-color: rgba(255,255,255,0.18); background: transparent; }
-body:is(.home, .page) .nav .lang-toggle:hover { color: var(--on-dark); border-color: rgba(255,255,255,0.4); }
+body:is(.home, .page) .nav :is(.lang-toggle, .theme-toggle) { color: var(--on-dark-soft); border-color: rgba(255,255,255,0.18); background: transparent; }
+body:is(.home, .page) .nav :is(.lang-toggle, .theme-toggle):hover { color: var(--on-dark); border-color: rgba(255,255,255,0.4); }
 body:is(.home, .page) .nav .btn-accent { background: var(--on-dark); color: var(--ink-panel); box-shadow: none; border-radius: 999px; }
 body:is(.home, .page) .nav .btn-accent:hover { background: #e7eef8; }
 body:is(.home, .page) .nav-burger { background: transparent; border-color: rgba(255,255,255,0.2); }
@@ -1485,7 +1700,7 @@ body[dir="rtl"] .flow::before { transform: scaleX(-1); }
 }
 
 /* ---- screens ---- */
-#screens { background: #eef4fc; }
+#screens { background: var(--wash); }
 .tabs { background: var(--paper); padding: 6px; border-radius: 999px; display: inline-flex; box-shadow: 0 4px 14px rgba(10,42,80,0.08); gap: 4px; }
 .tab { border: 0; border-radius: 999px; background: transparent; }
 .tab[aria-selected="true"] { background: var(--ink-panel); color: var(--on-dark); }
@@ -1580,10 +1795,10 @@ body.page .page-head .lede, body.page .page-head p { color: var(--on-dark-soft);
 body.page .page-head .eyebrow { color: var(--thread); }
 body.page .page-head a:not(.btn) { color: #9cc2f2; }
 body.page .post { padding-top: clamp(56px, 7vw, 88px); }
-body.page .post-back { color: var(--brand); }
+body.page .post-back { color: var(--brand-ink); }
 body:is(.home, .page) .nav-links a.here { color: var(--on-dark); background: rgba(255,255,255,0.12); }
 /* Plan notes were drawn for the old dark page; on paper they take the inks. */
-body.page .plan-now { color: #9a4a0c; background: rgba(223,96,17,0.08); border-color: rgba(223,96,17,0.28); }
+body.page .plan-now { color: #9a4a0c; color: light-dark(#9a4a0c, #f2a541); background: rgba(223,96,17,0.08); border-color: rgba(223,96,17,0.28); }
 body.page .plan-now.free { color: var(--live-ink); background: rgba(27,181,92,0.08); border-color: rgba(27,181,92,0.28); }
 body.page .plan-badge.soon { color: #8a6100; background: rgba(233,196,106,0.18); border-color: rgba(233,196,106,0.5); }
 body.page .seg-btn { color: var(--ink-soft); }
@@ -1617,15 +1832,15 @@ body[dir="rtl"] :is(.post-back, .post-meta, .post-meta *, .tag, .meta-chip, .cl-
 }
 .faq-item[open] summary::after { transform: rotate(225deg); }
 .faq-item summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
-.faq-item p { padding: 0 22px 20px; color: var(--muted); font-size: 16px; line-height: 1.65; max-width: 72ch; }
-.faq-item p a { color: var(--brand); }
+.faq-item p { padding: 0 22px 20px; color: var(--muted); font-size: 16px; line-height: 1.65; max-width: calc(72 * var(--ch)); }
+.faq-item p a { color: var(--brand-ink); }
 @media (prefers-reduced-motion: reduce) { .faq-item summary::after { transition: none; } }
 
 /* ---- Touch targets ----
    On a touch screen the small controls grow to 44px, Apple's minimum; with a
    mouse they keep their compact desktop size. */
 @media (pointer: coarse) {
-  .nav-burger, .lang-toggle, .nav-right .btn { min-height: 44px; min-width: 44px; }
+  .nav-burger, .lang-toggle, .theme-toggle, .nav-right .btn { min-height: 44px; min-width: 44px; }
   .os-line a { display: inline-block; padding-block: 12px; }
   .seg-btn, .flip-switch button { min-height: 44px; }
   .flip-switch button { min-width: 44px; }
@@ -1640,3 +1855,93 @@ body[dir="rtl"] :is(.post-back, .post-meta, .post-meta *, .tag, .meta-chip, .cl-
 .changelog:not([open]) > summary { border-bottom: 0; }
 .cl-foot { margin: 0; padding: 12px 20px 16px; text-align: end; }
 .cl-foot a { font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--brand-2); }
+
+/* ---------- Developer docs layout (/developers/) ----------
+   Designed in Figma first: khaytapp.com library, page "Developers (hidden)".
+   One frame for the four pages: tabs between them under the title, an
+   "On this page" list (a sticky column when there is room, a disclosure on a
+   phone), dark code blocks that copy, and a link to the next page.
+   make-dev-docs.js writes the markup; developers/docs.js pins the list open on
+   a wide screen, marks the section in view and runs the copy buttons. */
+body.page .page-head:has(.docs-tabs) { padding-bottom: 28px; }
+.page-head:has(.docs-tabs) .post-in { max-width: none; }
+.page-head:has(.docs-tabs) .lede { max-width: 720px; }
+.docs-tabs { display: flex; gap: 8px; margin-top: 28px; overflow-x: auto; scrollbar-width: none; padding-block: 2px; }
+body.page .page-head .docs-tabs a { flex: none; font-weight: 600; font-size: 14.5px; line-height: 1.2; padding: 9px 16px; border-radius: 999px;
+  border: 1px solid var(--navy-line); color: var(--on-dark-soft); text-decoration: none; }
+body.page .page-head .docs-tabs a:hover { color: var(--on-dark); border-color: rgba(255,255,255,0.3); }
+body.page .page-head .docs-tabs a[aria-current="page"] { background: var(--on-dark); border-color: var(--on-dark); color: var(--navy-deep); }
+.docs-tabs a:focus-visible { outline: 2px solid var(--thread); outline-offset: 2px; }
+
+.docs-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding-top: 24px; }
+.docs-toc > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2);
+  font-weight: 600; font-size: 15px; color: var(--ink); }
+.docs-toc > summary::-webkit-details-marker { display: none; }
+.docs-toc > summary::after { content: "▾"; color: var(--muted); transition: rotate .2s; }
+.docs-toc[open] > summary::after { rotate: 180deg; }
+.docs-toc nav { scroll-target-group: auto; }
+.docs-toc ol { list-style: none; margin: 10px 0 0; padding: 0; }
+.docs-toc a { display: block; padding: 6px 14px; border-inline-start: 2px solid var(--line); color: var(--muted);
+  font-size: 14.5px; line-height: 1.35; text-decoration: none; }
+.docs-toc a:hover { color: var(--ink); }
+/* :is() keeps the rule alive where :target-current is unknown; docs.js adds
+   .target-current and aria-current there instead. Weight, not only colour. */
+.docs-toc a:is(:target-current, .target-current, [aria-current="true"]) { border-inline-start-color: var(--brand); color: var(--ink); font-weight: 600; }
+.docs-source { margin-top: 14px; font-size: 13px; line-height: 1.55; color: var(--muted); }
+.docs-source code { font-family: var(--font-mono); font-size: .92em; color: var(--ink-soft); }
+.docs-source a { color: var(--brand-2); font-weight: 600; text-decoration: none; }
+.docs-schema { display: inline-block; margin-bottom: 6px; font-size: 14.5px; }
+.docs-body h2 { scroll-margin-top: 96px; }
+.docs-body h2:focus:not(:focus-visible) { outline: none; }
+.docs-body .ref-table thead th { background: var(--paper-2); }
+@media (min-width: 1000px) {
+  .docs-layout { grid-template-columns: 240px minmax(0, 760px); gap: 80px; align-items: start; padding-top: 56px; }
+  .docs-aside { position: sticky; top: 96px; max-block-size: calc(100dvh - 120px); overflow-y: auto; }
+  .docs-toc[data-pinned] > summary { cursor: default; background: none; border: 0; padding: 0 0 8px;
+    font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .docs-toc[data-pinned] > summary::after { content: none; }
+}
+
+/* Code: always the dark palette (the library's Dark mode), always left-to-right. */
+.code-block { --code-bg: #081e38; --code-ink: #eaf2fb; --code-muted: #8aa4c2; --code-line: rgba(255,255,255,0.11);
+  --code-key: #6fb0ff; --code-str: #f2a541;
+  margin-top: 18px; border-radius: var(--radius); background: var(--code-bg); border: 1px solid var(--code-line); overflow: hidden; direction: ltr; }
+.code-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 12px 8px 16px; border-bottom: 1px solid var(--code-line); }
+.code-file { font-family: var(--font-mono); font-size: 12.5px; font-weight: 500; color: var(--code-muted); }
+.copy { position: relative; display: inline-flex; }
+.copy-button { min-block-size: 28px; min-inline-size: 24px; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--code-line);
+  background: var(--code-bg); color: #b3c8de; font: 600 12.5px/1.2 var(--font-body); cursor: pointer; }
+.copy-button:hover { color: var(--code-ink); border-color: rgba(255,255,255,0.3); }
+.copy-button:focus-visible { outline: 2px solid var(--code-key); outline-offset: 2px; }
+.copy-button[data-copied] { color: #2fd07a; border-color: currentColor; }
+.copy-button[data-failed] { color: #ffb4a8; border-color: currentColor; }
+.copy .tip { position: absolute; inset-block-start: 50%; inset-inline-end: calc(100% + 8px); translate: 0 -50%; white-space: nowrap;
+  font: 600 12px/1 var(--font-body); color: var(--code-ink); opacity: 0; transition: opacity .15s; pointer-events: none; }
+.copy .tip:not(:empty) { opacity: 1; }
+.post-body .code-block .ref-code { margin: 0; border: 0; border-radius: 0; background: transparent; color: var(--code-ink); padding: 14px 16px 16px; }
+.code-block .ref-code:focus-visible { outline: 2px solid var(--code-key); outline-offset: -2px; }
+.ref-code .tk { color: var(--code-key); }
+.ref-code .ts { color: var(--code-str); }
+@media (prefers-reduced-motion: reduce) { .copy .tip, .docs-toc > summary::after { transition: none; } }
+
+.docs-pager { display: flex; justify-content: flex-end; margin-top: 64px; }
+.docs-pager.prev { justify-content: flex-start; }
+.post-body .docs-pager a { display: grid; grid-template-columns: 1fr auto; column-gap: 16px; align-items: center;
+  min-inline-size: min(360px, 100%); padding: 18px 22px; border: 1px solid var(--line); border-radius: var(--radius);
+  color: var(--ink); font-weight: 600; text-decoration: none; }
+.post-body .docs-pager a:hover { border-color: var(--brand); }
+.docs-pager-k { font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.docs-pager-t { font-size: 16px; margin-top: 4px; }
+.docs-pager-a { grid-column: 2; grid-row: 1 / span 2; color: var(--brand-ink); font-size: 20px; }
+.docs-pager.prev a { grid-template-columns: auto 1fr; }
+.docs-pager.prev :is(.docs-pager-k, .docs-pager-t) { grid-column: 2; }
+.docs-pager.prev .docs-pager-a { grid-column: 1; }
+[dir="rtl"] .docs-pager-a { scale: -1 1; }
+/* Inline code in Arabic prose is still code: laid out left-to-right and kept
+   apart from the sentence around it, so {"en": "…"} and config.<key> read as
+   written. Physical direction on purpose: code never flips. */
+[dir="rtl"] .docs-body code, [dir="rtl"] .docs-source code { direction: ltr; unicode-bidi: isolate; }
+/* The pinned "On this page" label is set like the eyebrow; Arabic letters join, so no tracking (as .eyebrow). */
+[dir="rtl"] .docs-toc > summary { letter-spacing: 0; }
+@media (max-width: 999px) { .post-body .docs-pager a { inline-size: 100%; } }

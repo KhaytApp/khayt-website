@@ -2,8 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-n5ZwRZH1dPshierZL8UkI66U4A93Z+Ji9MUlToRhlbM='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-n5ZwRZH1dPshierZL8UkI66U4A93Z+Ji9MUlToRhlbM=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Khayt blog — what changed in the app, and why</title>
 <meta name="description" content="Release notes, what changed and why, and how Khayt's parts actually work — written for the people running a 3D print shop on it.">
 <meta property="og:title" content="Khayt blog — what changed in the app, and why">
@@ -11,7 +13,7 @@
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, Windows and Linux.">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
 <meta property="og:url" content="https://khaytapp.com/blog/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Khayt">
@@ -28,7 +30,7 @@
 <link rel="apple-touch-icon" href="../khayt-apple-icon.png">
 <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="../styles.css?v=b0da14c39d">
+<link rel="stylesheet" href="../styles.css?v=f7bf4fb5dd">
 </head>
 <body class="page">
 
@@ -48,11 +50,12 @@
       <a href="../#modes" data-i18n="nav.modes">Modes</a>
       <a href="../#features" data-i18n="nav.features">Features</a>
       <a href="../#languages" data-i18n="nav.languages">Languages</a>
-      <a href="../services.html" data-i18n="nav.services">Services</a>
+      <a href="../services.html" data-i18n="nav.services">Pricing</a>
       <a href="./" class="here" aria-current="page" data-i18n="nav.blog">Blog</a>
       <a href="../#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
       <button class="lang-toggle" id="navLang"><span aria-hidden="true">🌐</span> <span class="sr-only">Switch language to </span><span lang="ar">العربية</span></button>
       <a href="../#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm" data-i18n="nav.download">Download</span></a>
       <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
@@ -72,7 +75,7 @@
 
 <section class="section" style="padding-top:0">
   <div class="wrap">
-    <div class="post-list" id="postList"><!-- PRERENDER:postList:START --><a class="post-card" href="version-4.html"><div class="post-meta"><span class="tag">Update</span><time datetime="2026-11-03">3 November 2026</time><span class="tag latest">Latest</span></div><h2>Khayt 4: nine languages, HueForge and a store quote form</h2><p>Two weeks after the Mac beta: the Windows and Linux app is version 4 too, the Mac speaks nine languages and gained the vault, a new library and a quote form, and paid plans now have their terms.</p><span class="more">Read the post →</span></a><a class="post-card" href="mac-beta.html"><div class="post-meta"><span class="tag">Mac</span><time datetime="2026-10-21">21 October 2026</time></div><h2>Khayt for macOS is in beta</h2><p>Eighty-six alphas later, the native Mac app is a beta, and it is now Khayt on the Mac. What “beta” means here, what happens to the cross-platform app on macOS, and the two small things the app sends.</p><span class="more">Read the post →</span></a><a class="post-card" href="mac-first.html"><div class="post-meta"><span class="tag">Direction</span><time datetime="2026-09-18">18 September 2026</time></div><h2>The Mac app leads now, and the cross-platform app follows</h2><p>Khayt for macOS and the iPhone companion are where the work goes from here. The Windows and Linux app keeps being maintained and keeps getting the same features — weeks later, not never. What that means if you are running Khayt today.</p><span class="more">Read the post →</span></a><a class="post-card" href="native-mac-alpha.html"><div class="post-meta"><span class="tag">Mac</span><time datetime="2026-09-14">14 September 2026</time></div><h2>Khayt for macOS, rebuilt native — where the alpha stands</h2><p>Not Electron in a Mac costume: real Mac windows, the menu bar, Quick Look, Shortcuts. What it already does, what an alpha means for a shop’s book, and why the Windows and Linux app is not going anywhere.</p><span class="more">Read the post →</span></a><a class="post-card" href="what-the-cloud-sends.html"><div class="post-meta"><span class="tag">Cloud</span><time datetime="2026-09-14">14 September 2026</time></div><h2>What the optional cloud actually sends</h2><p>"In the cloud" is not one thing. Some of Khayt’s nine online services never transmit readable data at all; some send a single link; some talk to an account you opened yourself. Here is the difference, service by service.</p><span class="more">Read the post →</span></a><a class="post-card" href="khayt-3-7.html"><div class="post-meta"><span class="tag">Release</span><time datetime="2026-09-11">11 September 2026</time></div><h2>Khayt 3.7: costs measured, not guessed</h2><p>A model dropped on the calculator becomes a quote; a finished job reports the filament and hours it actually used, and the next estimate corrects itself. Plus tax that behaves the way your country does, in thirty presets.</p><span class="more">Read the post →</span></a><!-- PRERENDER:postList:END --></div>
+    <div class="post-list" id="postList"><!-- PRERENDER:postList:START --><a class="post-card" href="khayt-4-13.html"><div class="post-meta"><span class="tag">Release</span><time datetime="2026-12-03">3 December 2026</time><span class="tag latest">Latest</span></div><h2>Khayt 4.13 and Mac beta.44: right head, proof on video</h2><p>Slice &amp; print now goes to the right printer and the head that holds the filament, a print’s time-lapse can be kept as proof, each printer shows how often its prints come out right, and a job is never made twice. In the Mac beta, the Windows and Linux app and the iPhone beta.</p><span class="more">Read the post →</span></a><a class="post-card" href="khayt-for-orcaslicer.html"><div class="post-meta"><span class="tag">Release</span><time datetime="2026-12-03">3 December 2026</time></div><h2>Khayt for OrcaSlicer: slice, and it is in your inbox</h2><p>A plugin for OrcaSlicer sends the plate you just sliced straight to Khayt, with its print time and grams, and shows your queue in a tab. It pairs on your own network, on Mac, Windows and Linux, and never sees a customer.</p><span class="more">Read the post →</span></a><a class="post-card" href="khayt-4-11.html"><div class="post-meta"><span class="tag">Update</span><time datetime="2026-11-20">20 November 2026</time></div><h2>Khayt 4.11: one job page, costs counted once</h2><p>Since 3 November: the Windows and Linux app went from 4.2 to 4.11, the Mac beta from 19 to 42, and the iPhone gained printer care and finished-print photos. Labour is counted once, printers read busy when they are busy, and only the right people can send a print. Plus what we are working on next.</p><span class="more">Read the post →</span></a><a class="post-card" href="version-4.html"><div class="post-meta"><span class="tag">Update</span><time datetime="2026-11-03">3 November 2026</time></div><h2>Khayt 4: nine languages, HueForge and a store quote form</h2><p>Two weeks after the Mac beta: the Windows and Linux app is version 4 too, the Mac speaks nine languages and gained the vault, a new library and a quote form, and paid plans now have their terms.</p><span class="more">Read the post →</span></a><a class="post-card" href="mac-beta.html"><div class="post-meta"><span class="tag">Mac</span><time datetime="2026-10-21">21 October 2026</time></div><h2>Khayt for macOS is in beta</h2><p>Eighty-six alphas later, the native Mac app is a beta, and it is now Khayt on the Mac. What “beta” means here, what happens to the cross-platform app on macOS, and the two small things the app sends.</p><span class="more">Read the post →</span></a><a class="post-card" href="mac-first.html"><div class="post-meta"><span class="tag">Direction</span><time datetime="2026-09-18">18 September 2026</time></div><h2>The Mac app leads now, and the cross-platform app follows</h2><p>Khayt for macOS and the iPhone companion are where the work goes from here. The Windows and Linux app keeps being maintained and keeps getting the same features — weeks later, not never. What that means if you are running Khayt today.</p><span class="more">Read the post →</span></a><a class="post-card" href="native-mac-alpha.html"><div class="post-meta"><span class="tag">Mac</span><time datetime="2026-09-14">14 September 2026</time></div><h2>Khayt for macOS, rebuilt native — where the alpha stands</h2><p>Not Electron in a Mac costume: real Mac windows, the menu bar, Quick Look, Shortcuts. What it already does, what an alpha means for a shop’s book, and why the Windows and Linux app is not going anywhere.</p><span class="more">Read the post →</span></a><a class="post-card" href="what-the-cloud-sends.html"><div class="post-meta"><span class="tag">Cloud</span><time datetime="2026-09-14">14 September 2026</time></div><h2>What the optional cloud actually sends</h2><p>"In the cloud" is not one thing. Some of Khayt’s nine online services never transmit readable data at all; some send a single link; some talk to an account you opened yourself. Here is the difference, service by service.</p><span class="more">Read the post →</span></a><a class="post-card" href="khayt-3-7.html"><div class="post-meta"><span class="tag">Release</span><time datetime="2026-09-11">11 September 2026</time></div><h2>Khayt 3.7: costs measured, not guessed</h2><p>A model dropped on the calculator becomes a quote; a finished job reports the filament and hours it actually used, and the next estimate corrects itself. Plus tax that behaves the way your country does, in thirty presets.</p><span class="more">Read the post →</span></a><!-- PRERENDER:postList:END --></div>
     <div class="blog-foot">
       <a class="feed-link" href="feed.xml">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.2" cy="17.8" r="2.2"/><path d="M4 10.2v3a6.6 6.6 0 0 1 6.6 6.6h3A9.6 9.6 0 0 0 4 10.2z"/><path d="M4 4v3a12.8 12.8 0 0 1 12.8 12.8h3A15.8 15.8 0 0 0 4 4z"/></svg>
@@ -99,8 +102,9 @@
           <a href="../#screens" data-i18n="nav.screens">Screens</a>
           <a href="../#features" data-i18n="nav.features">Features</a>
           <a href="../#beta" data-i18n="nav.beta">Cloud</a>
-          <a href="../services.html" data-i18n="nav.services">Services</a>
+          <a href="../services.html" data-i18n="nav.services">Pricing</a>
           <a href="./" data-i18n="nav.blog">Blog</a>
+          <a href="../connectors/" data-i18n="foot.orca">OrcaSlicer plugin</a>
           <a href="../#download" data-i18n="nav.download">Download</a>
         </div>
         <div class="foot-col">
@@ -122,8 +126,8 @@
   </div>
 </footer>
 
-<script src="posts.js?v=56d1341f5b"></script>
-<script src="../render.js?v=ac1ec3bc99"></script>
+<script src="posts.js?v=da7b95252f"></script>
+<script src="../render.js?v=bcee5a23c6"></script>
 <script>
 (function () {
   'use strict';
@@ -155,6 +159,7 @@
   document.addEventListener('khayt:lang', render);
 })();
 </script>
-<script src="../site.js?v=caf5b6281c"></script>
+<script src="../site.js?v=117116120c"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

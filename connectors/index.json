@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {
+      "kind": "slicer",
+      "id": "com.khaytapp.orca",
+      "host": "orca",
+      "hostVersion": ">=2.5.1",
+      "version": "0.1.0",
+      "file": "khayt_orca-0.1.0-py3-none-any.whl",
+      "url": "https://khaytapp.com/connectors/com.khaytapp.orca/khayt_orca-0.1.0-py3-none-any.whl",
+      "sha256": "85e1e638810cdd717bd9d1549473623493ed9644a1b478b22e9e88b5aa508197",
+      "size": 33337,
+      "requires": {
+        "mac": "4.0.0-beta.44",
+        "desktop": "4.13.0"
+      }
+    }
+  ],
+  "khaytIndex": 1,
+  "serial": 1,
+  "issuedAt": "2026-12-03T05:16:07.778Z",
+  "expires": "2027-01-17T05:16:07.778Z",
+  "signature": {
+    "keyId": "khayt-2026-11",
+    "sig": "7EhQioINknkUb7Kal8oDOJbQOKmwme5J61wco/TnXaAwe6Fq0/9/5irOfvPk1eYCYtsN0VKaZFRsSOfiCuk+Cg=="
+  }
+}

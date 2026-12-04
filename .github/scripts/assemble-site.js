@@ -59,6 +59,13 @@ const DIRS = [
   { dir: 'fonts/', ext: ['.woff2', '.css', '.txt'] },   // .txt = the OFL licences
   { dir: 'screenshots/', ext: ['.png', '.webp'] },
   { dir: 'video/', ext: ['.mp4'] },
+  // connectors/ holds three things. The pages (/connectors/, /connectors/help/).
+  // The signed list the apps poll once a day (index.json) and the signed
+  // manifests it names: static JSON, which GitHub Pages sends as
+  // application/json with an ETag and no cookies. And the slicer plugin's
+  // file (.whl), whose sha256 is in a signed row of that list:
+  // check-connectors.js refuses any .whl the list does not name.
+  { dir: 'connectors/', ext: ['.html', '.json', '.whl'] },
 ];
 
 // ---- What it does not -------------------------------------------------------
@@ -73,6 +80,7 @@ const NOT_SERVED = [
   // NOT served until connectors v1 ships (developers/README.md says how to
   // switch them on). Until then they must not reach khaytapp.com at all.
   'developers/',
+  'ar/developers/',    // their Arabic copies — inside ar/, which is otherwise served
   'schemas/',
 ];
 
@@ -83,7 +91,9 @@ function tracked() {
     .split('\0').filter(Boolean);
 }
 
+// NOT_SERVED wins over DIRS: ar/developers/ sits inside the served ar/.
 function served(f) {
+  if (notServed(f)) return false;
   if (FILES.includes(f)) return true;
   return DIRS.some(d => f.startsWith(d.dir) && d.ext.includes(path.extname(f).toLowerCase()));
 }
@@ -105,6 +115,19 @@ const unclassified = files.filter(f => !served(f) && !notServed(f));
 for (const f of unclassified) {
   problems.push('not classified — add it to SERVED (FILES/DIRS) or NOT_SERVED in ' +
     path.relative(ROOT, __filename) + ': ' + f);
+}
+// A served page must not carry a DRAFT marker: a banner saying a page is not
+// final (cx-draft, cx-pending) or a screenshot slot whose picture has not
+// arrived (cx-shot-wait). They are for pull requests, where a page is built
+// before the release it describes. Reaching khaytapp.com with one would
+// publish "DRAFT" to visitors, so the deploy stops instead. To assemble
+// locally while drafts remain, for a link check, pass --allow-drafts.
+const DRAFT_MARKS = /class="[^"]*\b(cx-draft|cx-pending|cx-shot-wait)\b/;
+if (!process.argv.includes('--allow-drafts')) {
+  for (const f of files.filter(f => served(f) && f.endsWith('.html'))) {
+    const m = fs.readFileSync(path.join(ROOT, f), 'utf8').match(DRAFT_MARKS);
+    if (m) problems.push('still has a DRAFT marker (' + m[1] + '): ' + f);
+  }
 }
 const cname = fs.readFileSync(path.join(ROOT, 'CNAME'), 'utf8').trim();
 if (cname !== 'khaytapp.com') problems.push('CNAME is "' + cname + '", expected "khaytapp.com"');

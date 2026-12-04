@@ -13,7 +13,7 @@
     'nav.languages': { en: 'Languages', ar: 'اللغات' },
     'nav.oss':       { en: 'Source available', ar: 'المصدر متاح' },
     'nav.download':  { en: 'Download', ar: 'تحميل' },
-    'nav.services':  { en: 'Services', ar: 'الخدمات' },
+    'nav.services':  { en: 'Pricing', ar: 'الأسعار' },
     'nav.blog':      { en: 'Blog', ar: 'المدوّنة' },
 
     'meta.title': {
@@ -21,8 +21,8 @@
       ar: 'خيط — برنامج مجاني لإدارة مطابع الطباعة ثلاثية الأبعاد'
     },
     'meta.desc': {
-      en: 'Free desktop app for 3D print shops: production queue, cost calculator, e-invoicing, live printers, inventory and analytics \u2014 offline, with an optional cloud.',
-      ar: 'تطبيق مجاني لمطابع الطباعة ثلاثية الأبعاد: قائمة الإنتاج وحاسبة التكلفة والفوترة الإلكترونية وربط الطابعات والمخزون والتحليلات — دون اتصال، مع سحابة اختيارية.'
+      en: 'Khayt runs a 3D print shop from your own Mac and iPhone, or Windows and Linux: quotes, production queue, filament stock, tax invoices. Free, offline-first.',
+      ar: 'يدير خيط مطبعة الطباعة ثلاثية الأبعاد من ماك وآيفون، وعلى ويندوز ولينكس: عروض أسعار وقائمة إنتاج ومخزون خيوط وفواتير ضريبية. مجاني ويعمل دون اتصال.'
     },
 
     'a11y.skip': { en: 'Skip to content', ar: 'تخطّ إلى المحتوى' },
@@ -33,13 +33,13 @@
     'modes.cmp.caption': { en: 'What Simple and Professional each include', ar: 'ما يشمله وضع بسيط ووضع احترافي' },
     'modes.cmp.featcol': { en: 'Feature', ar: 'الميزة' },
     'modes.cmp.yes':  { en: 'Included', ar: 'متوفر' },
-    'modes.cmp.plat': { en: 'This table is the desktop app’s. On the Mac, Simple hides Expenses and Reports and keeps the rest.', ar: 'هذا الجدول لتطبيق سطح المكتب. أمّا على ماك، فيُخفي الوضع البسيط المصروفات والتقارير ويُبقي الباقي.' },
+    'modes.cmp.plat': { en: 'This table is the desktop app’s. On the Mac, Simple hides Reports, Expenses, purchase orders, machine maintenance and ZATCA e-invoicing, and keeps the rest — loyalty tiers included.', ar: 'هذا الجدول لتطبيق سطح المكتب. أمّا على ماك، فيُخفي الوضع البسيط التقارير والمصروفات وأوامر الشراء وصيانة الأجهزة والفوترة الإلكترونية لهيئة الزكاة، ويُبقي الباقي — ومنه مستويات الولاء.' },
     'modes.cmp.no':   { en: 'Not included', ar: 'غير متوفر' },
     'modes.cmp.hint': { en: 'Swipe the table to see both columns', ar: 'اسحب الجدول لرؤية العمودين' },
 
     'hero.mac': {
       en: 'Khayt for macOS is now a native Mac app \u2014 try the beta \u2192',
-      ar: 'خيط لماك صار تطبيق ماك أصليًا — جرّب النسخة التجريبية ←'
+      ar: 'تطبيق خيط لماك صار أصليًا — جرّب النسخة التجريبية ←'
     },
 
     'hero.vid':   { en: 'The Khayt Mac app’s sample shop: Today, the production board, a job, the model library and the reports', ar: 'المطبعة التجريبية في تطبيق خيط لماك: شاشة اليوم، ولوحة الإنتاج، ومهمة، ومكتبة المجسّمات، والتقارير' },
@@ -54,7 +54,7 @@
     'hero.dl.win':  { en: 'Download for Windows', ar: 'حمّل لويندوز' },
     'hero.dl.linux':{ en: 'Download for Linux', ar: 'حمّل للينكس' },
     'hero.dl.ios':  { en: 'Join the iPhone beta', ar: 'انضم إلى تجربة الآيفون' },
-    'hero.dl.other':{ en: 'Get Khayt for your computer', ar: 'احصل على خيط لحاسوبك' },
+    'hero.dl.other':{ en: 'Get Khayt for your computer', ar: 'احصل على تطبيق خيط لحاسوبك' },
     'nav.menu':   { en: 'Menu', ar: 'القائمة' },
     'hero.pill.mac': { en: 'Native Mac app', ar: 'تطبيق ماك أصلي' },
     'dl.desk.h': { en: 'The desktop app for Windows and Linux', ar: 'تطبيق سطح المكتب لويندوز ولينكس' },
@@ -62,7 +62,7 @@
     'hero.os':    { en: 'No account · Nothing sent by default', ar: 'بدون حساب · لا يُرسل شيء افتراضياً' },
     'hero.ios':   { en: 'iPhone beta (TestFlight)', ar: 'آيفون تجريبي (TestFlight)' },
 
-    'more.features': { en: 'Show all eleven features', ar: 'اعرض المزايا الإحدى عشرة' },
+    'more.features': { en: 'Show all twelve features', ar: 'اعرض المزايا الاثنتي عشرة' },
     'more.cloud':    { en: 'Show all nine services', ar: 'اعرض الخدمات التسع' },
     'more.modes':    { en: 'Show the full comparison', ar: 'اعرض المقارنة كاملة' },
     'more.less':     { en: 'Show less', ar: 'اعرض أقل' },
@@ -103,7 +103,7 @@
     'modes.sim.alt': { en: 'Analytics in Simple mode on Windows: three report tiles and a CSV download', ar: 'التحليلات في الوضع البسيط على ويندوز: ثلاث بطاقات تقارير وتنزيل CSV' },
     'modes.pro.alt': { en: 'Analytics in Professional mode on Windows: the full reports', ar: 'التحليلات في الوضع الاحترافي على ويندوز: التقارير كاملة' },
     'modes.h2':     { en: 'From side-business to production floor', ar: 'من عمل جانبي إلى أرضية إنتاج' },
-    'modes.lede':   { en: 'Choose the mode that fits how you work. Khayt hides what you don’t need and keeps what you do — the same app grows from a small side-business to a full production floor, and you can switch any time.', ar: 'اختر الوضع الذي يناسب طريقة عملك. يخفي خيط ما لا تحتاجه ويُبقي ما تحتاجه — التطبيق نفسه ينمو من عمل جانبي صغير إلى أرضية إنتاج كاملة، ويمكنك التبديل في أي وقت.' },
+    'modes.lede':   { en: 'Choose the mode that fits how you work. Khayt hides what you don’t need and keeps what you do — the same app grows from a small side-business to a full production floor, and you can switch any time.', ar: 'اختر الوضع الذي يناسب طريقة عملك. يخفي تطبيق خيط ما لا تحتاجه ويُبقي ما تحتاجه — التطبيق نفسه ينمو من عمل جانبي صغير إلى أرضية إنتاج كاملة، ويمكنك التبديل في أي وقت.' },
     'modes.sim.pill':{ en: 'Simple', ar: 'بسيط' },
     'modes.sim.t': { en: 'A small shop, made easy', ar: 'متجر صغير بسهولة' },
     'modes.sim.d': { en: 'Everything a side-business needs — orders, clients, invoicing and revenue, plus focused sales reports. The advanced production and accounting depth stays out of the way until you want it.', ar: 'كل ما يحتاجه مشروع جانبي — طلبات، عملاء، فوترة وإيرادات، مع تقارير مبيعات مركّزة. يبقى العمق الإنتاجي والمحاسبي المتقدّم بعيداً حتى تطلبه.' },
@@ -121,7 +121,7 @@
     'nav.beta':    { en: 'Cloud', ar: 'السحابة' },
     'beta.eyebrow':{ en: 'Opt-in', ar: 'اختياري' },
     'beta.h2':     { en: 'An optional cloud. Never a requirement.', ar: 'سحابة اختيارية. وليست شرطاً أبداً.' },
-    'beta.lede':   { en: 'Sync is end-to-end encrypted — the server only ever sees your book as ciphertext, and your sync passphrase never leaves your machine. The customer-facing services hold only what you publish to them. Turn the cloud off and Khayt works exactly as it always has. The plans are published — $7 to $48 a month — and every one of them is free while the beta runs. <a href="services.html">See the plans and what each service sends →</a>', ar: 'المزامنة مشفّرة من طرف إلى طرف — لا يرى الخادم دفترك إلا نصاً مشفّراً، وعبارة مرور المزامنة لا تغادر جهازك. أمّا الخدمات الموجّهة للعملاء فلا تحمل إلا ما تنشره فيها. أطفئ السحابة ويعمل خيط تماماً كما كان. والخطط منشورة — من 7 إلى 48 دولاراً شهرياً — وكلها مجانية ما دامت التجربة قائمة. <a href="/ar/services.html">اطّلع على الخطط وما ترسله كل خدمة ←</a>' },
+    'beta.lede':   { en: 'Sync is end-to-end encrypted — the server only ever sees your book as ciphertext, and your sync passphrase never leaves your machine. The customer-facing services hold only what you publish to them. Turn the cloud off and Khayt works exactly as it always has. The plans are published — $7 to $48 a month — and every one of them is free while the beta runs. <a href="services.html">See the plans and what each service sends →</a>', ar: 'المزامنة مشفّرة من طرف إلى طرف — لا يرى الخادم دفترك إلا نصاً مشفّراً، وعبارة مرور المزامنة لا تغادر جهازك. أمّا الخدمات الموجّهة للعملاء فلا تحمل إلا ما تنشره فيها. أطفئ السحابة ويعمل تطبيق خيط تماماً كما كان. والخطط منشورة — من 7 إلى 48 دولاراً شهرياً — وكلها مجانية ما دامت التجربة قائمة. <a href="/ar/services.html">اطّلع على الخطط وما ترسله كل خدمة ←</a>' },
     'beta.pill':   { en: 'BETA', ar: 'تجريبي' },
 
     'wn.h2':      { en: 'New since you last looked', ar: 'جديد منذ آخر زيارة' },
@@ -169,9 +169,9 @@
     'faq.q3':   { en: 'Khayt is free. How is it paid for?', ar: 'خيط مجاني، فكيف يُموَّل؟' },
     'faq.a3':   { en: 'The app is free to use and will stay free. Khayt Cloud is an optional paid service — sync between devices, team members, customer pages and an encrypted cloud library — and it is free while it is in beta. The cloud plans and sponsors pay for Khayt’s development. You never need the cloud to run your shop.', ar: 'التطبيق مجاني وسيبقى مجانياً. أما سحابة خيط فخدمة مدفوعة اختيارية — مزامنة بين الأجهزة، وأعضاء فريق، وصفحات للعملاء، ومكتبة سحابية مشفّرة — وهي مجانية ما دامت تجريبية. ومن خطط السحابة والداعمين يُموَّل تطوير خيط. ولن تحتاج إلى السحابة لتدير مطبعتك أبداً.' },
     'faq.q4':   { en: 'Do the Mac and Windows apps do the same things?', ar: 'هل يفعل تطبيق الماك وتطبيق ويندوز الأشياء نفسها؟' },
-    'faq.a4':   { en: 'Mostly. Both read the same shop book with the same rules, and the feature cards above say where one app has something the other does not have yet. On the Mac only, for now: the quote form for your website, Khayt Vault and sending files from your slicer. On Windows and Linux only, for now: buy-now-pay-later links and HueForge pictures for the Snapmaker U1.', ar: 'في معظمها. كلاهما يقرأ دفتر المطبعة نفسه بالقواعد نفسها، وبطاقات المزايا أعلاه تذكر ما يوجد في تطبيق ولم يصل إلى الآخر بعد. على ماك وحده حالياً: نموذج التسعير لموقعك، وخزنة خيط، وإرسال الملفات من برنامج التقطيع. وعلى ويندوز ولينكس وحدهما حالياً: روابط الدفع الآجل، وصور HueForge لطابعة Snapmaker U1.' },
+    'faq.a4':   { en: 'Mostly. Both read the same shop book with the same rules, and the feature cards above say where one app has something the other does not have yet. On the Mac only, for now: the quote form for your website and Khayt Vault. On Windows and Linux only, for now: buy-now-pay-later links and HueForge pictures for the Snapmaker U1.', ar: 'في معظمها. كلاهما يقرأ دفتر المطبعة نفسه بالقواعد نفسها، وبطاقات المزايا أعلاه تذكر ما يوجد في تطبيق ولم يصل إلى الآخر بعد. على ماك وحده حالياً: نموذج التسعير لموقعك، وخزنة خيط. وعلى ويندوز ولينكس وحدهما حالياً: روابط الدفع الآجل، وصور HueForge لطابعة Snapmaker U1.' },
     'faq.q5':   { en: 'Which printers does it talk to?', ar: 'مع أي طابعات يتواصل؟' },
-    'faq.a5':   { en: 'OctoPrint, Klipper (through Moonraker), Bambu Lab, PrusaLink, Duet, Repetier and Elegoo. Their temperature and progress show in the queue, and when a print finishes Khayt reads what the printer reported, so the next quote is costed from real use.', ar: 'OctoPrint وKlipper (عبر Moonraker) وBambu Lab وPrusaLink وDuet وRepetier وElegoo. تظهر حرارتها وتقدّمها في قائمة الإنتاج، وحين تنتهي الطباعة يقرأ خيط ما أبلغت عنه الطابعة، فتُحسب تكلفة العرض التالي من الاستخدام الفعلي.' },
+    'faq.a5':   { en: 'OctoPrint, Klipper (through Moonraker), Bambu Lab, PrusaLink, Duet, Repetier and Elegoo. Their temperature and progress show in the queue, and when a print finishes Khayt reads what the printer reported, so the next quote is costed from real use.', ar: 'OctoPrint وKlipper (عبر Moonraker) وBambu Lab وPrusaLink وDuet وRepetier وElegoo. تظهر حرارتها وتقدّمها في قائمة الإنتاج، وحين تنتهي الطباعة يقرأ تطبيق خيط ما أبلغت عنه الطابعة، فتُحسب تكلفة العرض التالي من الاستخدام الفعلي.' },
     'faq.q6':   { en: 'Is there an iPhone app?', ar: 'هل يوجد تطبيق للآيفون؟' },
     'faq.a6':   { en: 'Yes, in beta on TestFlight. It shows your queue and your printers, and with the Mac app it can pause, resume or stop a print.', ar: 'نعم، وهو تجريبي على TestFlight. يعرض قائمة الإنتاج وطابعاتك، ومع تطبيق الماك يستطيع إيقاف الطباعة مؤقتاً أو استئنافها أو إيقافها.' },
     'stat.free': { en: 'Free to use', ar: 'مجاني للاستخدام' },
@@ -180,11 +180,11 @@
     'stat.keep': { en: 'Yours to keep', ar: 'ملك لك للأبد' },
 
     'mn.badge':  { en: 'Beta', ar: 'تجريبي' },
-    'mn.h':      { en: 'Khayt for macOS, rebuilt native', ar: 'خيط لماك، مُعاد بناؤه أصليًا' },
+    'mn.h':      { en: 'Khayt for macOS, rebuilt native', ar: 'تطبيق خيط لماك، مُعاد بناؤه أصليًا' },
     'mn.p':      { en: 'Not Electron in a Mac costume — a real Mac app: native windows, the menu bar, Quick Look, Shortcuts, desktop widgets for what is printing and what is next, and ⌘K to jump to any job, customer or model. It runs the same tax, pricing and estimator rules as the desktop app, and shared tests check that it agrees with them, so it reads the same book and gets the same answers.',
                    ar: 'ليس إلكترون بثوب ماك — تطبيق ماك حقيقي: نوافذ أصلية، وشريط القوائم، والعرض السريع، والاختصارات، وأدوات سطح المكتب لما يُطبع الآن وما يليه، و⌘K للانتقال إلى أي مهمة أو عميل أو نموذج. يشغّل قواعد الضريبة والتسعير والتقدير نفسها الموجودة في تطبيق سطح المكتب، وتتحقّق اختبارات مشتركة من أنه يوافقها، فيقرأ الدفتر نفسه ويعطي الإجابات نفسها.' },
     'mn.warn':   { en: 'It is a beta, and it is now Khayt on the Mac. It opens the same book on disk as the desktop app, so there is nothing to move or export. The desktop app’s last macOS build keeps working but gets no further updates on macOS.',
-                   ar: 'إنه إصدار تجريبي، وهو الآن خيط على ماك. يفتح الدفتر نفسه على القرص الذي يفتحه تطبيق سطح المكتب، فلا شيء تنقله أو تصدّره. آخر نسخة من تطبيق سطح المكتب لماك تبقى تعمل، لكنها لن تتلقى تحديثات أخرى على ماك.' },
+                   ar: 'إنه إصدار تجريبي، وهو الآن تطبيق خيط على ماك. يفتح الدفتر نفسه على القرص الذي يفتحه تطبيق سطح المكتب، فلا شيء تنقله أو تصدّره. آخر نسخة من تطبيق سطح المكتب لماك تبقى تعمل، لكنها لن تتلقى تحديثات أخرى على ماك.' },
     'mn.dl':     { en: 'Download for Apple silicon', ar: 'حمّل لمعالجات آبل' },
     'mn.updates':{ en: 'Updates itself', ar: 'يحدّث نفسه' },
     'mn.signed': { en: 'Signed & notarized', ar: 'موقّع وموثّق' },
@@ -193,7 +193,7 @@
                    ar: 'ويبقى تطبيق سطح المكتب أدناه يعمل على ويندوز ولينكس — فهو لن يختفي.' },
 
     'ip.badge': { en: 'Beta', ar: 'تجريبي' },
-    'ip.h':      { en: 'Khayt for iPhone', ar: 'خيط للآيفون' },
+    'ip.h':      { en: 'Khayt for iPhone', ar: 'تطبيق خيط للآيفون' },
     'ip.p':      { en: 'The shop in your pocket: orders, inventory, machines and customers, paired with your Mac or PC over the shop’s Wi-Fi, or through Khayt Cloud when you are away. Prints show as Live Activities on the Lock Screen and in the Dynamic Island, and keep updating even with the app closed, with the Mac app’s iPhone progress option turned on. Record a payment at the counter, price a model from your print library and send the customer the price, send the customer a WhatsApp update with a photo of the finished part, scan a spool or job label to open it, read and write NFC spool tags, look up a new product by its barcode, and watch a printer’s camera. Siri, Shortcuts and Control Center actions, a Focus filter for shop alerts, and side-by-side views on iPhone Duo.', ar: 'المطبعة في جيبك: الطلبات والمخزون والطابعات والعملاء، مقترنة بجهاز ماك أو الحاسوب عبر شبكة المطبعة، أو عبر سحابة خيط حين تكون بعيداً. تظهر الطباعة كأنشطة حيّة على شاشة القفل وفي الجزيرة الديناميكية، وتبقى تتحدّث حتى والتطبيق مغلق، عند تشغيل خيار تقدّم الطباعة على آيفون في تطبيق ماك. سجّل دفعة عند الكاونتر، وسعّر نموذجاً من مكتبة الطباعة وأرسل السعر للعميل، وأرسل للعميل تحديثاً عبر واتساب مع صورة القطعة المنتهية، وامسح ملصق بكرة أو مهمة لفتحها، واقرأ واكتب بطاقات NFC على البكرات، وابحث عن منتج جديد برمزه الشريطي، وشاهد كاميرا الطابعة. أوامر Siri والاختصارات ومركز التحكم، ومرشّح تركيز لتنبيهات المطبعة، وعرض جنباً إلى جنب على iPhone Duo.' },
     'ip.warn':  { en: 'It is a beta, and it installs only through TestFlight — Apple’s app for trying an app before it is released. It is not on the App Store yet.', ar: 'إنه إصدار تجريبي، ولا يُثبَّت إلا عبر TestFlight — تطبيق Apple لتجربة التطبيقات قبل إصدارها. وليس على App Store بعد.' },
     'ip.tf':     { en: 'Requires TestFlight', ar: 'يتطلّب TestFlight' },
@@ -201,7 +201,7 @@
     'ip.join.b': { en: 'Open this link on your iPhone', ar: 'افتح هذا الرابط على الآيفون' },
     'ip.req':    { en: 'iOS 27 or later', ar: 'iOS 27 أو أحدث' },
     'ip.pair':   { en: 'Pairs with your Mac or PC', ar: 'يقترن بماك أو الحاسوب' },
-    'ip.langs':  { en: 'English & Arabic', ar: 'العربية والإنجليزية' },
+    'ip.langs':  { en: '9 languages', ar: '9 لغات' },
 
     'ext.badge': { en: 'New', ar: 'جديد' },
     'ext.h':     { en: 'Save to Khayt, for your browser', ar: '«احفظ في خيط» لمتصفحك' },
@@ -230,7 +230,7 @@
     'why.p2.t': { en: 'Your data stays on your machine', ar: 'بياناتك تبقى على جهازك' },
     'why.p2.d': { en: 'The shop’s book is a file on your own computer. No account and no server you depend on; sync is optional and end-to-end encrypted.', ar: 'دفتر المطبعة ملف على حاسوبك أنت. بلا حساب ولا خادم تعتمد عليه؛ والمزامنة اختيارية ومشفّرة من طرف إلى طرف.' },
     'why.p3.t': { en: 'Cost from what was really printed', ar: 'التكلفة مما طُبع فعلاً' },
-    'why.p3.d': { en: 'Khayt reads what the printer reports when a job finishes, and the next estimate learns from it — so every quote says whether its rate was measured or assumed.', ar: 'يقرأ خيط ما تُبلغ به الطابعة عند انتهاء المهمة، ويتعلّم منه التقدير التالي — فيذكر كل عرض سعر إن كان معدّله مقيساً أم مفترضاً.' },
+    'why.p3.d': { en: 'Khayt reads what the printer reports when a job finishes, and the next estimate learns from it — so every quote says whether its rate was measured or assumed.', ar: 'يقرأ تطبيق خيط ما تُبلغ به الطابعة عند انتهاء المهمة، ويتعلّم منه التقدير التالي — فيذكر كل عرض سعر إن كان معدّله مقيساً أم مفترضاً.' },
     'why.p4.t': { en: 'Tax invoices that add up', ar: 'فواتير ضريبية تُحسب بدقّة' },
     'why.p4.d': { en: 'VAT added on top or included, the way your country does it, a QR code on invoices — Saudi ZATCA’s included — credit notes, and revenue reported net of tax. A VAT return for each quarter or month can be marked as filed, and a later change lands in the next open period instead of rewriting it. And an expense fills itself in from a supplier receipt’s QR.', ar: 'ضريبة القيمة المضافة مضافة إلى السعر أو مضمّنة فيه كما تفعل دولتك، ورمز QR الخاص بهيئة الزكاة على الفواتير، وإشعارات دائنة، والإيرادات تُحتسب صافية من الضريبة. ويمكن تعليم الإقرار الضريبي لكل ربع أو شهر بأنه قُدِّم، فيُسجَّل أي تغيير لاحق في الفترة المفتوحة التالية بدل أن يعدّله. ويُملأ المصروف تلقائياً من رمز QR في إيصال المورّد.' },
     'why.cmp.h': { en: 'How it compares', ar: 'كيف يقارَن' },
@@ -269,7 +269,7 @@
     'why.r6.w': { en: 'Not listed.', ar: 'غير مذكورة.' },
     'why.cmp.note': { en: 'Read from each product’s own pages on 29 October 2026: FoxTrack’s home and pricing pages, PrintMate’s App Store listing, and Watchtower’s home, pricing and FAQ pages. Prices are in US dollars and may have changed since. Where a cell says “not listed”, the product’s pages did not say.', ar: 'قُرئت من صفحات كل منتج نفسه في 29 أكتوبر 2026: الصفحة الرئيسية وصفحة الأسعار لـFoxTrack، وصفحة PrintMate على App Store، والصفحة الرئيسية وصفحتا الأسعار والأسئلة الشائعة لـWatchtower. والأسعار بالدولار الأمريكي وقد تكون تغيّرت منذ ذلك الحين. وحيث تقول خانة «غير مذكورة»، فصفحات المنتج لم تذكر ذلك.' },
 
-    'dl.eyebrow':{ en: 'Download Khayt', ar: 'حمّل خيط' },
+    'dl.eyebrow':{ en: 'Download Khayt', ar: 'حمّل تطبيق خيط' },
     'dl.h2':     { en: 'Set up shop in two minutes', ar: 'جهّز مطبعتك في دقيقتين' },
     'dl.lede':   { en: 'Free for everyone. No account. Nothing sent unless you opt in. Your data stays on your device.', ar: 'مجاني للجميع. بدون حساب. لا يُرسل شيء ما لم تختر ذلك. بياناتك تبقى على جهازك.' },
     'dl.stable': { en: 'Stable', ar: 'مستقر' },
@@ -279,7 +279,7 @@
     'dl.linux':  { en: 'Runs anywhere, no install', ar: 'يعمل في أي مكان دون تثبيت' },
     'dl.dmg':    { en: 'Last desktop build (.dmg)', ar: 'آخر نسخة سطح مكتب (.dmg)' },
     'dl.macnote':{ en: 'Apple silicon · macOS 26+', ar: 'معالجات آبل · macOS 26+' },
-    'dl.macapp': { en: 'Khayt for Mac (beta)', ar: 'خيط لماك (تجريبي)' },
+    'dl.macapp': { en: 'Khayt for Mac (beta)', ar: 'تطبيق خيط لماك (تجريبي)' },
     'dl.macapp.b':{ en: 'native · updates itself', ar: 'أصلي · يحدّث نفسه' },
     'dl.maclast':{ en: 'For a Mac older than macOS 26: the desktop app’s last macOS build. It keeps working, with no further updates.', ar: 'لجهاز ماك أقدم من macOS 26: آخر نسخة من تطبيق سطح المكتب لماك. تبقى تعمل، دون تحديثات أخرى.' },
     'dl.exe':    { en: 'Installer (.exe)', ar: 'المثبّت (.exe)' },
@@ -296,7 +296,7 @@
     'cl.title':  { en: 'Release history', ar: 'سجل الإصدارات (بالإنجليزية)' },
     // Head-only strings: make-ar.js puts these in /ar/'s share card and its
     // schema.org description. The English stays inline in index.html.
-    'meta.ogalt': { en: 'Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, Windows and Linux.', ar: 'خيط، «مكتب واحد يُدير المطبعة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وويندوز ولينكس.' },
+    'meta.ogalt': { en: 'Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.', ar: 'خيط، «مكتب واحد يُدير المطبعة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.' },
     'meta.ld':    { en: 'Free app that runs a 3D print shop from your own Mac, PC and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, live printer control and tax invoices with VAT and a QR code. Your data stays on your machine; no account needed.', ar: 'تطبيق مجاني يدير مطبعة الطباعة ثلاثية الأبعاد من جهاز ماك أو الحاسوب أو الآيفون: عروض أسعار محسوبة مما استهلكته طابعاتك فعلاً، وقائمة إنتاج، ومخزون الخيوط، وتحكّم مباشر بالطابعات، وفواتير ضريبية بضريبة القيمة المضافة ورمز QR. تبقى بياناتك على جهازك، ولا حاجة إلى حساب.' },
     'cl.all':    { en: 'View all →', ar: 'عرض الكل ←' },
     'cl.beta':   { en: 'beta', ar: 'تجريبي' },
@@ -307,6 +307,7 @@
     'foot.releases':{ en: 'Releases', ar: 'الإصدارات' },
     'foot.community':{ en: 'Community', ar: 'المجتمع' },
     'foot.license': { en: 'License', ar: 'الرخصة' },
+    'foot.orca':    { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
     'foot.privacy': { en: 'Privacy', ar: 'الخصوصية' },
     'foot.terms':   { en: 'Terms', ar: 'الشروط' },
     'foot.made':    { en: 'Made with ♥ for the 3D printing community · Built with the help of AI', ar: 'صُنع بحب لمجتمع الطباعة ثلاثية الأبعاد · بُني بمساعدة الذكاء الاصطناعي' }

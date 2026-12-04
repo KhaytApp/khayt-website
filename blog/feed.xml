@@ -5,9 +5,69 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-11-03T12:00:00Z</updated>
+  <updated>2026-12-03T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.13 and Mac beta.44: right head, proof on video</title>
+    <link href="https://khaytapp.com/blog/khayt-4-13.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-03:/blog/khayt-4-13/en</id>
+    <published>2026-12-03T12:00:00Z</published>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Slice &amp; print now goes to the right printer and the head that holds the filament, a print’s time-lapse can be kept as proof, each printer shows how often its prints come out right, and a job is never made twice. In the Mac beta, the Windows and Linux app and the iPhone beta.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.13 وماك beta.44: الرأس الصحيح، وإثبات بالفيديو</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-13.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-03:/blog/khayt-4-13/ar</id>
+    <published>2026-12-03T12:00:00Z</published>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">«قطّع واطبع» يذهب الآن إلى الطابعة الصحيحة والرأس الذي يحمل الخيط، ويمكن حفظ الفيديو المتسارع للطباعة كإثبات، وتعرض كل طابعة كم مرة تنجح طباعاتها، ولا يُنشأ الطلب مرتين أبداً. في نسخة ماك التجريبية، وتطبيق ويندوز ولينكس، ونسخة الآيفون التجريبية.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt for OrcaSlicer: slice, and it is in your inbox</title>
+    <link href="https://khaytapp.com/blog/khayt-for-orcaslicer.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-03:/blog/khayt-for-orcaslicer/en</id>
+    <published>2026-12-03T12:00:00Z</published>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">A plugin for OrcaSlicer sends the plate you just sliced straight to Khayt, with its print time and grams, and shows your queue in a tab. It pairs on your own network, on Mac, Windows and Linux, and never sees a customer.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط لبرنامج OrcaSlicer: قطّع، فيصل الملف إلى صندوقك</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-03:/blog/khayt-for-orcaslicer/ar</id>
+    <published>2026-12-03T12:00:00Z</published>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">إضافة لبرنامج OrcaSlicer ترسل اللوح الذي قطّعته للتو مباشرة إلى خيط، مع مدة الطباعة والغرامات، وتعرض قائمة طلباتك في تبويب. تقترن عبر شبكتك أنت، على ماك وويندوز ولينكس، ولا ترى أي عميل أبداً.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.11: one job page, costs counted once</title>
+    <link href="https://khaytapp.com/blog/khayt-4-11.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-11-20:/blog/khayt-4-11/en</id>
+    <published>2026-11-20T12:00:00Z</published>
+    <updated>2026-11-20T12:00:00Z</updated>
+    <category term="Update"/>
+    <summary type="text">Since 3 November: the Windows and Linux app went from 4.2 to 4.11, the Mac beta from 19 to 42, and the iPhone gained printer care and finished-print photos. Labour is counted once, printers read busy when they are busy, and only the right people can send a print. Plus what we are working on next.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.11: صفحة واحدة للمهمة وتكاليف تُحسب مرة</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-11.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-11-20:/blog/khayt-4-11/ar</id>
+    <published>2026-11-20T12:00:00Z</published>
+    <updated>2026-11-20T12:00:00Z</updated>
+    <category term="تحديث"/>
+    <summary type="text">منذ 3 نوفمبر: انتقل تطبيق ويندوز ولينكس من 4.2 إلى 4.11، والنسخة التجريبية للماك من 19 إلى 42، واكتسب الآيفون العناية بالطابعات وصور الطبعات المنتهية. العمالة تُحسب مرة واحدة، والطابعة المشغولة تظهر مشغولة، ولا يرسل طبعة إلا من يحق له. وما نعمل عليه بعد ذلك.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Khayt 4: nine languages, HueForge and a store quote form</title>
