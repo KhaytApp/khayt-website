@@ -122,11 +122,13 @@ for (const f of unclassified) {
 // before the release it describes. Reaching khaytapp.com with one would
 // publish "DRAFT" to visitors, so the deploy stops instead. To assemble
 // locally while drafts remain, for a link check, pass --allow-drafts.
-const DRAFT_MARKS = /class="[^"]*\b(cx-draft|cx-pending|cx-shot-wait)\b/;
+// Also an UNVERIFIED comment: a sentence written ahead of an app change, to be
+// checked against merged code and the comment removed before the page is live.
+const DRAFT_MARKS = /class="[^"]*\b(cx-draft|cx-pending|cx-shot-wait)\b|<!--\s*(UNVERIFIED)\b/;
 if (!process.argv.includes('--allow-drafts')) {
   for (const f of files.filter(f => served(f) && f.endsWith('.html'))) {
     const m = fs.readFileSync(path.join(ROOT, f), 'utf8').match(DRAFT_MARKS);
-    if (m) problems.push('still has a DRAFT marker (' + m[1] + '): ' + f);
+    if (m) problems.push('still has a DRAFT marker (' + (m[1] || m[2]) + '): ' + f);
   }
 }
 const cname = fs.readFileSync(path.join(ROOT, 'CNAME'), 'utf8').trim();
