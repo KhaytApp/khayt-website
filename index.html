@@ -196,7 +196,7 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
           <colgroup><col class="v-c0"><col class="v-c"><col class="v-c"><col class="v-c"><col class="v-c"></colgroup>
           <thead>
             <tr>
-              <th scope="col" data-i18n="why.cmp.col0">As of 29 October 2026</th>
+              <th scope="col" data-i18n="why.cmp.col0">As of 1 December 2026</th>
               <th scope="col" class="cmp-col-hl" data-i18n="why.cmp.col1">Khayt</th>
               <th scope="col"><a href="https://foxtrack.studio/pricing" target="_blank" rel="noopener">FoxTrack</a></th>
               <th scope="col"><a href="https://apps.apple.com/us/app/3d-print-cost-sales-printmate/id6743996044" target="_blank" rel="noopener">PrintMate</a></th>
@@ -209,14 +209,14 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
               <td class="cmp-col-hl" data-i18n="why.r1.k">Free. The optional cloud plans are $7 to $48 a month, and free during beta.</td>
               <td data-i18n="why.r1.f">Free for 1 printer and 10 orders a month; Pro $12 a month; Farm $39 a month.</td>
               <td data-i18n="why.r1.p">Free with limits; Premium from $0.99 a week, or one-time purchases up to $39.99.</td>
-              <td data-i18n="why.r1.w">A one-time licence priced by printer count: $99 for up to 5 printers, up to $1,349 for 100. Kickstarter backers pay less.</td>
+              <td data-i18n="why.r1.w">A one-time licence priced by printer count: $99 for up to 5 printers, up to $1,349 for 100. Kickstarter backers paid less.</td>
             </tr>
             <tr>
               <th scope="row" data-i18n="why.r2">Runs as</th>
               <td class="cmp-col-hl" data-i18n="why.r2.k">Native Mac app and iPhone app (both beta); desktop app for Windows and Linux.</td>
               <td data-i18n="why.r2.f">A web app in the browser, hosted only.</td>
               <td data-i18n="why.r2.p">Native on iPhone, iPad, Mac and Vision Pro.</td>
-              <td data-i18n="why.r2.w">Software you run on your own Mac, Windows or Linux computer, or a Raspberry Pi, and open in a browser. In beta; licences ship about 30 days after its Kickstarter ends.</td>
+              <td data-i18n="why.r2.w">Software you run on your own Mac, Windows or Linux computer, or a Raspberry Pi, and open in a browser. In beta. Its Kickstarter ended on 31 October 2026, and backers’ licence keys were due by the end of November.</td>
             </tr>
             <tr>
               <th scope="row" data-i18n="why.r3">Where your data lives</th>
@@ -230,7 +230,7 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
               <td class="cmp-col-hl" data-i18n="why.r4.k">Reads what the printer reports when a job ends, and learns the next estimate from it.</td>
               <td data-i18n="why.r4.f">Watches printers live through FoxTrack Bridge; you scan a spool after a print to log the grams.</td>
               <td data-i18n="why.r4.p">Pre-fills new jobs from a Bambu Lab printer’s history.</td>
-              <td data-i18n="why.r4.w">A spool linked to a printer slot is drawn down as jobs run; its analytics estimate average cost per print and energy cost.</td>
+              <td data-i18n="why.r4.w">A spool linked to a printer slot is drawn down when a print finishes; its analytics estimate average cost per print and energy cost.</td>
             </tr>
             <tr>
               <th scope="row" data-i18n="why.r5">Tax on invoices</th>
@@ -250,7 +250,7 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
         </table>
       </div>
     </div>
-    <p class="fineprint" data-i18n="why.cmp.note">Read from each product’s own pages on 29 October 2026: FoxTrack’s home and pricing pages, PrintMate’s App Store listing, and Watchtower’s home, pricing and FAQ pages. Prices are in US dollars and may have changed since. Where a cell says “not listed”, the product’s pages did not say.</p>
+    <p class="fineprint" data-i18n="why.cmp.note">Read from each product’s own pages on 1 December 2026: FoxTrack’s home and pricing pages, PrintMate’s App Store listing, and Watchtower’s home, pricing and FAQ pages. Prices are in US dollars and may have changed since. Where a cell says “not listed”, the product’s pages did not say.</p>
   </div>
 </section>
 
@@ -714,7 +714,7 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
 
 <script src="data.js?v=5128a992cf"></script>
 <script src="render.js?v=bcee5a23c6"></script>
-<script src="app.js?v=6f8e1e4156"></script>
+<script src="app.js?v=f76facaf94"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
