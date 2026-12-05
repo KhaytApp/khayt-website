@@ -118,27 +118,27 @@ const DOC_AR = {
   top: {
     khayt: 'دائماً <code>{"manifest": 1}</code>. يخبر التطبيق بإصدار القواعد الذي كُتب الملف وفقه.',
     id: 'المعرّف الدائم لموصلك، بصيغة DNS معكوسة وبأحرف صغيرة، مثل <code>com.example.courier</code>. لا يتغير بين الإصدارات.',
-    name: 'الاسم الذي تراه المطابع، كتسمية: <code>{"en": "…", "ar": "…"}</code>. الإنجليزية مطلوبة وباقي اللغات اختيارية.',
-    publisher: 'صانع الموصل كما ستراه المطابع.',
-    version: 'إصدارك بصيغة <code>major.minor.patch</code>. لا تُسأل المطبعة من جديد إلا حين يطلب إصدار جديد أكثر مما سبق.',
+    name: 'الاسم الذي تراه الورش، كتسمية: <code>{"en": "…", "ar": "…"}</code>. الإنجليزية مطلوبة وباقي اللغات اختيارية.',
+    publisher: 'صانع الموصل كما ستراه الورش.',
+    version: 'إصدارك بصيغة <code>major.minor.patch</code>. لا تُسأل الورشة من جديد إلا حين يطلب إصدار جديد أكثر مما سبق.',
     description: 'جملة أو جملتان عمّا يفعله الموصل، كتسمية.',
     homepage: 'صفحة https عن الموصل، تتضمن سياسة الخصوصية لديك.',
-    domains: 'كل مضيف يرسل إليه الموصل أو يفتحه، بأحرف صغيرة ودون بروتوكول. يجب أن يستخدم كلَّ واحد منها زرٌّ أو حدث، ويُعرض كلٌّ منها على المطبعة قبل أن توافق.',
-    secrets: 'قيم تكتبها المطبعة مرة واحدة ويحفظها الجهاز في مخزنه المحمي: مفاتيح API ورموز الوصول ومفاتيح التوقيع. لا تُزامَن أبداً ولا تُرسل إلى سحابة خيط.',
-    settings: 'قيم تعبّئها المطبعة عند إعداد الموصل — اسم المرسل أو رقم الحساب — ويمكن للموصل إرسالها بصيغة <code>config.&lt;key&gt;</code>.',
-    fields: 'حقول يضيفها الموصل إلى سجلّ، تعبّئها المطبعة ويمكن للموصل إرسالها أو تعبئتها من الرد.',
+    domains: 'كل مضيف يرسل إليه الموصل أو يفتحه، بأحرف صغيرة ودون بروتوكول. يجب أن يستخدم كلَّ واحد منها زرٌّ أو حدث، ويُعرض كلٌّ منها على الورشة قبل أن توافق.',
+    secrets: 'قيم تكتبها الورشة مرة واحدة ويحفظها الجهاز في مخزنه المحمي: مفاتيح API ورموز الوصول ومفاتيح التوقيع. لا تُزامَن أبداً ولا تُرسل إلى سحابة خيط.',
+    settings: 'قيم تعبّئها الورشة عند إعداد الموصل — اسم المرسل أو رقم الحساب — ويمكن للموصل إرسالها بصيغة <code>config.&lt;key&gt;</code>.',
+    fields: 'حقول يضيفها الموصل إلى سجلّ، تعبّئها الورشة ويمكن للموصل إرسالها أو تعبئتها من الرد.',
     actions: 'أزرار يضيفها الموصل بجانب طلب أو عميل.',
-    events: 'أمور تحدث في المطبعة يُبلَّغ بها الموصل لحظة حدوثها.',
+    events: 'أمور تحدث في الورشة يُبلَّغ بها الموصل لحظة حدوثها.',
     refresh: 'واحد على الأكثر: سؤال منتظم لخدمتك عن مستجدات الأعمال المفتوحة التي يتولاها موصلك، مثل حالة التوصيل.',
-    scopes: 'ما يحق للموصل تغييره في المطبعة. وهو في هذا الإصدار حقوله الخاصة فقط.',
+    scopes: 'ما يحق للموصل تغييره في الورشة. وهو في هذا الإصدار حقوله الخاصة فقط.',
     signature: 'تضيفه خيط حين يجتاز الموصل المراجعة: توقيع ed25519 على JSON القانوني لكل ما عداه. اتركه أثناء التطوير.',
   },
   scopes: {
     'fields.write': 'تعبئة حقول الموصل الخاصة — ولا شيء غيرها — كرقم تتبّع من الرد. يحتاجها أي زر له <code>response</code>.',
   },
   reservedScopes: {
-    'orders.read': 'قراءة طلبات المطبعة.',
-    'customers.read': 'قراءة عملاء المطبعة.',
+    'orders.read': 'قراءة طلبات الورشة.',
+    'customers.read': 'قراءة عملاء الورشة.',
     'jobs.status': 'نقل عمل إلى حالة أخرى.',
   },
   settingTypes: { text: 'نص حر، حتى حدّ قيمة الإعداد.', number: 'رقم.', bool: 'نعم أو لا.', enum: 'واحد من 1 إلى 30 خياراً في <code>options</code>، كلٌّ منها <code>{"value", "label"}</code>.' },
@@ -316,7 +316,7 @@ const placeRows = Object.entries(M.PLACEMENT_SOURCES).map(([p, src]) =>
   [code(p), src.map(s => code(s + '.*')).join(', ')]);
 const limitRows = Object.entries(M.LIMITS).map(([k, n]) => [String(n), D.limits[k]]);
 const consent = M.consentRows(example).map(r =>
-  [code(r.host), r.fields.length ? r.fields.map(f => `${code(f.key)} <span class="ref-cat">${esc(D.categories[f.category] || f.category)}</span>`).join('<br>') : t('Nothing from the book: the shop is only sent there', 'لا شيء من الدفتر: تُنقل المطبعة إلى هناك فقط')]);
+  [code(r.host), r.fields.length ? r.fields.map(f => `${code(f.key)} <span class="ref-cat">${esc(D.categories[f.category] || f.category)}</span>`).join('<br>') : t('Nothing from the book: the shop is only sent there', 'لا شيء من الدفتر: تُنقل الورشة إلى هناك فقط')]);
 const rc = M.refreshConsent(example, lang);
 const refreshLine = t(`Every ${rc.every} min, while this computer has your book open, it checks ${esc(rc.host)} for updates on open jobs that have “${esc(rc.fieldLabel)}”, and fills in its own fields from the reply.`,
   `كل ${rc.every} دقيقة، ما دام هذا الحاسوب يفتح دفترك، يتحقق من ${esc(rc.host)} من تحديثات الأعمال المفتوحة التي فيها «${esc(rc.fieldLabel)}»، ويملأ حقوله الخاصة من الرد.`);
@@ -346,17 +346,17 @@ return `
 
       <h2 id="sendable">${t('Fields a connector can send', 'الحقول التي يمكن للموصل إرسالها')}</h2>
       <p>${t('A connector names what it sends from this list; it cannot ask for anything else. Each field is declared under a fixed privacy category, which the shop sees on the consent screen and which Apple’s App Privacy label for the iPhone app covers. You cannot choose the category.',
-        'يسمّي الموصل ما يرسله من هذه القائمة، ولا يمكنه طلب أي شيء آخر. لكل حقل فئة خصوصية ثابتة تراها المطبعة في شاشة الموافقة، ويغطيها ملصق الخصوصية لتطبيق الآيفون على متجر Apple. لا يمكنك اختيار الفئة.')}</p>
+        'يسمّي الموصل ما يرسله من هذه القائمة، ولا يمكنه طلب أي شيء آخر. لكل حقل فئة خصوصية ثابتة تراها الورشة في شاشة الموافقة، ويغطيها ملصق الخصوصية لتطبيق الآيفون على متجر Apple. لا يمكنك اختيار الفئة.')}</p>
       ${table(t('Sendable fields', 'الحقول القابلة للإرسال'), t(['Name', 'Read from', 'Type', 'Privacy category'], ['الاسم', 'يُقرأ من', 'النوع', 'فئة الخصوصية']), sendRows)}
       <p id="amount-due">${t('<code>order.amountDue</code>, <code>order.amountDueMinor</code> and <code>order.amountDueCurrency</code> are worked out when they are sent, not stored: what the customer still owes on the job, in the job’s own currency — the bill as the shop charges it, tax included where the shop adds it, less payments, gift cards and credit notes, and never below zero. <code>amountDueMinor</code> is the same amount as a whole number of the currency’s minor unit (halalas, cents), the integer most payment APIs take: three decimals for currencies such as KWD, BHD and OMR, and none for JPY or KRW. <code>amountDueCurrency</code> is the ISO 4217 code both are in: the job’s own currency, else its customer’s, else the shop’s. Send it rather than <code>order.currency</code>, which is empty on a job priced in the shop’s currency. All three need the shop’s settings: if the app cannot read them, the request is not sent rather than sent with the wrong amount.',
-        '<code>order.amountDue</code> و<code>order.amountDueMinor</code> و<code>order.amountDueCurrency</code> تُحسب عند الإرسال ولا تُخزَّن: ما بقي على العميل في هذا العمل، بعملة العمل نفسه — الفاتورة كما تحتسبها المطبعة، شاملة الضريبة حيث تضيفها، مطروحاً منها الدفعات وبطاقات الهدايا والإشعارات الدائنة، ولا تقل أبداً عن صفر. <code>amountDueMinor</code> هو المبلغ نفسه عدداً صحيحاً بأصغر وحدة للعملة (الهللة، السنت)، وهو العدد الذي تأخذه أغلب واجهات الدفع: ثلاث خانات عشرية لعملات مثل KWD وBHD وOMR، ولا شيء لـ JPY أو KRW. و<code>amountDueCurrency</code> رمز ISO 4217 للعملة التي بها الاثنان: عملة العمل نفسه، وإلا فعملة عميله، وإلا فعملة المطبعة. أرسله بدلاً من <code>order.currency</code>، الفارغ في عمل مسعَّر بعملة المطبعة. وتحتاج الثلاثة إلى إعدادات المطبعة: فإن لم يستطع التطبيق قراءتها لم يُرسَل الطلب، بدلاً من إرساله بمبلغ خاطئ.')}</p>
+        '<code>order.amountDue</code> و<code>order.amountDueMinor</code> و<code>order.amountDueCurrency</code> تُحسب عند الإرسال ولا تُخزَّن: ما بقي على العميل في هذا العمل، بعملة العمل نفسه — الفاتورة كما تحتسبها الورشة، شاملة الضريبة حيث تضيفها، مطروحاً منها الدفعات وبطاقات الهدايا والإشعارات الدائنة، ولا تقل أبداً عن صفر. <code>amountDueMinor</code> هو المبلغ نفسه عدداً صحيحاً بأصغر وحدة للعملة (الهللة، السنت)، وهو العدد الذي تأخذه أغلب واجهات الدفع: ثلاث خانات عشرية لعملات مثل KWD وBHD وOMR، ولا شيء لـ JPY أو KRW. و<code>amountDueCurrency</code> رمز ISO 4217 للعملة التي بها الاثنان: عملة العمل نفسه، وإلا فعملة عميله، وإلا فعملة الورشة. أرسله بدلاً من <code>order.currency</code>، الفارغ في عمل مسعَّر بعملة الورشة. وتحتاج الثلاثة إلى إعدادات الورشة: فإن لم يستطع التطبيق قراءتها لم يُرسَل الطلب، بدلاً من إرساله بمبلغ خاطئ.')}</p>
       <p>${t('Which of them a button can reach depends on where it sits: a customer has no single order, so a button on a customer cannot send <code>order.*</code>.',
         'ما يصل إليه الزر منها يتوقف على مكانه: ليس للعميل طلب واحد، فلا يستطيع زر على العميل إرسال <code>order.*</code>.')}</p>
       ${table(t('Where a button can sit', 'أين يمكن أن يوضع الزر'), t(['Placement', 'Can send'], ['المكان', 'يمكنه إرسال']), placeRows)}
 
       <h2 id="time">${t('The time', 'الوقت')}</h2>
       <p>${t(`For a link that expires — a payment link, say — a URL, a body template or <code>send</code> can use <code>{now.epochMs}</code>, the time in milliseconds since 1970 (UTC), or <code>{now.plusDays.N.epochMs}</code>, N whole days later, N from 1 to ${M.NOW_MAX_DAYS}. The time is not shop data, so the shop does not grant it and it is not on the consent screen. It is read when each attempt is sent: a retry carries a later time, so its body is not the same bytes as the first attempt’s. Recognise a repeat by its <code>X-Khayt-Delivery</code> id, which every retry keeps, never by comparing bodies. An expiry N days ahead counts from the attempt that reached you, so it always gets its full N days.`,
-        `لرابط تنتهي صلاحيته — رابط دفع مثلاً — يمكن للرابط أو قالب الجسم أو <code>send</code> استخدام <code>{now.epochMs}</code>، أي الوقت بالمللي ثانية منذ 1970 (UTC)، أو <code>{now.plusDays.N.epochMs}</code>، أي بعده بـ N يوماً كاملاً، وN من 1 إلى ${M.NOW_MAX_DAYS}. الوقت ليس من بيانات المطبعة، فلا تمنحه المطبعة ولا يظهر في شاشة الموافقة. ويُقرأ عند إرسال كل محاولة: فالمحاولة المعادة تحمل وقتاً أحدث، وجسمها ليس البايتات نفسها التي حملتها الأولى. تعرّف على التكرار بمعرّف <code>X-Khayt-Delivery</code> الذي تحتفظ به كل إعادة، لا بمقارنة الأجسام. والصلاحية بعد N يوماً تُحسب من المحاولة التي وصلتك، فتنال دائماً أيامها الـ N كاملة.`)}</p>
+        `لرابط تنتهي صلاحيته — رابط دفع مثلاً — يمكن للرابط أو قالب الجسم أو <code>send</code> استخدام <code>{now.epochMs}</code>، أي الوقت بالمللي ثانية منذ 1970 (UTC)، أو <code>{now.plusDays.N.epochMs}</code>، أي بعده بـ N يوماً كاملاً، وN من 1 إلى ${M.NOW_MAX_DAYS}. الوقت ليس من بيانات الورشة، فلا تمنحه الورشة ولا يظهر في شاشة الموافقة. ويُقرأ عند إرسال كل محاولة: فالمحاولة المعادة تحمل وقتاً أحدث، وجسمها ليس البايتات نفسها التي حملتها الأولى. تعرّف على التكرار بمعرّف <code>X-Khayt-Delivery</code> الذي تحتفظ به كل إعادة، لا بمقارنة الأجسام. والصلاحية بعد N يوماً تُحسب من المحاولة التي وصلتك، فتنال دائماً أيامها الـ N كاملة.`)}</p>
 
       <h2 id="actions">${t('Buttons', 'الأزرار')} (<code>actions</code>)</h2>
       ${enumTable(lang, t('Kinds of button', 'أنواع الأزرار'), D.actionKinds)}
@@ -372,7 +372,7 @@ return `
 
       <h2 id="refresh">${t('Refresh', 'التحديث')} (<code>refresh</code>)</h2>
       <p>${t('A refresh asks your service, on a schedule, about jobs your connector already handles — say, a parcel’s delivery status — and fills your own fields from the reply. It runs only on the computer that has the shop’s book open, never on a phone, and only while the connector is switched on. It needs the <code>fields.write</code> scope.',
-        'التحديث يسأل خدمتك، وفق جدول، عن أعمال يتولاها موصلك أصلاً — حالة توصيل طرد مثلاً — ويملأ حقولك الخاصة من الرد. لا يعمل إلا على الحاسوب الذي يفتح دفتر المطبعة، ولا يعمل على الهاتف أبداً، ولا يعمل إلا والموصل مشغَّل. ويحتاج إلى الصلاحية <code>fields.write</code>.')}</p>
+        'التحديث يسأل خدمتك، وفق جدول، عن أعمال يتولاها موصلك أصلاً — حالة توصيل طرد مثلاً — ويملأ حقولك الخاصة من الرد. لا يعمل إلا على الحاسوب الذي يفتح دفتر الورشة، ولا يعمل على الهاتف أبداً، ولا يعمل إلا والموصل مشغَّل. ويحتاج إلى الصلاحية <code>fields.write</code>.')}</p>
       ${table(t('Refresh keys', 'مفاتيح التحديث'), t(['Key', 'What it is'], ['المفتاح', 'ما هو']), [
         [code('every'), t(`Minutes between runs, a whole number from ${M.REFRESH.minEvery} to ${M.REFRESH.maxEvery}.`, `الدقائق بين كل تشغيل والذي يليه، عدد صحيح من ${M.REFRESH.minEvery} إلى ${M.REFRESH.maxEvery}.`)],
         [code('when'), t('One of your own fields on an order. Only jobs where it is filled in are asked about — for example a tracking number your <code>book</code> button stored.', 'أحد حقولك الخاصة على الطلب. لا يُسأل إلا عن الأعمال التي عُبّئ فيها — رقم تتبّع حفظه زر <code>book</code> مثلاً.')],
@@ -382,7 +382,7 @@ return `
         [code('response'), t('Required: the reason a refresh exists. Which of your own order fields to fill, and from which path in your reply.', 'مطلوب: فهو سبب وجود التحديث. أيّ حقولك الخاصة على الطلب يُملأ، ومن أي مسار في ردك.')],
       ])}
       <p>${t(`Each run asks about open jobs — not cancelled, not archived, not voided and not yet delivered — one request per job, at most ${M.REFRESH.jobsPerRun} a run, the ones asked about least recently first. A refresh is not retried; the job comes round again on a later run. Adding a refresh, or shortening its <code>every</code>, pauses the connector until the shop agrees again.`,
-        `يسأل كل تشغيل عن الأعمال المفتوحة — غير الملغاة وغير المؤرشفة وغير المبطلة ولم تُسلَّم بعد — بطلب واحد لكل عمل، و${M.REFRESH.jobsPerRun} على الأكثر في كل تشغيل، يبدأ بالأقدم سؤالاً. ولا يُعاد التحديث؛ يعود العمل في تشغيل لاحق. وإضافة تحديث، أو تقصير <code>every</code>، يوقف الموصل مؤقتاً حتى توافق المطبعة من جديد.`)}</p>
+        `يسأل كل تشغيل عن الأعمال المفتوحة — غير الملغاة وغير المؤرشفة وغير المبطلة ولم تُسلَّم بعد — بطلب واحد لكل عمل، و${M.REFRESH.jobsPerRun} على الأكثر في كل تشغيل، يبدأ بالأقدم سؤالاً. ولا يُعاد التحديث؛ يعود العمل في تشغيل لاحق. وإضافة تحديث، أو تقصير <code>every</code>، يوقف الموصل مؤقتاً حتى توافق الورشة من جديد.`)}</p>
 
       <h2 id="fields">${t('Your own fields', 'حقولك الخاصة')} (<code>fields</code>)</h2>
       ${enumTable(lang, t('Field types', 'أنواع الحقول'), D.fieldTypes)}
@@ -390,7 +390,7 @@ return `
 
       <h2 id="settings">${t('Settings', 'الإعدادات')} (<code>settings</code>)</h2>
       <p>${t('Each entry is <code>{"key", "label", "type"}</code>, with <code>options</code> for an enum, <code>required</code> if the connector cannot work without it, and, for a text setting, a <code>kind</code> saying what the value is. The kind decides the privacy category — a sender’s phone is a phone number, whoever’s it is — so you never name a category. A button or event that uses a required setting the shop has not filled in is not sent, and the error names the missing setting. A value of the wrong type, or text over the limit, is sent as <code>null</code>.',
-        'كل مدخل هو <code>{"key", "label", "type"}</code>، مع <code>options</code> للقائمة، و<code>required</code> إن كان الموصل لا يعمل دونه، و<code>kind</code> للإعداد النصي يبيّن ماهية القيمة. والنوع هو ما يحدد فئة الخصوصية — فهاتف المرسل رقم هاتف أياً كان صاحبه — فلا تسمّي أنت فئةً أبداً. والزر أو الحدث الذي يستخدم إعداداً مطلوباً لم تعبّئه المطبعة لا يُرسَل، وتسمّي رسالة الخطأ الإعداد الناقص. والقيمة من نوع خاطئ، أو النص الأطول من الحد، تُرسل <code>null</code>.')}</p>
+        'كل مدخل هو <code>{"key", "label", "type"}</code>، مع <code>options</code> للقائمة، و<code>required</code> إن كان الموصل لا يعمل دونه، و<code>kind</code> للإعداد النصي يبيّن ماهية القيمة. والنوع هو ما يحدد فئة الخصوصية — فهاتف المرسل رقم هاتف أياً كان صاحبه — فلا تسمّي أنت فئةً أبداً. والزر أو الحدث الذي يستخدم إعداداً مطلوباً لم تعبّئه الورشة لا يُرسَل، وتسمّي رسالة الخطأ الإعداد الناقص. والقيمة من نوع خاطئ، أو النص الأطول من الحد، تُرسل <code>null</code>.')}</p>
       ${enumTable(lang, t('Setting types', 'أنواع الإعدادات'), D.settingTypes)}
       ${table(t('Kinds of text setting', 'أنواع الإعداد النصي'), t(['Kind', 'Meaning', 'Privacy category'], ['النوع', 'المعنى', 'فئة الخصوصية']), Object.entries(D.settingKinds).map(([k, v]) => [code(k), v, D.categories[M.SETTING_KINDS[k]]]))}
 
@@ -402,7 +402,7 @@ return `
       <h2 id="scopes">${t('Scopes', 'الصلاحيات')} (<code>scopes</code>)</h2>
       ${enumTable(lang, t('Scopes', 'الصلاحيات'), D.scopes)}
       <p>${t('A connector is told only the fields it sends; that needs no scope. These names are kept for when connectors can reach the shop through Khayt Cloud, and a manifest that asks for one is refused until then:',
-        'لا يُبلَّغ الموصل إلا بالحقول التي يرسلها، وهذا لا يحتاج صلاحية. هذه الأسماء محجوزة لحين تستطيع الموصلات الوصول إلى المطبعة عبر سحابة خيط، ويُرفض حتى ذلك الحين كل ملف تعريف يطلب أحدها:')}</p>
+        'لا يُبلَّغ الموصل إلا بالحقول التي يرسلها، وهذا لا يحتاج صلاحية. هذه الأسماء محجوزة لحين تستطيع الموصلات الوصول إلى الورشة عبر سحابة خيط، ويُرفض حتى ذلك الحين كل ملف تعريف يطلب أحدها:')}</p>
       ${enumTable(lang, t('Reserved scopes', 'الصلاحيات المحجوزة'), D.reservedScopes)}
 
       <h2 id="limits">${t('Limits', 'الحدود')}</h2>
@@ -413,9 +413,9 @@ return `
         'لا يُعدّ الموصل مراجَعاً إلا حين يصحّ توقيعه في <code>signature</code> — لا بسبب علامة مخزّنة في أي مكان. توقّع خيط ملف التعريف الذي راجعته بـ ed25519 على بايتات UTF-8 لـ JSON القانوني الخاص به: كل المفاتيح مرتبة، بلا مسافات، ودون <code>signature</code> نفسه. وأي تغيير في ملف موقَّع، ولو في رابط، يكسر التوقيع ويحتاج مراجعة جديدة. ويصحّ التوقيع مقابل أيٍّ من هذه المفاتيح المنشورة، فيمكن تبديل المفتاح دون إسقاط مراجعة ما وُقّع من قبل:')}</p>
       ${table(t('Signing keys', 'مفاتيح التوقيع'), t(['Key id', 'Public key (raw ed25519, base64)'], ['معرّف المفتاح', 'المفتاح العام (ed25519 خام، base64)']), M.SIGNING_KEYS.map(k => [code(k.id), code(k.key)]))}
 
-      <h2 id="consent">${t('What the shop agrees to', 'ما توافق عليه المطبعة')}</h2>
+      <h2 id="consent">${t('What the shop agrees to', 'ما توافق عليه الورشة')}</h2>
       <p>${t('Before a connector is switched on, the shop sees one row per host with the fields that go there. When a new version asks for another field, another host or another scope, the connector pauses on every device until the shop agrees again; asking for less never does. For the example below, the shop sees:',
-        'قبل تشغيل الموصل، ترى المطبعة سطراً لكل مضيف مع الحقول التي تذهب إليه. وحين يطلب إصدار جديد حقلاً آخر أو مضيفاً آخر أو صلاحية أخرى، يتوقف الموصل مؤقتاً على كل جهاز حتى توافق المطبعة من جديد؛ أما طلب أقل فلا يوقفه أبداً. في المثال أدناه ترى المطبعة:')}</p>
+        'قبل تشغيل الموصل، ترى الورشة سطراً لكل مضيف مع الحقول التي تذهب إليه. وحين يطلب إصدار جديد حقلاً آخر أو مضيفاً آخر أو صلاحية أخرى، يتوقف الموصل مؤقتاً على كل جهاز حتى توافق الورشة من جديد؛ أما طلب أقل فلا يوقفه أبداً. في المثال أدناه ترى الورشة:')}</p>
       ${table(t('Consent screen for the example', 'شاشة الموافقة للمثال'), t(['Host', 'Fields sent there'], ['المضيف', 'الحقول المرسلة إليه']), consent)}
       <p>${t('A connector with a refresh adds one line below the hosts. For the example:', 'والموصل الذي له تحديث يضيف سطراً واحداً تحت المضيفين. في المثال:')} ${t('“', '«')}${refreshLine}${t('”', '»')}</p>
 
@@ -448,7 +448,7 @@ const DOCS = [
     source: () => `Built by <code>lib/plugin-payload.js</code> at ${VENDOR_SHA.slice(0, 9)}`,
     sourceAr: () => `يبنيها <code>lib/plugin-payload.js</code> عند ${VENDOR_SHA.slice(0, 9)}` },
   { rel: 'developers/webhooks/index.html', tab: 'Shop webhooks', title: 'Shop webhooks',
-    tabAr: 'خطافات الويب', titleAr: 'خطافات الويب للمطبعة',
+    tabAr: 'خطافات الويب', titleAr: 'خطافات الويب للورشة',
     source: () => `Generated from <code>lib/webhook-bus.js</code> at ${VENDOR_SHA.slice(0, 9)}`,
     sourceAr: () => `مولَّدة من <code>lib/webhook-bus.js</code> عند ${VENDOR_SHA.slice(0, 9)}` },
   { rel: 'developers/samples/index.html', tab: 'Samples', title: 'Sample connectors',
@@ -638,7 +638,7 @@ return `
     <span class="eyebrow">${t('Khayt for developers', 'خيط للمطوّرين')}</span>
     <h1>${t('Requests your connector receives', 'الطلبات التي يستقبلها موصلك')}</h1>
     <p class="lede">${t('What Khayt sends when a shop presses one of your buttons or an event happens, how to check it came from that shop, and what Khayt does with your reply.',
-      'ما يرسله خيط حين تضغط المطبعة أحد أزرارك أو يقع حدث، وكيف تتحقق من أنه جاء من تلك المطبعة، وما يفعله خيط بردك.')}</p>
+      'ما يرسله خيط حين تضغط الورشة أحد أزرارك أو يقع حدث، وكيف تتحقق من أنه جاء من تلك الورشة، وما يفعله خيط بردك.')}</p>
    </div>
   </div>
 </section>
@@ -668,7 +668,7 @@ return `
         [code('X-Khayt-Delivery'), t('Always', 'دائماً'), t('<code>dlv_</code> and a lower-case UUID: one per button press or event. A retry sends the same id, so you can ignore one you have already handled. Compare ids, not bodies: a body that carries <a href="../manifest/#time">the time</a> changes on each attempt.',
           '<code>dlv_</code> ثم UUID بأحرف صغيرة: واحد لكل ضغطة زر أو حدث. والمحاولة المعادة ترسل المعرّف نفسه، فيمكنك تجاهل ما عالجته من قبل. قارن المعرّفات لا الأجسام: فالجسم الذي يحمل <a href="../manifest/#time">الوقت</a> يتغيّر في كل محاولة.')],
         [t('Your <code>auth.header</code>', '<code>auth.header</code> الخاص بك'), t('If the trigger has <code>auth</code>', 'إن كان للمشغّل <code>auth</code>'), t('Its <code>scheme</code>, a space, and the secret the shop typed in — or just the secret when the trigger sets no <code>scheme</code>. With <code>"encode": "basic"</code>, <code>Basic</code> and the secret in base64 (<a href="../manifest/#actions">see the manifest</a>).',
-          'قيمة <code>scheme</code> ثم مسافة ثم السرّ الذي كتبته المطبعة — أو السرّ وحده إن لم يضبط المشغّل <code>scheme</code>. ومع <code>"encode": "basic"</code>، تكون <code>Basic</code> والسرّ بترميز base64 (<a href="../manifest/#actions">انظر ملف التعريف</a>).')],
+          'قيمة <code>scheme</code> ثم مسافة ثم السرّ الذي كتبته الورشة — أو السرّ وحده إن لم يضبط المشغّل <code>scheme</code>. ومع <code>"encode": "basic"</code>، تكون <code>Basic</code> والسرّ بترميز base64 (<a href="../manifest/#actions">انظر ملف التعريف</a>).')],
         [code('X-Khayt-Timestamp'), t('If the trigger has <code>signWith</code>', 'إن كان للمشغّل <code>signWith</code>'), t('Unix time in seconds.', 'وقت Unix بالثواني.')],
         [code('X-Khayt-Signature'), t('If the trigger has <code>signWith</code>', 'إن كان للمشغّل <code>signWith</code>'), t('HMAC-SHA256 of the body under the signing key, lowercase hex, no prefix.', 'HMAC-SHA256 للجسم بمفتاح التوقيع، بنظام ست عشري بأحرف صغيرة، دون بادئة.')],
         [code('X-Khayt-Signature-V2'), t('If the trigger has <code>signWith</code>', 'إن كان للمشغّل <code>signWith</code>'), t('HMAC-SHA256 of <code>&lt;timestamp&gt;.&lt;body&gt;</code>, lowercase hex. Check this one: it also lets you refuse a replay.', 'HMAC-SHA256 لـ <code>&lt;timestamp&gt;.&lt;body&gt;</code>، بنظام ست عشري بأحرف صغيرة. تحقق من هذا: فهو يتيح لك أيضاً رفض طلب قديم أُعيد إرساله.')],
@@ -682,9 +682,9 @@ return `
       <h2 id="delivery">${t('Delivery', 'التسليم')}</h2>
       <ul>
         <li>${t(`<strong>Events</strong> are tried up to ${B.MAX_ATTEMPTS} times — at once, then after 30 seconds, 2 minutes, 10 minutes and 1 hour — until you answer with any 2xx. <code>410 Gone</code> stops the retries and switches that event off for the shop.`,
-          `<strong>الأحداث</strong> تُجرَّب حتى ${B.MAX_ATTEMPTS} مرات — فوراً، ثم بعد 30 ثانية، ودقيقتين، و10 دقائق، وساعة — حتى تجيب بأي رمز 2xx. والرد <code>410 Gone</code> يوقف المحاولات ويطفئ ذلك الحدث لدى المطبعة.`)}</li>
+          `<strong>الأحداث</strong> تُجرَّب حتى ${B.MAX_ATTEMPTS} مرات — فوراً، ثم بعد 30 ثانية، ودقيقتين، و10 دقائق، وساعة — حتى تجيب بأي رمز 2xx. والرد <code>410 Gone</code> يوقف المحاولات ويطفئ ذلك الحدث لدى الورشة.`)}</li>
         <li>${t('<strong>Buttons</strong> are never retried: a person pressed it and sees the result. Any 2xx is success. Anything else, a timeout (15 seconds) or a redirect (never followed) shows the shop “<em>your connector’s name</em> answered <em>status</em>” or “could not be reached”, and nothing is written.',
-          '<strong>الأزرار</strong> لا تُعاد أبداً: فقد ضغطها شخص ويرى النتيجة. أي رمز 2xx نجاح. وما عداه، أو انتهاء المهلة (15 ثانية)، أو إعادة التوجيه (التي لا تُتّبع أبداً)، يُظهر للمطبعة «ردّ <em>اسم موصلك</em> بـ <em>الحالة</em>» أو «تعذّر الوصول إليه»، ولا يُكتب شيء.')}</li>
+          '<strong>الأزرار</strong> لا تُعاد أبداً: فقد ضغطها شخص ويرى النتيجة. أي رمز 2xx نجاح. وما عداه، أو انتهاء المهلة (15 ثانية)، أو إعادة التوجيه (التي لا تُتّبع أبداً)، يُظهر للورشة «ردّ <em>اسم موصلك</em> بـ <em>الحالة</em>» أو «تعذّر الوصول إليه»، ولا يُكتب شيء.')}</li>
         <li>${t('<strong>A refresh</strong> is never retried: the job is asked about again on a later run.', '<strong>التحديث</strong> لا يُعاد أبداً: يُسأل عن العمل مجدداً في تشغيل لاحق.')}</li>
         <li>${t('Requests go only over https, only to a host in your <code>domains</code>, and never to a private or local address.', 'تُرسل الطلبات عبر https فقط، وإلى مضيف من <code>domains</code> فقط، ولا تُرسل أبداً إلى عنوان خاص أو محلي.')}</li>
       </ul>
@@ -758,9 +758,9 @@ return `
   <div class="wrap">
    <div class="post-in">
     <span class="eyebrow">${t('Khayt for developers', 'خيط للمطوّرين')}</span>
-    <h1>${t('Shop webhooks', 'خطافات الويب للمطبعة')}</h1>
+    <h1>${t('Shop webhooks', 'خطافات الويب للورشة')}</h1>
     <p class="lede">${t('A shop can send its own events to any https address it sets in Settings — a Zapier or Make hook, or your own server. This is what arrives.',
-      'يمكن للمطبعة أن ترسل أحداثها إلى أي عنوان https تضبطه في الإعدادات — خطاف Zapier أو Make، أو خادمك أنت. هذا ما يصل.')}</p>
+      'يمكن للورشة أن ترسل أحداثها إلى أي عنوان https تضبطه في الإعدادات — خطاف Zapier أو Make، أو خادمك أنت. هذا ما يصل.')}</p>
    </div>
   </div>
 </section>
@@ -771,7 +771,7 @@ return `
     <div class="post-body policy">
 
       <p class="policy-tldr">${t(`<strong>Not a connector.</strong> These are addresses a shop types in itself, with no manifest and no review. A connector is sent <a href="../events/">a different body</a>. Everything below is generated from <code>lib/webhook-bus.js</code> at ${VENDOR_SHA.slice(0, 9)}.`,
-        `<strong>ليست موصلاً.</strong> هذه عناوين تكتبها المطبعة بنفسها، دون ملف تعريف ودون مراجعة. أما الموصل فيُرسل إليه <a href="../events/">جسم مختلف</a>. كل ما يلي مولَّد من <code>lib/webhook-bus.js</code> عند ${VENDOR_SHA.slice(0, 9)}.`)}</p>
+        `<strong>ليست موصلاً.</strong> هذه عناوين تكتبها الورشة بنفسها، دون ملف تعريف ودون مراجعة. أما الموصل فيُرسل إليه <a href="../events/">جسم مختلف</a>. كل ما يلي مولَّد من <code>lib/webhook-bus.js</code> عند ${VENDOR_SHA.slice(0, 9)}.`)}</p>
 
       <h2 id="events">${t('Events', 'الأحداث')}</h2>
       ${table(t('Webhook events', 'أحداث خطافات الويب'), t(['Event', 'When', 'Payload'], ['الحدث', 'متى', 'الحمولة']), busRows(lang))}
@@ -786,11 +786,11 @@ return `
 
       <h2 id="verify">${t('Checking a signature', 'التحقق من التوقيع')}</h2>
       <p>${t('When the shop has set a signing secret, three headers are added: <code>X-Khayt-Signature</code> (HMAC-SHA256 of the body, lowercase hex, no prefix), <code>X-Khayt-Timestamp</code> (Unix seconds) and <code>X-Khayt-Signature-V2</code> (HMAC-SHA256 of <code>&lt;timestamp&gt;.&lt;body&gt;</code>). With no secret, none of them is sent. Check V2 with the <a href="../events/#verify">same recipe</a> connectors use.',
-        'حين تضبط المطبعة سرّ توقيع، تُضاف ثلاث ترويسات: <code>X-Khayt-Signature</code> (HMAC-SHA256 للجسم، ست عشري بأحرف صغيرة، دون بادئة)، و<code>X-Khayt-Timestamp</code> (ثواني Unix)، و<code>X-Khayt-Signature-V2</code> (HMAC-SHA256 لـ <code>&lt;timestamp&gt;.&lt;body&gt;</code>). ودون سرّ لا تُرسل أيٌّ منها. تحقق من V2 بـ<a href="../events/#verify">الوصفة نفسها</a> التي تستخدمها الموصلات.')}</p>
+        'حين تضبط الورشة سرّ توقيع، تُضاف ثلاث ترويسات: <code>X-Khayt-Signature</code> (HMAC-SHA256 للجسم، ست عشري بأحرف صغيرة، دون بادئة)، و<code>X-Khayt-Timestamp</code> (ثواني Unix)، و<code>X-Khayt-Signature-V2</code> (HMAC-SHA256 لـ <code>&lt;timestamp&gt;.&lt;body&gt;</code>). ودون سرّ لا تُرسل أيٌّ منها. تحقق من V2 بـ<a href="../events/#verify">الوصفة نفسها</a> التي تستخدمها الموصلات.')}</p>
 
       <h2 id="delivery">${t('Delivery', 'التسليم')}</h2>
       <p>${t(`Up to ${B.MAX_ATTEMPTS} attempts — at once, then after 30 seconds, 2 minutes, 10 minutes and 1 hour — until a 2xx. <code>410 Gone</code> stops the retries and switches the subscription off. Retries wait on the shop’s computer and survive a restart, so they are only sent while it is on.`,
-        `حتى ${B.MAX_ATTEMPTS} محاولات — فوراً، ثم بعد 30 ثانية، ودقيقتين، و10 دقائق، وساعة — حتى رمز 2xx. والرد <code>410 Gone</code> يوقف المحاولات ويطفئ الاشتراك. تنتظر المحاولات المعادة على حاسوب المطبعة وتبقى بعد إعادة تشغيله، فلا تُرسل إلا وهو يعمل.`)}</p>
+        `حتى ${B.MAX_ATTEMPTS} محاولات — فوراً، ثم بعد 30 ثانية، ودقيقتين، و10 دقائق، وساعة — حتى رمز 2xx. والرد <code>410 Gone</code> يوقف المحاولات ويطفئ الاشتراك. تنتظر المحاولات المعادة على حاسوب الورشة وتبقى بعد إعادة تشغيله، فلا تُرسل إلا وهو يعمل.`)}</p>
 
     </div>
    </div>
@@ -905,8 +905,8 @@ const META = {
     desc: ['What a Khayt connector is sent, how to verify it, and what Khayt does with the reply.', 'ما يُرسل إلى موصل خيط، وكيف تتحقق منه، وما يفعله خيط بالرد.'] },
   samples: { title: ['Sample connectors — Khayt developers', 'موصلات للبدء منها — خيط للمطوّرين'],
     desc: ['Signed sample Khayt connectors to start your own from.', 'موصلات خيط موقَّعة لتبدأ منها موصلك.'] },
-  webhooks: { title: ['Shop webhooks — Khayt developers', 'خطافات الويب للمطبعة — خيط للمطوّرين'],
-    desc: ['The events a Khayt shop can send to its own https address, and how to verify them.', 'الأحداث التي ترسلها مطبعة خيط إلى عنوان https تختاره، وكيف تتحقق منها.'] },
+  webhooks: { title: ['Shop webhooks — Khayt developers', 'خطافات الويب للورشة — خيط للمطوّرين'],
+    desc: ['The events a Khayt shop can send to its own https address, and how to verify them.', 'الأحداث التي ترسلها ورشة خيط إلى عنوان https تختاره، وكيف تتحقق منها.'] },
 };
 const OUT = {};
 for (const [lang, i, prefix] of [['en', 0, ''], ['ar', 1, 'ar/']]) {

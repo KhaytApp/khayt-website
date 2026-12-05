@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://khaytapp.com/og-image-ar.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="خيط، «مكتب واحد يُدير المطبعة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.">
+<meta property="og:image:alt" content="خيط، «مكتب واحد يُدير الورشة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.">
 <meta property="og:url" content="https://khaytapp.com/ar/developers/events/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar">
@@ -68,7 +68,7 @@
    <div class="post-in">
     <span class="eyebrow">خيط للمطوّرين</span>
     <h1>الطلبات التي يستقبلها موصلك</h1>
-    <p class="lede">ما يرسله خيط حين تضغط المطبعة أحد أزرارك أو يقع حدث، وكيف تتحقق من أنه جاء من تلك المطبعة، وما يفعله خيط بردك.</p>
+    <p class="lede">ما يرسله خيط حين تضغط الورشة أحد أزرارك أو يقع حدث، وكيف تتحقق من أنه جاء من تلك الورشة، وما يفعله خيط بردك.</p>
     <nav class="docs-tabs" aria-label="وثائق المطوّرين">
       <a href="../manifest/">ملف التعريف</a>
       <a href="../events/" aria-current="page">الطلبات الواردة</a>
@@ -145,7 +145,7 @@ Authorization: Bearer &lt;the shop’s apiKey&gt;</code></pre>
             <tr><th scope="row"><code>Content-Type</code></th><td data-label="متى">في طلب POST</td><td data-label="القيمة"><code>application/json</code></td></tr>
             <tr><th scope="row"><code>X-Khayt-Event</code></th><td data-label="متى">دائماً</td><td data-label="القيمة">اسم الحدث، أو <code>id</code> الزر، أو <code>refresh</code>.</td></tr>
             <tr><th scope="row"><code>X-Khayt-Delivery</code></th><td data-label="متى">دائماً</td><td data-label="القيمة"><code>dlv_</code> ثم UUID بأحرف صغيرة: واحد لكل ضغطة زر أو حدث. والمحاولة المعادة ترسل المعرّف نفسه، فيمكنك تجاهل ما عالجته من قبل. قارن المعرّفات لا الأجسام: فالجسم الذي يحمل <a href="../manifest/#time">الوقت</a> يتغيّر في كل محاولة.</td></tr>
-            <tr><th scope="row"><code>auth.header</code> الخاص بك</th><td data-label="متى">إن كان للمشغّل <code>auth</code></td><td data-label="القيمة">قيمة <code>scheme</code> ثم مسافة ثم السرّ الذي كتبته المطبعة — أو السرّ وحده إن لم يضبط المشغّل <code>scheme</code>. ومع <code>"encode": "basic"</code>، تكون <code>Basic</code> والسرّ بترميز base64 (<a href="../manifest/#actions">انظر ملف التعريف</a>).</td></tr>
+            <tr><th scope="row"><code>auth.header</code> الخاص بك</th><td data-label="متى">إن كان للمشغّل <code>auth</code></td><td data-label="القيمة">قيمة <code>scheme</code> ثم مسافة ثم السرّ الذي كتبته الورشة — أو السرّ وحده إن لم يضبط المشغّل <code>scheme</code>. ومع <code>"encode": "basic"</code>، تكون <code>Basic</code> والسرّ بترميز base64 (<a href="../manifest/#actions">انظر ملف التعريف</a>).</td></tr>
             <tr><th scope="row"><code>X-Khayt-Timestamp</code></th><td data-label="متى">إن كان للمشغّل <code>signWith</code></td><td data-label="القيمة">وقت Unix بالثواني.</td></tr>
             <tr><th scope="row"><code>X-Khayt-Signature</code></th><td data-label="متى">إن كان للمشغّل <code>signWith</code></td><td data-label="القيمة">HMAC-SHA256 للجسم بمفتاح التوقيع، بنظام ست عشري بأحرف صغيرة، دون بادئة.</td></tr>
             <tr><th scope="row"><code>X-Khayt-Signature-V2</code></th><td data-label="متى">إن كان للمشغّل <code>signWith</code></td><td data-label="القيمة">HMAC-SHA256 لـ <code>&lt;timestamp&gt;.&lt;body&gt;</code>، بنظام ست عشري بأحرف صغيرة. تحقق من هذا: فهو يتيح لك أيضاً رفض طلب قديم أُعيد إرساله.</td></tr>
@@ -173,15 +173,15 @@ function verify(body, headers, signingKey) {
 
       <h2 tabindex="-1" id="delivery">التسليم</h2>
       <ul>
-        <li><strong>الأحداث</strong> تُجرَّب حتى 5 مرات — فوراً، ثم بعد 30 ثانية، ودقيقتين، و10 دقائق، وساعة — حتى تجيب بأي رمز 2xx. والرد <code>410 Gone</code> يوقف المحاولات ويطفئ ذلك الحدث لدى المطبعة.</li>
-        <li><strong>الأزرار</strong> لا تُعاد أبداً: فقد ضغطها شخص ويرى النتيجة. أي رمز 2xx نجاح. وما عداه، أو انتهاء المهلة (15 ثانية)، أو إعادة التوجيه (التي لا تُتّبع أبداً)، يُظهر للمطبعة «ردّ <em>اسم موصلك</em> بـ <em>الحالة</em>» أو «تعذّر الوصول إليه»، ولا يُكتب شيء.</li>
+        <li><strong>الأحداث</strong> تُجرَّب حتى 5 مرات — فوراً، ثم بعد 30 ثانية، ودقيقتين، و10 دقائق، وساعة — حتى تجيب بأي رمز 2xx. والرد <code>410 Gone</code> يوقف المحاولات ويطفئ ذلك الحدث لدى الورشة.</li>
+        <li><strong>الأزرار</strong> لا تُعاد أبداً: فقد ضغطها شخص ويرى النتيجة. أي رمز 2xx نجاح. وما عداه، أو انتهاء المهلة (15 ثانية)، أو إعادة التوجيه (التي لا تُتّبع أبداً)، يُظهر للورشة «ردّ <em>اسم موصلك</em> بـ <em>الحالة</em>» أو «تعذّر الوصول إليه»، ولا يُكتب شيء.</li>
         <li><strong>التحديث</strong> لا يُعاد أبداً: يُسأل عن العمل مجدداً في تشغيل لاحق.</li>
         <li>تُرسل الطلبات عبر https فقط، وإلى مضيف من <code>domains</code> فقط، ولا تُرسل أبداً إلى عنوان خاص أو محلي.</li>
       </ul>
 
       <h2 tabindex="-1" id="response">ردّك</h2>
       <p>إن صرّح زر أو حدث أو التحديث بـ <code>response</code>، فأجب بـ JSON حجمه 64 KB على الأكثر. يُقرأ كل مسار يسمّيه من ردك، ويُكتب في حقل موصلك الخاص على ذلك السجل، بعد مطابقته لنوع الحقل: قد يصل الرقم نصاً رقمياً (<code>"2.5"</code>)، والتاريخ تاريخاً ووقتاً كاملين (يُحفظ جزء التاريخ)، ويُقصّ النص إلى 500 حرف؛ وحقل نعم/لا لا يقبل إلا <code>true</code> أو <code>false</code>، والاختيار لا يقبل إلا إحدى قيم خياراته، وما عدا ذلك من نوع خاطئ يُهمَل. ويحتاج هذا إلى الصلاحية <code>fields.write</code>. والرد الذي ليس JSON، أو الكبير جداً، يُعدّ نجاحاً مع ذلك؛ ولا يُعبّأ شيء.</p>
-      <nav class="docs-pager" aria-label="الصفحة التالية"><a href="../webhooks/" rel="next"><span class="docs-pager-k">التالي</span><span class="docs-pager-t">خطافات الويب للمطبعة</span><span class="docs-pager-a" aria-hidden="true">→</span></a></nav>
+      <nav class="docs-pager" aria-label="الصفحة التالية"><a href="../webhooks/" rel="next"><span class="docs-pager-k">التالي</span><span class="docs-pager-t">خطافات الويب للورشة</span><span class="docs-pager-a" aria-hidden="true">→</span></a></nav>
 
     </div>
    </div>
@@ -194,7 +194,7 @@ function verify(body, headers, signingKey) {
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/ar/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لمطابع الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
+        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
         <p class="ar-sub">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -228,7 +228,7 @@ function verify(body, headers, signingKey) {
   </div>
 </footer>
 
-<script src="/site.js?v=faa46c8294"></script>
+<script src="/site.js?v=73848e9526"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

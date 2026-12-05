@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-n5ZwRZH1dPshierZL8UkI66U4A93Z+Ji9MUlToRhlbM=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-vfbXOFTpl9RsllvYyp2XgVuNGzzYc6M0Mk/dgVf+IgM=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -40,7 +40,7 @@
   data-page-title-en="Khayt blog — what changed in the app, and why"
   data-page-title-ar="مدوّنة خيط — ما الذي تغيّر في التطبيق، ولماذا"
   data-page-desc-en="Release notes, what changed and why, and how Khayt's parts actually work — written for the people running a 3D print shop on it."
-  data-page-desc-ar="ملاحظات الإصدارات، وما الذي تغيّر ولماذا، وكيف تعمل أجزاء خيط فعلياً — مكتوبة لمن يُدير مطبعة ثلاثية الأبعاد عليها."></span>
+  data-page-desc-ar="ملاحظات الإصدارات، وما الذي تغيّر ولماذا، وكيف تعمل أجزاء خيط فعلياً — مكتوبة لمن يُدير ورشة طباعة ثلاثية الأبعاد عليها."></span>
 
 <header class="nav" id="nav">
   <div class="nav-in">
@@ -127,7 +127,7 @@
   </div>
 </footer>
 
-<script src="posts.js?v=da7b95252f"></script>
+<script src="posts.js?v=7706254b92"></script>
 <script src="../render.js?v=bcee5a23c6"></script>
 <script>
 (function () {
@@ -136,7 +136,7 @@
     'bl.eyebrow': { en: 'Khayt blog', ar: 'مدوّنة خيط' },
     'bl.h1':      { en: 'What changed, and why', ar: 'ما الذي تغيّر، ولماذا' },
     'bl.lede':    { en: 'Release notes written out properly, and explanations of the parts that are easy to get wrong — pricing, tax, what the cloud sends, what an alpha means for a shop’s book. No announcements without a thing that shipped.',
-                    ar: 'ملاحظات إصدارات مكتوبة كما ينبغي، وشروح للأجزاء التي يسهل الخطأ فيها — التسعير والضريبة وما تُرسله السحابة وماذا يعني وصف "ألفا" لدفتر مطبعة. ولا إعلانات بلا شيء صدر فعلاً.' },
+                    ar: 'ملاحظات إصدارات مكتوبة كما ينبغي، وشروح للأجزاء التي يسهل الخطأ فيها — التسعير والضريبة وما تُرسله السحابة وماذا يعني وصف "ألفا" لدفتر ورشة. ولا إعلانات بلا شيء صدر فعلاً.' },
     'bl.note':    { en: 'Every dated post is dated by the release it describes, not by when it was written. The full machine-readable changelog lives with the releases on GitHub.',
                     ar: 'كل مقال مؤرَّخ بتاريخ الإصدار الذي يصفه، لا بتاريخ كتابته. وسجل التغييرات الكامل موجود مع الإصدارات على GitHub.' },
     'bl.more':    { en: 'Read the post →', ar: 'اقرأ المقال ←' },
@@ -160,7 +160,7 @@
   document.addEventListener('khayt:lang', render);
 })();
 </script>
-<script src="../site.js?v=faa46c8294"></script>
+<script src="../site.js?v=73848e9526"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

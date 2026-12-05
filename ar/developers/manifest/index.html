@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://khaytapp.com/og-image-ar.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="خيط، «مكتب واحد يُدير المطبعة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.">
+<meta property="og:image:alt" content="خيط، «مكتب واحد يُدير الورشة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.">
 <meta property="og:url" content="https://khaytapp.com/ar/developers/manifest/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar">
@@ -98,7 +98,7 @@
           <li><a href="#scopes">الصلاحيات</a></li>
           <li><a href="#limits">الحدود</a></li>
           <li><a href="#signing">المراجعة والتوقيع</a></li>
-          <li><a href="#consent">ما توافق عليه المطبعة</a></li>
+          <li><a href="#consent">ما توافق عليه الورشة</a></li>
           <li><a href="#example">مثال</a></li>
         </ol></nav>
       </details>
@@ -117,26 +117,26 @@
           <tbody>
             <tr><th scope="row"><code>khayt</code></th><td data-label="مطلوب">مطلوب</td><td data-label="ما هو">دائماً <code>{"manifest": 1}</code>. يخبر التطبيق بإصدار القواعد الذي كُتب الملف وفقه.</td></tr>
             <tr><th scope="row"><code>id</code></th><td data-label="مطلوب">مطلوب</td><td data-label="ما هو">المعرّف الدائم لموصلك، بصيغة DNS معكوسة وبأحرف صغيرة، مثل <code>com.example.courier</code>. لا يتغير بين الإصدارات.</td></tr>
-            <tr><th scope="row"><code>name</code></th><td data-label="مطلوب">مطلوب</td><td data-label="ما هو">الاسم الذي تراه المطابع، كتسمية: <code>{"en": "…", "ar": "…"}</code>. الإنجليزية مطلوبة وباقي اللغات اختيارية.</td></tr>
-            <tr><th scope="row"><code>publisher</code></th><td data-label="مطلوب">مطلوب</td><td data-label="ما هو">صانع الموصل كما ستراه المطابع.</td></tr>
-            <tr><th scope="row"><code>version</code></th><td data-label="مطلوب">مطلوب</td><td data-label="ما هو">إصدارك بصيغة <code>major.minor.patch</code>. لا تُسأل المطبعة من جديد إلا حين يطلب إصدار جديد أكثر مما سبق.</td></tr>
+            <tr><th scope="row"><code>name</code></th><td data-label="مطلوب">مطلوب</td><td data-label="ما هو">الاسم الذي تراه الورش، كتسمية: <code>{"en": "…", "ar": "…"}</code>. الإنجليزية مطلوبة وباقي اللغات اختيارية.</td></tr>
+            <tr><th scope="row"><code>publisher</code></th><td data-label="مطلوب">مطلوب</td><td data-label="ما هو">صانع الموصل كما ستراه الورش.</td></tr>
+            <tr><th scope="row"><code>version</code></th><td data-label="مطلوب">مطلوب</td><td data-label="ما هو">إصدارك بصيغة <code>major.minor.patch</code>. لا تُسأل الورشة من جديد إلا حين يطلب إصدار جديد أكثر مما سبق.</td></tr>
             <tr><th scope="row"><code>description</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">جملة أو جملتان عمّا يفعله الموصل، كتسمية.</td></tr>
             <tr><th scope="row"><code>homepage</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">صفحة https عن الموصل، تتضمن سياسة الخصوصية لديك.</td></tr>
-            <tr><th scope="row"><code>domains</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">كل مضيف يرسل إليه الموصل أو يفتحه، بأحرف صغيرة ودون بروتوكول. يجب أن يستخدم كلَّ واحد منها زرٌّ أو حدث، ويُعرض كلٌّ منها على المطبعة قبل أن توافق.</td></tr>
-            <tr><th scope="row"><code>secrets</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">قيم تكتبها المطبعة مرة واحدة ويحفظها الجهاز في مخزنه المحمي: مفاتيح API ورموز الوصول ومفاتيح التوقيع. لا تُزامَن أبداً ولا تُرسل إلى سحابة خيط.</td></tr>
-            <tr><th scope="row"><code>settings</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">قيم تعبّئها المطبعة عند إعداد الموصل — اسم المرسل أو رقم الحساب — ويمكن للموصل إرسالها بصيغة <code>config.&lt;key&gt;</code>.</td></tr>
-            <tr><th scope="row"><code>fields</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">حقول يضيفها الموصل إلى سجلّ، تعبّئها المطبعة ويمكن للموصل إرسالها أو تعبئتها من الرد.</td></tr>
+            <tr><th scope="row"><code>domains</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">كل مضيف يرسل إليه الموصل أو يفتحه، بأحرف صغيرة ودون بروتوكول. يجب أن يستخدم كلَّ واحد منها زرٌّ أو حدث، ويُعرض كلٌّ منها على الورشة قبل أن توافق.</td></tr>
+            <tr><th scope="row"><code>secrets</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">قيم تكتبها الورشة مرة واحدة ويحفظها الجهاز في مخزنه المحمي: مفاتيح API ورموز الوصول ومفاتيح التوقيع. لا تُزامَن أبداً ولا تُرسل إلى سحابة خيط.</td></tr>
+            <tr><th scope="row"><code>settings</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">قيم تعبّئها الورشة عند إعداد الموصل — اسم المرسل أو رقم الحساب — ويمكن للموصل إرسالها بصيغة <code>config.&lt;key&gt;</code>.</td></tr>
+            <tr><th scope="row"><code>fields</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">حقول يضيفها الموصل إلى سجلّ، تعبّئها الورشة ويمكن للموصل إرسالها أو تعبئتها من الرد.</td></tr>
             <tr><th scope="row"><code>actions</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">أزرار يضيفها الموصل بجانب طلب أو عميل.</td></tr>
-            <tr><th scope="row"><code>events</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">أمور تحدث في المطبعة يُبلَّغ بها الموصل لحظة حدوثها.</td></tr>
+            <tr><th scope="row"><code>events</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">أمور تحدث في الورشة يُبلَّغ بها الموصل لحظة حدوثها.</td></tr>
             <tr><th scope="row"><code>refresh</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">واحد على الأكثر: سؤال منتظم لخدمتك عن مستجدات الأعمال المفتوحة التي يتولاها موصلك، مثل حالة التوصيل.</td></tr>
-            <tr><th scope="row"><code>scopes</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">ما يحق للموصل تغييره في المطبعة. وهو في هذا الإصدار حقوله الخاصة فقط.</td></tr>
+            <tr><th scope="row"><code>scopes</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">ما يحق للموصل تغييره في الورشة. وهو في هذا الإصدار حقوله الخاصة فقط.</td></tr>
             <tr><th scope="row"><code>signature</code></th><td data-label="مطلوب">اختياري</td><td data-label="ما هو">تضيفه خيط حين يجتاز الموصل المراجعة: توقيع ed25519 على JSON القانوني لكل ما عداه. اتركه أثناء التطوير.</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 tabindex="-1" id="sendable">الحقول التي يمكن للموصل إرسالها</h2>
-      <p>يسمّي الموصل ما يرسله من هذه القائمة، ولا يمكنه طلب أي شيء آخر. لكل حقل فئة خصوصية ثابتة تراها المطبعة في شاشة الموافقة، ويغطيها ملصق الخصوصية لتطبيق الآيفون على متجر Apple. لا يمكنك اختيار الفئة.</p>
+      <p>يسمّي الموصل ما يرسله من هذه القائمة، ولا يمكنه طلب أي شيء آخر. لكل حقل فئة خصوصية ثابتة تراها الورشة في شاشة الموافقة، ويغطيها ملصق الخصوصية لتطبيق الآيفون على متجر Apple. لا يمكنك اختيار الفئة.</p>
       <div class="ref-scroll" tabindex="0" role="region" aria-labelledby="ref-t26">
         <table class="ref-table">
           <caption id="ref-t26">الحقول القابلة للإرسال</caption>
@@ -167,7 +167,7 @@
           </tbody>
         </table>
       </div>
-      <p id="amount-due"><code>order.amountDue</code> و<code>order.amountDueMinor</code> و<code>order.amountDueCurrency</code> تُحسب عند الإرسال ولا تُخزَّن: ما بقي على العميل في هذا العمل، بعملة العمل نفسه — الفاتورة كما تحتسبها المطبعة، شاملة الضريبة حيث تضيفها، مطروحاً منها الدفعات وبطاقات الهدايا والإشعارات الدائنة، ولا تقل أبداً عن صفر. <code>amountDueMinor</code> هو المبلغ نفسه عدداً صحيحاً بأصغر وحدة للعملة (الهللة، السنت)، وهو العدد الذي تأخذه أغلب واجهات الدفع: ثلاث خانات عشرية لعملات مثل KWD وBHD وOMR، ولا شيء لـ JPY أو KRW. و<code>amountDueCurrency</code> رمز ISO 4217 للعملة التي بها الاثنان: عملة العمل نفسه، وإلا فعملة عميله، وإلا فعملة المطبعة. أرسله بدلاً من <code>order.currency</code>، الفارغ في عمل مسعَّر بعملة المطبعة. وتحتاج الثلاثة إلى إعدادات المطبعة: فإن لم يستطع التطبيق قراءتها لم يُرسَل الطلب، بدلاً من إرساله بمبلغ خاطئ.</p>
+      <p id="amount-due"><code>order.amountDue</code> و<code>order.amountDueMinor</code> و<code>order.amountDueCurrency</code> تُحسب عند الإرسال ولا تُخزَّن: ما بقي على العميل في هذا العمل، بعملة العمل نفسه — الفاتورة كما تحتسبها الورشة، شاملة الضريبة حيث تضيفها، مطروحاً منها الدفعات وبطاقات الهدايا والإشعارات الدائنة، ولا تقل أبداً عن صفر. <code>amountDueMinor</code> هو المبلغ نفسه عدداً صحيحاً بأصغر وحدة للعملة (الهللة، السنت)، وهو العدد الذي تأخذه أغلب واجهات الدفع: ثلاث خانات عشرية لعملات مثل KWD وBHD وOMR، ولا شيء لـ JPY أو KRW. و<code>amountDueCurrency</code> رمز ISO 4217 للعملة التي بها الاثنان: عملة العمل نفسه، وإلا فعملة عميله، وإلا فعملة الورشة. أرسله بدلاً من <code>order.currency</code>، الفارغ في عمل مسعَّر بعملة الورشة. وتحتاج الثلاثة إلى إعدادات الورشة: فإن لم يستطع التطبيق قراءتها لم يُرسَل الطلب، بدلاً من إرساله بمبلغ خاطئ.</p>
       <p>ما يصل إليه الزر منها يتوقف على مكانه: ليس للعميل طلب واحد، فلا يستطيع زر على العميل إرسال <code>order.*</code>.</p>
       <div class="ref-scroll" tabindex="0" role="region" aria-labelledby="ref-t27">
         <table class="ref-table">
@@ -181,7 +181,7 @@
       </div>
 
       <h2 tabindex="-1" id="time">الوقت</h2>
-      <p>لرابط تنتهي صلاحيته — رابط دفع مثلاً — يمكن للرابط أو قالب الجسم أو <code>send</code> استخدام <code>{now.epochMs}</code>، أي الوقت بالمللي ثانية منذ 1970 (UTC)، أو <code>{now.plusDays.N.epochMs}</code>، أي بعده بـ N يوماً كاملاً، وN من 1 إلى 90. الوقت ليس من بيانات المطبعة، فلا تمنحه المطبعة ولا يظهر في شاشة الموافقة. ويُقرأ عند إرسال كل محاولة: فالمحاولة المعادة تحمل وقتاً أحدث، وجسمها ليس البايتات نفسها التي حملتها الأولى. تعرّف على التكرار بمعرّف <code>X-Khayt-Delivery</code> الذي تحتفظ به كل إعادة، لا بمقارنة الأجسام. والصلاحية بعد N يوماً تُحسب من المحاولة التي وصلتك، فتنال دائماً أيامها الـ N كاملة.</p>
+      <p>لرابط تنتهي صلاحيته — رابط دفع مثلاً — يمكن للرابط أو قالب الجسم أو <code>send</code> استخدام <code>{now.epochMs}</code>، أي الوقت بالمللي ثانية منذ 1970 (UTC)، أو <code>{now.plusDays.N.epochMs}</code>، أي بعده بـ N يوماً كاملاً، وN من 1 إلى 90. الوقت ليس من بيانات الورشة، فلا تمنحه الورشة ولا يظهر في شاشة الموافقة. ويُقرأ عند إرسال كل محاولة: فالمحاولة المعادة تحمل وقتاً أحدث، وجسمها ليس البايتات نفسها التي حملتها الأولى. تعرّف على التكرار بمعرّف <code>X-Khayt-Delivery</code> الذي تحتفظ به كل إعادة، لا بمقارنة الأجسام. والصلاحية بعد N يوماً تُحسب من المحاولة التي وصلتك، فتنال دائماً أيامها الـ N كاملة.</p>
 
       <h2 tabindex="-1" id="actions">الأزرار (<code>actions</code>)</h2>
       <div class="ref-scroll" tabindex="0" role="region" aria-labelledby="ref-t28">
@@ -234,7 +234,7 @@
       </div>
 
       <h2 tabindex="-1" id="refresh">التحديث (<code>refresh</code>)</h2>
-      <p>التحديث يسأل خدمتك، وفق جدول، عن أعمال يتولاها موصلك أصلاً — حالة توصيل طرد مثلاً — ويملأ حقولك الخاصة من الرد. لا يعمل إلا على الحاسوب الذي يفتح دفتر المطبعة، ولا يعمل على الهاتف أبداً، ولا يعمل إلا والموصل مشغَّل. ويحتاج إلى الصلاحية <code>fields.write</code>.</p>
+      <p>التحديث يسأل خدمتك، وفق جدول، عن أعمال يتولاها موصلك أصلاً — حالة توصيل طرد مثلاً — ويملأ حقولك الخاصة من الرد. لا يعمل إلا على الحاسوب الذي يفتح دفتر الورشة، ولا يعمل على الهاتف أبداً، ولا يعمل إلا والموصل مشغَّل. ويحتاج إلى الصلاحية <code>fields.write</code>.</p>
       <div class="ref-scroll" tabindex="0" role="region" aria-labelledby="ref-t32">
         <table class="ref-table">
           <caption id="ref-t32">مفاتيح التحديث</caption>
@@ -249,7 +249,7 @@
           </tbody>
         </table>
       </div>
-      <p>يسأل كل تشغيل عن الأعمال المفتوحة — غير الملغاة وغير المؤرشفة وغير المبطلة ولم تُسلَّم بعد — بطلب واحد لكل عمل، و50 على الأكثر في كل تشغيل، يبدأ بالأقدم سؤالاً. ولا يُعاد التحديث؛ يعود العمل في تشغيل لاحق. وإضافة تحديث، أو تقصير <code>every</code>، يوقف الموصل مؤقتاً حتى توافق المطبعة من جديد.</p>
+      <p>يسأل كل تشغيل عن الأعمال المفتوحة — غير الملغاة وغير المؤرشفة وغير المبطلة ولم تُسلَّم بعد — بطلب واحد لكل عمل، و50 على الأكثر في كل تشغيل، يبدأ بالأقدم سؤالاً. ولا يُعاد التحديث؛ يعود العمل في تشغيل لاحق. وإضافة تحديث، أو تقصير <code>every</code>، يوقف الموصل مؤقتاً حتى توافق الورشة من جديد.</p>
 
       <h2 tabindex="-1" id="fields">حقولك الخاصة (<code>fields</code>)</h2>
       <div class="ref-scroll" tabindex="0" role="region" aria-labelledby="ref-t33">
@@ -279,7 +279,7 @@
       </div>
 
       <h2 tabindex="-1" id="settings">الإعدادات (<code>settings</code>)</h2>
-      <p>كل مدخل هو <code>{"key", "label", "type"}</code>، مع <code>options</code> للقائمة، و<code>required</code> إن كان الموصل لا يعمل دونه، و<code>kind</code> للإعداد النصي يبيّن ماهية القيمة. والنوع هو ما يحدد فئة الخصوصية — فهاتف المرسل رقم هاتف أياً كان صاحبه — فلا تسمّي أنت فئةً أبداً. والزر أو الحدث الذي يستخدم إعداداً مطلوباً لم تعبّئه المطبعة لا يُرسَل، وتسمّي رسالة الخطأ الإعداد الناقص. والقيمة من نوع خاطئ، أو النص الأطول من الحد، تُرسل <code>null</code>.</p>
+      <p>كل مدخل هو <code>{"key", "label", "type"}</code>، مع <code>options</code> للقائمة، و<code>required</code> إن كان الموصل لا يعمل دونه، و<code>kind</code> للإعداد النصي يبيّن ماهية القيمة. والنوع هو ما يحدد فئة الخصوصية — فهاتف المرسل رقم هاتف أياً كان صاحبه — فلا تسمّي أنت فئةً أبداً. والزر أو الحدث الذي يستخدم إعداداً مطلوباً لم تعبّئه الورشة لا يُرسَل، وتسمّي رسالة الخطأ الإعداد الناقص. والقيمة من نوع خاطئ، أو النص الأطول من الحد، تُرسل <code>null</code>.</p>
       <div class="ref-scroll" tabindex="0" role="region" aria-labelledby="ref-t35">
         <table class="ref-table">
           <caption id="ref-t35">أنواع الإعدادات</caption>
@@ -332,14 +332,14 @@
           </tbody>
         </table>
       </div>
-      <p>لا يُبلَّغ الموصل إلا بالحقول التي يرسلها، وهذا لا يحتاج صلاحية. هذه الأسماء محجوزة لحين تستطيع الموصلات الوصول إلى المطبعة عبر سحابة خيط، ويُرفض حتى ذلك الحين كل ملف تعريف يطلب أحدها:</p>
+      <p>لا يُبلَّغ الموصل إلا بالحقول التي يرسلها، وهذا لا يحتاج صلاحية. هذه الأسماء محجوزة لحين تستطيع الموصلات الوصول إلى الورشة عبر سحابة خيط، ويُرفض حتى ذلك الحين كل ملف تعريف يطلب أحدها:</p>
       <div class="ref-scroll" tabindex="0" role="region" aria-labelledby="ref-t39">
         <table class="ref-table">
           <caption id="ref-t39">الصلاحيات المحجوزة</caption>
           <thead><tr><th scope="col">القيمة</th><th scope="col">المعنى</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><code>orders.read</code></th><td data-label="المعنى">قراءة طلبات المطبعة.</td></tr>
-            <tr><th scope="row"><code>customers.read</code></th><td data-label="المعنى">قراءة عملاء المطبعة.</td></tr>
+            <tr><th scope="row"><code>orders.read</code></th><td data-label="المعنى">قراءة طلبات الورشة.</td></tr>
+            <tr><th scope="row"><code>customers.read</code></th><td data-label="المعنى">قراءة عملاء الورشة.</td></tr>
             <tr><th scope="row"><code>jobs.status</code></th><td data-label="المعنى">نقل عمل إلى حالة أخرى.</td></tr>
           </tbody>
         </table>
@@ -378,8 +378,8 @@
         </table>
       </div>
 
-      <h2 tabindex="-1" id="consent">ما توافق عليه المطبعة</h2>
-      <p>قبل تشغيل الموصل، ترى المطبعة سطراً لكل مضيف مع الحقول التي تذهب إليه. وحين يطلب إصدار جديد حقلاً آخر أو مضيفاً آخر أو صلاحية أخرى، يتوقف الموصل مؤقتاً على كل جهاز حتى توافق المطبعة من جديد؛ أما طلب أقل فلا يوقفه أبداً. في المثال أدناه ترى المطبعة:</p>
+      <h2 tabindex="-1" id="consent">ما توافق عليه الورشة</h2>
+      <p>قبل تشغيل الموصل، ترى الورشة سطراً لكل مضيف مع الحقول التي تذهب إليه. وحين يطلب إصدار جديد حقلاً آخر أو مضيفاً آخر أو صلاحية أخرى، يتوقف الموصل مؤقتاً على كل جهاز حتى توافق الورشة من جديد؛ أما طلب أقل فلا يوقفه أبداً. في المثال أدناه ترى الورشة:</p>
       <div class="ref-scroll" tabindex="0" role="region" aria-labelledby="ref-t42">
         <table class="ref-table">
           <caption id="ref-t42">شاشة الموافقة للمثال</caption>
@@ -555,7 +555,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/ar/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لمطابع الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
+        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
         <p class="ar-sub">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -589,7 +589,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=faa46c8294"></script>
+<script src="/site.js?v=73848e9526"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

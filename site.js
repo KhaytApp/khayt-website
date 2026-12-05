@@ -39,7 +39,7 @@
     'a11y.skip': { en: 'Skip to content', ar: 'تخطّ إلى المحتوى' },
     'a11y.lang': { en: 'Switch language to', ar: 'تغيير اللغة إلى' },
 
-    'foot.desc':     { en: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.', ar: 'مكتب الإنتاج المتكامل لمطابع الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.' },
+    'foot.desc':     { en: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.', ar: 'مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.' },
     'foot.product':  { en: 'Product', ar: 'المنتج' },
     'foot.project':  { en: 'Project', ar: 'المشروع' },
     'foot.releases': { en: 'Releases', ar: 'الإصدارات' },

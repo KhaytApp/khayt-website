@@ -8,14 +8,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>خطافات الويب للمطبعة — خيط للمطوّرين</title>
-<meta name="description" content="الأحداث التي ترسلها مطبعة خيط إلى عنوان https تختاره، وكيف تتحقق منها.">
-<meta property="og:title" content="خطافات الويب للمطبعة — خيط للمطوّرين">
-<meta property="og:description" content="الأحداث التي ترسلها مطبعة خيط إلى عنوان https تختاره، وكيف تتحقق منها.">
+<title>خطافات الويب للورشة — خيط للمطوّرين</title>
+<meta name="description" content="الأحداث التي ترسلها ورشة خيط إلى عنوان https تختاره، وكيف تتحقق منها.">
+<meta property="og:title" content="خطافات الويب للورشة — خيط للمطوّرين">
+<meta property="og:description" content="الأحداث التي ترسلها ورشة خيط إلى عنوان https تختاره، وكيف تتحقق منها.">
 <meta property="og:image" content="https://khaytapp.com/og-image-ar.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="خيط، «مكتب واحد يُدير المطبعة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.">
+<meta property="og:image:alt" content="خيط، «مكتب واحد يُدير الورشة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.">
 <meta property="og:url" content="https://khaytapp.com/ar/developers/webhooks/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar">
@@ -67,8 +67,8 @@
   <div class="wrap">
    <div class="post-in">
     <span class="eyebrow">خيط للمطوّرين</span>
-    <h1>خطافات الويب للمطبعة</h1>
-    <p class="lede">يمكن للمطبعة أن ترسل أحداثها إلى أي عنوان https تضبطه في الإعدادات — خطاف Zapier أو Make، أو خادمك أنت. هذا ما يصل.</p>
+    <h1>خطافات الويب للورشة</h1>
+    <p class="lede">يمكن للورشة أن ترسل أحداثها إلى أي عنوان https تضبطه في الإعدادات — خطاف Zapier أو Make، أو خادمك أنت. هذا ما يصل.</p>
     <nav class="docs-tabs" aria-label="وثائق المطوّرين">
       <a href="../manifest/">ملف التعريف</a>
       <a href="../events/">الطلبات الواردة</a>
@@ -96,7 +96,7 @@
     </aside>
     <div class="post-body policy docs-body">
 
-      <p class="policy-tldr"><strong>ليست موصلاً.</strong> هذه عناوين تكتبها المطبعة بنفسها، دون ملف تعريف ودون مراجعة. أما الموصل فيُرسل إليه <a href="../events/">جسم مختلف</a>. كل ما يلي مولَّد من <code>lib/webhook-bus.js</code> عند 0248142ea.</p>
+      <p class="policy-tldr"><strong>ليست موصلاً.</strong> هذه عناوين تكتبها الورشة بنفسها، دون ملف تعريف ودون مراجعة. أما الموصل فيُرسل إليه <a href="../events/">جسم مختلف</a>. كل ما يلي مولَّد من <code>lib/webhook-bus.js</code> عند 0248142ea.</p>
 
       <h2 tabindex="-1" id="events">الأحداث</h2>
       <div class="ref-scroll" tabindex="0" role="region" aria-labelledby="ref-t44">
@@ -145,10 +145,10 @@ X-Khayt-Signature-V2: 1b857966795d5b17444daef01ee503c704c7be6af271e5f186382ff3a1
       </div>
 
       <h2 tabindex="-1" id="verify">التحقق من التوقيع</h2>
-      <p>حين تضبط المطبعة سرّ توقيع، تُضاف ثلاث ترويسات: <code>X-Khayt-Signature</code> (HMAC-SHA256 للجسم، ست عشري بأحرف صغيرة، دون بادئة)، و<code>X-Khayt-Timestamp</code> (ثواني Unix)، و<code>X-Khayt-Signature-V2</code> (HMAC-SHA256 لـ <code>&lt;timestamp&gt;.&lt;body&gt;</code>). ودون سرّ لا تُرسل أيٌّ منها. تحقق من V2 بـ<a href="../events/#verify">الوصفة نفسها</a> التي تستخدمها الموصلات.</p>
+      <p>حين تضبط الورشة سرّ توقيع، تُضاف ثلاث ترويسات: <code>X-Khayt-Signature</code> (HMAC-SHA256 للجسم، ست عشري بأحرف صغيرة، دون بادئة)، و<code>X-Khayt-Timestamp</code> (ثواني Unix)، و<code>X-Khayt-Signature-V2</code> (HMAC-SHA256 لـ <code>&lt;timestamp&gt;.&lt;body&gt;</code>). ودون سرّ لا تُرسل أيٌّ منها. تحقق من V2 بـ<a href="../events/#verify">الوصفة نفسها</a> التي تستخدمها الموصلات.</p>
 
       <h2 tabindex="-1" id="delivery">التسليم</h2>
-      <p>حتى 5 محاولات — فوراً، ثم بعد 30 ثانية، ودقيقتين، و10 دقائق، وساعة — حتى رمز 2xx. والرد <code>410 Gone</code> يوقف المحاولات ويطفئ الاشتراك. تنتظر المحاولات المعادة على حاسوب المطبعة وتبقى بعد إعادة تشغيله، فلا تُرسل إلا وهو يعمل.</p>
+      <p>حتى 5 محاولات — فوراً، ثم بعد 30 ثانية، ودقيقتين، و10 دقائق، وساعة — حتى رمز 2xx. والرد <code>410 Gone</code> يوقف المحاولات ويطفئ الاشتراك. تنتظر المحاولات المعادة على حاسوب الورشة وتبقى بعد إعادة تشغيله، فلا تُرسل إلا وهو يعمل.</p>
       <nav class="docs-pager" aria-label="الصفحة التالية"><a href="../samples/" rel="next"><span class="docs-pager-k">التالي</span><span class="docs-pager-t">موصلات للبدء منها</span><span class="docs-pager-a" aria-hidden="true">→</span></a></nav>
 
     </div>
@@ -162,7 +162,7 @@ X-Khayt-Signature-V2: 1b857966795d5b17444daef01ee503c704c7be6af271e5f186382ff3a1
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/ar/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لمطابع الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
+        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
         <p class="ar-sub">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -196,7 +196,7 @@ X-Khayt-Signature-V2: 1b857966795d5b17444daef01ee503c704c7be6af271e5f186382ff3a1
   </div>
 </footer>
 
-<script src="/site.js?v=faa46c8294"></script>
+<script src="/site.js?v=73848e9526"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
