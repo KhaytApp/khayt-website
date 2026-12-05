@@ -62,6 +62,7 @@ const FILES = [
 const DIRS = [
   { dir: 'ar/', ext: ['.html'] },
   { dir: 'blog/', ext: ['.html'] },
+  { dir: 'help/', ext: ['.html'] },
   { dir: 'fonts/', ext: ['.woff2', '.css', '.txt'] },   // .txt = the OFL licences
   { dir: 'screenshots/', ext: ['.png', '.webp'] },
   { dir: 'video/', ext: ['.mp4'] },

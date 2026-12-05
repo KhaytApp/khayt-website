@@ -33,6 +33,7 @@ No CSS classes ship with this system — style via `var(--token)`.
 | Text | `--ink` `--ink-soft` `--muted` | headings/body, secondary prose, captions and mono lines |
 | Brand | `--brand` `--brand-2` `--ink-panel` `--on-brand` | fills, link text, the icon's navy, text on a brand fill |
 | Accent | `--amber` `--live` `--live-ink` | the filament orange (sparing), a live dot, that green as text |
+| Warning | `--callout` `--callout-ink` | a warning panel's fill and its text, with an `--amber` edge (help articles). Ink on fill 10.7:1 light, 12.2:1 dark |
 | Wash/tint | `--tint` `--tint-2` `--wash` `--wash-2` | icon plates, hover borders, pale panels |
 | Edges | `--line` `--line-soft` `--radius` | borders, hairlines, 16px corner |
 | Depth | `--shadow-sm` `--shadow-md` `--shadow-lg` | resting, hover, hero |

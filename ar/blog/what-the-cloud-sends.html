@@ -34,7 +34,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=f7bf4fb5dd">
+<link rel="stylesheet" href="/styles.css?v=e42e8092f4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -119,13 +119,13 @@
 
         <h3>1. Ciphertext the server cannot read</h3>
 
-        <p>Sync and team accounts. Your shop's data is encrypted on your own machine, with a sync passphrase that never leaves it, and the server stores the result. The server's copy is what lets a second machine catch up; it is not a copy anyone at the other end can open.</p>
+        <p>Sync and team accounts. Your shop's data is encrypted on your own machine, with a sync passphrase that never leaves it, and the server stores the result. The server's copy is what lets a second machine catch up; it is not a copy anyone at the other end can open. The server does keep each team member’s email address and role in readable form.</p>
 
         <p>The consequence follows from the design and is worth knowing before you switch it on: <strong>a lost passphrase cannot be reset for you.</strong> A recovery path that did not involve you would mean the server could read the data.</p>
 
         <h3>2. One link, to one person</h3>
 
-        <p>Customer order tracking, reviews, the storefront. These send something small and specific to someone you chose: the stage of one order to the customer you sent that order's link to; a star rating and comment back from them; the products and prices you deliberately published on a page that is meant to be public.</p>
+        <p>Customer order tracking, reviews, the storefront. These send something small and specific to someone you chose: one order's details and stage, the customer's email address, its payment link, messages and photos, to the customer you sent that order's link to (the privacy policy lists them); a star rating and comment back from them; the products and prices you deliberately published on a page that is meant to be public.</p>
 
         <p>Nothing here reaches beyond the thing you shared. The customer following an order sees that order.</p>
 
@@ -156,13 +156,13 @@
 
         <h3>١. نص مشفّر لا يستطيع الخادم قراءته</h3>
 
-        <p>المزامنة وحسابات الفريق. تُشفَّر بيانات مطبعتك على جهازك نفسه بعبارة مرور لا تغادره أبداً، ويخزّن الخادم الناتج. نسخة الخادم هي ما يسمح لجهاز ثانٍ باللحاق، وليست نسخة يستطيع أحد في الطرف الآخر فتحها.</p>
+        <p>المزامنة وحسابات الفريق. تُشفَّر بيانات مطبعتك على جهازك نفسه بعبارة مرور لا تغادره أبداً، ويخزّن الخادم الناتج. نسخة الخادم هي ما يسمح لجهاز ثانٍ باللحاق، وليست نسخة يستطيع أحد في الطرف الآخر فتحها. لكن الخادم يحتفظ ببريد كل عضو في الفريق ودوره بصيغة مقروءة.</p>
 
         <p>والنتيجة تترتّب على التصميم مباشرة، ويجدر معرفتها قبل التشغيل: <strong>عبارة المرور المفقودة لا يمكن إعادة تعيينها نيابةً عنك.</strong> فمسار استرداد لا يمرّ بك يعني أن الخادم قادر على قراءة البيانات.</p>
 
         <h3>٢. رابط واحد، إلى شخص واحد</h3>
 
-        <p>تتبّع طلبات العملاء والتقييمات وواجهة المتجر. هذه تُرسل شيئاً صغيراً محدّداً إلى شخص اخترته: مرحلة طلب واحد إلى العميل الذي أرسلت إليه رابط ذلك الطلب؛ وتقييماً بالنجوم وتعليقاً يعودان منه؛ والمنتجات والأسعار التي نشرتها عمداً على صفحة يُقصد بها أن تكون عامة.</p>
+        <p>تتبّع طلبات العملاء والتقييمات وواجهة المتجر. هذه تُرسل شيئاً صغيراً محدّداً إلى شخص اخترته: تفاصيل طلب واحد ومرحلته، وبريد العميل الإلكتروني، ورابط الدفع، والرسائل والصور، إلى العميل الذي أرسلت إليه رابط ذلك الطلب (وسياسة الخصوصية تسردها)؛ وتقييماً بالنجوم وتعليقاً يعودان منه؛ والمنتجات والأسعار التي نشرتها عمداً على صفحة يُقصد بها أن تكون عامة.</p>
 
         <p>ولا شيء هنا يتجاوز ما شاركته. فالعميل الذي يتابع طلباً يرى ذلك الطلب.</p>
 
@@ -209,6 +209,7 @@
           <a href="/ar/services.html" data-i18n="nav.services">الأسعار</a>
           <a href="/ar/blog/" data-i18n="nav.blog">المدوّنة</a>
           <a href="/ar/connectors/" data-i18n="foot.orca">إضافة OrcaSlicer</a>
+          <a href="/ar/help/" data-i18n="foot.help">مركز المساعدة</a>
           <a href="/ar/#download" data-i18n="nav.download">تحميل</a>
         </div>
         <div class="foot-col">
@@ -235,7 +236,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=117116120c"></script>
+<script src="/site.js?v=faa46c8294"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
