@@ -35,9 +35,11 @@ const FILES = [
   'index.html', 'services.html',
   '404.html', 'success.html', 'cancel.html', 'failure.html',
   'privacy/index.html', 'terms/index.html',
+  's/index.html',        // what a spool label's link shows on a phone without Khayt
   // Scripts and styles the pages load
   'app.js', 'data.js', 'render.js', 'site.js', 'services.js', 'styles.css',
   'blog/posts.js',
+  'spool-link.js',       // 404.html loads it: /s/<spoolId> has no file, so it sends the visitor to /s/
   // Icons and social cards. og-image-mark.png is not linked from any page
   // today, but it has been served at that URL and may be shared elsewhere.
   'favicon.ico', 'khayt-apple-icon.png', 'khayt-favicon-16.png',
@@ -47,6 +49,10 @@ const FILES = [
   'robots.txt', 'sitemap.xml', 'blog/feed.xml',
   'releases.json',      // fetched by app.js for the release list
   'mac/appcast.xml',    // the Sparkle update feed — the Mac app polls this URL
+  // Apple reads this to hand https://khaytapp.com/s/<spoolId> (a spool label's
+  // NFC link) to the iPhone app. No extension, by Apple's rule. It is a
+  // dot-folder: the upload step keeps it because include-hidden-files is true.
+  '.well-known/apple-app-site-association',
   'CNAME',
 ];
 
