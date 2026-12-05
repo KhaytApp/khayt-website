@@ -112,6 +112,11 @@
      orange there, 8.5:1. Where it is a FILL under white text (the services
      page's primary button) that rule names #ad4a0b itself. */
   --amber:      light-dark(#ad4a0b, #f2a541); /* sparing  5.58 / 8.5:1     */
+  /* A warning panel: the filament orange as a background, with its own ink.
+     --callout-ink on --callout: 10.7:1 light, 12.2:1 dark; the --amber edge
+     on --callout: 5.1:1 light, 8.0:1 dark. */
+  --callout:     light-dark(#fdf3e6, #2e1b07);
+  --callout-ink: light-dark(#5c2a06, #fbd9a8);
   --live:       #1bb55c;   /* the DOT fill — decorative, any ratio is fine */
   /* --live is 2.69:1 on white, which is under what AA asks of the 12px
      assurance lines on the download cards. Same problem --amber already had
@@ -151,6 +156,7 @@
     --brand-2: #11509c; --brand-ink: #216dca; --navy-ink: #0a2a50;
     --tint: rgba(33,109,202,0.10); --tint-2: rgba(33,109,202,0.16);
     --wash: #eef4fc; --wash-2: #d6e4f5; --amber: #ad4a0b; --live-ink: #0d7a3c;
+    --callout: #fdf3e6; --callout-ink: #5c2a06;
     --line: rgba(16,20,23,0.10); --line-soft: rgba(16,20,23,0.06);
     --shadow-sm: 0 1px 2px rgba(16,28,36,0.06), 0 2px 6px rgba(16,28,36,0.05);
     --shadow-md: 0 10px 28px rgba(16,28,36,0.09), 0 3px 10px rgba(16,28,36,0.06);
@@ -163,6 +169,7 @@
       --brand-2: #6fb0ff; --brand-ink: #6fb0ff; --navy-ink: #eaf2fb;
       --tint: rgba(111,176,255,0.10); --tint-2: rgba(111,176,255,0.26);
       --wash: #0a2a50; --wash-2: #123056; --amber: #f2a541; --live-ink: #2fd07a;
+      --callout: #2e1b07; --callout-ink: #fbd9a8;
       --line: rgba(255,255,255,0.11); --line-soft: rgba(255,255,255,0.07);
       --shadow-sm: 0 1px 2px rgba(0,0,0,0.30); --shadow-md: 0 10px 28px rgba(0,0,0,0.34);
       --shadow-lg: 0 40px 90px rgba(0,0,0,0.46);
@@ -1945,3 +1952,89 @@ body.page .page-head .docs-tabs a[aria-current="page"] { background: var(--on-da
 /* The pinned "On this page" label is set like the eyebrow; Arabic letters join, so no tracking (as .eyebrow). */
 [dir="rtl"] .docs-toc > summary { letter-spacing: 0; }
 @media (max-width: 999px) { .post-body .docs-pager a { inline-size: 100%; } }
+
+/* ==========================================================================
+   Help centre (/help/): the index of topics, and the article page.
+   Figma: "Help centre — outline" (69:546) and "Help centre — article page" (71:614).
+   ========================================================================== */
+.hc-head { padding-block: clamp(96px, 11vw, 140px) clamp(28px, 3.4vw, 44px); background: var(--paper-2); }
+.hc-crumb { font-size: 14.5px; color: var(--muted); }
+.hc-crumb a { color: var(--brand-2); text-decoration: none; }
+.hc-crumb a:hover { text-decoration: underline; }
+.hc-crumb .sep { margin-inline: 8px; color: var(--muted); }
+body[dir="rtl"] .hc-crumb .sep { display: inline-block; transform: scaleX(-1); }
+.hc-head h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.035em; line-height: 1.06;
+  font-size: clamp(32px, 4.6vw, 54px); color: var(--ink); margin-top: 14px; text-wrap: balance; }
+body[dir="rtl"] .hc-head h1 { letter-spacing: 0; line-height: 1.3; }
+.hc-head .lede { margin-top: 16px; color: var(--ink-soft); max-width: calc(62 * var(--ch)); }
+.hc-applies { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 22px; }
+.hc-applies .k { font-size: 13px; font-weight: 600; color: var(--muted); }
+.hc-applies .when { font-size: 13.5px; color: var(--muted); margin-inline-start: 6px; }
+
+/* the index */
+.hc-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.hc-group { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px 28px; }
+.hc-group .n { font-family: var(--font-mono); font-size: 12.5px; color: var(--brand-ink); }
+.hc-group h2 { font-family: var(--font-display); font-size: 21px; font-weight: 800; color: var(--ink); margin-top: 8px; letter-spacing: -0.01em; }
+body[dir="rtl"] .hc-group h2 { letter-spacing: 0; }
+.hc-group ul { list-style: none; margin: 14px 0 0; padding: 0; }
+.hc-group li { margin-top: 8px; font-size: 15.5px; line-height: 1.5; }
+.hc-group li a { color: var(--brand-2); text-decoration: none; }
+.hc-group li a:hover { text-decoration: underline; }
+.hc-group .soon { margin-top: 14px; font-size: 14.5px; color: var(--muted); }
+.hc-group.is-empty { background: var(--paper-2); }
+.hc-more { margin-top: 34px; color: var(--muted); font-size: 15px; }
+.hc-more a { color: var(--brand-2); }
+@media (max-width: 980px) { .hc-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .hc-groups { grid-template-columns: 1fr; } }
+
+/* the article */
+.hc-layout { display: grid; grid-template-columns: minmax(0, 760px) 300px; gap: 72px; align-items: start; }
+.hc-main > * + * { margin-top: 26px; }
+.hc-main h2 { font-family: var(--font-display); font-size: clamp(21px, 2.4vw, 26px); font-weight: 800; color: var(--ink);
+  letter-spacing: -0.015em; margin-top: 44px; scroll-margin-top: 96px; }
+body[dir="rtl"] .hc-main h2 { letter-spacing: 0; }
+.hc-main p { color: var(--ink-soft); font-size: 17px; line-height: 1.72; text-wrap: pretty; }
+.hc-main strong { color: var(--ink); font-weight: 600; }
+.hc-before { background: var(--wash); border-radius: var(--radius); padding: 20px 24px 22px; }
+.hc-before h2 { font-family: var(--font-body); font-size: 16.5px; font-weight: 700; margin-top: 0; letter-spacing: 0; }
+.hc-before ul { margin: 10px 0 0; padding-inline-start: 20px; }
+.hc-before li { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; margin-top: 6px; }
+.hc-steps { list-style: none; margin: 0; padding: 0; counter-reset: hc-step; }
+.hc-steps > li { counter-increment: hc-step; display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: 16px; margin-top: 22px; }
+.hc-steps > li::before { content: counter(hc-step); grid-row: 1 / span 2; width: 32px; height: 32px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--brand); color: var(--on-brand); font-weight: 700; font-size: 14px; }
+.hc-steps .t { font-weight: 600; color: var(--ink); font-size: 16.5px; line-height: 1.5; padding-top: 4px; }
+.hc-steps p { font-size: 16.5px; margin-top: 4px; }
+.hc-callout { background: var(--callout); color: var(--callout-ink); border-inline-start: 4px solid var(--amber);
+  border-radius: 10px; padding: 18px 22px 20px; }
+.hc-main .hc-callout h2 { font-family: var(--font-body); font-size: 16.5px; font-weight: 700; color: var(--callout-ink); margin-top: 0; letter-spacing: 0; }
+.hc-main .hc-callout p { color: var(--callout-ink); font-size: 16px; margin-top: 6px; }
+.hc-main .hc-callout strong { color: inherit; font-weight: 700; }
+.hc-foot { border-top: 1px solid var(--line); padding-top: 22px; font-size: 15px; color: var(--muted); }
+.hc-main .hc-foot p { font-size: 15px; color: var(--muted); }
+.hc-foot a, .hc-main p a { color: var(--brand-2); }
+.hc-side { position: sticky; top: 100px; display: grid; gap: 30px; }
+.hc-side h2 { font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+body[dir="rtl"] .hc-side h2 { font-family: var(--font-ar); letter-spacing: 0; font-size: 13px; }
+.hc-side ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.hc-side li { margin-top: 7px; font-size: 14.5px; line-height: 1.5; }
+.hc-side li a { color: var(--ink-soft); text-decoration: none; }
+.hc-side li a:hover { color: var(--brand-2); }
+.hc-side li a[aria-current="page"] { color: var(--brand-2); font-weight: 600; }
+.hc-stuck { background: var(--paper-2); border-radius: var(--radius); padding: 18px 20px; }
+.hc-stuck h2 { font-family: var(--font-body); font-size: 15.5px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--ink); }
+body[dir="rtl"] .hc-stuck h2 { font-size: 15.5px; }
+.hc-stuck p { margin-top: 6px; font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
+.hc-stuck a { color: var(--brand-2); }
+.hc-toc-m { display: none; }
+@media (max-width: 900px) {
+  .hc-layout { grid-template-columns: 1fr; gap: 40px; }
+  .hc-side { position: static; }
+  .hc-side .hc-toc { display: none; }
+  .hc-toc-m { display: block; background: var(--paper-2); border-radius: 10px; padding: 12px 16px; }
+  .hc-toc-m summary { cursor: pointer; font-weight: 600; font-size: 14.5px; color: var(--ink); }
+  .hc-toc-m ul { list-style: none; margin: 8px 0 0; padding: 0; }
+  .hc-toc-m li { margin-top: 6px; font-size: 14.5px; }
+  .hc-toc-m a { color: var(--brand-2); text-decoration: none; }
+}

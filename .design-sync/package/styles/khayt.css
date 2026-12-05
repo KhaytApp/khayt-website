@@ -55,6 +55,11 @@
      orange there, 8.5:1. Where it is a FILL under white text (the services
      page's primary button) that rule names #ad4a0b itself. */
   --amber:      #ad4a0b; /* sparing  5.58 / 8.5:1     */
+  /* A warning panel: the filament orange as a background, with its own ink.
+     --callout-ink on --callout: 10.7:1 light, 12.2:1 dark; the --amber edge
+     on --callout: 5.1:1 light, 8.0:1 dark. */
+  --callout:     #fdf3e6;
+  --callout-ink: #5c2a06;
   --live:       #1bb55c;   /* the DOT fill — decorative, any ratio is fine */
   /* --live is 2.69:1 on white, which is under what AA asks of the 12px
      assurance lines on the download cards. Same problem --amber already had
@@ -93,27 +98,29 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --ink:       #eaf2fb;
-    --ink-soft:  #b3c8de;
-    --muted:     #8aa4c2;
-    --paper:     #06182f;
-    --paper-2:   #081e38;
-    --paper-3:   #0d2444;
-    --card:      #0d2444;
-    --brand-2:   #6fb0ff;
-    --brand-ink: #6fb0ff;
-    --navy-ink:  #eaf2fb;
-    --tint:      rgba(111,176,255,0.10);
-    --tint-2:    rgba(111,176,255,0.26);
-    --wash:      #0a2a50;
-    --wash-2:    #123056;
-    --amber:     #f2a541;
-    --live-ink:  #2fd07a;
-    --line:      rgba(255,255,255,0.11);
-    --line-soft: rgba(255,255,255,0.07);
-    --shadow-sm: 0 1px 2px rgba(0,0,0,0.30), 0 2px 6px rgba(0,0,0,0.20);
-    --shadow-md: 0 10px 28px rgba(0,0,0,0.34), 0 3px 10px rgba(0,0,0,0.22);
-    --shadow-lg: 0 40px 90px rgba(0,0,0,0.46), 0 12px 30px rgba(0,0,0,0.30);
+    --ink:         #eaf2fb;
+    --ink-soft:    #b3c8de;
+    --muted:       #8aa4c2;
+    --paper:       #06182f;
+    --paper-2:     #081e38;
+    --paper-3:     #0d2444;
+    --card:        #0d2444;
+    --brand-2:     #6fb0ff;
+    --brand-ink:   #6fb0ff;
+    --navy-ink:    #eaf2fb;
+    --tint:        rgba(111,176,255,0.10);
+    --tint-2:      rgba(111,176,255,0.26);
+    --wash:        #0a2a50;
+    --wash-2:      #123056;
+    --amber:       #f2a541;
+    --callout:     #2e1b07;
+    --callout-ink: #fbd9a8;
+    --live-ink:    #2fd07a;
+    --line:        rgba(255,255,255,0.11);
+    --line-soft:   rgba(255,255,255,0.07);
+    --shadow-sm:   0 1px 2px rgba(0,0,0,0.30), 0 2px 6px rgba(0,0,0,0.20);
+    --shadow-md:   0 10px 28px rgba(0,0,0,0.34), 0 3px 10px rgba(0,0,0,0.22);
+    --shadow-lg:   0 40px 90px rgba(0,0,0,0.46), 0 12px 30px rgba(0,0,0,0.30);
   }
 }
 
