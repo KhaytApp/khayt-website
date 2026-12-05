@@ -17,11 +17,11 @@
   // hold the account with, or the customer you sent a link to.
   var SENDS = [
     {
-      what: { en: 'Your shop’s data, encrypted on your machine first', ar: 'بيانات مطبعتك، مشفّرة على جهازك أولاً' },
+      what: { en: 'Your shop’s data, encrypted on your machine first', ar: 'بيانات ورشتك، مشفّرة على جهازك أولاً' },
       to:   { en: 'The sync server — which only ever holds ciphertext', ar: 'خادم المزامنة — ولا يحمل إلا نصاً مشفّراً' }
     },
     {
-      what: { en: 'The same encrypted shop data, shared with the staff you invite', ar: 'نفس بيانات المطبعة المشفّرة، مشتركة مع من تدعوهم' },
+      what: { en: 'The same encrypted shop data, shared with the staff you invite', ar: 'نفس بيانات الورشة المشفّرة، مشتركة مع من تدعوهم' },
       to:   { en: 'The sync server, and the people you gave a role to', ar: 'خادم المزامنة، ومن منحتهم دوراً' }
     },
     {
@@ -41,7 +41,7 @@
       to:   { en: 'Twilio, the WhatsApp Cloud API, Unifonic or your own webhook — your account, your choice', ar: 'Twilio أو WhatsApp Cloud API أو Unifonic أو ويب هوك خاص بك — حسابك واختيارك' }
     },
     {
-      what: { en: 'The question you typed and the shop figures needed to answer it', ar: 'السؤال الذي كتبته وأرقام المطبعة اللازمة للإجابة' },
+      what: { en: 'The question you typed and the shop figures needed to answer it', ar: 'السؤال الذي كتبته وأرقام الورشة اللازمة للإجابة' },
       to:   { en: 'The AI provider whose key you entered — the key itself stays on your machine', ar: 'مزوّد الذكاء الاصطناعي الذي أدخلت مفتاحه — والمفتاح نفسه يبقى على جهازك' }
     },
     {
@@ -58,15 +58,15 @@
     'sv.plans.eyebrow': { en: 'Plans', ar: 'الخطط' },
     'sv.plans.h2': { en: 'The prices are real. Nobody is being charged yet.', ar: 'الأسعار حقيقية. ولا أحد يُحاسَب بعد.' },
     'sv.plans.sub': { en: 'The desktop app is free forever and always will be — it is the hosted service, and only the hosted service, that Khayt charges for. Those prices are published now so nobody discovers one later, having built their shop on the assumption there wasn’t one.',
-                      ar: 'تطبيق سطح المكتب مجاني للأبد وسيبقى كذلك — فالخدمة المستضافة، وهي وحدها، ما يتقاضى خيط مقابلها. وهذه الأسعار تُنشر الآن كي لا يكتشفها أحد لاحقاً بعد أن يكون قد بنى مطبعته على افتراض أنها غير موجودة.' },
+                      ar: 'تطبيق سطح المكتب مجاني للأبد وسيبقى كذلك — فالخدمة المستضافة، وهي وحدها، ما يتقاضى خيط مقابلها. وهذه الأسعار تُنشر الآن كي لا يكتشفها أحد لاحقاً بعد أن يكون قد بنى ورشته على افتراض أنها غير موجودة.' },
     'sv.plans.monthly': { en: 'Monthly', ar: 'شهري' },
     'sv.plans.annual': { en: 'Annual', ar: 'سنوي' },
-    'sv.plans.perMonth': { en: 'per shop / month', ar: 'لكل مطبعة / شهرياً' },
-    'sv.plans.perYear': { en: 'per shop / year', ar: 'لكل مطبعة / سنوياً' },
+    'sv.plans.perMonth': { en: 'per shop / month', ar: 'لكل ورشة / شهرياً' },
+    'sv.plans.perYear': { en: 'per shop / year', ar: 'لكل ورشة / سنوياً' },
     'sv.plans.forever': { en: 'forever', ar: 'للأبد' },
     'sv.plans.freeNow': { en: 'Free forever — no account needed', ar: 'مجاني للأبد — بلا حساب' },
     'sv.plans.betaNow': { en: 'Free during beta — nothing is being charged', ar: 'مجاني أثناء التجربة — لا يُحصَّل شيء' },
-    'sv.plans.featured': { en: 'Most shops', ar: 'أغلب المطابع' },
+    'sv.plans.featured': { en: 'Most shops', ar: 'أغلب الورش' },
     'sv.plans.soon': { en: 'Not built yet', ar: 'لم يُبنَ بعد' },
     'sv.plans.fees': { en: 'Selling files (Creator and Studio): Khayt takes 0% commission. Buyers pay at your own Stripe, Lemon Squeezy or Gumroad checkout and the money goes to you; only that provider’s own fees apply. For comparison, as each site states it, checked on 6 November 2026: Cults3D pays designers 80% of the price before VAT; Printables Store takes a 20% fee; MakerWorld takes 10% of commercial-licence memberships, plus PayPal’s fees, and sells no single paid models. They can change these at any time.',
                        ar: 'بيع الملفات (المبدع والاستوديو): لا يأخذ خيط أي عمولة (0%). يدفع المشتري في صفحة الدفع الخاصة بك لدى Stripe أو Lemon Squeezy أو Gumroad ويصلك المال؛ ولا تنطبق إلا رسوم ذلك المزوّد نفسه. وللمقارنة، كما يذكر كل موقع، بتاريخ 6 نوفمبر 2026: يدفع Cults3D للمصمّمين 80% من السعر قبل الضريبة، ويأخذ متجر Printables رسماً قدره 20%، ويأخذ MakerWorld ‏10% من اشتراكات الترخيص التجاري إضافةً إلى رسوم PayPal، ولا يبيع نماذج مدفوعة منفردة. ويمكنهم تغيير ذلك في أي وقت.' },
@@ -88,7 +88,7 @@
 
     'sv.promise.t': { en: 'Off is the default, not a fallback', ar: 'الإيقاف هو الأصل، لا البديل' },
     'sv.promise.d': { en: 'Every service below ships switched off. A shop that never turns one on gets the whole app — queue, quoting, invoicing, inventory, analytics — running on its own machine, with no account to create and nothing leaving the building. Turning a service off again returns the app to exactly that.',
-                      ar: 'كل خدمة أدناه تأتي معطّلة. والمطبعة التي لا تشغّل أياً منها تحصل على التطبيق كاملاً — القائمة والتسعير والفوترة والمخزون والتحليلات — يعمل على جهازها، بلا حساب يُنشأ وبلا شيء يغادر المكان. وإطفاء خدمة يعيد التطبيق إلى هذا بالضبط.' },
+                      ar: 'كل خدمة أدناه تأتي معطّلة. والورشة التي لا تشغّل أياً منها تحصل على التطبيق كاملاً — القائمة والتسعير والفوترة والمخزون والتحليلات — يعمل على جهازها، بلا حساب يُنشأ وبلا شيء يغادر المكان. وإطفاء خدمة يعيد التطبيق إلى هذا بالضبط.' },
 
     'sv.list.eyebrow': { en: 'What’s on offer', ar: 'ما المتاح' },
     'sv.list.h2':  { en: 'Nine services, each on its own switch', ar: 'تسع خدمات، لكل منها مفتاحها' },

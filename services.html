@@ -172,7 +172,7 @@
           <p>The consequence worth knowing before you switch it on is the one that follows from the design: <strong>a lost passphrase cannot be reset for you.</strong> There is no recovery path that does not involve you, because a recovery path that did not would mean the server could read the data.</p>
         </div>
         <div data-lang="ar" hidden>
-          <p>المزامنة مشفّرة من طرف إلى طرف. تُشفَّر بيانات مطبعتك على جهازك نفسه بعبارة مرور لا تغادره أبداً، ويخزّن الخادم الناتج. هذا هو الترتيب كاملاً: نسخة الخادم هي ما يسمح لجهاز ثانٍ باللحاق، وليست نسخة يستطيع أحد في الطرف الآخر فتحها.</p>
+          <p>المزامنة مشفّرة من طرف إلى طرف. تُشفَّر بيانات ورشتك على جهازك نفسه بعبارة مرور لا تغادره أبداً، ويخزّن الخادم الناتج. هذا هو الترتيب كاملاً: نسخة الخادم هي ما يسمح لجهاز ثانٍ باللحاق، وليست نسخة يستطيع أحد في الطرف الآخر فتحها.</p>
           <p>والنتيجة التي يجدر معرفتها قبل التشغيل هي ما يترتب على هذا التصميم مباشرة: <strong>عبارة المرور المفقودة لا يمكن إعادة تعيينها نيابةً عنك.</strong> لا يوجد مسار استرداد لا يمرّ بك، لأن مساراً كهذا يعني أن الخادم قادر على قراءة البيانات.</p>
         </div>
       </div>
@@ -199,7 +199,7 @@
         <p>If you are weighing one of these up, the honest order is: run Khayt offline first, decide whether the thing you want is worth an account at all, and switch on only that one.</p>
       </div>
       <div data-lang="ar" hidden>
-        <p>السحابة موسومة بـ BETA في الصفحة الرئيسية وداخل التطبيق وهنا، والكلمة مقصودة حرفياً لا كإخلاء مسؤولية: هذه الخدمات أحدث من النواة العاملة دون اتصال، وتتغيّر بين الإصدارات، والمطبعة التي تحتاج دفترها أن يكون مملاً يجدر بها أن تشغّل النواة وتترك هذه الخدمات.</p>
+        <p>السحابة موسومة بـ BETA في الصفحة الرئيسية وداخل التطبيق وهنا، والكلمة مقصودة حرفياً لا كإخلاء مسؤولية: هذه الخدمات أحدث من النواة العاملة دون اتصال، وتتغيّر بين الإصدارات، والورشة التي تحتاج دفترها أن يكون مملاً يجدر بها أن تشغّل النواة وتترك هذه الخدمات.</p>
         <p>ولا يُحصَّل شيء اليوم: كل خطة مجانية ما دامت السحابة تجريبية، ولن تبدأ الفوترة قبل أن توجد وسيلة تحصيل أصلاً. أمّا مقارنة الأوضاع في الصفحة الرئيسية فشيء آخر تماماً — فهي تصف ما يعرضه كل <em>وضع</em> على جهازك، لا ما دفعت مقابله.</p>
         <p>وإن كنت توازن بين هذه الخدمات، فالترتيب الصادق هو: شغّل خيط دون اتصال أولاً، وقرّر إن كان ما تريده يستحق حساباً أصلاً، ثم شغّل ذلك وحده.</p>
       </div>
@@ -257,10 +257,10 @@
   </div>
 </footer>
 
-<script src="data.js?v=e7ee5d2610"></script>
+<script src="data.js?v=d2ee97d3a9"></script>
 <script src="render.js?v=bcee5a23c6"></script>
-<script src="services.js?v=6871a9a2da"></script>
-<script src="site.js?v=faa46c8294"></script>
+<script src="services.js?v=45ca9ddb94"></script>
+<script src="site.js?v=73848e9526"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

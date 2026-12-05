@@ -50,7 +50,7 @@
     },
     m: {
       en: 'Khayt for OrcaSlicer sends the plate you sliced straight to your shop’s inbox and shows your queue in a tab. It pairs on your own network.',
-      ar: 'خيط لبرنامج OrcaSlicer يرسل اللوح الذي قطّعته مباشرة إلى صندوق مطبعتك، ويعرض قائمة طلباتك في تبويب. ويقترن عبر شبكتك أنت.'
+      ar: 'خيط لبرنامج OrcaSlicer يرسل اللوح الذي قطّعته مباشرة إلى صندوق ورشتك، ويعرض قائمة طلباتك في تبويب. ويقترن عبر شبكتك أنت.'
     }
   },
   {
@@ -131,11 +131,11 @@
     },
     d: {
       en: 'Not Electron in a Mac costume: real Mac windows, the menu bar, Quick Look, Shortcuts. What it already does, what an alpha means for a shop’s book, and why the Windows and Linux app is not going anywhere.',
-      ar: 'ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر مطبعة، ولماذا لن يختفي تطبيق ويندوز ولينكس.'
+      ar: 'ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر ورشة، ولماذا لن يختفي تطبيق ويندوز ولينكس.'
     },
     m: {
       en: 'Not Electron in a Mac costume: real Mac windows, the menu bar, Quick Look, Shortcuts. What it already does, and what an alpha means for a shop’s book.',
-      ar: 'ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر مطبعة.'
+      ar: 'ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر ورشة.'
     }
   },
   {

@@ -3,18 +3,18 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-n5ZwRZH1dPshierZL8UkI66U4A93Z+Ji9MUlToRhlbM=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-vfbXOFTpl9RsllvYyp2XgVuNGzzYc6M0Mk/dgVf+IgM=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>مدوّنة خيط — ما الذي تغيّر في التطبيق، ولماذا</title>
-<meta name="description" content="ملاحظات الإصدارات، وما الذي تغيّر ولماذا، وكيف تعمل أجزاء خيط فعلياً — مكتوبة لمن يُدير مطبعة ثلاثية الأبعاد عليها.">
+<meta name="description" content="ملاحظات الإصدارات، وما الذي تغيّر ولماذا، وكيف تعمل أجزاء خيط فعلياً — مكتوبة لمن يُدير ورشة طباعة ثلاثية الأبعاد عليها.">
 <meta property="og:title" content="مدوّنة خيط — ما الذي تغيّر في التطبيق، ولماذا">
-<meta property="og:description" content="ملاحظات الإصدارات، وما الذي تغيّر ولماذا، وكيف تعمل أجزاء خيط فعلياً — مكتوبة لمن يُدير مطبعة ثلاثية الأبعاد عليها.">
+<meta property="og:description" content="ملاحظات الإصدارات، وما الذي تغيّر ولماذا، وكيف تعمل أجزاء خيط فعلياً — مكتوبة لمن يُدير ورشة طباعة ثلاثية الأبعاد عليها.">
 <meta property="og:image" content="https://khaytapp.com/og-image-ar.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="خيط، «مكتب واحد يُدير المطبعة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.">
+<meta property="og:image:alt" content="خيط، «مكتب واحد يُدير الورشة كاملة»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.">
 <meta property="og:url" content="https://khaytapp.com/ar/blog/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar">
@@ -43,7 +43,7 @@
   data-page-title-en="Khayt blog — what changed in the app, and why"
   data-page-title-ar="مدوّنة خيط — ما الذي تغيّر في التطبيق، ولماذا"
   data-page-desc-en="Release notes, what changed and why, and how Khayt's parts actually work — written for the people running a 3D print shop on it."
-  data-page-desc-ar="ملاحظات الإصدارات، وما الذي تغيّر ولماذا، وكيف تعمل أجزاء خيط فعلياً — مكتوبة لمن يُدير مطبعة ثلاثية الأبعاد عليها."></span>
+  data-page-desc-ar="ملاحظات الإصدارات، وما الذي تغيّر ولماذا، وكيف تعمل أجزاء خيط فعلياً — مكتوبة لمن يُدير ورشة طباعة ثلاثية الأبعاد عليها."></span>
 
 <header class="nav" id="nav">
   <div class="nav-in">
@@ -72,13 +72,13 @@
   <div class="wrap">
     <span class="eyebrow" data-i18n="bl.eyebrow">مدوّنة خيط</span>
     <h1 data-i18n="bl.h1">ما الذي تغيّر، ولماذا</h1>
-    <p class="lede" data-i18n="bl.lede">ملاحظات إصدارات مكتوبة كما ينبغي، وشروح للأجزاء التي يسهل الخطأ فيها — التسعير والضريبة وما تُرسله السحابة وماذا يعني وصف "ألفا" لدفتر مطبعة. ولا إعلانات بلا شيء صدر فعلاً.</p>
+    <p class="lede" data-i18n="bl.lede">ملاحظات إصدارات مكتوبة كما ينبغي، وشروح للأجزاء التي يسهل الخطأ فيها — التسعير والضريبة وما تُرسله السحابة وماذا يعني وصف "ألفا" لدفتر ورشة. ولا إعلانات بلا شيء صدر فعلاً.</p>
   </div>
 </section>
 
 <section class="section" style="padding-top:0">
   <div class="wrap">
-    <div class="post-list" id="postList"><!-- PRERENDER:postList:START --><a class="post-card" href="khayt-4-13.html"><div class="post-meta"><span class="tag">إصدار</span><time datetime="2026-12-03">3 ديسمبر 2026</time><span class="tag latest">الأحدث</span></div><h2>خيط 4.13 وماك beta.44: الرأس الصحيح، وإثبات بالفيديو</h2><p>«قطّع واطبع» يذهب الآن إلى الطابعة الصحيحة والرأس الذي يحمل الخيط، ويمكن حفظ الفيديو المتسارع للطباعة كإثبات، وتعرض كل طابعة كم مرة تنجح طباعاتها، ولا يُنشأ الطلب مرتين أبداً. في نسخة ماك التجريبية، وتطبيق ويندوز ولينكس، ونسخة الآيفون التجريبية.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="khayt-for-orcaslicer.html"><div class="post-meta"><span class="tag">إصدار</span><time datetime="2026-12-03">3 ديسمبر 2026</time></div><h2>خيط لبرنامج OrcaSlicer: قطّع، فيصل الملف إلى صندوقك</h2><p>إضافة لبرنامج OrcaSlicer ترسل اللوح الذي قطّعته للتو مباشرة إلى خيط، مع مدة الطباعة والغرامات، وتعرض قائمة طلباتك في تبويب. تقترن عبر شبكتك أنت، على ماك وويندوز ولينكس، ولا ترى أي عميل أبداً.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="khayt-4-11.html"><div class="post-meta"><span class="tag">تحديث</span><time datetime="2026-11-20">20 نوفمبر 2026</time></div><h2>خيط 4.11: صفحة واحدة للمهمة وتكاليف تُحسب مرة</h2><p>منذ 3 نوفمبر: انتقل تطبيق ويندوز ولينكس من 4.2 إلى 4.11، والنسخة التجريبية للماك من 19 إلى 42، واكتسب الآيفون العناية بالطابعات وصور الطبعات المنتهية. العمالة تُحسب مرة واحدة، والطابعة المشغولة تظهر مشغولة، ولا يرسل طبعة إلا من يحق له. وما نعمل عليه بعد ذلك.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="version-4.html"><div class="post-meta"><span class="tag">تحديث</span><time datetime="2026-11-03">3 نوفمبر 2026</time></div><h2>خيط 4: تسع لغات وHueForge ونموذج عرض سعر للمتجر</h2><p>بعد أسبوعين من النسخة التجريبية للماك: تطبيق ويندوز ولينكس صار الإصدار 4 أيضاً، والماك يتحدث تسع لغات واكتسب الخزنة ومكتبة جديدة ونموذج عرض سعر، وللخطط المدفوعة الآن شروطها.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="mac-beta.html"><div class="post-meta"><span class="tag">ماك</span><time datetime="2026-10-21">21 أكتوبر 2026</time></div><h2>خيط لماك صار إصداراً تجريبياً</h2><p>بعد ستة وثمانين إصدار ألفا، صار تطبيق ماك الأصلي إصداراً تجريبياً، وهو الآن خيط على ماك. ماذا تعني «تجريبي» هنا، وما مصير التطبيق العابر للمنصّات على ماك، والشيئان الصغيران اللذان يرسلهما التطبيق.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="mac-first.html"><div class="post-meta"><span class="tag">الاتجاه</span><time datetime="2026-09-18">18 سبتمبر 2026</time></div><h2>تطبيق ماك يتقدّم الآن، والنسخة العابرة للمنصّات تتبعه</h2><p>خيط لماك وتطبيق الآيفون المرافق هما وجهة العمل من الآن. وتطبيق ويندوز ولينكس يبقى مدعوماً ويأخذ المزايا نفسها — بعد أسابيع، لا أبداً. وهذا ما يعنيه ذلك إن كنت تشغّل خيط اليوم.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="native-mac-alpha.html"><div class="post-meta"><span class="tag">ماك</span><time datetime="2026-09-14">14 سبتمبر 2026</time></div><h2>خيط لماك، مبنيّ من جديد — أين وصل إصدار الألفا</h2><p>ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر مطبعة، ولماذا لن يختفي تطبيق ويندوز ولينكس.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="what-the-cloud-sends.html"><div class="post-meta"><span class="tag">السحابة</span><time datetime="2026-09-14">14 سبتمبر 2026</time></div><h2>ما تُرسله السحابة الاختيارية فعلياً</h2><p>"سحابي" ليس وصفاً واحداً. فبعض خدمات خيط التسع لا ترسل بيانات مقروءة أبداً، وبعضها يرسل رابطاً واحداً، وبعضها يخاطب حساباً فتحته أنت. إليك الفرق، خدمةً خدمة.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="khayt-3-7.html"><div class="post-meta"><span class="tag">إصدار</span><time datetime="2026-09-11">11 سبتمبر 2026</time></div><h2>خيط 3.7: تكاليف مقيسة، لا مخمَّنة</h2><p>نموذج تُسقطه على الحاسبة يصير عرض سعر؛ ومهمة منتهية تُبلّغ بالخيط والساعات التي استُهلكت فعلاً، فيصحّح التقدير التالي نفسه. وضريبة تتصرّف كما تتصرّف في بلدك، بثلاثين إعداداً جاهزاً.</p><span class="more">اقرأ المقال ←</span></a><!-- PRERENDER:postList:END --></div>
+    <div class="post-list" id="postList"><!-- PRERENDER:postList:START --><a class="post-card" href="khayt-4-13.html"><div class="post-meta"><span class="tag">إصدار</span><time datetime="2026-12-03">3 ديسمبر 2026</time><span class="tag latest">الأحدث</span></div><h2>خيط 4.13 وماك beta.44: الرأس الصحيح، وإثبات بالفيديو</h2><p>«قطّع واطبع» يذهب الآن إلى الطابعة الصحيحة والرأس الذي يحمل الخيط، ويمكن حفظ الفيديو المتسارع للطباعة كإثبات، وتعرض كل طابعة كم مرة تنجح طباعاتها، ولا يُنشأ الطلب مرتين أبداً. في نسخة ماك التجريبية، وتطبيق ويندوز ولينكس، ونسخة الآيفون التجريبية.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="khayt-for-orcaslicer.html"><div class="post-meta"><span class="tag">إصدار</span><time datetime="2026-12-03">3 ديسمبر 2026</time></div><h2>خيط لبرنامج OrcaSlicer: قطّع، فيصل الملف إلى صندوقك</h2><p>إضافة لبرنامج OrcaSlicer ترسل اللوح الذي قطّعته للتو مباشرة إلى خيط، مع مدة الطباعة والغرامات، وتعرض قائمة طلباتك في تبويب. تقترن عبر شبكتك أنت، على ماك وويندوز ولينكس، ولا ترى أي عميل أبداً.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="khayt-4-11.html"><div class="post-meta"><span class="tag">تحديث</span><time datetime="2026-11-20">20 نوفمبر 2026</time></div><h2>خيط 4.11: صفحة واحدة للمهمة وتكاليف تُحسب مرة</h2><p>منذ 3 نوفمبر: انتقل تطبيق ويندوز ولينكس من 4.2 إلى 4.11، والنسخة التجريبية للماك من 19 إلى 42، واكتسب الآيفون العناية بالطابعات وصور الطبعات المنتهية. العمالة تُحسب مرة واحدة، والطابعة المشغولة تظهر مشغولة، ولا يرسل طبعة إلا من يحق له. وما نعمل عليه بعد ذلك.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="version-4.html"><div class="post-meta"><span class="tag">تحديث</span><time datetime="2026-11-03">3 نوفمبر 2026</time></div><h2>خيط 4: تسع لغات وHueForge ونموذج عرض سعر للمتجر</h2><p>بعد أسبوعين من النسخة التجريبية للماك: تطبيق ويندوز ولينكس صار الإصدار 4 أيضاً، والماك يتحدث تسع لغات واكتسب الخزنة ومكتبة جديدة ونموذج عرض سعر، وللخطط المدفوعة الآن شروطها.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="mac-beta.html"><div class="post-meta"><span class="tag">ماك</span><time datetime="2026-10-21">21 أكتوبر 2026</time></div><h2>خيط لماك صار إصداراً تجريبياً</h2><p>بعد ستة وثمانين إصدار ألفا، صار تطبيق ماك الأصلي إصداراً تجريبياً، وهو الآن خيط على ماك. ماذا تعني «تجريبي» هنا، وما مصير التطبيق العابر للمنصّات على ماك، والشيئان الصغيران اللذان يرسلهما التطبيق.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="mac-first.html"><div class="post-meta"><span class="tag">الاتجاه</span><time datetime="2026-09-18">18 سبتمبر 2026</time></div><h2>تطبيق ماك يتقدّم الآن، والنسخة العابرة للمنصّات تتبعه</h2><p>خيط لماك وتطبيق الآيفون المرافق هما وجهة العمل من الآن. وتطبيق ويندوز ولينكس يبقى مدعوماً ويأخذ المزايا نفسها — بعد أسابيع، لا أبداً. وهذا ما يعنيه ذلك إن كنت تشغّل خيط اليوم.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="native-mac-alpha.html"><div class="post-meta"><span class="tag">ماك</span><time datetime="2026-09-14">14 سبتمبر 2026</time></div><h2>خيط لماك، مبنيّ من جديد — أين وصل إصدار الألفا</h2><p>ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر ورشة، ولماذا لن يختفي تطبيق ويندوز ولينكس.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="what-the-cloud-sends.html"><div class="post-meta"><span class="tag">السحابة</span><time datetime="2026-09-14">14 سبتمبر 2026</time></div><h2>ما تُرسله السحابة الاختيارية فعلياً</h2><p>"سحابي" ليس وصفاً واحداً. فبعض خدمات خيط التسع لا ترسل بيانات مقروءة أبداً، وبعضها يرسل رابطاً واحداً، وبعضها يخاطب حساباً فتحته أنت. إليك الفرق، خدمةً خدمة.</p><span class="more">اقرأ المقال ←</span></a><a class="post-card" href="khayt-3-7.html"><div class="post-meta"><span class="tag">إصدار</span><time datetime="2026-09-11">11 سبتمبر 2026</time></div><h2>خيط 3.7: تكاليف مقيسة، لا مخمَّنة</h2><p>نموذج تُسقطه على الحاسبة يصير عرض سعر؛ ومهمة منتهية تُبلّغ بالخيط والساعات التي استُهلكت فعلاً، فيصحّح التقدير التالي نفسه. وضريبة تتصرّف كما تتصرّف في بلدك، بثلاثين إعداداً جاهزاً.</p><span class="more">اقرأ المقال ←</span></a><!-- PRERENDER:postList:END --></div>
     <div class="blog-foot">
       <a class="feed-link" href="/blog/feed.xml">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.2" cy="17.8" r="2.2"/><path d="M4 10.2v3a6.6 6.6 0 0 1 6.6 6.6h3A9.6 9.6 0 0 0 4 10.2z"/><path d="M4 4v3a12.8 12.8 0 0 1 12.8 12.8h3A15.8 15.8 0 0 0 4 4z"/></svg>
@@ -96,7 +96,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/ar/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لمطابع الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
+        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
         <p class="ar-sub">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -130,7 +130,7 @@
   </div>
 </footer>
 
-<script src="/blog/posts.js?v=da7b95252f"></script>
+<script src="/blog/posts.js?v=7706254b92"></script>
 <script src="/render.js?v=bcee5a23c6"></script>
 <script>
 (function () {
@@ -139,7 +139,7 @@
     'bl.eyebrow': { en: 'Khayt blog', ar: 'مدوّنة خيط' },
     'bl.h1':      { en: 'What changed, and why', ar: 'ما الذي تغيّر، ولماذا' },
     'bl.lede':    { en: 'Release notes written out properly, and explanations of the parts that are easy to get wrong — pricing, tax, what the cloud sends, what an alpha means for a shop’s book. No announcements without a thing that shipped.',
-                    ar: 'ملاحظات إصدارات مكتوبة كما ينبغي، وشروح للأجزاء التي يسهل الخطأ فيها — التسعير والضريبة وما تُرسله السحابة وماذا يعني وصف "ألفا" لدفتر مطبعة. ولا إعلانات بلا شيء صدر فعلاً.' },
+                    ar: 'ملاحظات إصدارات مكتوبة كما ينبغي، وشروح للأجزاء التي يسهل الخطأ فيها — التسعير والضريبة وما تُرسله السحابة وماذا يعني وصف "ألفا" لدفتر ورشة. ولا إعلانات بلا شيء صدر فعلاً.' },
     'bl.note':    { en: 'Every dated post is dated by the release it describes, not by when it was written. The full machine-readable changelog lives with the releases on GitHub.',
                     ar: 'كل مقال مؤرَّخ بتاريخ الإصدار الذي يصفه، لا بتاريخ كتابته. وسجل التغييرات الكامل موجود مع الإصدارات على GitHub.' },
     'bl.more':    { en: 'Read the post →', ar: 'اقرأ المقال ←' },
@@ -163,7 +163,7 @@
   document.addEventListener('khayt:lang', render);
 })();
 </script>
-<script src="/site.js?v=faa46c8294"></script>
+<script src="/site.js?v=73848e9526"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

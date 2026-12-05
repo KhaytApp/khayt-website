@@ -73,7 +73,7 @@
   data-page-title-en="Khayt for OrcaSlicer: slice, and it is in your inbox — Khayt"
   data-page-title-ar="خيط لبرنامج OrcaSlicer: قطّع، فيصل الملف إلى صندوقك — خيط"
   data-page-desc-en="Khayt for OrcaSlicer sends the plate you sliced straight to your shop’s inbox and shows your queue in a tab. It pairs on your own network."
-  data-page-desc-ar="خيط لبرنامج OrcaSlicer يرسل اللوح الذي قطّعته مباشرة إلى صندوق مطبعتك، ويعرض قائمة طلباتك في تبويب. ويقترن عبر شبكتك أنت."></span>
+  data-page-desc-ar="خيط لبرنامج OrcaSlicer يرسل اللوح الذي قطّعته مباشرة إلى صندوق ورشتك، ويعرض قائمة طلباتك في تبويب. ويقترن عبر شبكتك أنت."></span>
 
 <header class="nav" id="nav">
   <div class="nav-in">
@@ -134,7 +134,7 @@
         <p>This first version works on your own network. Sending from outside the shop, and connectors for other apps such as couriers and online stores, are built but not switched on yet. They will be switched on only once the privacy policy describes them.</p>
       </div>
       <div class="post-body" data-lang="ar" hidden>
-        <p>حتى الآن كان الملف المقطَّع يصل إلى خيط يدوياً: تصدّره، ثم تبحث عنه، ثم تسحبه. ومن هذا الأسبوع يستطيع OrcaSlicer أن يسلّمه بنفسه. <strong>خيط لبرنامج OrcaSlicer</strong> إضافة صغيرة ترسل اللوح الذي قطّعته للتو إلى مطبعتك، وتعرض قائمة طلبات مطبعتك داخل برنامج التقطيع. وتعمل مع خيط على ماك وويندوز ولينكس.</p>
+        <p>حتى الآن كان الملف المقطَّع يصل إلى خيط يدوياً: تصدّره، ثم تبحث عنه، ثم تسحبه. ومن هذا الأسبوع يستطيع OrcaSlicer أن يسلّمه بنفسه. <strong>خيط لبرنامج OrcaSlicer</strong> إضافة صغيرة ترسل اللوح الذي قطّعته للتو إلى ورشتك، وتعرض قائمة طلبات ورشتك داخل برنامج التقطيع. وتعمل مع خيط على ماك وويندوز ولينكس.</p>
 
         <h2>ماذا تفعل</h2>
         <p><strong>ترسل الملف المقطَّع.</strong> حين تقطّع لوحاً، ترسله الإضافة إلى صندوق <strong>«من برنامج التقطيع»</strong> في خيط، مع مدة الطباعة وغرامات الخيط. ويقرأ خيط الاثنين من الملف نفسه. ولا يصبح شيء طلباً ولا تبدأ طباعة من تلقاء نفسها: تفتح الصندوق وتختار أن تضيف الملف إلى مكتبتك، أو تبدأ طلباً أو عرض سعر، أو تتجاهله.</p>
@@ -156,7 +156,7 @@
         <p>يستطيع خيط أيضاً أن يقبل ملفاً من برنامج تقطيع يعرف كيف يرفع إلى خادم طباعة من نوع OctoPrint. والمفتاح نفسه، <strong>«قبول الملفات من برامج التقطيع»</strong>، يكفي: أعطِ برنامج التقطيع العنوان والمفتاح اللذين يعرضهما خيط، فتصل ملفاته إلى الصندوق نفسه. وهو متوقّف حتى تشغّله، ولا يأخذ إلا الملفات المقطَّعة، ولا يبدأ طباعة أبداً. وهذه الطريقة ترسل الملفات فقط؛ أمّا تبويب قائمة الطلبات فيحتاج إلى الإضافة.</p>
 
         <h2>ما التالي</h2>
-        <p>هذا الإصدار الأول يعمل على شبكتك أنت. أمّا الإرسال من خارج المطبعة، والموصِّلات لتطبيقات أخرى مثل شركات الشحن والمتاجر الإلكترونية، فمبنية لكنها لم تُشغَّل بعد. ولن تُشغَّل إلا حين تصفها سياسة الخصوصية.</p>
+        <p>هذا الإصدار الأول يعمل على شبكتك أنت. أمّا الإرسال من خارج الورشة، والموصِّلات لتطبيقات أخرى مثل شركات الشحن والمتاجر الإلكترونية، فمبنية لكنها لم تُشغَّل بعد. ولن تُشغَّل إلا حين تصفها سياسة الخصوصية.</p>
       </div>
     </div>
 
@@ -212,7 +212,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="../site.js?v=faa46c8294"></script>
+<script src="../site.js?v=73848e9526"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
