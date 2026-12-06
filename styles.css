@@ -2011,6 +2011,8 @@ body[dir="rtl"] .hc-main h2 { letter-spacing: 0; }
 .hc-list { margin: 0; padding-inline-start: 22px; }
 .hc-list li { color: var(--ink-soft); font-size: 16.5px; line-height: 1.65; margin-top: 8px; }
 .hc-main code { font-family: var(--font-mono); font-size: .9em; background: var(--paper-2); border-radius: 5px; padding: 1px 5px; }
+/* Code is Latin and left-to-right even inside Arabic text: without this, "http://" reads "//:http". */
+.hc-main code, .hc-main bdi { direction: ltr; unicode-bidi: isolate; }
 .hc-callout { background: var(--callout); color: var(--callout-ink); border-inline-start: 4px solid var(--amber);
   border-radius: 10px; padding: 18px 22px 20px; }
 .hc-main .hc-callout h2 { font-family: var(--font-body); font-size: 16.5px; font-weight: 700; color: var(--callout-ink); margin-top: 0; letter-spacing: 0; }
