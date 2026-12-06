@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<title>From order to queue to delivery — Khayt</title>
+<meta name="description" content="The stages a Khayt job moves through, from quote to handed over, how to move it on the Mac, Windows or Linux, and what happens at each step.">
+<meta property="og:title" content="From order to queue to delivery — Khayt">
+<meta property="og:description" content="The stages a Khayt job moves through, from quote to handed over, how to move it on the Mac, Windows or Linux, and what happens at each step.">
+<meta property="og:image" content="https://khaytapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
+<meta property="og:url" content="https://khaytapp.com/help/order-flow/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khayt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2a50">
+<link rel="canonical" href="https://khaytapp.com/help/order-flow/">
+<link rel="alternate" hreflang="en" href="https://khaytapp.com/help/order-flow/">
+<link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/order-flow/">
+<link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/order-flow/">
+<link rel="alternate" type="application/atom+xml" title="Khayt blog" href="../../blog/feed.xml">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../khayt-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../khayt-favicon-16.png">
+<link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
+<link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
+<link rel="stylesheet" href="../../styles.css?v=f4f2fd2200">
+</head>
+<body class="page">
+
+<a class="skip-link" href="#top" data-i18n="a11y.skip">Skip to content</a>
+
+<span hidden
+  data-page-title-en="From order to queue to delivery — Khayt"
+  data-page-title-ar="من الطلب إلى الطابور إلى التسليم — خيط"
+  data-page-desc-en="The stages a Khayt job moves through, from quote to handed over, how to move it on the Mac, Windows or Linux, and what happens at each step."
+  data-page-desc-ar="المراحل التي يمر بها الطلب في خيط، من عرض السعر إلى التسليم، وكيف تنقله على ماك أو ويندوز أو لينكس، وما يحدث في كل خطوة."></span>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../../#screens" data-i18n="nav.screens">Screens</a>
+      <a href="../../#modes" data-i18n="nav.modes">Modes</a>
+      <a href="../../#features" data-i18n="nav.features">Features</a>
+      <a href="../../#languages" data-i18n="nav.languages">Languages</a>
+      <a href="../../services.html" data-i18n="nav.services">Pricing</a>
+      <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+      <a href="../../#download" data-i18n="nav.download">Download</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
+      <button class="lang-toggle" id="navLang"><span aria-hidden="true">🌐</span> <span class="sr-only">Switch language to </span><span lang="ar">العربية</span></button>
+      <a href="../../#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm" data-i18n="nav.download">Download</span></a>
+      <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+
+<main id="top">
+
+<section class="hc-head">
+  <div class="wrap">
+    <p class="hc-crumb" data-lang="en"><a href="../">Help centre</a><span class="sep" aria-hidden="true">›</span>Quotes and orders</p>
+    <p class="hc-crumb" data-lang="ar" hidden><a href="../">مركز المساعدة</a><span class="sep" aria-hidden="true">›</span>عروض الأسعار والطلبات</p>
+    <h1 data-lang="en">From order to queue to delivery</h1>
+    <h1 data-lang="ar" hidden>من الطلب إلى الطابور إلى التسليم</h1>
+    <p class="lede" data-lang="en">Every job moves through the same stages. Khayt shows the next step on each one, so moving a job on is usually one click.</p>
+    <p class="lede" data-lang="ar" hidden>يمر كل طلب بالمراحل نفسها. ويعرض خيط الخطوة التالية في كل مرحلة، فنقل الطلب غالباً نقرة واحدة.</p>
+    <div class="hc-applies"><span class="k" data-lang="en">Applies to</span><span class="k" data-lang="ar" hidden>ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Mac</span><span data-lang="ar" hidden>ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Windows and Linux</span><span data-lang="ar" hidden>ويندوز ولينكس</span></span><span class="when" data-lang="en">· Updated 6 December 2026</span><span class="when" data-lang="ar" hidden>· آخر تحديث 6 ديسمبر 2026</span></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(36px,4.5vw,56px)">
+  <div class="wrap">
+  <div class="hc-layout" data-lang="en">
+      <div class="hc-main">
+        <details class="hc-toc-m"><summary>On this page</summary><ul><li><a href="#before-en">Before you start</a></li><li><a href="#stages-en">The stages, and the next step on each</a></li><li><a href="#move-en">Moving a job</a></li><li><a href="#complete-en">When a job is completed</a></li><li><a href="#ship-en">Shipping</a></li><li><a href="#printer-en">Sending to a printer doesn’t move the job</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-en">Before you start</h2><ul><li>A job: see <a href="../job/">Create a job or a quote</a>.</li></ul></div>
+        <h2 id="stages-en">The stages, and the next step on each</h2>
+        <ol class="hc-steps">
+          <li><span class="t">Quote</span><p><strong>Send quote</strong>, then <strong>Take job</strong> when the customer agrees. It moves to Pending.</p></li>
+          <li><span class="t">Pending</span><p><strong>Start printing</strong>. It moves to Printing, and the job’s timer starts.</p></li>
+          <li><span class="t">Printing</span><p><strong>Mark printed</strong> when the parts are off the printer. It moves to Post-Processing.</p></li>
+          <li><span class="t">Post-Processing</span><p><strong>Send to check</strong> when the finishing is done. It moves to QC.</p></li>
+          <li><span class="t">QC</span><p><strong>Mark ready</strong> if it passes; a failed check sends it back to Post-Processing. Khayt asks for the actual print time and filament used, and the job becomes Completed.</p></li>
+          <li><span class="t">Completed</span><p><strong>Hand over</strong> when the customer collects it, or ship it. Then <strong>Record payment</strong> if money is still owed.</p></li>
+        </ol>
+        <h2 id="move-en">Moving a job</h2>
+        <ul class="hc-list"><li><strong>On the board:</strong> drag the card to another column, in both apps.</li><li><strong>On the job’s page:</strong> the button for the next step. On Windows and Linux, open the page from the job’s ⋯ menu.</li><li><strong>On the Mac:</strong> the Job menu has every stage by name, and Move Along (⌘→) and Move Back (⌘←).</li><li><strong>Put on hold</strong> pauses a job at any stage; <strong>Resume</strong> sends it back where it was, and moves the due date by the days it was held.</li></ul>
+        <h2 id="complete-en">When a job is completed</h2>
+        <p>Khayt fixes the job’s cost and takes the filament off the spools: see <a href="../spools/">Track filament spools</a>. If you have set them up, it can also email the customer, post to Telegram or send a webhook on a move.</p>
+        <h2 id="ship-en">Shipping</h2>
+        <p>Choose <strong>Ship</strong> on a completed job, then the carrier, the service and the tracking number. Shipped and Delivered are dates on the completed job, not columns you drag to. If the carrier sends updates, “in transit” marks the job shipped and “delivered” marks it delivered.</p>
+        <div class="hc-callout" role="note"><h2 id="printer-en">Sending to a printer doesn’t move the job</h2><p><strong>Send to printer…</strong> on the Mac and <strong>Slice &amp; print</strong> on Windows and Linux record which machine prints the job, but leave it where it is. A finished print doesn’t move it either: use Start printing and Mark printed.</p></div>
+        <div class="hc-foot"><p>Something wrong or missing on this page? Tell us in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> or on <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">← All help topics</a></p></div>
+      </div>
+      <aside class="hc-side" aria-label="About this page">
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">On this page</h2><ul><li><a href="#before-en">Before you start</a></li><li><a href="#stages-en">The stages, and the next step on each</a></li><li><a href="#move-en">Moving a job</a></li><li><a href="#complete-en">When a job is completed</a></li><li><a href="#ship-en">Shipping</a></li><li><a href="#printer-en">Sending to a printer doesn’t move the job</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">In this topic</h2><ul><li><a href="../job/">Create a job or a quote</a></li><li><a href="../quote/">Send a quote and get it approved</a></li><li><a href="../payment/">Record a payment or a deposit</a></li><li><a href="./" aria-current="page">From order to queue to delivery</a></li></ul></nav>
+        <div class="hc-stuck"><h2>Still stuck?</h2><p>Ask in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, or open an issue on GitHub. Say which app and version you use.</p></div>
+      </aside>
+    </div>
+  <div class="hc-layout" data-lang="ar" hidden>
+      <div class="hc-main">
+        <details class="hc-toc-m"><summary>في هذه الصفحة</summary><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#stages-ar">المراحل، والخطوة التالية في كل منها</a></li><li><a href="#move-ar">نقل الطلب</a></li><li><a href="#complete-ar">حين يكتمل الطلب</a></li><li><a href="#ship-ar">الشحن</a></li><li><a href="#printer-ar">الإرسال إلى الطابعة لا ينقل الطلب</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-ar">قبل أن تبدأ</h2><ul><li>طلب: انظر <a href="../job/">إنشاء طلب أو عرض سعر</a>.</li></ul></div>
+        <h2 id="stages-ar">المراحل، والخطوة التالية في كل منها</h2>
+        <ol class="hc-steps">
+          <li><span class="t">عرض سعر</span><p><strong>أرسل عرض السعر</strong>، ثم <strong>اعتمد الطلب</strong> حين يوافق العميل. فينتقل إلى «بانتظار».</p></li>
+          <li><span class="t">بانتظار</span><p><strong>ابدأ الطباعة</strong>. فينتقل إلى «قيد الطباعة»، ويبدأ مؤقّت الطلب.</p></li>
+          <li><span class="t">قيد الطباعة</span><p><strong>تمت الطباعة</strong> حين تخرج القطع من الطابعة. فينتقل إلى «ما بعد الطباعة».</p></li>
+          <li><span class="t">ما بعد الطباعة</span><p><strong>أرسل للفحص</strong> حين ينتهي التشطيب. فينتقل إلى «مراقبة الجودة».</p></li>
+          <li><span class="t">مراقبة الجودة</span><p><strong>جاهز</strong> إن اجتاز الفحص؛ والفحص الفاشل يعيده إلى «ما بعد الطباعة». ويسألك خيط عن وقت الطباعة الفعلي والخيط المستخدم، فيصبح الطلب «مكتمل».</p></li>
+          <li><span class="t">مكتمل</span><p><strong>سلِّم</strong> حين يستلمه العميل، أو اشحنه. ثم <strong>سجّل دفعة</strong> إن بقي مبلغ مستحق.</p></li>
+        </ol>
+        <h2 id="move-ar">نقل الطلب</h2>
+        <ul class="hc-list"><li><strong>على اللوحة:</strong> اسحب البطاقة إلى عمود آخر، في التطبيقين.</li><li><strong>في صفحة الطلب:</strong> زر الخطوة التالية. وعلى ويندوز ولينكس، افتح الصفحة من قائمة ⋯ في الطلب.</li><li><strong>على ماك:</strong> في قائمة «الطلب» كل مرحلة باسمها، و«تقديم» (⌘→) و«إرجاع» (⌘←).</li><li><strong>إيقاف مؤقت</strong> يوقف الطلب في أي مرحلة؛ و<strong>استئناف</strong> يعيده إلى حيث كان، ويؤخّر موعد التسليم بعدد أيام التوقف.</li></ul>
+        <h2 id="complete-ar">حين يكتمل الطلب</h2>
+        <p>يثبّت خيط تكلفة الطلب ويخصم الخيط من البكرات: انظر <a href="../spools/">تتبّع بكرات الخيط</a>. وإن ضبطتها، فيمكنه أيضاً مراسلة العميل بالبريد، أو النشر في Telegram، أو إرسال webhook عند النقل.</p>
+        <h2 id="ship-ar">الشحن</h2>
+        <p>اختر <strong>شحن</strong> في طلب مكتمل، ثم شركة الشحن، والخدمة، ورقم التتبّع. و«تم الشحن» و«تم التسليم» تاريخان على الطلب المكتمل، لا عمودان تسحب إليهما. وإن أرسلت شركة الشحن تحديثات، فـ«قيد النقل» يسِم الطلب مشحوناً، و«تم التسليم» يسِمه مسلَّماً.</p>
+        <div class="hc-callout" role="note"><h2 id="printer-ar">الإرسال إلى الطابعة لا ينقل الطلب</h2><p><strong>«إرسال إلى الطابعة»</strong> على ماك و<strong>«قطّع واطبع»</strong> على ويندوز ولينكس يسجّلان الآلة التي تطبع الطلب، لكنهما يُبقيانه في مكانه. ولا ينقله انتهاء الطباعة أيضاً: استخدم «ابدأ الطباعة» و«تمت الطباعة».</p></div>
+        <div class="hc-foot"><p>هل في هذه الصفحة خطأ أو نقص؟ أخبرنا في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> أو على <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">كل موضوعات المساعدة →</a></p></div>
+      </div>
+      <aside class="hc-side" aria-label="عن هذه الصفحة">
+        <nav class="hc-toc" aria-labelledby="toc-ar"><h2 id="toc-ar">في هذه الصفحة</h2><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#stages-ar">المراحل، والخطوة التالية في كل منها</a></li><li><a href="#move-ar">نقل الطلب</a></li><li><a href="#complete-ar">حين يكتمل الطلب</a></li><li><a href="#ship-ar">الشحن</a></li><li><a href="#printer-ar">الإرسال إلى الطابعة لا ينقل الطلب</a></li></ul></nav>
+        <nav aria-labelledby="topic-ar"><h2 id="topic-ar">في هذا الموضوع</h2><ul><li><a href="../job/">إنشاء طلب أو عرض سعر</a></li><li><a href="../quote/">إرسال عرض سعر واعتماده</a></li><li><a href="../payment/">تسجيل دفعة أو عربون</a></li><li><a href="./" aria-current="page">من الطلب إلى الطابور إلى التسليم</a></li></ul></nav>
+        <div class="hc-stuck"><h2>ما زلت عالقاً؟</h2><p>اسأل في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>، أو افتح بلاغاً على GitHub. واذكر التطبيق الذي تستخدمه وإصداره.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+        <p data-i18n="foot.desc">The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.</p>
+        <p class="ar-sub">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h2 data-i18n="foot.product">Product</h2>
+          <a href="../../#screens" data-i18n="nav.screens">Screens</a>
+          <a href="../../#features" data-i18n="nav.features">Features</a>
+          <a href="../../#beta" data-i18n="nav.beta">Cloud</a>
+          <a href="../../services.html" data-i18n="nav.services">Pricing</a>
+          <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+          <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer plugin</a>
+          <a href="../../help/" data-i18n="foot.help">Help centre</a>
+          <a href="../../#download" data-i18n="nav.download">Download</a>
+        </div>
+        <div class="foot-col">
+          <h2 data-i18n="foot.project">Project</h2>
+          <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener" data-i18n="foot.releases">Releases</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener" data-i18n="foot.community">Community</a>
+          <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">Sponsor</a>
+          <a href="../../#open-source" data-i18n="foot.license">License</a>
+          <a href="../../privacy/" data-i18n="foot.privacy">Privacy</a>
+          <a href="../../terms/" data-i18n="foot.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="foot.made">Made with ♥ for the 3D printing community · Built with the help of AI</span>
+      <span>FSL-1.1-Apache-2.0 · © 2026 Khayt</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=73848e9526"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
+</body>
+</html>
