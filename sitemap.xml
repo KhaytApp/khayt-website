@@ -348,6 +348,38 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/help/install/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/install/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/install/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/help/sample/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/sample/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/sample/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/help/setup/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/setup/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/setup/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/help/updates/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/updates/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/updates/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/connectors/help/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/connectors/help/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/connectors/help/"/>
@@ -503,6 +535,38 @@
     <loc>https://khaytapp.com/ar/help/phone-cant-find-mac/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/phone-cant-find-mac/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/phone-cant-find-mac/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/install/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/install/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/install/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/sample/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/sample/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/sample/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/setup/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/setup/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/setup/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/updates/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/updates/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/updates/"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
