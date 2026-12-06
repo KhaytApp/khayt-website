@@ -404,6 +404,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/help/iphone-away/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/iphone-away/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/iphone-away/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/help/notifications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/notifications/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/notifications/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/connectors/help/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/connectors/help/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/connectors/help/"/>
@@ -615,6 +631,22 @@
     <loc>https://khaytapp.com/ar/help/spools/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/spools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/spools/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/iphone-away/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/iphone-away/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/iphone-away/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/notifications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/notifications/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/notifications/"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
