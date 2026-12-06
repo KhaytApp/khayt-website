@@ -17,7 +17,7 @@ const FLAT = ['index.html', 'services.html', '404.html', 'success.html', 'cancel
 // ar/ is the site in Arabic: the home page (scripts/make-ar.js) and a copy of
 // every sub-page in AR_SOURCES below (scripts/make-ar-pages.js), at the same
 // path under /ar/.
-const DIRS = ['ar', 'ar/blog', 'ar/connectors', 'ar/connectors/help', 'ar/help', 'ar/help/orcaslicer', 'ar/help/printer', 'ar/help/library', 'ar/help/iphone', 'ar/help/quote', 'ar/help/payment', 'ar/help/job', 'ar/privacy', 'ar/terms', 'blog', 'connectors', 'connectors/help', 'help', 'help/orcaslicer', 'help/printer', 'help/library', 'help/iphone', 'help/quote', 'help/payment', 'help/job', 'privacy', 's', 'terms'];
+const DIRS = ['ar', 'ar/blog', 'ar/connectors', 'ar/connectors/help', 'ar/help', 'ar/help/orcaslicer', 'ar/help/spoolman', 'ar/help/csv', 'ar/help/backup', 'ar/help/printer', 'ar/help/library', 'ar/help/iphone', 'ar/help/quote', 'ar/help/payment', 'ar/help/job', 'ar/privacy', 'ar/terms', 'blog', 'connectors', 'connectors/help', 'help', 'help/orcaslicer', 'help/spoolman', 'help/csv', 'help/backup', 'help/printer', 'help/library', 'help/iphone', 'help/quote', 'help/payment', 'help/job', 'privacy', 's', 'terms'];
 
 module.exports = function pages() {
   const out = [...FLAT];
@@ -45,7 +45,7 @@ module.exports.NOINDEX = new Set(['404.html', 'success.html', 'cancel.html', 'fa
 module.exports.AR_SOURCES = function arSources() {
   const posts = fs.readdirSync(path.join(ROOT, 'blog'))
     .filter(f => f.endsWith('.html') && f !== 'index.html').sort().map(f => 'blog/' + f);
-  return ['services.html', 'connectors/index.html', 'connectors/help/index.html', 'help/index.html', 'help/orcaslicer/index.html', 'help/printer/index.html', 'help/library/index.html', 'help/iphone/index.html', 'help/quote/index.html', 'help/payment/index.html', 'help/job/index.html', 'privacy/index.html', 'terms/index.html', 'blog/index.html', ...posts];
+  return ['services.html', 'connectors/index.html', 'connectors/help/index.html', 'help/index.html', 'help/orcaslicer/index.html', 'help/spoolman/index.html', 'help/csv/index.html', 'help/backup/index.html', 'help/printer/index.html', 'help/library/index.html', 'help/iphone/index.html', 'help/quote/index.html', 'help/payment/index.html', 'help/job/index.html', 'privacy/index.html', 'terms/index.html', 'blog/index.html', ...posts];
 };
 
 // Where an internal link to `file` (repo-relative, e.g. 'blog/', 'privacy/index.html')

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<title>Back up and restore your shop — Khayt</title>
+<meta name="description" content="How Khayt backs up your shop’s book on the Mac, Windows and Linux, how to restore a backup, and how to keep an encrypted copy off the computer.">
+<meta property="og:title" content="Back up and restore your shop — Khayt">
+<meta property="og:description" content="How Khayt backs up your shop’s book on the Mac, Windows and Linux, how to restore a backup, and how to keep an encrypted copy off the computer.">
+<meta property="og:image" content="https://khaytapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
+<meta property="og:url" content="https://khaytapp.com/help/backup/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khayt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2a50">
+<link rel="canonical" href="https://khaytapp.com/help/backup/">
+<link rel="alternate" hreflang="en" href="https://khaytapp.com/help/backup/">
+<link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/backup/">
+<link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/backup/">
+<link rel="alternate" type="application/atom+xml" title="Khayt blog" href="../../blog/feed.xml">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../khayt-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../khayt-favicon-16.png">
+<link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
+<link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
+<link rel="stylesheet" href="../../styles.css?v=b83d2e92db">
+</head>
+<body class="page">
+
+<a class="skip-link" href="#top" data-i18n="a11y.skip">Skip to content</a>
+
+<span hidden
+  data-page-title-en="Back up and restore your shop — Khayt"
+  data-page-title-ar="النسخ الاحتياطي لورشتك واستعادتها — خيط"
+  data-page-desc-en="How Khayt backs up your shop’s book on the Mac, Windows and Linux, how to restore a backup, and how to keep an encrypted copy off the computer."
+  data-page-desc-ar="كيف ينسخ خيط دفتر ورشتك احتياطياً على ماك وويندوز ولينكس، وكيف تستعيد نسخة، وكيف تحتفظ بنسخة مشفّرة خارج الحاسوب."></span>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../../#screens" data-i18n="nav.screens">Screens</a>
+      <a href="../../#modes" data-i18n="nav.modes">Modes</a>
+      <a href="../../#features" data-i18n="nav.features">Features</a>
+      <a href="../../#languages" data-i18n="nav.languages">Languages</a>
+      <a href="../../services.html" data-i18n="nav.services">Pricing</a>
+      <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+      <a href="../../#download" data-i18n="nav.download">Download</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
+      <button class="lang-toggle" id="navLang"><span aria-hidden="true">🌐</span> <span class="sr-only">Switch language to </span><span lang="ar">العربية</span></button>
+      <a href="../../#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm" data-i18n="nav.download">Download</span></a>
+      <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+
+<main id="top">
+
+<section class="hc-head">
+  <div class="wrap">
+    <p class="hc-crumb" data-lang="en"><a href="../">Help centre</a><span class="sep" aria-hidden="true">›</span>Backup and moving</p>
+    <p class="hc-crumb" data-lang="ar" hidden><a href="../">مركز المساعدة</a><span class="sep" aria-hidden="true">›</span>النسخ الاحتياطي والانتقال</p>
+    <h1 data-lang="en">Back up and restore your shop</h1>
+    <h1 data-lang="ar" hidden>النسخ الاحتياطي لورشتك واستعادتها</h1>
+    <p class="lede" data-lang="en">Khayt keeps a daily backup of your shop’s book on the computer. Add an off-site backup and an encrypted copy leaves the computer every night too.</p>
+    <p class="lede" data-lang="ar" hidden>يحتفظ خيط بنسخة احتياطية يومية من دفتر ورشتك على الحاسوب. وأضف نسخة احتياطية خارج الجهاز، فتغادر الحاسوبَ نسخةٌ مشفّرة كل ليلة أيضاً.</p>
+    <div class="hc-applies"><span class="k" data-lang="en">Applies to</span><span class="k" data-lang="ar" hidden>ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Mac</span><span data-lang="ar" hidden>ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Windows and Linux</span><span data-lang="ar" hidden>ويندوز ولينكس</span></span><span class="when" data-lang="en">· Updated 6 December 2026</span><span class="when" data-lang="ar" hidden>· آخر تحديث 6 ديسمبر 2026</span></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(36px,4.5vw,56px)">
+  <div class="wrap">
+  <div class="hc-layout" data-lang="en">
+      <div class="hc-main">
+        <details class="hc-toc-m"><summary>On this page</summary><ul><li><a href="#what-en">What a backup holds</a></li><li><a href="#daily-en">The daily backup</a></li><li><a href="#restore-mac-en">Restore a backup</a></li><li><a href="#restore-what-en">What a restore does</a></li><li><a href="#offsite-en">Keep a copy off the computer</a></li><li><a href="#exports-en">An export is not a backup</a></li></ul></details>
+        <div class="hc-callout" role="note"><h2 id="what-en">What a backup holds</h2><p>A backup is your shop’s book: jobs, quotes, invoices, customers, stock, prices and settings. The library’s model files and photos are kept in their own folders and are not in it.</p></div>
+        <h2 id="daily-en">The daily backup</h2>
+        <ul class="hc-list"><li><strong>Mac:</strong> one backup a day, taken by itself when the book opens; the 30 newest are kept. <strong>Book ▸ Back Up Now</strong> takes one at any time, and <strong>Book ▸ Reveal Backups</strong> shows the folder.</li><li><strong>Windows and Linux:</strong> <strong>Auto-backup once a day</strong> in Settings ▸ <strong>Backups</strong>, on unless you turn it off; the 30 newest are kept. <strong>Open backups folder</strong> shows them.</li></ul>
+        <h2 id="restore-mac-en">Restore a backup</h2>
+        <h3>On the Mac</h3>
+        <ol class="hc-steps">
+          <li><span class="t">Choose the backup</span><p>Choose <strong>Book ▸ Restore from Backup…</strong> and pick one of the newest backups.</p></li>
+          <li><span class="t">Confirm</span><p>Khayt explains that everything in the book is replaced by what the backup held, and that a copy of the book as it is now is taken first. Press <strong>Restore</strong>.</p></li>
+        </ol>
+        <h3>On Windows and Linux</h3>
+        <ol class="hc-steps">
+          <li><span class="t">Choose the backup</span><p>In Settings ▸ Backups, click <strong>Restore from backup…</strong> and pick one.</p></li>
+          <li><span class="t">Confirm</span><p>Confirm that all current data will be replaced.</p></li>
+        </ol>
+        <p>Windows and Linux also have <strong>Restore points…</strong>: a named copy you make yourself before a big change, such as an import, and restore later. Up to 50 are kept.</p>
+        <h2 id="restore-what-en">What a restore does</h2>
+        <ul class="hc-list"><li>The whole book is replaced. A file that is not a Khayt book, or is damaged, is refused, and your book is left as it was.</li><li>Passwords and keys the backup does not hold are taken from your current book. Any that can’t be are left empty, and Windows and Linux list which ones to enter again in Settings.</li><li>While the shop lock is on, only the owner can restore.</li></ul>
+        <h2 id="offsite-en">Keep a copy off the computer</h2>
+        <p>The off-site backup sends an encrypted copy of the book every night to Google Drive, a folder (such as iCloud Drive, Dropbox or OneDrive) or a storage bucket. It keeps the last 30 days and one a month for the year before. It needs a free Khayt Cloud account: the copy is encrypted with your Khayt Cloud key before it leaves the computer.</p>
+        <ol class="hc-steps">
+          <li><span class="t">Sign in to Khayt Cloud</span><p>Sign in to Khayt Cloud on this computer, if you have not.</p></li>
+          <li><span class="t">Turn it on</span><p>On the Mac, in Settings ▸ <strong>Khayt Cloud</strong>, turn on <strong>Back up the book off this Mac every night</strong>. On Windows and Linux, in Settings ▸ Backups, turn on <strong>Back up the book off this computer every night</strong>.</p></li>
+          <li><span class="t">Choose where</span><p>Under <strong>Where</strong>, pick Google Drive, a folder or the bucket. Google Drive has to be connected first, in the online storage settings.</p></li>
+        </ol>
+        <p>To get a copy back, use <strong>Restore from Off-site…</strong> in the same place and pick a date. On a new computer, sign in to Khayt Cloud with your passphrase first. Passwords and keys saved on Windows or Linux are locked to that computer, so after restoring elsewhere you enter them again.</p>
+        <h2 id="exports-en">An export is not a backup</h2>
+        <p><strong>Export a Copy…</strong> on the Mac and <strong>Export all data (JSON)</strong> on Windows and Linux leave out your keys and passwords, and the copy gets new order-tracking and quote links. Use them to share or inspect your data, and the backups above to keep it safe.</p>
+        <div class="hc-foot"><p>Something wrong or missing on this page? Tell us in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> or on <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">← All help topics</a></p></div>
+      </div>
+      <aside class="hc-side" aria-label="About this page">
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">On this page</h2><ul><li><a href="#what-en">What a backup holds</a></li><li><a href="#daily-en">The daily backup</a></li><li><a href="#restore-mac-en">Restore a backup</a></li><li><a href="#restore-what-en">What a restore does</a></li><li><a href="#offsite-en">Keep a copy off the computer</a></li><li><a href="#exports-en">An export is not a backup</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">In this topic</h2><ul><li><a href="./" aria-current="page">Back up and restore your shop</a></li></ul></nav>
+        <div class="hc-stuck"><h2>Still stuck?</h2><p>Ask in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, or open an issue on GitHub. Say which app and version you use.</p></div>
+      </aside>
+    </div>
+  <div class="hc-layout" data-lang="ar" hidden>
+      <div class="hc-main">
+        <details class="hc-toc-m"><summary>في هذه الصفحة</summary><ul><li><a href="#what-ar">ما الذي تحمله النسخة الاحتياطية</a></li><li><a href="#daily-ar">النسخة اليومية</a></li><li><a href="#restore-mac-ar">استعد نسخة احتياطية</a></li><li><a href="#restore-what-ar">ما الذي تفعله الاستعادة</a></li><li><a href="#offsite-ar">احتفظ بنسخة خارج الحاسوب</a></li><li><a href="#exports-ar">التصدير ليس نسخة احتياطية</a></li></ul></details>
+        <div class="hc-callout" role="note"><h2 id="what-ar">ما الذي تحمله النسخة الاحتياطية</h2><p>النسخة الاحتياطية هي دفتر ورشتك: الطلبات وعروض الأسعار والفواتير والعملاء والمخزون والأسعار والإعدادات. أمّا ملفات النماذج في المكتبة والصور فتُحفظ في مجلداتها الخاصة وليست فيها.</p></div>
+        <h2 id="daily-ar">النسخة اليومية</h2>
+        <ul class="hc-list"><li><strong>ماك:</strong> نسخة واحدة في اليوم، تؤخذ تلقائياً حين يُفتح الدفتر؛ ويُحتفظ بأحدث 30 نسخة. و<strong>الدفتر ▸ «نسخ احتياطي الآن»</strong> يأخذ نسخة متى شئت، و<strong>الدفتر ▸ «إظهار النسخ الاحتياطية»</strong> يعرض المجلد.</li><li><strong>ويندوز ولينكس:</strong> <strong>«نسخة احتياطية تلقائية يومياً»</strong> في الإعدادات ▸ <strong>«النسخ الاحتياطية»</strong>، مشغّلة ما لم توقفها؛ ويُحتفظ بأحدث 30 نسخة. و<strong>«فتح مجلد النسخ»</strong> يعرضها.</li></ul>
+        <h2 id="restore-mac-ar">استعد نسخة احتياطية</h2>
+        <h3>على ماك</h3>
+        <ol class="hc-steps">
+          <li><span class="t">اختر النسخة</span><p>اختر <strong>الدفتر ▸ «استعادة من نسخة احتياطية…»</strong> واختر إحدى أحدث النسخ.</p></li>
+          <li><span class="t">أكّد</span><p>يوضّح خيط أن كل ما في الدفتر سيُستبدل بما تحتويه النسخة، وأن نسخة من الدفتر كما هو الآن تؤخذ أولاً. اضغط <strong>«استعادة»</strong>.</p></li>
+        </ol>
+        <h3>على ويندوز ولينكس</h3>
+        <ol class="hc-steps">
+          <li><span class="t">اختر النسخة</span><p>في الإعدادات ▸ «النسخ الاحتياطية»، انقر <strong>«استعادة من نسخة احتياطية…»</strong> واختر واحدة.</p></li>
+          <li><span class="t">أكّد</span><p>أكّد أن جميع البيانات الحالية ستُستبدل.</p></li>
+        </ol>
+        <p>وفي ويندوز ولينكس أيضاً <strong>«نقاط الاستعادة…»</strong>: نسخة مسمّاة تصنعها بنفسك قبل تغيير كبير، كالاستيراد، وتستعيدها لاحقاً. ويُحتفظ بما يصل إلى 50 منها.</p>
+        <h2 id="restore-what-ar">ما الذي تفعله الاستعادة</h2>
+        <ul class="hc-list"><li>يُستبدل الدفتر كله. ويُرفض الملف الذي ليس دفتر خيط أو التالف، ويبقى دفترك كما كان.</li><li>وتؤخذ كلمات المرور والمفاتيح التي لا تحملها النسخة من دفترك الحالي. وما تعذّر منها يُترك فارغاً، ويسرد ويندوز ولينكس ما يلزم إدخاله من جديد في الإعدادات.</li><li>وما دام قفل الورشة مشغّلاً، لا يستعيد إلا المالك.</li></ul>
+        <h2 id="offsite-ar">احتفظ بنسخة خارج الحاسوب</h2>
+        <p>ترسل النسخة الاحتياطية خارج الجهاز نسخة مشفّرة من الدفتر كل ليلة إلى Google Drive، أو مجلد (مثل iCloud Drive أو Dropbox أو OneDrive)، أو حاوية تخزين. وتحتفظ بآخر 30 يوماً، وبنسخة واحدة لكل شهر من السنة التي قبلها. وتحتاج حساباً مجانياً في سحابة خيط: فالنسخة تُشفَّر بمفتاح سحابة خيط قبل أن تغادر الحاسوب.</p>
+        <ol class="hc-steps">
+          <li><span class="t">سجّل الدخول إلى سحابة خيط</span><p>سجّل الدخول إلى سحابة خيط على هذا الحاسوب، إن لم تكن فعلت.</p></li>
+          <li><span class="t">شغّلها</span><p>على ماك، في الإعدادات ▸ <strong>«سحابة خيط»</strong>، شغّل النسخ الليلي خارج الماك. وعلى ويندوز ولينكس، في الإعدادات ▸ «النسخ الاحتياطية»، شغّل <strong>«انسخ الدفتر خارج هذا الحاسوب كل ليلة»</strong>.</p></li>
+          <li><span class="t">اختر الوجهة</span><p>تحت <strong>«إلى أين»</strong>، اختر Google Drive أو مجلداً أو الحاوية. ويجب ربط Google Drive أولاً، في إعدادات التخزين السحابي.</p></li>
+        </ol>
+        <p>ولاستعادة نسخة، استخدم <strong>«استعد من خارج الجهاز…»</strong> في المكان نفسه واختر تاريخاً. وعلى حاسوب جديد، سجّل الدخول إلى سحابة خيط بعبارة المرور أولاً. وكلمات المرور والمفاتيح المحفوظة على ويندوز أو لينكس مقفلة على ذلك الحاسوب، فبعد الاستعادة على غيره تُدخلها من جديد.</p>
+        <h2 id="exports-ar">التصدير ليس نسخة احتياطية</h2>
+        <p><strong>«تصدير نسخة…»</strong> على ماك و<strong>«تصدير جميع البيانات (JSON)»</strong> على ويندوز ولينكس يحذفان مفاتيحك وكلمات مرورك، وتحصل النسخة على روابط تتبّع وعروض أسعار جديدة. فاستخدمهما لمشاركة بياناتك أو فحصها، واستخدم النسخ الاحتياطية أعلاه لحفظها.</p>
+        <div class="hc-foot"><p>هل في هذه الصفحة خطأ أو نقص؟ أخبرنا في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> أو على <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">كل موضوعات المساعدة →</a></p></div>
+      </div>
+      <aside class="hc-side" aria-label="عن هذه الصفحة">
+        <nav class="hc-toc" aria-labelledby="toc-ar"><h2 id="toc-ar">في هذه الصفحة</h2><ul><li><a href="#what-ar">ما الذي تحمله النسخة الاحتياطية</a></li><li><a href="#daily-ar">النسخة اليومية</a></li><li><a href="#restore-mac-ar">استعد نسخة احتياطية</a></li><li><a href="#restore-what-ar">ما الذي تفعله الاستعادة</a></li><li><a href="#offsite-ar">احتفظ بنسخة خارج الحاسوب</a></li><li><a href="#exports-ar">التصدير ليس نسخة احتياطية</a></li></ul></nav>
+        <nav aria-labelledby="topic-ar"><h2 id="topic-ar">في هذا الموضوع</h2><ul><li><a href="./" aria-current="page">النسخ الاحتياطي لورشتك واستعادتها</a></li></ul></nav>
+        <div class="hc-stuck"><h2>ما زلت عالقاً؟</h2><p>اسأل في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>، أو افتح بلاغاً على GitHub. واذكر التطبيق الذي تستخدمه وإصداره.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+        <p data-i18n="foot.desc">The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.</p>
+        <p class="ar-sub">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h2 data-i18n="foot.product">Product</h2>
+          <a href="../../#screens" data-i18n="nav.screens">Screens</a>
+          <a href="../../#features" data-i18n="nav.features">Features</a>
+          <a href="../../#beta" data-i18n="nav.beta">Cloud</a>
+          <a href="../../services.html" data-i18n="nav.services">Pricing</a>
+          <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+          <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer plugin</a>
+          <a href="../../help/" data-i18n="foot.help">Help centre</a>
+          <a href="../../#download" data-i18n="nav.download">Download</a>
+        </div>
+        <div class="foot-col">
+          <h2 data-i18n="foot.project">Project</h2>
+          <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener" data-i18n="foot.releases">Releases</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener" data-i18n="foot.community">Community</a>
+          <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">Sponsor</a>
+          <a href="../../#open-source" data-i18n="foot.license">License</a>
+          <a href="../../privacy/" data-i18n="foot.privacy">Privacy</a>
+          <a href="../../terms/" data-i18n="foot.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="foot.made">Made with ♥ for the 3D printing community · Built with the help of AI</span>
+      <span>FSL-1.1-Apache-2.0 · © 2026 Khayt</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=73848e9526"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
+</body>
+</html>
