@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="../../styles.css?v=f4f2fd2200">
+<link rel="stylesheet" href="../../styles.css?v=16dea9fdf8">
 </head>
 <body class="page">
 
@@ -90,6 +90,7 @@
           <li><span class="t">Set a reorder point</span><p>Optional, on the Mac, Windows and Linux: <strong>Reorder when below</strong>, in grams.</p></li>
         </ol>
         <p>If your shop reclaims VAT, the Mac also asks for the VAT on the spool, and costs jobs at the price without it.</p>
+        <figure class="cx-shot hc-shot"><div class="cx-shot-wait">SCREENSHOT TO COME<br>Mac: New Spool, filled in</div><figcaption>A new spool: material, colour, cost and weight.</figcaption></figure>
         <h2 id="deduct-en">How filament comes off</h2>
         <p>When a job is completed, Khayt takes each part’s grams, support included, off the spool chosen for that part. If you enter the actual filament used, it takes that instead. If the spool runs out, the rest comes off other spools of the same material. Moving a completed job back can put the grams back.</p>
         <p>Printers running Moonraker or Duet report the grams they used, and Khayt fills them in. To stop the automatic deduction, turn off <strong>Auto-deduct filament when an order is completed</strong> in Settings.</p>
@@ -97,6 +98,7 @@
         <ul class="hc-list"><li><strong>Mac, Windows and Linux:</strong> <strong>Adjust</strong> opens a stock adjustment: add or remove grams, with a reason. You can also type a new remaining weight when you edit the spool.</li><li><strong>iPhone:</strong> on the spool, −50 g and +50 g, or tap the number to set it.</li><li><strong>A failed print:</strong> logging it as waste can take its grams off the spool.</li></ul>
         <h2 id="low-en">Running low</h2>
         <p>A spool is low when it drops under its reorder point, or under the shop’s <strong>Low-stock threshold</strong> in Settings, which is 200 g unless you change it. The Mac marks low spools and has a <strong>Shopping list</strong> you can print; Windows and Linux show a <strong>Low stock alert</strong>; the iPhone has a Low stock filter and a shopping list you can share.</p>
+        <figure class="cx-shot hc-shot"><div class="cx-shot-wait">SCREENSHOT TO COME<br>Windows and Linux: Inventory with the Low stock alert</div><figcaption>Spools under their reorder point are listed together.</figcaption></figure>
         <h2 id="labels-en">Labels, tags and printer heads</h2>
         <ul class="hc-list"><li><strong>Labels:</strong> print a QR label for a spool (Print shelf labels… on the Mac; Labels or Print label on Windows and Linux). The iPhone scans it to open the spool.</li><li><strong>NFC tags:</strong> the iPhone can write a spool to an NFC tag, from the spool’s page.</li><li><strong>Printer heads:</strong> link a spool to a head on the machine. A spool is in one head at a time. On a Snapmaker U1, Khayt reads the spool’s RFID tag.</li></ul>
         <div class="hc-foot"><p>Something wrong or missing on this page? Tell us in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> or on <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">← All help topics</a></p></div>
@@ -117,6 +119,7 @@
           <li><span class="t">اضبط حدّ إعادة الطلب</span><p>اختياري، على ماك وويندوز ولينكس: حدّ إعادة الطلب، بالغرام.</p></li>
         </ol>
         <p>وإن كانت ورشتك تسترد ضريبة القيمة المضافة، فإن ماك يسأل أيضاً عن الضريبة على البكرة، ويحسب تكلفة الطلبات بالسعر دونها.</p>
+        <figure class="cx-shot hc-shot"><div class="cx-shot-wait">صورة الشاشة لاحقاً<br>ماك: «بكرة جديدة»، مكتملة البيانات</div><figcaption>بكرة جديدة: المادة، واللون، والتكلفة، والوزن.</figcaption></figure>
         <h2 id="deduct-ar">كيف يُخصم الخيط</h2>
         <p>حين يكتمل الطلب، يخصم خيط غرامات كل قطعة، مع الدعامات، من البكرة المختارة لتلك القطعة. وإن أدخلت الخيط المستخدم فعلياً، فيخصمه بدلاً منها. وإن نفدت البكرة، فيُخصم الباقي من بكرات أخرى من المادة نفسها. ونقل الطلب المكتمل إلى الوراء قد يعيد الغرامات.</p>
         <p>والطابعات العاملة بـMoonraker أو Duet تُبلغ عن الغرامات التي استخدمتها، فيملؤها خيط. ولإيقاف الخصم التلقائي، أوقف <strong>«خصم الخيط تلقائياً عند إكمال الطلب»</strong> في الإعدادات.</p>
@@ -124,6 +127,7 @@
         <ul class="hc-list"><li><strong>ماك وويندوز ولينكس:</strong> <strong>«تعديل»</strong> يفتح «تعديل المخزون»: أضف غرامات أو اخصمها، مع السبب. ويمكنك أيضاً كتابة وزن متبقٍّ جديد حين تعدّل البكرة.</li><li><strong>الآيفون:</strong> في البكرة، −50 غ و+50 غ، أو اضغط الرقم لتضبطه.</li><li><strong>طباعة فاشلة:</strong> تسجيلها هدراً يمكن أن يخصم غراماتها من البكرة.</li></ul>
         <h2 id="low-ar">حين يقترب النفاد</h2>
         <p>تكون البكرة منخفضة حين تنزل تحت حدّ إعادة طلبها، أو تحت «حد التنبيه للمخزون المنخفض» في الإعدادات، وهو 200 غ ما لم تغيّره. ويسِم ماك البكرات المنخفضة وفيه <strong>«قائمة التسوق»</strong> تطبعها؛ ويعرض ويندوز ولينكس <strong>«تنبيه انخفاض المخزون»</strong>؛ وفي الآيفون مرشّح «مخزون منخفض» وقائمة تسوق تشاركها.</p>
+        <figure class="cx-shot hc-shot"><div class="cx-shot-wait">صورة الشاشة لاحقاً<br>ويندوز ولينكس: المخزون مع «تنبيه انخفاض المخزون»</div><figcaption>تُجمع البكرات التي نزلت تحت حدّ إعادة طلبها.</figcaption></figure>
         <h2 id="labels-ar">الملصقات والبطاقات ورؤوس الطابعة</h2>
         <ul class="hc-list"><li><strong>الملصقات:</strong> اطبع ملصق QR للبكرة («طباعة ملصقات الرف…» على ماك؛ «ملصقات» أو «طباعة الملصق» على ويندوز ولينكس). ويمسحه الآيفون ليفتح البكرة.</li><li><strong>بطاقات NFC:</strong> يستطيع الآيفون كتابة البكرة على بطاقة NFC، من صفحة البكرة.</li><li><strong>رؤوس الطابعة:</strong> اربط بكرة برأس في الآلة. والبكرة في رأس واحد في كل مرة. وفي Snapmaker U1، يقرأ خيط بطاقة RFID في البكرة.</li></ul>
         <div class="hc-foot"><p>هل في هذه الصفحة خطأ أو نقص؟ أخبرنا في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> أو على <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">كل موضوعات المساعدة →</a></p></div>
