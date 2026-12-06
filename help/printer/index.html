@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<title>Connect a printer — Khayt</title>
+<meta name="description" content="Connect a 3D printer to Khayt on the Mac, Windows or Linux: find it on your network or type its address, and what each kind of printer needs.">
+<meta property="og:title" content="Connect a printer — Khayt">
+<meta property="og:description" content="Connect a 3D printer to Khayt on the Mac, Windows or Linux: find it on your network or type its address, and what each kind of printer needs.">
+<meta property="og:image" content="https://khaytapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
+<meta property="og:url" content="https://khaytapp.com/help/printer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khayt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2a50">
+<link rel="canonical" href="https://khaytapp.com/help/printer/">
+<link rel="alternate" hreflang="en" href="https://khaytapp.com/help/printer/">
+<link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/printer/">
+<link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/">
+<link rel="alternate" type="application/atom+xml" title="Khayt blog" href="../../blog/feed.xml">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../khayt-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../khayt-favicon-16.png">
+<link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
+<link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
+<link rel="stylesheet" href="../../styles.css?v=b83d2e92db">
+</head>
+<body class="page">
+
+<a class="skip-link" href="#top" data-i18n="a11y.skip">Skip to content</a>
+
+<span hidden
+  data-page-title-en="Connect a printer — Khayt"
+  data-page-title-ar="ربط طابعة — خيط"
+  data-page-desc-en="Connect a 3D printer to Khayt on the Mac, Windows or Linux: find it on your network or type its address, and what each kind of printer needs."
+  data-page-desc-ar="اربط طابعة ثلاثية الأبعاد بخيط على ماك أو ويندوز أو لينكس: اعثر عليها في شبكتك أو اكتب عنوانها، وما يحتاجه كل نوع من الطابعات."></span>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../../#screens" data-i18n="nav.screens">Screens</a>
+      <a href="../../#modes" data-i18n="nav.modes">Modes</a>
+      <a href="../../#features" data-i18n="nav.features">Features</a>
+      <a href="../../#languages" data-i18n="nav.languages">Languages</a>
+      <a href="../../services.html" data-i18n="nav.services">Pricing</a>
+      <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+      <a href="../../#download" data-i18n="nav.download">Download</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
+      <button class="lang-toggle" id="navLang"><span aria-hidden="true">🌐</span> <span class="sr-only">Switch language to </span><span lang="ar">العربية</span></button>
+      <a href="../../#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm" data-i18n="nav.download">Download</span></a>
+      <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+
+<main id="top">
+
+<section class="hc-head">
+  <div class="wrap">
+    <p class="hc-crumb" data-lang="en"><a href="../">Help centre</a><span class="sep" aria-hidden="true">›</span>Printers and slicers</p>
+    <p class="hc-crumb" data-lang="ar" hidden><a href="../">مركز المساعدة</a><span class="sep" aria-hidden="true">›</span>الطابعات وبرامج التقطيع</p>
+    <h1 data-lang="en">Connect a printer</h1>
+    <h1 data-lang="ar" hidden>ربط طابعة</h1>
+    <p class="lede" data-lang="en">Connect a printer so Khayt can see what it is doing and send it files. Khayt talks to it over your own network.</p>
+    <p class="lede" data-lang="ar" hidden>اربط طابعة ليرى خيط ما تفعله ويرسل إليها الملفات. ويخاطبها خيط عبر شبكتك أنت.</p>
+    <div class="hc-applies"><span class="k" data-lang="en">Applies to</span><span class="k" data-lang="ar" hidden>ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Mac</span><span data-lang="ar" hidden>ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Windows and Linux</span><span data-lang="ar" hidden>ويندوز ولينكس</span></span><span class="when" data-lang="en">· Updated 6 December 2026</span><span class="when" data-lang="ar" hidden>· آخر تحديث 6 ديسمبر 2026</span></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(36px,4.5vw,56px)">
+  <div class="wrap">
+  <div class="hc-layout" data-lang="en">
+      <div class="hc-main">
+        <details class="hc-toc-m"><summary>On this page</summary><ul><li><a href="#before-en">Before you start</a></li><li><a href="#mac-en">On the Mac</a></li><li><a href="#bambu-mac-en">A Bambu Lab printer found on the Mac needs one more step</a></li><li><a href="#windows-en">On Windows and Linux</a></li><li><a href="#kinds-en">What each kind of printer needs</a></li><li><a href="#keys-en">Where the key and access code are kept</a></li><li><a href="#problems-en">If it doesn’t connect</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-en">Before you start</h2><ul><li>The printer is on, and on the same network as the computer running Khayt.</li><li>It speaks one of these: Klipper (Moonraker), OctoPrint, PrusaLink, Bambu Lab on the local network, Duet, Repetier-Server, or Elegoo resin (SDCP). A Snapmaker U1 connects as Klipper.</li></ul></div>
+        <h2 id="mac-en">On the Mac</h2>
+        <ol class="hc-steps">
+          <li><span class="t">Open Machines</span><p>Open <strong>Machines</strong> in the sidebar.</p></li>
+          <li><span class="t">Find it on the network</span><p>Press <strong>Find printers</strong>. Khayt looks on this network for a few seconds and lists what answers. Press <strong>Add</strong> next to your printer: it is added at once.</p></li>
+          <li><span class="t">Or add it by hand</span><p>Choose <strong>+ Add Printer</strong>. In the <strong>Connection</strong> tab, pick what it speaks and type its <strong>Address</strong>; the port fills itself in.</p></li>
+          <li><span class="t">Fill in what this kind needs, then test</span><p>Add a key, serial or access code if the printer needs one (see below), press <strong>Test</strong>, and save. A working connection shows the printer’s state, such as Idle or Printing.</p></li>
+        </ol>
+        <div class="hc-callout" role="note"><h2 id="bambu-mac-en">A Bambu Lab printer found on the Mac needs one more step</h2><p>Find printers adds it without its serial number. Right-click it, choose <strong>Edit Printer</strong>, and type the serial and the access code in the Connection tab.</p></div>
+        <h2 id="windows-en">On Windows and Linux</h2>
+        <ol class="hc-steps">
+          <li><span class="t">Add a printer</span><p>Go to <strong>Settings ▸ Printers &amp; Slicers ▸ Connected Printers</strong> and click <strong>+ Add Printer</strong>.</p></li>
+          <li><span class="t">Scan, or type it in</span><p>Click <strong>Scan network</strong> and press <strong>Use</strong> on your printer to fill in the form (this also fills a Bambu Lab serial or an Elegoo mainboard ID). Or fill it in yourself under <strong>Live printer connection</strong>: the printer API, its IP address, and the port if it is not the default.</p></li>
+          <li><span class="t">Test and save</span><p>Click <strong>Test connection</strong>. It says Connected and the printer’s state, or why it failed. Then save.</p></li>
+        </ol>
+        <p>The live connection settings show in the <strong>Professional</strong> experience. If you don’t see them, switch the app from Simple to Professional in Settings (Experience); no data is lost.</p>
+        <h2 id="kinds-en">What each kind of printer needs</h2>
+        <ul class="hc-list"><li><strong>Klipper (Moonraker), OctoPrint, PrusaLink, Duet:</strong> the address, and a key if the printer asks for one. PrusaLink calls it the password (on the printer: Settings ▸ Network ▸ PrusaLink); on a Duet it is the machine password, if you set one.</li><li><strong>Repetier-Server:</strong> the address, and the printer’s slug on that server.</li><li><strong>Bambu Lab:</strong> the address, the serial number and the access code. On the printer, turn on LAN-only Mode and Developer Mode; the access code is on that same screen. Developer Mode is what opens the connection Khayt uses.</li><li><strong>Elegoo resin (SDCP):</strong> the address and the mainboard ID. Windows and Linux find it with Scan network; on the Mac, type it in.</li></ul>
+        <h2 id="keys-en">Where the key and access code are kept</h2>
+        <p>They are kept encrypted in your book, and masked before the book goes to a phone or anywhere else. Khayt sends a printer’s access code only to the address it was saved with.</p>
+        <h2 id="problems-en">If it doesn’t connect</h2>
+        <ul class="hc-list"><li><strong>Nothing answered</strong> (or the scan finds nothing): check the printer is on and on this network. On a Mac, check that Khayt may use the local network: System Settings ▸ Privacy &amp; Security ▸ Local Network.</li><li><strong>Not an address on this network:</strong> Khayt only talks to printers on private addresses, the kind your router gives out (such as 192.168.…).</li><li><strong>Bambu Lab refused the access code:</strong> type the code shown on the printer’s own screen, in the LAN-only Mode area.</li><li><strong>Bambu Lab connects, then says nothing:</strong> Developer Mode is off. LAN-only Mode alone does not open the connection; both are in the same menu on the printer.</li></ul>
+        <div class="hc-foot"><p>Something wrong or missing on this page? Tell us in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> or on <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">← All help topics</a></p></div>
+      </div>
+      <aside class="hc-side" aria-label="About this page">
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">On this page</h2><ul><li><a href="#before-en">Before you start</a></li><li><a href="#mac-en">On the Mac</a></li><li><a href="#bambu-mac-en">A Bambu Lab printer found on the Mac needs one more step</a></li><li><a href="#windows-en">On Windows and Linux</a></li><li><a href="#kinds-en">What each kind of printer needs</a></li><li><a href="#keys-en">Where the key and access code are kept</a></li><li><a href="#problems-en">If it doesn’t connect</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">In this topic</h2><ul><li><a href="./" aria-current="page">Connect a printer</a></li><li><a href="../orcaslicer/">Send a sliced file from OrcaSlicer</a></li><li><a href="../../connectors/help/">Pairing a slicer: everything else</a></li></ul></nav>
+        <div class="hc-stuck"><h2>Still stuck?</h2><p>Ask in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, or open an issue on GitHub. Say which app and version you use.</p></div>
+      </aside>
+    </div>
+  <div class="hc-layout" data-lang="ar" hidden>
+      <div class="hc-main">
+        <details class="hc-toc-m"><summary>في هذه الصفحة</summary><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#mac-ar">على ماك</a></li><li><a href="#bambu-mac-ar">طابعة Bambu Lab التي يجدها الماك تحتاج خطوة أخرى</a></li><li><a href="#windows-ar">على ويندوز ولينكس</a></li><li><a href="#kinds-ar">ما يحتاجه كل نوع من الطابعات</a></li><li><a href="#keys-ar">أين يُحفظ المفتاح ورمز الوصول</a></li><li><a href="#problems-ar">إن لم يتصل</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-ar">قبل أن تبدأ</h2><ul><li>الطابعة تعمل، وعلى الشبكة نفسها التي عليها الحاسوب الذي يشغّل خيط.</li><li>وتتكلّم إحدى هذه: Klipper ‏(Moonraker)، أو OctoPrint، أو PrusaLink، أو Bambu Lab على الشبكة المحلية، أو Duet، أو Repetier-Server، أو ريزن Elegoo ‏(SDCP). وتتصل Snapmaker U1 بوصفها Klipper.</li></ul></div>
+        <h2 id="mac-ar">على ماك</h2>
+        <ol class="hc-steps">
+          <li><span class="t">افتح «الطابعات»</span><p>افتح <strong>«الطابعات»</strong> في الشريط الجانبي.</p></li>
+          <li><span class="t">اعثر عليها في الشبكة</span><p>اضغط <strong>«ابحث عن طابعات»</strong>. يبحث خيط في هذه الشبكة بضع ثوانٍ ويعرض ما يجيب. اضغط <strong>«أضف»</strong> بجانب طابعتك: فتُضاف فوراً.</p></li>
+          <li><span class="t">أو أضفها بيدك</span><p>اختر <strong>«+ إضافة طابعة»</strong>. وفي تبويب <strong>«الاتصال»</strong>، اختر ما تتكلّمه واكتب <strong>«العنوان»</strong>؛ ويملأ المنفذ نفسه.</p></li>
+          <li><span class="t">املأ ما يحتاجه هذا النوع، ثم اختبر</span><p>أضف مفتاحاً أو رقماً تسلسلياً أو رمز وصول إن احتاجته الطابعة (انظر أدناه)، واضغط <strong>«اختبر»</strong>، ثم احفظ. والاتصال الناجح يعرض حالة الطابعة، كخاملة أو تطبع.</p></li>
+        </ol>
+        <div class="hc-callout" role="note"><h2 id="bambu-mac-ar">طابعة Bambu Lab التي يجدها الماك تحتاج خطوة أخرى</h2><p>يضيفها «ابحث عن طابعات» دون رقمها التسلسلي. انقر عليها بالزر الأيمن، واختر <strong>«تعديل الطابعة»</strong>، واكتب الرقم التسلسلي ورمز الوصول في تبويب «الاتصال».</p></div>
+        <h2 id="windows-ar">على ويندوز ولينكس</h2>
+        <ol class="hc-steps">
+          <li><span class="t">أضف طابعة</span><p>اذهب إلى <strong>الإعدادات ▸ «الطابعات وبرامج التقطيع» ▸ «الطابعات المتصلة»</strong> وانقر <strong>«+ إضافة طابعة»</strong>.</p></li>
+          <li><span class="t">افحص، أو اكتبها بيدك</span><p>انقر <strong>«فحص الشبكة»</strong> واضغط <strong>«استخدام»</strong> على طابعتك لتُملأ الاستمارة (ويملأ ذلك أيضاً رقم Bambu Lab التسلسلي أو معرّف لوحة Elegoo الأم). أو املأها بنفسك تحت قسم الاتصال المباشر: نوع واجهة API، وعنوانها، والمنفذ إن لم يكن الافتراضي.</p></li>
+          <li><span class="t">اختبر واحفظ</span><p>انقر <strong>«اختبار الاتصال»</strong>. فيذكر نجاح الاتصال وحالة الطابعة، أو سبب الإخفاق. ثم احفظ.</p></li>
+        </ol>
+        <p>تظهر إعدادات الاتصال المباشر في مستوى الخبرة <strong>«احترافي»</strong>. فإن لم ترها، فحوّل التطبيق من «بسيط» إلى «احترافي» في الإعدادات («مستوى الخبرة»)؛ ولا يضيع شيء من بياناتك.</p>
+        <h2 id="kinds-ar">ما يحتاجه كل نوع من الطابعات</h2>
+        <ul class="hc-list"><li><strong>Klipper ‏(Moonraker)، وOctoPrint، وPrusaLink، وDuet:</strong> العنوان، ومفتاح إن طلبته الطابعة. وتسمّيه PrusaLink كلمة المرور (على الطابعة: الإعدادات ▸ الشبكة ▸ PrusaLink)؛ وفي Duet هو كلمة مرور الجهاز، إن ضبطتها.</li><li><strong>Repetier-Server:</strong> العنوان، واسم الطابعة المختصر (slug) على ذلك الخادم.</li><li><strong>Bambu Lab:</strong> العنوان، والرقم التسلسلي، ورمز الوصول. على الطابعة، فعّل وضع الشبكة المحلية فقط ووضع المطوّر؛ ورمز الوصول في الشاشة نفسها. ووضع المطوّر هو ما يفتح الاتصال الذي يستخدمه خيط.</li><li><strong>ريزن Elegoo ‏(SDCP):</strong> العنوان ومعرّف اللوحة الأم. ويجدها ويندوز ولينكس بـ«فحص الشبكة»؛ وعلى ماك، اكتبه بيدك.</li></ul>
+        <h2 id="keys-ar">أين يُحفظ المفتاح ورمز الوصول</h2>
+        <p>يُحفظان مشفّرين في دفترك، ويُخفيان قبل أن يذهب الدفتر إلى هاتف أو إلى أي مكان آخر. ولا يرسل خيط رمز وصول الطابعة إلا إلى العنوان الذي حُفظ معه.</p>
+        <h2 id="problems-ar">إن لم يتصل</h2>
+        <ul class="hc-list"><li><strong>لم يُجب شيء</strong> (أو لم يجد الفحص شيئاً): تأكد أن الطابعة تعمل وعلى هذه الشبكة. وعلى ماك، تحقّق من السماح لخيط بالوصول إلى الشبكة المحلية: إعدادات النظام ▸ الخصوصية والأمان ▸ الشبكة المحلية.</li><li><strong>ليس عنواناً على هذه الشبكة:</strong> لا يخاطب خيط إلا الطابعات ذات العناوين الخاصة، التي يوزّعها جهاز التوجيه لديك (مثل ‎192.168.…).</li><li><strong>رفضت Bambu Lab رمز الوصول:</strong> اكتب الرمز الظاهر على شاشة الطابعة نفسها، في قسم وضع الشبكة المحلية فقط.</li><li><strong>تتصل Bambu Lab ثم لا تقول شيئاً:</strong> وضع المطوّر مطفأ. فوضع الشبكة المحلية وحده لا يفتح الاتصال؛ وكلاهما في القائمة نفسها على الطابعة.</li></ul>
+        <div class="hc-foot"><p>هل في هذه الصفحة خطأ أو نقص؟ أخبرنا في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> أو على <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">كل موضوعات المساعدة →</a></p></div>
+      </div>
+      <aside class="hc-side" aria-label="عن هذه الصفحة">
+        <nav class="hc-toc" aria-labelledby="toc-ar"><h2 id="toc-ar">في هذه الصفحة</h2><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#mac-ar">على ماك</a></li><li><a href="#bambu-mac-ar">طابعة Bambu Lab التي يجدها الماك تحتاج خطوة أخرى</a></li><li><a href="#windows-ar">على ويندوز ولينكس</a></li><li><a href="#kinds-ar">ما يحتاجه كل نوع من الطابعات</a></li><li><a href="#keys-ar">أين يُحفظ المفتاح ورمز الوصول</a></li><li><a href="#problems-ar">إن لم يتصل</a></li></ul></nav>
+        <nav aria-labelledby="topic-ar"><h2 id="topic-ar">في هذا الموضوع</h2><ul><li><a href="./" aria-current="page">ربط طابعة</a></li><li><a href="../orcaslicer/">إرسال ملف مقطَّع من OrcaSlicer</a></li><li><a href="../../connectors/help/">إقران برنامج التقطيع: كل ما سوى ذلك</a></li></ul></nav>
+        <div class="hc-stuck"><h2>ما زلت عالقاً؟</h2><p>اسأل في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>، أو افتح بلاغاً على GitHub. واذكر التطبيق الذي تستخدمه وإصداره.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+        <p data-i18n="foot.desc">The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.</p>
+        <p class="ar-sub">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h2 data-i18n="foot.product">Product</h2>
+          <a href="../../#screens" data-i18n="nav.screens">Screens</a>
+          <a href="../../#features" data-i18n="nav.features">Features</a>
+          <a href="../../#beta" data-i18n="nav.beta">Cloud</a>
+          <a href="../../services.html" data-i18n="nav.services">Pricing</a>
+          <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+          <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer plugin</a>
+          <a href="../../help/" data-i18n="foot.help">Help centre</a>
+          <a href="../../#download" data-i18n="nav.download">Download</a>
+        </div>
+        <div class="foot-col">
+          <h2 data-i18n="foot.project">Project</h2>
+          <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener" data-i18n="foot.releases">Releases</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener" data-i18n="foot.community">Community</a>
+          <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">Sponsor</a>
+          <a href="../../#open-source" data-i18n="foot.license">License</a>
+          <a href="../../privacy/" data-i18n="foot.privacy">Privacy</a>
+          <a href="../../terms/" data-i18n="foot.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="foot.made">Made with ♥ for the 3D printing community · Built with the help of AI</span>
+      <span>FSL-1.1-Apache-2.0 · © 2026 Khayt</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=73848e9526"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
+</body>
+</html>
