@@ -308,6 +308,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/help/move-to-mac/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/move-to-mac/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/move-to-mac/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/help/vat-return/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/vat-return/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/vat-return/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/connectors/help/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/connectors/help/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/connectors/help/"/>
@@ -423,6 +439,22 @@
     <loc>https://khaytapp.com/ar/help/vat/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/vat/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/vat/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/move-to-mac/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/move-to-mac/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/move-to-mac/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/vat-return/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/vat-return/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/vat-return/"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
