@@ -570,11 +570,12 @@ check('Every page carries the same nav', () => {
 // In right-to-left text a menu path reads from the right, so the arrow to the
 // next step is ←. ▸ is not mirrored and points back at the parent there: the
 // help centre's Arabic said «الإعدادات ▸ عام» in 60 places (Dec 2026). The
-// generator refuses it too; this catches a page edited by hand. Help pages for
-// now. The rule: Khayt-proposals/arabic-review-dec6/arabic-path-separators.md.
-check('Arabic help text writes menu paths with ←, not ▸', () => {
+// generator refuses it too; this catches a page edited by hand. The help pages,
+// the privacy policy and the terms, where menu paths are named.
+// The rule: Khayt-proposals/arabic-review-dec6/arabic-path-separators.md.
+check('Arabic help and policy text writes menu paths with ←, not ▸', () => {
   const bad = [];
-  for (const p of pages().filter(f => /^(ar\/)?help\//.test(f))) {
+  for (const p of pages().filter(f => /^(ar\/)?(help|privacy|terms)\//.test(f))) {
     for (const run of fs.readFileSync(p, 'utf8').split(/<[^>]+>/)) {
       if (/[؀-ۿ]/.test(run) && run.includes('▸')) bad.push(p + ': ' + run.trim().slice(0, 70));
     }
