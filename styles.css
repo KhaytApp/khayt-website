@@ -2014,8 +2014,10 @@ body[dir="rtl"] .hc-main h2 { letter-spacing: 0; }
 /* Code is Latin and left-to-right even inside Arabic text: without this, "http://" reads "//:http". */
 .hc-main code, .hc-main bdi { direction: ltr; unicode-bidi: isolate; }
 /* A screenshot in a help article: the picture, then a one-line caption. */
-.hc-main .hc-shot { padding: 0; margin: 22px 0 28px; }
-.hc-main .hc-shot .cx-shot-wait { aspect-ratio: 16 / 9; }
+.hc-main .hc-shot { padding: 0; margin: 22px 0 28px; align-items: flex-start; }
+/* At its own size, never wider than the column: a small sheet is not blown up. */
+.hc-main .hc-shot img { width: auto; max-width: 100%; height: auto; }
+.hc-main .hc-shot .cx-shot-wait { aspect-ratio: 16 / 9; align-self: stretch; }
 .hc-main .hc-shot-phone { align-items: center; }
 .hc-main .hc-shot-phone img { max-width: 300px; border-radius: 28px; }
 .hc-callout { background: var(--callout); color: var(--callout-ink); border-inline-start: 4px solid var(--amber);
