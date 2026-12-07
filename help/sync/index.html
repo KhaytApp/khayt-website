@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<title>Sync between computers — Khayt</title>
+<meta name="description" content="Keep your shop’s book in step across computers with Khayt Cloud, encrypted on your computer first: signing in, what syncs, and what to keep safe.">
+<meta property="og:title" content="Sync between computers — Khayt">
+<meta property="og:description" content="Keep your shop’s book in step across computers with Khayt Cloud, encrypted on your computer first: signing in, what syncs, and what to keep safe.">
+<meta property="og:image" content="https://khaytapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
+<meta property="og:url" content="https://khaytapp.com/help/sync/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khayt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2a50">
+<link rel="canonical" href="https://khaytapp.com/help/sync/">
+<link rel="alternate" hreflang="en" href="https://khaytapp.com/help/sync/">
+<link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/sync/">
+<link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/sync/">
+<link rel="alternate" type="application/atom+xml" title="Khayt blog" href="../../blog/feed.xml">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../khayt-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../khayt-favicon-16.png">
+<link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
+<link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
+<link rel="stylesheet" href="../../styles.css?v=f4f2fd2200">
+</head>
+<body class="page">
+
+<a class="skip-link" href="#top" data-i18n="a11y.skip">Skip to content</a>
+
+<span hidden
+  data-page-title-en="Sync between computers — Khayt"
+  data-page-title-ar="المزامنة بين الحواسيب — خيط"
+  data-page-desc-en="Keep your shop’s book in step across computers with Khayt Cloud, encrypted on your computer first: signing in, what syncs, and what to keep safe."
+  data-page-desc-ar="أبقِ دفتر ورشتك متطابقاً بين حواسيبك بسحابة خيط، مشفّراً على حاسوبك أولاً: تسجيل الدخول، وما الذي يُزامَن، وما ينبغي حفظه."></span>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../../#screens" data-i18n="nav.screens">Screens</a>
+      <a href="../../#modes" data-i18n="nav.modes">Modes</a>
+      <a href="../../#features" data-i18n="nav.features">Features</a>
+      <a href="../../#languages" data-i18n="nav.languages">Languages</a>
+      <a href="../../services.html" data-i18n="nav.services">Pricing</a>
+      <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+      <a href="../../#download" data-i18n="nav.download">Download</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
+      <button class="lang-toggle" id="navLang"><span aria-hidden="true">🌐</span> <span class="sr-only">Switch language to </span><span lang="ar">العربية</span></button>
+      <a href="../../#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm" data-i18n="nav.download">Download</span></a>
+      <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+
+<main id="top">
+
+<section class="hc-head">
+  <div class="wrap">
+    <p class="hc-crumb" data-lang="en"><a href="../">Help centre</a><span class="sep" aria-hidden="true">›</span>Khayt Cloud (optional)</p>
+    <p class="hc-crumb" data-lang="ar" hidden><a href="../">مركز المساعدة</a><span class="sep" aria-hidden="true">›</span>سحابة خيط (اختيارية)</p>
+    <h1 data-lang="en">Sync between computers</h1>
+    <h1 data-lang="ar" hidden>المزامنة بين الحواسيب</h1>
+    <p class="lede" data-lang="en">Khayt Cloud keeps your shop’s book in step on every computer you sign in on. The book is encrypted on your computer before it leaves, with a passphrase only you know.</p>
+    <p class="lede" data-lang="ar" hidden>تُبقي سحابة خيط دفتر ورشتك متطابقاً على كل حاسوب تسجّل الدخول عليه. ويُشفَّر الدفتر على حاسوبك قبل أن يغادره، بعبارة مرور لا يعرفها غيرك.</p>
+    <div class="hc-applies"><span class="k" data-lang="en">Applies to</span><span class="k" data-lang="ar" hidden>ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Mac</span><span data-lang="ar" hidden>ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Windows and Linux</span><span data-lang="ar" hidden>ويندوز ولينكس</span></span><span class="when" data-lang="en">· Updated 6 December 2026</span><span class="when" data-lang="ar" hidden>· آخر تحديث 6 ديسمبر 2026</span></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(36px,4.5vw,56px)">
+  <div class="wrap">
+  <div class="hc-layout" data-lang="en">
+      <div class="hc-main">
+        <details class="hc-toc-m"><summary>On this page</summary><ul><li><a href="#before-en">Before you start</a></li><li><a href="#passphrase-en">Keep your sync passphrase safe</a></li><li><a href="#windows-en">On Windows and Linux</a></li><li><a href="#mac-en">On the Mac</a></li><li><a href="#what-en">What syncs</a></li><li><a href="#when-en">When it syncs</a></li><li><a href="#conflicts-en">When two computers change the same thing</a></li><li><a href="#versions-en">Earlier versions and signing out</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-en">Before you start</h2><ul><li>A Khayt Cloud account. Sync is included with a free account; see <a href="../../services.html">Pricing</a>. The account is created in the Windows or Linux app; the Mac app signs in to an existing one.</li></ul></div>
+        <div class="hc-callout" role="note"><h2 id="passphrase-en">Keep your sync passphrase safe</h2><p>Your book is encrypted with your sync passphrase, which never leaves your computer. Khayt can’t see it and can’t reset it. If you lose it, the copy in Khayt Cloud can’t be opened. The book on your own computers is not affected. “Forgot password?” resets your account password, not the passphrase.</p></div>
+        <h2 id="windows-en">On Windows and Linux</h2>
+        <ol class="hc-steps">
+          <li><span class="t">Open Khayt Cloud</span><p>Open Settings ▸ <strong>Khayt Cloud</strong>.</p></li>
+          <li><span class="t">Create the account, or log in</span><p>Type your email, an account password and a <strong>Sync passphrase</strong>. On your first computer press <strong>Create account</strong>; on the others, <strong>Log in (existing)</strong> with the same three.</p></li>
+          <li><span class="t">Bring the book down</span><p>On a second computer, press <strong>Restore from cloud</strong> to bring the shop’s book down.</p></li>
+          <li><span class="t">Unlock each time</span><p>Windows and Linux never store the passphrase. Each time you start Khayt, press <strong>Unlock</strong> and type it. <strong>Sync now</strong> brings in changes from your other computers.</p></li>
+        </ol>
+        <h2 id="mac-en">On the Mac</h2>
+        <ol class="hc-steps">
+          <li><span class="t">Sign in</span><p>Open Settings ▸ <strong>Khayt Cloud</strong> and press <strong>Sign in to the cloud…</strong>. Type your email, password and <strong>Cloud passphrase</strong>.</p></li>
+          <li><span class="t">Stay unlocked if you like</span><p><strong>Remember me on this Mac</strong>, on unless you turn it off, keeps the key in this Mac’s Keychain, so you don’t type the passphrase each time.</p></li>
+        </ol>
+        <h2 id="what-en">What syncs</h2>
+        <ul class="hc-list"><li><strong>Synced:</strong> the book: jobs, quotes, invoices, customers, stock and the rest, encrypted before it leaves your computer.</li><li><strong>Not synced:</strong> each computer’s settings, and your keys and passwords, which stay on the computer they were typed on. Model files travel separately, through the library’s online storage.</li></ul>
+        <h2 id="when-en">When it syncs</h2>
+        <p>A change is sent a couple of seconds after you save it, and tried again if the connection drops. The Mac fetches what changed elsewhere before it sends. On Windows and Linux, use Sync now to bring in your other computers’ changes.</p>
+        <h2 id="conflicts-en">When two computers change the same thing</h2>
+        <p>Khayt decides record by record: the later change to a job or a customer wins. Logs, such as waste and maintenance, are only ever added to, so nothing in them is lost. A deletion wins over an edit. Khayt tells you when your change was overwritten or set aside.</p>
+        <h2 id="versions-en">Earlier versions and signing out</h2>
+        <ul class="hc-list"><li>On Windows and Linux, <strong>Snapshot history</strong> lists earlier versions of the book kept in Khayt Cloud (up to 20). Restoring one replaces this computer’s data and syncs it to the others.</li><li>Signing out (<strong>Disconnect</strong> on Windows and Linux, <strong>Sign out of the cloud…</strong> on the Mac) leaves the book on the computer, and the copy in Khayt Cloud is kept.</li></ul>
+        <div class="hc-foot"><p>Something wrong or missing on this page? Tell us in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> or on <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">← All help topics</a></p></div>
+      </div>
+      <aside class="hc-side" aria-label="About this page">
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">On this page</h2><ul><li><a href="#before-en">Before you start</a></li><li><a href="#passphrase-en">Keep your sync passphrase safe</a></li><li><a href="#windows-en">On Windows and Linux</a></li><li><a href="#mac-en">On the Mac</a></li><li><a href="#what-en">What syncs</a></li><li><a href="#when-en">When it syncs</a></li><li><a href="#conflicts-en">When two computers change the same thing</a></li><li><a href="#versions-en">Earlier versions and signing out</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">In this topic</h2><ul><li><a href="./" aria-current="page">Sync between computers</a></li><li><a href="../team/">Team accounts</a></li></ul></nav>
+        <div class="hc-stuck"><h2>Still stuck?</h2><p>Ask in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, or open an issue on GitHub. Say which app and version you use.</p></div>
+      </aside>
+    </div>
+  <div class="hc-layout" data-lang="ar" hidden>
+      <div class="hc-main">
+        <details class="hc-toc-m"><summary>في هذه الصفحة</summary><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#passphrase-ar">احفظ عبارة مرور المزامنة</a></li><li><a href="#windows-ar">على ويندوز ولينكس</a></li><li><a href="#mac-ar">على ماك</a></li><li><a href="#what-ar">ما الذي يُزامَن</a></li><li><a href="#when-ar">متى تتم المزامنة</a></li><li><a href="#conflicts-ar">حين يغيّر حاسوبان الشيء نفسه</a></li><li><a href="#versions-ar">النسخ السابقة وتسجيل الخروج</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-ar">قبل أن تبدأ</h2><ul><li>حساب في سحابة خيط. والمزامنة متاحة مع الحساب المجاني؛ انظر <a href="../../services.html">الأسعار</a>. ويُنشأ الحساب في تطبيق ويندوز أو لينكس؛ أمّا تطبيق ماك فيسجّل الدخول إلى حساب موجود.</li></ul></div>
+        <div class="hc-callout" role="note"><h2 id="passphrase-ar">احفظ عبارة مرور المزامنة</h2><p>يُشفَّر دفترك بعبارة مرور المزامنة، وهي لا تغادر حاسوبك أبداً. ولا يستطيع خيط رؤيتها ولا إعادة ضبطها. فإن فقدتها، تعذّر فتح النسخة التي في سحابة خيط. ولا يتأثر الدفتر على حواسيبك أنت. و«نسيت كلمة المرور؟» يعيد ضبط كلمة مرور الحساب، لا عبارة المرور.</p></div>
+        <h2 id="windows-ar">على ويندوز ولينكس</h2>
+        <ol class="hc-steps">
+          <li><span class="t">افتح «سحابة خيط»</span><p>افتح الإعدادات ▸ <strong>«سحابة خيط»</strong>.</p></li>
+          <li><span class="t">أنشئ الحساب، أو سجّل الدخول</span><p>اكتب بريدك وكلمة مرور للحساب و<strong>«عبارة مرور المزامنة»</strong>. على حاسوبك الأول اضغط <strong>«إنشاء حساب»</strong>؛ وعلى الحواسيب الأخرى، سجّل الدخول بالثلاثة نفسها.</p></li>
+          <li><span class="t">أنزِل الدفتر</span><p>على حاسوب ثانٍ، اضغط <strong>«استعادة من السحابة»</strong> لإنزال دفتر الورشة.</p></li>
+          <li><span class="t">افتح القفل كل مرة</span><p>لا يحفظ ويندوز ولينكس عبارة المرور أبداً. فكلما شغّلت خيط، اضغط «فتح القفل» واكتبها. و<strong>«مزامنة الآن»</strong> تجلب تغييرات حواسيبك الأخرى.</p></li>
+        </ol>
+        <h2 id="mac-ar">على ماك</h2>
+        <ol class="hc-steps">
+          <li><span class="t">سجّل الدخول</span><p>افتح الإعدادات ▸ <strong>«سحابة خيط»</strong> واضغط <strong>«تسجيل الدخول إلى السحابة…»</strong>. اكتب بريدك وكلمة المرور و<strong>«عبارة مرور السحابة»</strong>.</p></li>
+          <li><span class="t">ابقَ مفتوحاً إن شئت</span><p>خيار <strong>«تذكّرني على هذا الماك»</strong>، المشغّل ما لم توقفه، يحفظ المفتاح في سلسلة مفاتيح هذا الماك، فلا تكتب عبارة المرور كل مرة.</p></li>
+        </ol>
+        <h2 id="what-ar">ما الذي يُزامَن</h2>
+        <ul class="hc-list"><li><strong>يُزامَن:</strong> الدفتر: الطلبات وعروض الأسعار والفواتير والعملاء والمخزون وغيرها، مشفّراً قبل أن يغادر حاسوبك.</li><li><strong>لا يُزامَن:</strong> إعدادات كل حاسوب، ومفاتيحك وكلمات مرورك، التي تبقى على الحاسوب الذي كُتبت عليه. وتنتقل ملفات النماذج منفصلة، عبر التخزين السحابي للمكتبة.</li></ul>
+        <h2 id="when-ar">متى تتم المزامنة</h2>
+        <p>يُرسَل التغيير بعد ثانيتين تقريباً من حفظه، وتُعاد المحاولة إن انقطع الاتصال. ويجلب الماك ما تغيّر في مكان آخر قبل أن يرسل. وعلى ويندوز ولينكس، استخدم «مزامنة الآن» لجلب تغييرات حواسيبك الأخرى.</p>
+        <h2 id="conflicts-ar">حين يغيّر حاسوبان الشيء نفسه</h2>
+        <p>يحسم خيط الأمر سجلاً سجلاً: التغيير الأحدث على الطلب أو العميل هو الذي يُعتمد. أمّا السجلات المتراكمة، كالهدر والصيانة، فلا يُضاف إليها إلا، فلا يضيع منها شيء. والحذف يغلب التعديل. ويخبرك خيط حين يُستبدل تغييرك أو يُترك جانباً.</p>
+        <h2 id="versions-ar">النسخ السابقة وتسجيل الخروج</h2>
+        <ul class="hc-list"><li>على ويندوز ولينكس، يعرض <strong>«سجل النسخ»</strong> نسخاً سابقة من الدفتر محفوظة في سحابة خيط (حتى 20). واستعادة إحداها تستبدل بيانات هذا الحاسوب وتزامنها مع الحواسيب الأخرى.</li><li>وتسجيل الخروج (<strong>«قطع الاتصال»</strong> على ويندوز ولينكس، و«تسجيل الخروج من السحابة» على ماك) يُبقي الدفتر على الحاسوب، وتُحفظ النسخة التي في سحابة خيط.</li></ul>
+        <div class="hc-foot"><p>هل في هذه الصفحة خطأ أو نقص؟ أخبرنا في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> أو على <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">كل موضوعات المساعدة →</a></p></div>
+      </div>
+      <aside class="hc-side" aria-label="عن هذه الصفحة">
+        <nav class="hc-toc" aria-labelledby="toc-ar"><h2 id="toc-ar">في هذه الصفحة</h2><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#passphrase-ar">احفظ عبارة مرور المزامنة</a></li><li><a href="#windows-ar">على ويندوز ولينكس</a></li><li><a href="#mac-ar">على ماك</a></li><li><a href="#what-ar">ما الذي يُزامَن</a></li><li><a href="#when-ar">متى تتم المزامنة</a></li><li><a href="#conflicts-ar">حين يغيّر حاسوبان الشيء نفسه</a></li><li><a href="#versions-ar">النسخ السابقة وتسجيل الخروج</a></li></ul></nav>
+        <nav aria-labelledby="topic-ar"><h2 id="topic-ar">في هذا الموضوع</h2><ul><li><a href="./" aria-current="page">المزامنة بين الحواسيب</a></li><li><a href="../team/">حسابات الفريق</a></li></ul></nav>
+        <div class="hc-stuck"><h2>ما زلت عالقاً؟</h2><p>اسأل في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>، أو افتح بلاغاً على GitHub. واذكر التطبيق الذي تستخدمه وإصداره.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+        <p data-i18n="foot.desc">The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.</p>
+        <p class="ar-sub">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h2 data-i18n="foot.product">Product</h2>
+          <a href="../../#screens" data-i18n="nav.screens">Screens</a>
+          <a href="../../#features" data-i18n="nav.features">Features</a>
+          <a href="../../#beta" data-i18n="nav.beta">Cloud</a>
+          <a href="../../services.html" data-i18n="nav.services">Pricing</a>
+          <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+          <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer plugin</a>
+          <a href="../../help/" data-i18n="foot.help">Help centre</a>
+          <a href="../../#download" data-i18n="nav.download">Download</a>
+        </div>
+        <div class="foot-col">
+          <h2 data-i18n="foot.project">Project</h2>
+          <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener" data-i18n="foot.releases">Releases</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener" data-i18n="foot.community">Community</a>
+          <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">Sponsor</a>
+          <a href="../../#open-source" data-i18n="foot.license">License</a>
+          <a href="../../privacy/" data-i18n="foot.privacy">Privacy</a>
+          <a href="../../terms/" data-i18n="foot.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="foot.made">Made with ♥ for the 3D printing community · Built with the help of AI</span>
+      <span>FSL-1.1-Apache-2.0 · © 2026 Khayt</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=73848e9526"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
+</body>
+</html>
