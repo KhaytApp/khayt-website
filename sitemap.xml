@@ -751,4 +751,18 @@
     <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://khaytapp.com/blog/khayt-4-14.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-4-14.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-4-14.html"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/blog/khayt-4-14.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-4-14.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-4-14.html"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>

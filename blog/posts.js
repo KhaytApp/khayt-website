@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-14',
+    date: '2026-12-09',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.14 and Mac beta.45: pairing by number, money kept',
+      ar: 'خيط 4.14 وماك beta.45: الإقران بالرقم، والمال محفوظ'
+    },
+    d: {
+      en: 'Phones now pair by number only, money paid above a bill is kept as owed back to the customer, and an issued invoice keeps the tax and seller it was issued with. Credit notes show the VAT they give back, and several jobs or customers can be handled at once. In the Windows and Linux app and the Mac beta.',
+      ar: 'الهواتف تقترن الآن بالرقم وحده، والمال المدفوع فوق الفاتورة يُحفظ مستحقاً للعميل، والفاتورة الصادرة تحتفظ بالضريبة والبائع اللذين صدرت بهما. ويعرض الإشعار الدائن الضريبة التي يردّها، ويمكن التعامل مع عدة طلبات أو عملاء معاً. في تطبيق ويندوز ولينكس ونسخة ماك التجريبية.'
+    },
+    m: {
+      en: 'Khayt 4.14 and Mac beta.45: phones pair by number, money paid above a bill is kept as owed back, and invoices keep what they were issued with.',
+      ar: 'خيط 4.14 وماك beta.45: الهواتف تقترن بالرقم، والمال المدفوع فوق الفاتورة يُحفظ مستحقاً للعميل، والفواتير تبقى كما صدرت.'
+    }
+  },
+  {
     slug: 'khayt-4-13',
     date: '2026-12-03',
     tag: { en: 'Release', ar: 'إصدار' },
