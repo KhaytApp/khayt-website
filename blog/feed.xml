@@ -5,9 +5,29 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-03T12:00:00Z</updated>
+  <updated>2026-12-09T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.14 and Mac beta.45: pairing by number, money kept</title>
+    <link href="https://khaytapp.com/blog/khayt-4-14.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-09:/blog/khayt-4-14/en</id>
+    <published>2026-12-09T12:00:00Z</published>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Phones now pair by number only, money paid above a bill is kept as owed back to the customer, and an issued invoice keeps the tax and seller it was issued with. Credit notes show the VAT they give back, and several jobs or customers can be handled at once. In the Windows and Linux app and the Mac beta.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.14 وماك beta.45: الإقران بالرقم، والمال محفوظ</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-14.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-09:/blog/khayt-4-14/ar</id>
+    <published>2026-12-09T12:00:00Z</published>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">الهواتف تقترن الآن بالرقم وحده، والمال المدفوع فوق الفاتورة يُحفظ مستحقاً للعميل، والفاتورة الصادرة تحتفظ بالضريبة والبائع اللذين صدرت بهما. ويعرض الإشعار الدائن الضريبة التي يردّها، ويمكن التعامل مع عدة طلبات أو عملاء معاً. في تطبيق ويندوز ولينكس ونسخة ماك التجريبية.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Khayt 4.13 and Mac beta.44: right head, proof on video</title>
