@@ -5,9 +5,49 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-09T12:00:00Z</updated>
+  <updated>2026-12-10T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Revopoint (referral link)</title>
+    <link href="https://khaytapp.com/blog/revopoint-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-10:/blog/revopoint-referral/en</id>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="Referral"/>
+    <summary type="text">A link to a Revopoint campaign. This is a referral link; we may earn a reward if you back it.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>Revopoint (رابط إحالة)</title>
+    <link href="https://khaytapp.com/ar/blog/revopoint-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-10:/blog/revopoint-referral/ar</id>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="إحالة"/>
+    <summary type="text">رابط إلى حملة من Revopoint. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Snowpod: real metal 3D printing (referral link)</title>
+    <link href="https://khaytapp.com/blog/snowpod-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-10:/blog/snowpod-referral/en</id>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="Referral"/>
+    <summary type="text">A link to the Snowpod campaign, for real metal 3D printing. This is a referral link; we may earn a reward if you back it.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>Snowpod: طباعة ثلاثية الأبعاد بالمعدن الحقيقي (رابط إحالة)</title>
+    <link href="https://khaytapp.com/ar/blog/snowpod-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-10:/blog/snowpod-referral/ar</id>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="إحالة"/>
+    <summary type="text">رابط إلى حملة Snowpod للطباعة ثلاثية الأبعاد بالمعدن الحقيقي. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Khayt 4.14 and Mac beta.45: pairing by number, money kept</title>

@@ -2052,3 +2052,19 @@ body[dir="rtl"] .hc-stuck h2 { font-size: 15.5px; }
   .hc-toc-m li { margin-top: 6px; font-size: 14.5px; }
   .hc-toc-m a { color: var(--brand-2); text-decoration: none; }
 }
+
+/* Referral strip (Snowpod + Revopoint, Dec 10; Figma 90:828). Its own section after Download, never in the
+   features grid, so it can't read as a Khayt feature. The disclosure is always visible. */
+.ref-strip { padding-block: 0 72px; }
+.ref-card { display: grid; gap: 16px; padding: 32px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.ref-label { justify-self: start; padding: 4px 10px; border-radius: 999px; background: var(--callout); color: var(--callout-ink);
+  font: 500 12px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+body[dir="rtl"] .ref-label { font: 500 13px/1.4 var(--font-ar); letter-spacing: 0; text-transform: none; }
+.ref-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.ref-row { display: flex; align-items: center; justify-content: space-between; gap: 12px 32px; flex-wrap: wrap; padding-block: 14px; }
+.ref-row + .ref-row { border-top: 1px solid var(--line); }
+.ref-title { flex: 1 1 360px; min-width: 0; font: 700 clamp(19px, 2vw, 24px)/1.3 var(--font-display); color: var(--ink); }
+body[dir="rtl"] .ref-title { font-family: var(--font-ar); line-height: 1.45; }
+.ref-disc { font-size: 15px; color: var(--muted); }
+.ref-cta { flex: 0 0 auto; }
+.foot-col a.foot-ref small { display: block; font-size: 12px; color: var(--muted); }
