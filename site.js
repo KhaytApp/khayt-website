@@ -46,6 +46,8 @@
     'foot.community':{ en: 'Community', ar: 'المجتمع' },
     'foot.license':  { en: 'License', ar: 'الرخصة' },
     'foot.sponsor':  { en: 'Sponsor', ar: 'ادعم المشروع' },
+    'foot.snowpod':  { en: 'real metal 3D printing', ar: 'طباعة بالمعدن الحقيقي' },
+    'foot.referral': { en: '(referral link)', ar: '(رابط إحالة)' },
     'foot.orca':     { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
     'foot.help':     { en: 'Help centre', ar: 'مركز المساعدة' },
     'foot.privacy':  { en: 'Privacy', ar: 'الخصوصية' },
