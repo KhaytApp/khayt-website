@@ -175,7 +175,11 @@
     'ban.pause':{ en: 'Pause the slides', ar: 'أوقف تبديل الشرائح' },
     'ban.play':{ en: 'Play the slides', ar: 'شغّل تبديل الشرائح' },
     'ban.status':{ en: 'Slide {n} of 3', ar: 'الشريحة {n} من 3' },
-    'ref.cta_page':{ en: 'See the page', ar: 'اطّلع على الصفحة' },
+    'ban.cta':{ en: 'See it on Kickstarter', ar: 'شاهده على Kickstarter' },
+    'ban.arrow':{ en: '→', ar: '←' },
+    'ban.d_sp':{ en: 'Metal 3D printing on your desktop — prints real stainless-steel parts.', ar: 'طباعة ثلاثية الأبعاد بالمعدن على مكتبك، تطبع قطعًا حقيقية من الفولاذ المقاوم للصدأ.' },
+    'ban.d_rv':{ en: 'Standalone 3D scanner — scan without a computer.', ar: 'ماسح ضوئي ثلاثي الأبعاد مستقل، يمسح دون حاجة إلى حاسوب.' },
+    'ban.d_ax':{ en: 'Multi-colour 3D printer with 8 independent tool heads.', ar: 'طابعة ثلاثية الأبعاد متعددة الألوان بثمانية رؤوس طباعة مستقلة.' },
     'faq.eyebrow':{ en: 'Questions', ar: 'أسئلة' },
     'faq.h2':    { en: 'Before you move your shop over', ar: 'قبل أن تنقل ورشتك إلى خيط' },
     'faq.q1':   { en: 'Where is my shop’s data kept?', ar: 'أين تُحفظ بيانات ورشتي؟' },
@@ -1290,7 +1294,7 @@
       .catch(function () {});
   }
 
-  // TEMPORARY referral banner (Turki, Dec 11; #refBanner in index.html). Delete
+  // TEMPORARY referral banner (Turki, Dec 11; #refBanner in index.html; Figma 99:828). Delete
   // with it. CSS scroll-snap does the moving; this only turns it about every
   // 6 s, wires the dots and the pause button, and says "Slide n of 3" when the
   // visitor changes slide (never for the automatic turns, which would chatter).
