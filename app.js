@@ -195,6 +195,8 @@
     'faq.a5':   { en: 'OctoPrint, Klipper (through Moonraker), Bambu Lab, PrusaLink, Duet, Repetier and Elegoo. Their temperature and progress show in the queue, and when a print finishes Khayt reads what the printer reported, so the next quote is costed from real use.', ar: 'OctoPrint وKlipper (عبر Moonraker) وBambu Lab وPrusaLink وDuet وRepetier وElegoo. تظهر حرارتها وتقدّمها في قائمة الإنتاج، وحين تنتهي الطباعة يقرأ تطبيق خيط ما أبلغت عنه الطابعة، فتُحسب تكلفة العرض التالي من الاستخدام الفعلي.' },
     'faq.q6':   { en: 'Is there an iPhone app?', ar: 'هل يوجد تطبيق للآيفون؟' },
     'faq.a6':   { en: 'Yes, in beta on TestFlight. It shows your queue and your printers, and with the Mac app it can pause, resume or stop a print.', ar: 'نعم، وهو تجريبي على TestFlight. يعرض قائمة الإنتاج وطابعاتك، ومع تطبيق الماك يستطيع إيقاف الطباعة مؤقتاً أو استئنافها أو إيقافها.' },
+    'faq.q7':   { en: 'What does Khayt mean?', ar: 'ما معنى اسم خيط؟' },
+    'faq.a7':   { en: 'Khayt (خيط) is Arabic for “thread”. Filament is the thread a 3D printer builds every part from, so the app is named after what a print shop runs on.', ar: 'الخيط هو ما تبني منه الطابعة ثلاثية الأبعاد كل قطعة، فبكرة الفلامنت خيطٌ ملفوف. لذلك سُمّي التطبيق باسم المادة التي تعمل بها كل ورشة طباعة.' },
     'stat.free': { en: 'Free to use', ar: 'مجاني للاستخدام' },
     'stat.langs':{ en: 'Languages', ar: 'لغات' },
     'stat.telemetry': { en: 'Accounts needed', ar: 'حسابات مطلوبة' },

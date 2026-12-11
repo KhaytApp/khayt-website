@@ -389,6 +389,13 @@ check('Sitemap lists every page', () => {
     .map(p => p === 'index.html' ? '' : p.replace(/(^|\/)index\.html$/, '$1'));
   const missing = want.filter(w => !listed.has(w));
   if (missing.length) throw new Error('not listed: ' + missing.join(', '));
+  // Each entry names its English and Arabic URL and the x-default, the same
+  // three every page's <head> declares; the x-default was missing here for
+  // months while the pages had it.
+  const noAlt = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+    .filter(m => ['en', 'ar', 'x-default'].some(l => !m[1].includes(`hreflang="${l}"`)))
+    .map(m => (m[1].match(/<loc>([^<]*)/) || [])[1]);
+  if (noAlt.length) throw new Error('missing an en, ar or x-default alternate: ' + noAlt.join(', '));
   return listed.size + ' URLs';
 });
 
