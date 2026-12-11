@@ -331,6 +331,8 @@
     'foot.community':{ en: 'Community', ar: 'المجتمع' },
     'foot.license': { en: 'License', ar: 'الرخصة' },
     'foot.orca':    { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
+    'foot.inv':     { en: 'Filament inventory', ar: 'مخزون الخيط' },
+    'foot.soft':    { en: '3D print shop software', ar: 'برنامج لورش الطباعة ثلاثية الأبعاد' },
     'foot.help':     { en: 'Help centre', ar: 'مركز المساعدة' },
     'foot.privacy': { en: 'Privacy', ar: 'الخصوصية' },
     'foot.terms':   { en: 'Terms', ar: 'الشروط' },
