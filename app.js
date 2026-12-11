@@ -163,6 +163,11 @@
     'foot.referral':{ en: '(referral link)', ar: '(رابط إحالة)' },
     'ban.label':{ en: 'Referral links', ar: 'روابط إحالة' },
     'ban.pill':{ en: 'Referral link', ar: 'رابط إحالة' },
+    // Turki, Dec 11: a text tag, not Kickstarter's logo (its use needs their
+    // written permission). The other languages wait for the home page's.
+    'ban.tag':{ en: 'Kickstarter project', ar: 'مشروع على Kickstarter',
+      de: 'Kickstarter-Projekt', es: 'Proyecto de Kickstarter', fr: 'Projet Kickstarter', ja: 'Kickstarterプロジェクト',
+      'pt-br': 'Projeto do Kickstarter', tr: 'Kickstarter projesi', zh: 'Kickstarter 项目' },
     'ban.newtab':{ en: '(opens in a new tab)', ar: '(يُفتح في نافذة جديدة)' },
     'ban.disc':{ en: 'We may earn a reward if you use these links.', ar: 'قد نحصل على مكافأة إن استخدمت هذه الروابط.' },
     'ban.choose':{ en: 'Choose a slide', ar: 'اختر شريحة' },

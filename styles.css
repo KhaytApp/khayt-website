@@ -2091,6 +2091,11 @@ body[dir="rtl"] .hc-stuck h2 { font-size: 15.5px; }
 .ref-pill { padding: 4px 10px; border-radius: 999px; background: var(--callout); color: var(--callout-ink);
   font: 500 12px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
 body[dir="rtl"] .ref-pill { font: 700 13px/1.4 var(--font-ar); letter-spacing: 0; text-transform: none; }
+/* "Kickstarter project": a plain text tag in the site's own colours. Not
+   Kickstarter's logo or green; their logo needs their written permission. */
+.ref-tag { padding: 2px 8px; border: 1px solid rgba(255,255,255,0.32); border-radius: 6px; color: var(--on-dark-soft);
+  font: 500 11.5px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+body[dir="rtl"] .ref-tag { font: 700 12.5px/1.4 var(--font-ar); letter-spacing: 0; text-transform: none; }
 /* Name and "Referral link", then the maker's own line (Turki's copy), then the call to action. */
 .ref-text { flex: 1; min-width: 0; display: grid; gap: 8px; justify-items: start; }
 .ref-head { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; }
