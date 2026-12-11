@@ -5,9 +5,29 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-10T12:00:00Z</updated>
+  <updated>2026-12-11T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Axiloop (referral link)</title>
+    <link href="https://khaytapp.com/blog/axiloop-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-11:/blog/axiloop-referral/en</id>
+    <published>2026-12-11T12:00:00Z</published>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="Referral"/>
+    <summary type="text">A link to Axiloop. This is a referral link; we may earn a reward if you use it.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>Axiloop (رابط إحالة)</title>
+    <link href="https://khaytapp.com/ar/blog/axiloop-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-11:/blog/axiloop-referral/ar</id>
+    <published>2026-12-11T12:00:00Z</published>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="إحالة"/>
+    <summary type="text">رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Revopoint (referral link)</title>

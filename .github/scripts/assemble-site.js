@@ -66,6 +66,9 @@ const DIRS = [
   { dir: 'fonts/', ext: ['.woff2', '.css', '.txt'] },   // .txt = the OFL licences
   { dir: 'screenshots/', ext: ['.png', '.webp'] },
   { dir: 'video/', ext: ['.mp4'] },
+  // TEMPORARY referral banner (Dec 11): the makers' product pictures, cropped and self-hosted.
+  // Remove with the banner.
+  { dir: 'ref-banner/', ext: ['.webp'] },
   // connectors/ holds three things. The pages (/connectors/, /connectors/help/).
   // The signed list the apps poll once a day (index.json) and the signed
   // manifests it names: static JSON, which GitHub Pages sends as

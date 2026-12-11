@@ -161,12 +161,21 @@
     'oss.sponsor':{ en: 'Sponsor', ar: 'ادعم' },
     'foot.snowpod':{ en: 'real metal 3D printing', ar: 'طباعة بالمعدن الحقيقي' },
     'foot.referral':{ en: '(referral link)', ar: '(رابط إحالة)' },
-    'ref.label':{ en: 'Referral links', ar: 'روابط إحالة' },
-    'ref.title':{ en: 'real metal 3D printing at home or on your desk', ar: 'طباعة ثلاثية الأبعاد بالمعدن الحقيقي، في البيت أو على مكتبك' },
-    'ref.disc':{ en: 'These are referral links; we may earn a reward if you back either campaign.', ar: 'هذه روابط إحالة؛ قد نحصل على مكافأة إن دعمت أيًّا من الحملتين.' },
-    'ref.cta':{ en: 'See the campaign', ar: 'اطّلع على الحملة' },
-    'ref.cta_sp':{ en: 'See the Snowpod campaign (referral link, opens in a new tab)', ar: 'اطّلع على حملة Snowpod (رابط إحالة، يُفتح في نافذة جديدة)' },
-    'ref.cta_rv':{ en: 'See the Revopoint campaign (referral link, opens in a new tab)', ar: 'اطّلع على حملة Revopoint (رابط إحالة، يُفتح في نافذة جديدة)' },
+    'ban.label':{ en: 'Referral links', ar: 'روابط إحالة' },
+    'ban.pill':{ en: 'Referral link', ar: 'رابط إحالة' },
+    'ban.newtab':{ en: '(opens in a new tab)', ar: '(يُفتح في نافذة جديدة)' },
+    'ban.disc':{ en: 'We may earn a reward if you use these links.', ar: 'قد نحصل على مكافأة إن استخدمت هذه الروابط.' },
+    'ban.choose':{ en: 'Choose a slide', ar: 'اختر شريحة' },
+    'ban.s1':{ en: '1 of 3', ar: '1 من 3' },
+    'ban.s2':{ en: '2 of 3', ar: '2 من 3' },
+    'ban.s3':{ en: '3 of 3', ar: '3 من 3' },
+    'ban.go1':{ en: 'Show slide 1', ar: 'اعرض الشريحة 1' },
+    'ban.go2':{ en: 'Show slide 2', ar: 'اعرض الشريحة 2' },
+    'ban.go3':{ en: 'Show slide 3', ar: 'اعرض الشريحة 3' },
+    'ban.pause':{ en: 'Pause the slides', ar: 'أوقف تبديل الشرائح' },
+    'ban.play':{ en: 'Play the slides', ar: 'شغّل تبديل الشرائح' },
+    'ban.status':{ en: 'Slide {n} of 3', ar: 'الشريحة {n} من 3' },
+    'ref.cta_page':{ en: 'See the page', ar: 'اطّلع على الصفحة' },
     'faq.eyebrow':{ en: 'Questions', ar: 'أسئلة' },
     'faq.h2':    { en: 'Before you move your shop over', ar: 'قبل أن تنقل ورشتك إلى خيط' },
     'faq.q1':   { en: 'Where is my shop’s data kept?', ar: 'أين تُحفظ بيانات ورشتي؟' },
@@ -1281,6 +1290,89 @@
       .catch(function () {});
   }
 
+  // TEMPORARY referral banner (Turki, Dec 11; #refBanner in index.html). Delete
+  // with it. CSS scroll-snap does the moving; this only turns it about every
+  // 6 s, wires the dots and the pause button, and says "Slide n of 3" when the
+  // visitor changes slide (never for the automatic turns, which would chatter).
+  // It stops while the pointer is over it or focus is in it, and never turns by
+  // itself for someone who asked for reduced motion.
+  function refBanner() {
+    var box = document.getElementById('refBanner');
+    if (!box || box.hidden) return;
+    var track = document.getElementById('refTrack');
+    var slides = track.children, dots = box.querySelectorAll('.ref-dot');
+    var btn = document.getElementById('refPause'), status = document.getElementById('refStatus');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var paused = false, hover = false, focus = false, cur = 0, settled = 0, byUser = true, pending = -1, raf = 0;
+    function nearest() {
+      var tr = track.getBoundingClientRect(), c = tr.left + tr.width / 2, best = 0, d = Infinity;
+      for (var i = 0; i < slides.length; i++) {
+        var r = slides[i].getBoundingClientRect(), x = Math.abs(r.left + r.width / 2 - c);
+        if (x < d) { d = x; best = i; }
+      }
+      return best;
+    }
+    function mark(i) {
+      if (i === cur) return;
+      cur = i;
+      for (var k = 0; k < dots.length; k++) {
+        if (k === i) dots[k].setAttribute('aria-current', 'true'); else dots[k].removeAttribute('aria-current');
+      }
+    }
+    // Scroll the track only (never scrollIntoView, which can move the page).
+    // The behaviour comes from the CSS: smooth, unless reduced motion is asked for.
+    function go(i, user) {
+      byUser = user; pending = i; mark(i);
+      track.scrollBy({ left: slides[i].getBoundingClientRect().left - track.getBoundingClientRect().left });
+    }
+    function settle() {
+      pending = -1;
+      var i = nearest();
+      mark(i);
+      if (i !== settled) {
+        settled = i;
+        if (byUser) status.textContent = t('ban.status').replace('{n}', String(i + 1));
+      }
+      byUser = true;
+    }
+    track.addEventListener('scroll', function () {
+      if (pending >= 0 || raf) return;
+      raf = requestAnimationFrame(function () { raf = 0; mark(nearest()); });
+    }, { passive: true });
+    if ('onscrollend' in window) track.addEventListener('scrollend', settle);
+    else {
+      var still = 0;
+      track.addEventListener('scroll', function () { clearTimeout(still); still = setTimeout(settle, 150); }, { passive: true });
+    }
+    for (var k = 0; k < dots.length; k++) {
+      dots[k].addEventListener('click', function () {
+        var i = +this.getAttribute('data-go');
+        if (i !== nearest()) go(i, true);
+      });
+    }
+    function setPaused(p) {
+      paused = p;
+      btn.classList.toggle('is-paused', p);
+      var key = p ? 'ban.play' : 'ban.pause';
+      btn.setAttribute('data-i18n-aria', key);
+      btn.setAttribute('aria-label', t(key));
+    }
+    btn.addEventListener('click', function () { setPaused(!paused); });
+    setPaused(reduce.matches);
+    if (reduce.addEventListener) reduce.addEventListener('change', function () { if (reduce.matches) setPaused(true); });
+    box.addEventListener('mouseenter', function () { hover = true; });
+    box.addEventListener('mouseleave', function () { hover = false; });
+    // Focus on a slide or a dot stops it; focus on the pause button itself
+    // doesn't, so "Play" plays straight away.
+    box.addEventListener('focusin', function (e) { focus = e.target !== btn; });
+    box.addEventListener('focusout', function (e) { focus = !!(e.relatedTarget && box.contains(e.relatedTarget) && e.relatedTarget !== btn); });
+    setInterval(function () {
+      if (paused || hover || focus || document.hidden || pending >= 0) return;
+      go((nearest() + 1) % slides.length, false);
+    }, 6000);
+    box.classList.add('is-live');
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     // An explicit ?lang= in the link beats whatever this browser last chose:
     // someone following an Arabic link wants the Arabic page, even if they
@@ -1304,6 +1396,7 @@
     wireGrids();
     heroForOS();
     applyLang(saved);
+    refBanner();
     heroVideo();
     fetchReleases();
     macFeed();
