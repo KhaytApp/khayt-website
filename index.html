@@ -84,7 +84,7 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
 <link rel="apple-touch-icon" href="khayt-apple-icon.png">
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="styles.css?v=8dd1dd6ab7">
+<link rel="stylesheet" href="styles.css?v=3ed050dc01">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Where is my shop’s data kept?","acceptedAnswer":{"@type":"Answer","text":"In a file on your own computer. Khayt needs no account and works offline. If you turn on Khayt Cloud, your shop’s data is encrypted on your computer before it is synced, so the server holds only ciphertext. What you publish for customers, such as an order page or the quote form, is kept in a form they can read."}},{"@type":"Question","name":"Can my accountant use what Khayt keeps?","acceptedAnswer":{"@type":"Answer","text":"Yes. Invoices and expenses export as CSV, laid out for QuickBooks, Xero, Zoho Books, Wafeq or Daftra, or as plain CSV. Khayt also works out a VAT return for each month or quarter, with revenue reported net of tax."}},{"@type":"Question","name":"Khayt is free. How is it paid for?","acceptedAnswer":{"@type":"Answer","text":"The app is free to use and will stay free. Khayt Cloud is an optional paid service — sync between devices, team members, customer pages and an encrypted cloud library — and it is free while it is in beta. The cloud plans and sponsors pay for Khayt’s development. You never need the cloud to run your shop."}},{"@type":"Question","name":"Do the Mac and Windows apps do the same things?","acceptedAnswer":{"@type":"Answer","text":"Mostly. Both read the same shop book with the same rules, and the feature cards above say where one app has something the other does not have yet. On the Mac only, for now: turning quote requests from your website into quotes automatically, and selling files from Khayt Vault. On Windows and Linux only, for now: pay-later links through Stripe, and HueForge’s calibration card and fixing one area’s colour."}},{"@type":"Question","name":"Which printers does it talk to?","acceptedAnswer":{"@type":"Answer","text":"OctoPrint, Klipper (through Moonraker), Bambu Lab, PrusaLink, Duet, Repetier and Elegoo. Their temperature and progress show in the queue, and when a print finishes Khayt reads what the printer reported, so the next quote is costed from real use."}},{"@type":"Question","name":"Is there an iPhone app?","acceptedAnswer":{"@type":"Answer","text":"Yes, in beta on TestFlight. It shows your queue and your printers, and with the Mac app it can pause, resume or stop a print."}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -114,6 +114,35 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
 </header>
 
 <main id="top">
+
+<!-- ============ TEMPORARY referral banner (Turki, Dec 11; Figma 94:828) ============
+     ONE SWITCH: add the hidden attribute to the <section> below and the banner is gone
+     (styles.css and app.js check for it; the hero goes back to its own spacing).
+     To remove it for good, delete this block, the "TEMPORARY referral banner" rules
+     in styles.css and refBanner() in app.js. Footer links and posts stay. -->
+<section class="ref-banner" id="refBanner" aria-roledescription="carousel" aria-label="Referral links" data-i18n-aria="ban.label">
+  <div class="wrap">
+    <div class="ref-track" id="refTrack">
+      <div class="ref-slide" role="group" aria-roledescription="slide" aria-label="1 of 3" data-i18n-aria="ban.s1">
+        <a class="ref-link" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><span class="ref-art"><img src="ref-banner/snowpod-1x.webp" srcset="ref-banner/snowpod-2x.webp 2x" width="76" height="104" alt="Snowpod" decoding="async"></span><span class="ref-name"><bdi>Snowpod</bdi></span><span class="ref-pill" data-i18n="ban.pill">Referral link</span><span class="ref-go"><span class="ref-go-t" data-i18n="ref.cta_page">See the page</span> <span class="ref-arrow" aria-hidden="true">↗</span></span><span class="sr-only" data-i18n="ban.newtab">(opens in a new tab)</span></a>
+      </div>
+      <div class="ref-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" data-i18n-aria="ban.s2">
+        <a class="ref-link" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><span class="ref-art"><img src="ref-banner/revopoint-1x.webp" srcset="ref-banner/revopoint-2x.webp 2x" width="140" height="104" alt="Revopoint MIRACO 2" decoding="async"></span><span class="ref-name"><bdi>Revopoint MIRACO 2</bdi></span><span class="ref-pill" data-i18n="ban.pill">Referral link</span><span class="ref-go"><span class="ref-go-t" data-i18n="ref.cta_page">See the page</span> <span class="ref-arrow" aria-hidden="true">↗</span></span><span class="sr-only" data-i18n="ban.newtab">(opens in a new tab)</span></a>
+      </div>
+      <div class="ref-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" data-i18n-aria="ban.s3">
+        <a class="ref-link" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><span class="ref-art"><img src="ref-banner/axiloop-1x.webp" srcset="ref-banner/axiloop-2x.webp 2x" width="140" height="104" alt="Axiloop MC8" decoding="async"></span><span class="ref-name"><bdi>Axiloop MC8</bdi></span><span class="ref-pill" data-i18n="ban.pill">Referral link</span><span class="ref-go"><span class="ref-go-t" data-i18n="ref.cta_page">See the page</span> <span class="ref-arrow" aria-hidden="true">↗</span></span><span class="sr-only" data-i18n="ban.newtab">(opens in a new tab)</span></a>
+      </div>
+    </div>
+    <div class="ref-bar">
+      <p class="ref-disc" data-i18n="ban.disc">We may earn a reward if you use these links.</p>
+      <div class="ref-ctl">
+        <div class="ref-dots" role="group" aria-label="Choose a slide" data-i18n-aria="ban.choose"><button type="button" class="ref-dot" data-go="0" aria-label="Show slide 1" data-i18n-aria="ban.go1" aria-current="true"></button><button type="button" class="ref-dot" data-go="1" aria-label="Show slide 2" data-i18n-aria="ban.go2"></button><button type="button" class="ref-dot" data-go="2" aria-label="Show slide 3" data-i18n-aria="ban.go3"></button></div>
+        <button type="button" class="ref-pause" id="refPause" aria-label="Pause the slides" data-i18n-aria="ban.pause"><svg class="i-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="4" y="3" width="2.6" height="10" rx="1"/><rect x="9.4" y="3" width="2.6" height="10" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5 3.2v9.6a.6.6 0 0 0 .9.5l7.4-4.8a.6.6 0 0 0 0-1L5.9 2.7a.6.6 0 0 0-.9.5Z"/></svg></button>
+      </div>
+    </div>
+    <p class="sr-only" role="status" aria-live="polite" id="refStatus"></p>
+  </div>
+</section>
 
 <!-- ============ HERO ============ -->
 <section class="hero">
@@ -673,19 +702,6 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
 </main>
 
 <!-- ============ FOOTER ============ -->
-<section class="ref-strip" aria-labelledby="ref-title">
-  <div class="wrap">
-    <div class="ref-card">
-      <h2 class="ref-label" id="ref-title" data-i18n="ref.label">Referral links</h2>
-      <ul class="ref-list">
-        <li class="ref-row"><p class="ref-title"><bdi>Snowpod</bdi>: <span data-i18n="ref.title">real metal 3D printing at home or on your desk</span></p><a class="btn btn-ghost ref-cta" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener" data-i18n-aria="ref.cta_sp" aria-label="See the Snowpod campaign (referral link, opens in a new tab)"><span data-i18n="ref.cta">See the campaign</span> <span aria-hidden="true">↗</span></a></li>
-        <li class="ref-row"><p class="ref-title"><bdi>Revopoint</bdi></p><a class="btn btn-ghost ref-cta" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener" data-i18n-aria="ref.cta_rv" aria-label="See the Revopoint campaign (referral link, opens in a new tab)"><span data-i18n="ref.cta">See the campaign</span> <span aria-hidden="true">↗</span></a></li>
-      </ul>
-      <p class="ref-disc" data-i18n="ref.disc">These are referral links; we may earn a reward if you back either campaign.</p>
-    </div>
-  </div>
-</section>
-
 <footer class="footer">
   <div class="wrap">
     <div class="foot-grid">
@@ -715,6 +731,7 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="oss.sponsor">Sponsor</a>
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">real metal 3D printing</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(referral link)</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(referral link)</small></a>
+          <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(referral link)</small></a>
           <a href="#open-source" data-i18n="foot.license">License</a>
           <a href="privacy/" data-i18n="foot.privacy">Privacy</a>
           <a href="terms/" data-i18n="foot.terms">Terms</a>
@@ -730,7 +747,7 @@ try{if(!/^\/ar(\/|$)/.test(location.pathname)){var q=new URLSearchParams(locatio
 
 <script src="data.js?v=1396b3828d"></script>
 <script src="render.js?v=bcee5a23c6"></script>
-<script src="app.js?v=642df06f19"></script>
+<script src="app.js?v=4ddaf87a5a"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

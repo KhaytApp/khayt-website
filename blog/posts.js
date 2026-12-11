@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'axiloop-referral',
+    date: '2026-12-11',
+    tag: { en: 'Referral', ar: 'إحالة' },
+    t: {
+      en: 'Axiloop (referral link)',
+      ar: 'Axiloop (رابط إحالة)'
+    },
+    d: {
+      en: 'A link to Axiloop. This is a referral link; we may earn a reward if you use it.',
+      ar: 'رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.'
+    },
+    m: {
+      en: 'A link to Axiloop. This is a referral link; we may earn a reward if you use it.',
+      ar: 'رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.'
+    }
+  },
+  {
     slug: 'revopoint-referral',
     date: '2026-12-10',
     tag: { en: 'Referral', ar: 'إحالة' },
