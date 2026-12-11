@@ -333,6 +333,8 @@
     'foot.orca':    { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
     'foot.inv':     { en: 'Filament inventory', ar: 'مخزون الخيط' },
     'foot.soft':    { en: '3D print shop software', ar: 'برنامج لورش الطباعة ثلاثية الأبعاد' },
+    'foot.price':   { en: 'Pricing and quotes', ar: 'التسعير وعروض الأسعار' },
+    'foot.vat':     { en: 'VAT invoices', ar: 'الفواتير الضريبية' },
     'foot.help':     { en: 'Help centre', ar: 'مركز المساعدة' },
     'foot.privacy': { en: 'Privacy', ar: 'الخصوصية' },
     'foot.terms':   { en: 'Terms', ar: 'الشروط' },

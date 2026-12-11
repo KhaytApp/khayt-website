@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr" data-static-lang>
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<title>3Dプリント工房のためのVAT請求書 — Khayt</title>
+<meta name="description" content="VATを一度設定すれば、すべての見積と請求書に反映。クレジットノート、消費税申告の数字、サウジアラビアではQRコードも。無料。">
+<meta property="og:title" content="3Dプリント工房のためのVAT請求書 — Khayt">
+<meta property="og:description" content="VATを一度設定すれば、すべての見積と請求書に反映。クレジットノート、消費税申告の数字、サウジアラビアではQRコードも。無料。">
+<meta property="og:image" content="https://khaytapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
+<meta property="og:url" content="https://khaytapp.com/ja/3d-print-vat-invoices/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khayt">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2a50">
+<link rel="canonical" href="https://khaytapp.com/ja/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="en" href="https://khaytapp.com/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="de" href="https://khaytapp.com/de/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="es" href="https://khaytapp.com/es/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/3d-print-vat-invoices/">
+<link rel="alternate" hreflang="x-default" href="https://khaytapp.com/3d-print-vat-invoices/">
+<link rel="alternate" type="application/atom+xml" title="Khayt blog" href="../../blog/feed.xml">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../khayt-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../khayt-favicon-16.png">
+<link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
+<link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
+<link rel="stylesheet" href="../../styles.css?v=7b94c9a4ca">
+</head>
+<body class="page" dir="ltr">
+
+<a class="skip-link" href="#top">本文へスキップ</a>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../../#screens" data-i18n="nav.screens">画面</a>
+      <a href="../../#modes" data-i18n="nav.modes">モード</a>
+      <a href="../../#features" data-i18n="nav.features">機能</a>
+      <a href="../../#languages" data-i18n="nav.languages">言語</a>
+      <a href="../../services.html" data-i18n="nav.services">料金</a>
+      <a href="../../blog/" data-i18n="nav.blog">ブログ</a>
+      <a href="../../#download" data-i18n="nav.download">ダウンロード</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">ダークテーマに切り替える</span><span class="sr-only when-dark">ライトテーマに切り替える</span></button>
+      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only">言語: </span><span>日本語</span></summary><ul class="lang-menu-list"><li><a href="../../3d-print-vat-invoices/" hreflang="en" lang="en">English</a></li><li><a href="../../ar/3d-print-vat-invoices/" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../de/3d-print-vat-invoices/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/3d-print-vat-invoices/" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/3d-print-vat-invoices/" hreflang="fr" lang="fr">Français</a></li><li><a href="../../ja/3d-print-vat-invoices/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li><li><a href="../../pt-br/3d-print-vat-invoices/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../tr/3d-print-vat-invoices/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../zh/3d-print-vat-invoices/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details>
+      <a href="../../#download" class="btn btn-accent" aria-label="ダウンロード" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm">ダウンロード</span></a>
+      <button class="nav-burger" id="burger" aria-label="メニュー" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hc-head">
+  <div class="wrap">
+    <span class="eyebrow">VAT請求書</span>
+    <h1>工房が送るすべての見積と請求書にVATを</h1>
+    <p class="lede">VATを一度設定すれば、すべての見積と請求書に反映されます。請求書を作るための別の手順はありません。すべてのジョブに請求書があります。</p>
+    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../#download">Khaytを無料でダウンロード</a> <a class="btn btn-ghost btn-lg" href="../../help/vat/">VATを有効にする</a></p>
+    <div class="hc-applies"><span class="k">対応</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows と Linux</span></span></div>
+    <figure class="cx-shot hc-shot"><img src="../../screenshots/help/invoice-tax-qr.webp" width="1440" height="831" alt="QRコード付きの税額請求書" fetchpriority="high"></figure>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(36px,4.5vw,56px)">
+  <div class="wrap">
+      <div class="hc-main" style="max-width:820px;margin-inline:auto">
+        <h2 id="s1">VATを一度だけ有効にする</h2>
+        <p>「税ルールの国」で国を選びます。税の名称、税率、価格が税込かどうかが決まります。「請求書にVATを有効にする」をオンにし、VAT登録番号を入力します。</p>
+        <ul class="hc-list"><li>「税込」：VATは価格から取り出されるので、115は100と税15として請求されます。</li><li>「税抜」：VATは上乗せされるので、100は115として請求されます。</li><li>数字は常にぴったり合います。</li></ul>
+        <p class="hc-more"><a href="../../help/vat/">VATを有効にする（英語） <span aria-hidden="true">→</span></a></p>
+        <h2 id="s2">すべてのジョブに請求書がある</h2>
+        <p>ジョブは作成されたときに請求書番号を受け取ります。見積は承認されたときに受け取ります。支払いとは関係ありません。番号はINV-2026-0001のような形で、毎年1月に1からやり直します。</p>
+        <ul class="hc-list"><li>印刷、PDFで保存、またはメールやWhatsAppで送信できます。</li><li>「書類の言語」：「自動」「自分の言語のみ」「バイリンガル」。</li></ul>
+        <h2 id="s3">サウジアラビアでは：簡易税額請求書とそのQRコード</h2>
+        <p>「ZATCA準拠の請求書（サウジアラビア）」をオンにします。すると請求書のタイトルがアラビア語と英語で「簡易税額請求書」になり、合計の横にQRコードが印刷されます。QRコードには、ZATCAがフェーズ1で求める5つの項目が入ります。販売者名、VAT登録番号、日時、VAT込みの合計、VATです。</p>
+        <ul class="hc-list"><li>事業者名やVAT登録番号がない場合、Khaytは請求書にZATCAのQRコードがないことを示す赤い枠を、入力すべき項目とともに印刷します。</li><li>Khaytはフェーズ1の請求書を印刷します。クリアランスや報告のために請求書をZATCAに送信することはしません。</li></ul>
+        <p class="hc-more"><a href="../../help/invoice/">税額請求書とそのQRコード（英語） <span aria-hidden="true">→</span></a></p>
+        <h2 id="s4">クレジットノート</h2>
+        <p>クレジットノートは、請求済みのジョブから全額または一部の金額を差し引き、顧客向けの書類を印刷します。元の請求書を参照し、取り消すVATを示します。</p>
+        <ul class="hc-list"><li>ジョブについて顧客が支払うべき額を減らします。支払い済みの額はそのままです。</li><li>VATの上では、元の請求書の期間に計上されます。その期間をすでに申告済みにしている場合は、次の未申告の期間に表示されます。</li></ul>
+        <figure class="cx-shot hc-shot"><img src="../../screenshots/help/credit-note.webp" alt="取り消す請求書が示されたクレジットノート" width="1440" height="718" loading="lazy" decoding="async"></figure>
+        <p class="hc-more"><a href="../../help/credit-note/">クレジットノートを発行する（英語） <span aria-hidden="true">→</span></a></p>
+        <h2 id="s5">消費税申告のための数字</h2>
+        <p>Khaytは期間ごとに売上と経費のVATを合計し、申告書に写せる形にします。売上に係る消費税、経費に係る仮払消費税、納付すべき消費税です。</p>
+        <ul class="hc-list"><li>申告に合わせて、月ごとまたは四半期ごと。</li><li>申告をPDFで書き出し、期間を申告済みにすると、申告したとおりに保たれます。</li><li>WindowsとLinuxでは、「月別税務サマリー」で任意の期間のCSVを書き出せます。</li><li>仮払消費税に数えられるのは経費に記録したVATだけなので、経費に記録してください。</li></ul>
+        <figure class="cx-shot hc-shot"><img src="../../screenshots/help/vat-return-figures.webp" alt="ある期間の消費税申告の数字" width="900" height="530" loading="lazy" decoding="async"></figure>
+        <p class="hc-more"><a href="../../help/vat-return/">消費税申告のための数字（英語） <span aria-hidden="true">→</span></a></p>
+        <h2 id="s6">工房全体の一部として</h2>
+        <p>請求書はKhaytの一部です。Khaytは3Dプリント工房を回す無料のアプリで、見積、生産キュー、請求書、支払いを、自分のMacとiPhone、またはWindowsとLinuxで扱えます。</p>
+        <p class="hc-more"><a href="../../ja/3d-print-shop-software/">Khaytがプリント工房のためにできること <span aria-hidden="true">→</span></a></p>
+      </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--paper-2);border-block:1px solid var(--line);text-align:center">
+  <div class="wrap">
+    <h2 class="h2">次の請求書をKhaytから</h2>
+    <p class="lede" style="margin-inline:auto">Mac、Windows、Linux向けに無料でダウンロードできます。iPhoneアプリはTestFlightでベータ版です。</p>
+    <p><a class="btn btn-accent btn-lg" href="../../#download">Khaytを無料でダウンロード</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+        <p>3Dプリント工房のための生産デスク。見積、キュー、請求、在庫を、すべてオフラインで。</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h2>製品</h2>
+          <a href="../../#screens">画面</a>
+          <a href="../../#features">機能</a>
+          <a href="../../#beta">クラウド</a>
+          <a href="../../services.html">料金</a>
+          <a href="../../blog/">ブログ</a>
+          <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer プラグイン</a>
+          <a href="../../ja/filament-inventory/" data-i18n="foot.inv">フィラメント在庫</a>
+          <a href="../../ja/3d-print-shop-software/" data-i18n="foot.soft">3Dプリント工房向けソフトウェア</a>
+          <a href="../../ja/3d-print-pricing/" data-i18n="foot.price">価格と見積</a>
+          <a href="../../ja/3d-print-vat-invoices/" data-i18n="foot.vat">VAT請求書</a>
+          <a href="../../help/">ヘルプセンター</a>
+          <a href="../../#download">ダウンロード</a>
+        </div>
+        <div class="foot-col">
+          <h2>プロジェクト</h2>
+          <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">リリース</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">コミュニティ</a>
+          <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">スポンサー</a>
+          <a href="../../#open-source">ライセンス</a>
+          <a href="../../privacy/" data-i18n="foot.privacy">プライバシー</a>
+          <a href="../../terms/" data-i18n="foot.terms">利用規約</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>3Dプリントのコミュニティのために ♥ を込めて · AIの助けを借りて開発</span>
+      <span>FSL-1.1-Apache-2.0 · © 2026 Khayt</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=c73853bdb2"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
+</body>
+</html>

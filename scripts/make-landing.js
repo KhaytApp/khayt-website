@@ -161,8 +161,10 @@ ${nav}
     <h1>${esc(d.h1)}</h1>
     <p class="lede">${esc(d.lede)}</p>
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="${home}#download">${esc(d.cta1)}</a> <a class="btn btn-ghost btn-lg" href="${to(en.cta2.href)}">${esc(cta2)}</a></p>
-    <div class="hc-applies"><span class="k">${esc(c.worksOn)}</span><span class="meta-chip"><span class="dot"></span><span>${esc(c.mac)}</span></span><span class="meta-chip"><span class="dot"></span><span>${esc(c.winLinux)}</span></span><span class="meta-chip"><span class="dot"></span><span>${esc(c.iphone)}</span></span></div>
-    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="${srcset}" sizes="(max-width: 1000px) 92vw, 960px"><img src="${up}${sbase}.png" width="${shot.w}" height="${shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></picture></figure>
+    <div class="hc-applies"><span class="k">${esc(c.worksOn)}</span><span class="meta-chip"><span class="dot"></span><span>${esc(c.mac)}</span></span><span class="meta-chip"><span class="dot"></span><span>${esc(c.winLinux)}</span></span>${PAGES[slug].noIphone ? '' : `<span class="meta-chip"><span class="dot"></span><span>${esc(c.iphone)}</span></span>`}</div>
+    ${shot.single
+      ? `<figure class="cx-shot hc-shot"><img src="${up}${shot.file}${ar ? '-ar' : ''}.webp" width="${shot.w}" height="${shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></figure>`
+      : `<figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="${srcset}" sizes="(max-width: 1000px) 92vw, 960px"><img src="${up}${sbase}.png" width="${shot.w}" height="${shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></picture></figure>`}
   </div>
 </section>
 
@@ -199,7 +201,7 @@ ${sections}      </div>
           <a href="${svc}">${esc(c.pricing)}</a>
           <a href="${blog}">${esc(c.blog)}</a>
           <a href="${ar ? up + 'ar/connectors/' : up + 'connectors/'}" data-i18n="foot.orca">${esc(c.orca)}</a>
-${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${s2 === 'filament-inventory' ? 'inv' : 'soft'}">${esc(PAGES[s2][L].eyebrow)}</a>`).join('\n')}
+${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s2].foot}">${esc(PAGES[s2][L].eyebrow)}</a>`).join('\n')}
           <a href="${ar ? up + 'ar/help/' : up + 'help/'}">${esc(c.help)}</a>
           <a href="${home}#download">${esc(c.download)}</a>
         </div>
