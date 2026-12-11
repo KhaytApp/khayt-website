@@ -2134,3 +2134,27 @@ body[dir="rtl"] .ref-pill { font: 700 13px/1.4 var(--font-ar); letter-spacing: 0
   .ref-bar { align-items: start; padding-top: 4px; }
 }
 .foot-col a.foot-ref small { display: block; font-size: 12px; color: var(--muted); }
+
+/* ---------- Language menu (pages in all nine languages) ----------
+   The en/ar pages flip with one button (.lang-toggle). A page that exists in
+   every language the app speaks lists them all instead: a native <details>,
+   so it opens with the keyboard and works with no script, and each item is a
+   plain link to that page's copy (scripts/make-landing.js). Figma: website
+   file, "Landing pages … 9-language menu (Dec 11)", node 103:1073. */
+.lang-menu { position: relative; }
+.lang-menu > summary { list-style: none; }
+.lang-menu > summary::-webkit-details-marker { display: none; }
+.lang-menu > summary::after { content: "▾"; font-size: 10px; opacity: .7; }
+.lang-menu-list {
+  position: absolute; inset-inline-end: 0; top: calc(100% + 8px); z-index: 60;
+  min-width: 220px; margin: 0; padding: 8px; list-style: none;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+.lang-menu-list a {
+  display: block; padding: 9px 14px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 15px;
+}
+.lang-menu-list a:hover, .lang-menu-list a:focus-visible { background: var(--paper-2); }
+.lang-menu-list a[aria-current="page"] { background: var(--paper-3); font-weight: 600; }
+body:is(.home, .page) .nav .lang-menu > summary { color: var(--on-dark-soft); border-color: rgba(255,255,255,0.18); background: transparent; }
+@media (max-width: 720px) { .lang-menu-list { position: fixed; inset-inline: 16px; top: 64px; } }
