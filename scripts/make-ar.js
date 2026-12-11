@@ -82,7 +82,7 @@ function build() {
 
   // The prerendered blocks, in Arabic.
   const blocks = {
-    faqLd: () => RENDER.faqLd([1, 2, 3, 4, 5, 6].map(n => [ar('faq.q' + n), ar('faq.a' + n)]), 'ar'),
+    faqLd: () => RENDER.faqLd([1, 2, 3, 4, 5, 6, 7].map(n => [ar('faq.q' + n), ar('faq.a' + n)]), 'ar'),
     featGrid: () => RENDER.features(DATA.features, 'ar'),
     flowSteps: () => RENDER.flow(DATA.flow, 'ar'),
     betaGrid: () => RENDER.cloud(DATA.cloud, 'ar', ar('beta.pill')),
