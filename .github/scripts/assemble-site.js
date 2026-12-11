@@ -66,6 +66,8 @@ const DIRS = [
   // served by these; a new language needs its folder here too.
   { dir: 'filament-inventory/', ext: ['.html'] },
   { dir: '3d-print-shop-software/', ext: ['.html'] },
+  { dir: '3d-print-pricing/', ext: ['.html'] },
+  { dir: '3d-print-vat-invoices/', ext: ['.html'] },
   { dir: 'de/', ext: ['.html'] },
   { dir: 'es/', ext: ['.html'] },
   { dir: 'fr/', ext: ['.html'] },
