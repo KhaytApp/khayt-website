@@ -45,6 +45,16 @@ const LABELS = {
   en: { dark: 'Switch to dark theme', light: 'Switch to light theme' },
   ar: { dark: 'التبديل إلى المظهر الداكن', light: 'التبديل إلى المظهر الفاتح' },
 };
+// The pages in all nine languages (scripts/make-landing.js) name the button
+// in theirs; the words live with the rest of their nav.
+{
+  const { LOCALES, CHROME: C1 } = require('./landing-text.js');
+  const { CHROME: C2 } = require('./landing-text-intl.js');
+  const CH = { ...C1, ...C2 };
+  for (const l of LOCALES) {
+    if (CH[l.code] && !LABELS[l.hreflang]) LABELS[l.hreflang] = { dark: CH[l.code].themeDark, light: CH[l.code].themeLight };
+  }
+}
 
 const MOON = '<svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>';
 const SUN = '<svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>';
@@ -70,11 +80,15 @@ const OLD_BUTTON = /<button class="theme-toggle" id="navTheme"[\s\S]*?<\/button>
 const OLD_TAIL = /<script>\(function\(\)\{var m=document\.querySelector\('meta\[name="color-scheme"\]'\)[^<]*<\/script>\n/;
 
 function apply(html) {
-  const lang = /<html[^>]*\blang="ar"/.test(html) ? 'ar' : 'en';
+  const hl = /<html[^>]*\blang="([^"]+)"/.exec(html);
+  const lang = hl && LABELS[hl[1]] ? hl[1] : 'en';
   let out = html.replace(OLD_HEAD, '').replace(OLD_BUTTON, '').replace(OLD_TAIL, '');
   out = out.replace(/(<meta name="viewport"[^>]*>\n)/, '$1' + HEAD);
-  if (/<button class="lang-toggle"/.test(out)) {
-    out = out.replace(/<button class="lang-toggle"/, button(lang) + '<button class="lang-toggle"');
+  // Just before the language control: the en/ar button, or the nine-language
+  // menu on the pages that have one.
+  const anchor = /<(button class="lang-toggle"|details class="lang-menu")/;
+  if (anchor.test(out)) {
+    out = out.replace(anchor, m => button(lang) + m);
     out = out.replace(/<\/body>/, TAIL + '</body>');
   }
   return out;

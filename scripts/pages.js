@@ -19,8 +19,14 @@ const FLAT = ['index.html', 'services.html', '404.html', 'success.html', 'cancel
 // path under /ar/.
 const DIRS = ['ar', 'ar/blog', 'ar/connectors', 'ar/connectors/help', 'ar/help', 'ar/help/orcaslicer', 'ar/help/vault', 'ar/help/tracking', 'ar/help/team', 'ar/help/sync', 'ar/help/notifications', 'ar/help/iphone-away', 'ar/help/spools', 'ar/help/order-flow', 'ar/help/cost', 'ar/help/updates', 'ar/help/setup', 'ar/help/sample', 'ar/help/install', 'ar/help/phone-cant-find-mac', 'ar/help/printer-offline', 'ar/help/feedback', 'ar/help/vat-return', 'ar/help/move-to-mac', 'ar/help/vat', 'ar/help/invoice', 'ar/help/credit-note', 'ar/help/spoolman', 'ar/help/csv', 'ar/help/backup', 'ar/help/printer', 'ar/help/library', 'ar/help/iphone', 'ar/help/quote', 'ar/help/payment', 'ar/help/job', 'ar/privacy', 'ar/terms', 'blog', 'connectors', 'connectors/help', 'help', 'help/orcaslicer', 'help/vault', 'help/tracking', 'help/team', 'help/sync', 'help/notifications', 'help/iphone-away', 'help/spools', 'help/order-flow', 'help/cost', 'help/updates', 'help/setup', 'help/sample', 'help/install', 'help/phone-cant-find-mac', 'help/printer-offline', 'help/feedback', 'help/vat-return', 'help/move-to-mac', 'help/vat', 'help/invoice', 'help/credit-note', 'help/spoolman', 'help/csv', 'help/backup', 'help/printer', 'help/library', 'help/iphone', 'help/quote', 'help/payment', 'help/job', 'privacy', 's', 'terms'];
 
+// The landing pages (scripts/make-landing.js) exist in every language the app
+// speaks: /<slug>/ in English and /<locale>/<slug>/ for the rest.
+const { LOCALES, PAGES: LANDING } = require('./landing-text.js');
+const LANDING_FILES = Object.keys(LANDING).flatMap(slug =>
+  LOCALES.map(l => (l.code === 'en' ? '' : l.code + '/') + slug + '/index.html'));
+
 module.exports = function pages() {
-  const out = [...FLAT];
+  const out = [...FLAT, ...LANDING_FILES];
   for (const d of DIRS) {
     if (!fs.existsSync(path.join(ROOT, d, 'index.html'))) continue;
     out.push(d + '/index.html');
@@ -60,3 +66,76 @@ module.exports.arHref = function arHref(file) {
   if (localised) rest = rest.replace(/^\?lang=ar(?=#|$)/, '');
   return '/' + (localised ? 'ar/' : '') + p + rest;
 };
+
+// Every language the app speaks, from scripts/landing-text.js: en at the root,
+// the rest in a folder each (ar/, de/, es/, fr/, ja/, pt-br/, tr/, zh/).
+module.exports.LOCALES = LOCALES;
+
+// A page's locale and its English path: 'de/filament-inventory/index.html'
+// is { code: 'de', en: 'filament-inventory/index.html' }.
+module.exports.localeOf = function localeOf(p) {
+  const l = LOCALES.find(x => x.code !== 'en' && p.startsWith(x.code + '/'));
+  return l ? { code: l.code, en: p.slice(l.code.length + 1) } : { code: 'en', en: p };
+};
+
+// Turki, 11 Dec 2026: the site is in every language the app speaks, and a new
+// page ships in all nine. These pages predate the rule and are still English
+// and Arabic only. The list only shrinks: translate a page, take it off, and
+// check-site then holds it to all nine. A page that is not on it and is
+// missing a language fails.
+//
+// Privacy and terms stay English and Arabic until Turki approves their
+// translations, so they are kept apart from the backlog.
+module.exports.EN_AR_LEGAL = new Set(["privacy/index.html", "terms/index.html"]);
+module.exports.EN_AR_BACKLOG = new Set([
+  'index.html',
+  'services.html',
+  'blog/index.html',
+  'blog/axiloop-referral.html',
+  'blog/khayt-3-7.html',
+  'blog/khayt-4-11.html',
+  'blog/khayt-4-13.html',
+  'blog/khayt-4-14.html',
+  'blog/khayt-for-orcaslicer.html',
+  'blog/mac-beta.html',
+  'blog/mac-first.html',
+  'blog/native-mac-alpha.html',
+  'blog/revopoint-referral.html',
+  'blog/snowpod-referral.html',
+  'blog/version-4.html',
+  'blog/what-the-cloud-sends.html',
+  'connectors/index.html',
+  'connectors/help/index.html',
+  'help/index.html',
+  'help/orcaslicer/index.html',
+  'help/vault/index.html',
+  'help/tracking/index.html',
+  'help/team/index.html',
+  'help/sync/index.html',
+  'help/notifications/index.html',
+  'help/iphone-away/index.html',
+  'help/spools/index.html',
+  'help/order-flow/index.html',
+  'help/cost/index.html',
+  'help/updates/index.html',
+  'help/setup/index.html',
+  'help/sample/index.html',
+  'help/install/index.html',
+  'help/phone-cant-find-mac/index.html',
+  'help/printer-offline/index.html',
+  'help/feedback/index.html',
+  'help/vat-return/index.html',
+  'help/move-to-mac/index.html',
+  'help/vat/index.html',
+  'help/invoice/index.html',
+  'help/credit-note/index.html',
+  'help/spoolman/index.html',
+  'help/csv/index.html',
+  'help/backup/index.html',
+  'help/printer/index.html',
+  'help/library/index.html',
+  'help/iphone/index.html',
+  'help/quote/index.html',
+  'help/payment/index.html',
+  'help/job/index.html'
+]);
