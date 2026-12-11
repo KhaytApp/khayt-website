@@ -198,7 +198,8 @@ ${sections}      </div>
           <a href="${home}#beta">${esc(c.cloud)}</a>
           <a href="${svc}">${esc(c.pricing)}</a>
           <a href="${blog}">${esc(c.blog)}</a>
-          <a href="${ar ? up + 'ar/connectors/' : up + 'connectors/'}">${esc(c.orca)}</a>
+          <a href="${ar ? up + 'ar/connectors/' : up + 'connectors/'}" data-i18n="foot.orca">${esc(c.orca)}</a>
+${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${s2 === 'filament-inventory' ? 'inv' : 'soft'}">${esc(PAGES[s2][L].eyebrow)}</a>`).join('\n')}
           <a href="${ar ? up + 'ar/help/' : up + 'help/'}">${esc(c.help)}</a>
           <a href="${home}#download">${esc(c.download)}</a>
         </div>

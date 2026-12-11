@@ -61,7 +61,8 @@ module.exports.arHref = function arHref(file) {
   const m = /^([^?#]*)(.*)$/.exec(file);
   let p = m[1], rest = m[2];
   const asFile = p === '' || p.endsWith('/') ? p + 'index.html' : p;
-  const localised = asFile === 'index.html' || module.exports.AR_SOURCES().includes(asFile);
+  // The landing pages have an Arabic copy too, written by make-landing.js.
+  const localised = asFile === 'index.html' || module.exports.AR_SOURCES().includes(asFile) || LANDING_FILES.includes(asFile);
   // An old "?lang=ar" on such a link is redundant on the copy, which is Arabic.
   if (localised) rest = rest.replace(/^\?lang=ar(?=#|$)/, '');
   return '/' + (localised ? 'ar/' : '') + p + rest;

@@ -49,6 +49,8 @@
     'foot.snowpod':  { en: 'real metal 3D printing', ar: 'طباعة بالمعدن الحقيقي' },
     'foot.referral': { en: '(referral link)', ar: '(رابط إحالة)' },
     'foot.orca':     { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
+    'foot.inv':      { en: 'Filament inventory', ar: 'مخزون الخيط' },
+    'foot.soft':     { en: '3D print shop software', ar: 'برنامج لورش الطباعة ثلاثية الأبعاد' },
     'foot.help':     { en: 'Help centre', ar: 'مركز المساعدة' },
     'foot.privacy':  { en: 'Privacy', ar: 'الخصوصية' },
     'foot.terms':    { en: 'Terms', ar: 'الشروط' },
