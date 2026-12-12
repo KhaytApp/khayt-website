@@ -137,7 +137,9 @@
      Arabic is written by the browser alone, so its digits are the browser's. */
   R.postDate = function (iso, lang) {
     try {
-      return new Intl.DateTimeFormat(lang === 'ar' ? 'ar' : 'en-GB',
+      // A third language's copy (de, ja, …) dates its posts in that language.
+      var loc = lang === 'ar' ? 'ar' : lang === 'en' ? 'en-GB' : lang === 'pt-br' ? 'pt-BR' : lang === 'zh' ? 'zh-Hans' : lang;
+      return new Intl.DateTimeFormat(loc,
         { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
         .format(new Date(iso + 'T00:00:00Z'));
     } catch (e) { return iso; }
