@@ -165,8 +165,9 @@ PAGES['3d-print-shop-software'] = {
 // B and C (approved by Turki, Dec 11, to #223's outlines). Every money and tax
 // sentence restates help/cost, help/quote, help/vat, help/invoice,
 // help/credit-note or help/vat-return. No figures but the 115 = 100 + 15
-// example help/vat gives; no margin advice; nothing about ZATCA Phase 2 but
-// help/vat's own statement that Khayt does not do it.
+// example help/vat gives; no margin advice; nothing about e-invoicing Phase 2
+// but help/vat's own statement that Khayt does not do it. ZATCA is named in
+// the Arabic only (Turki, 12 Dec 2026).
 PAGES['3d-print-pricing'] = {
   shot: { file: 'screenshots/mac/calculator', w: 2160, h: 1319 },
   en: {
@@ -251,8 +252,8 @@ PAGES['3d-print-vat-invoices'] = {
         p: 'A job gets its invoice number when it is created. A quote gets one when it is approved. Payment has nothing to do with it. Numbers look like INV-2026-0001 and start again at 1 each January.',
         list: ['Print it, save it as a PDF, or send it by email or WhatsApp.', 'Document language: Automatic, My language only, or Bilingual.'] },
       { h2: 'In Saudi Arabia: the simplified tax invoice and its QR code',
-        p: 'Turn on ZATCA-compliant invoices (Saudi Arabia). The invoice is then titled Simplified tax invoice, in Arabic and English, and prints a QR code beside the totals. It holds the five things ZATCA asks for in Phase 1: the seller’s name, the VAT number, the date and time, the total with VAT, and the VAT.',
-        list: ['If your business name or VAT number is missing, Khayt prints a red box saying the invoice has no ZATCA QR code, with what to fill in.', 'Khayt prints Phase 1 invoices. It does not send invoices to ZATCA for clearance or reporting.'],
+        p: 'Turn on the invoice setting for Saudi Arabia. The invoice is then titled Simplified tax invoice, in Arabic and English, and prints a QR code beside the totals. It holds five things: the seller’s name, the VAT number, the date and time, the total with VAT, and the VAT.',
+        list: ['If your business name or VAT number is missing, Khayt prints a red box saying the invoice has no QR code, with what to fill in.', 'Khayt prints the QR code. It does not send invoices to the tax authority for clearance or reporting.'],
         links: [{ text: 'The tax invoice and its QR code', href: 'help/invoice/' }] },
       { h2: 'Credit notes',
         p: 'A credit note takes money off an invoiced job, in full or in part, and prints the document for the customer. It refers to the original invoice and shows the VAT it reverses.',
