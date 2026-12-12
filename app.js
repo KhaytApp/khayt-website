@@ -26,14 +26,15 @@
     },
 
     'a11y.skip': { en: 'Skip to content', ar: 'تخطّ إلى المحتوى' },
-    'a11y.lang': { en: 'Switch language to', ar: 'تغيير اللغة إلى' },
+    'a11y.lang': { en: 'Language', ar: 'اللغة' },
+    'gal.alt':   { en: 'Khayt on {p}: {n} screenshot', ar: 'لقطة شاشة خيط على {p}: {n}' },
 
     'dl.nobeta': { en: 'No beta build published yet', ar: 'لا يوجد إصدار تجريبي منشور بعد' },
 
     'modes.cmp.caption': { en: 'What Simple and Professional each include', ar: 'ما يشمله وضع بسيط ووضع احترافي' },
     'modes.cmp.featcol': { en: 'Feature', ar: 'الميزة' },
     'modes.cmp.yes':  { en: 'Included', ar: 'متوفر' },
-    'modes.cmp.plat': { en: 'This table is the desktop app’s. On the Mac, Simple hides Reports, Expenses, purchase orders, machine maintenance and ZATCA e-invoicing, and also leaves out Kiosk, Ask the Book, Campaigns, payment plans, proforma and milestone invoices and the AI settings; it shows a smaller board and customer form. Loyalty tiers stay.', ar: 'هذا الجدول لتطبيق سطح المكتب. أمّا على ماك، فيُخفي الوضع البسيط التقارير والمصروفات وأوامر الشراء وصيانة الأجهزة والفوترة الإلكترونية لهيئة الزكاة، ويترك أيضاً الكشك و«اسأل الدفتر» والحملات وخطط الدفع والفواتير المبدئية والمرحلية وإعدادات الذكاء الاصطناعي؛ ويعرض لوحة ونموذج عميل أصغر. وتبقى مستويات الولاء.' },
+    'modes.cmp.plat': { en: 'This table is the desktop app’s. On the Mac, Simple hides Reports, Expenses, purchase orders and machine maintenance, and also leaves out Kiosk, Ask the Book, Campaigns, payment plans, proforma and milestone invoices and the AI settings; it shows a smaller board and customer form. Loyalty tiers stay.', ar: 'هذا الجدول لتطبيق سطح المكتب. أمّا على ماك، فيُخفي الوضع البسيط التقارير والمصروفات وأوامر الشراء وصيانة الأجهزة والفوترة الإلكترونية لهيئة الزكاة، ويترك أيضاً الكشك و«اسأل الدفتر» والحملات وخطط الدفع والفواتير المبدئية والمرحلية وإعدادات الذكاء الاصطناعي؛ ويعرض لوحة ونموذج عميل أصغر. وتبقى مستويات الولاء.' },
     'modes.cmp.no':   { en: 'Not included', ar: 'غير متوفر' },
     'modes.cmp.hint': { en: 'Swipe the table to see both columns', ar: 'اسحب الجدول لرؤية العمودين' },
 
@@ -142,7 +143,7 @@
     'lang.h2':     { en: 'Built for global makers', ar: 'مصمّم لصُنّاع العالم' },
     'lang.lede':   { en: 'Full Arabic RTL layout is a core design decision — not an afterthought. Khayt also ships in German, Spanish, French, Turkish, Chinese and Japanese, with instant switching from anywhere in the app. Portuguese (Brazil) makes nine, and dates and numbers now follow the language you picked rather than defaulting to English. The native Mac app speaks all nine too. So does the iPhone app.', ar: 'دعم العربية من اليمين إلى اليسار قرار تصميمي أساسي، وليس إضافة لاحقة. يأتي خيط أيضاً بالألمانية والإسبانية والفرنسية والتركية والصينية واليابانية، مع تبديل فوري من أي مكان في التطبيق. وتنضم البرتغالية (البرازيل) لتصبح تسع لغات، وصارت التواريخ والأرقام تتبع اللغة التي اخترتها بدل الإنجليزية. ويأتي تطبيق ماك الأصلي باللغات التسع أيضاً. وكذلك تطبيق الآيفون.' },
     'lang.li1':{ en: 'Arabic RTL layout throughout the entire app', ar: 'تخطيط عربي من اليمين لليسار في كامل التطبيق' },
-    'lang.li2':{ en: 'Tax invoices with the ZATCA QR code — bilingual AR & EN', ar: 'فواتير ضريبية برمز QR الخاص بهيئة الزكاة — ثنائية اللغة عربي وإنجليزي' },
+    'lang.li2':{ en: 'Tax invoices with a QR code — bilingual AR & EN', ar: 'فواتير ضريبية برمز QR الخاص بهيئة الزكاة — ثنائية اللغة عربي وإنجليزي' },
     'lang.li3':{ en: 'Instant language switch, no restart needed', ar: 'تبديل فوري للّغة دون إعادة تشغيل' },
     'flip.lab':{ en: 'Live invoice preview', ar: 'معاينة فاتورة حيّة' },
     'theme.lab':{ en: 'Make it yours', ar: 'بلمستك الخاصة' },
@@ -260,7 +261,7 @@
     'why.p3.t': { en: 'Cost from what was really printed', ar: 'التكلفة مما طُبع فعلاً' },
     'why.p3.d': { en: 'Khayt reads what the printer reports when a job finishes, and the next estimate learns from it — so every quote says whether its rate was measured or assumed.', ar: 'يقرأ تطبيق خيط ما تُبلغ به الطابعة عند انتهاء المهمة، ويتعلّم منه التقدير التالي — فيذكر كل عرض سعر إن كان معدّله مقيساً أم مفترضاً.' },
     'why.p4.t': { en: 'Tax invoices that add up', ar: 'فواتير ضريبية تُحسب بدقّة' },
-    'why.p4.d': { en: 'VAT added on top or included, the way your country does it, a QR code on invoices — Saudi ZATCA’s included — credit notes, and revenue reported net of tax. A VAT return for each quarter or month can be marked as filed, and a later change lands in the next open period instead of rewriting it. And an expense fills itself in from a supplier receipt’s QR.', ar: 'ضريبة القيمة المضافة مضافة إلى السعر أو مضمّنة فيه كما تفعل دولتك، ورمز QR الخاص بهيئة الزكاة على الفواتير، وإشعارات دائنة، والإيرادات تُحتسب صافية من الضريبة. ويمكن تعليم الإقرار الضريبي لكل ربع أو شهر بأنه قُدِّم، فيُسجَّل أي تغيير لاحق في الفترة المفتوحة التالية بدل أن يعدّله. ويُملأ المصروف تلقائياً من رمز QR في إيصال المورّد.' },
+    'why.p4.d': { en: 'VAT added on top or included, the way your country does it, a QR code on invoices, credit notes, and revenue reported net of tax. A VAT return for each quarter or month can be marked as filed, and a later change lands in the next open period instead of rewriting it. And an expense fills itself in from a supplier receipt’s QR.', ar: 'ضريبة القيمة المضافة مضافة إلى السعر أو مضمّنة فيه كما تفعل دولتك، ورمز QR الخاص بهيئة الزكاة على الفواتير، وإشعارات دائنة، والإيرادات تُحتسب صافية من الضريبة. ويمكن تعليم الإقرار الضريبي لكل ربع أو شهر بأنه قُدِّم، فيُسجَّل أي تغيير لاحق في الفترة المفتوحة التالية بدل أن يعدّله. ويُملأ المصروف تلقائياً من رمز QR في إيصال المورّد.' },
     'why.cmp.h': { en: 'How it compares', ar: 'كيف يقارَن' },
     'why.cmp.caption': { en: 'Khayt compared with FoxTrack, PrintMate and Watchtower', ar: 'مقارنة خيط مع FoxTrack وPrintMate وWatchtower' },
     'why.cmp.col0': { en: 'As of 1 December 2026', ar: 'حتى 1 ديسمبر 2026' },
@@ -286,7 +287,7 @@
     'why.r4.p': { en: 'Pre-fills new jobs from a Bambu Lab printer’s history.', ar: 'يملأ المهام الجديدة مسبقاً من سجل طابعة Bambu Lab.' },
     'why.r4.w': { en: 'A spool linked to a printer slot is drawn down when a print finishes; its analytics estimate average cost per print and energy cost.', ar: 'تُخصم البكرة المربوطة بخانة في الطابعة عند انتهاء الطباعة؛ وتقدّر تحليلاته متوسط تكلفة الطباعة الواحدة وتكلفة الطاقة.' },
     'why.r5': { en: 'Tax on invoices', ar: 'الضريبة في الفواتير' },
-    'why.r5.k': { en: 'VAT added or included, QR codes (Saudi ZATCA’s included), credit notes, thirty country presets.', ar: 'ضريبة مضافة أو مضمّنة، ورموز QR (ومنها رمز هيئة الزكاة)، وإشعارات دائنة، وثلاثون إعداداً جاهزاً للدول.' },
+    'why.r5.k': { en: 'VAT added or included, QR codes, credit notes, thirty country presets.', ar: 'ضريبة مضافة أو مضمّنة، ورموز QR (ومنها رمز هيئة الزكاة)، وإشعارات دائنة، وثلاثون إعداداً جاهزاً للدول.' },
     'why.r5.f': { en: 'Your tax label and number print on invoices (GST, VAT or sales tax).', ar: 'تُطبع تسمية ضريبتك ورقمها على الفواتير (GST أو VAT أو ضريبة المبيعات).' },
     'why.r5.p': { en: 'A VAT on/off setting; quotes and invoices as PDF.', ar: 'خيار لتفعيل الضريبة أو إيقافها؛ وعروض أسعار وفواتير بصيغة PDF.' },
     'why.r5.w': { en: 'Not listed. It imports Etsy and Shopify orders to print, but its pages describe no invoices.', ar: 'غير مذكورة. يستورد طلبات Etsy وShopify لطباعتها، لكن صفحاته لا تذكر أي فواتير.' },
@@ -376,8 +377,8 @@
     colorstudio: { mac: { name: { en: 'Colour', ar: 'الألوان' }, text: { en: 'Find the closest filament you own to any colour by \u0394E, and preview a gradient blended between two spools.', ar: 'اعثر على أقرب خيط تملكه إلى أي لون بمقياس \u0394E، وعاين تدرّجاً ممزوجاً بين بكرتين.' } },
                   name: { en: 'Colour Studio', ar: 'استوديو الألوان' }, cap: { en: 'Match, blend and plan filament colours', ar: 'طابِق وامزج وخطّط ألوان الخيوط' }, text: { en: 'Pick a target colour and see the closest filament you already own, ranked by perceptual distance (ΔE). Blend two spools into a gradient for ombré or swap plans, and assign each colour of a multicolour print to a spool — with cost pushed straight to the calculator.', ar: 'اختر لوناً هدفاً وشاهد أقرب خيط تملكه مرتّباً حسب الفرق اللوني (ΔE). امزج بكرتين في تدرّج لخطط الأومبريه أو التبديل، وعيّن كل لون في طباعة متعددة الألوان لبكرة — مع دفع التكلفة مباشرة للحاسبة.' } },
     orders:     { iphone: { name: { en: 'Orders', ar: 'الطلبات' }, cap: { en: 'Every job, in your pocket', ar: 'كل المهام في جيبك' }, text: { en: 'The job list from the same book as your Mac or PC, by stage, with each job\u2019s progress, customer and due date.', ar: 'قائمة المهام من الدفتر نفسه الذي على جهاز ماك أو الحاسوب، حسب المرحلة، مع تقدّم كل مهمة وعميلها وموعد تسليمها.' } },
-                  mac: { name: { en: 'Jobs', ar: 'الأعمال' }, text: { en: 'Invoices with the ZATCA QR, proformas (including one per milestone), Tabby and Tamara pay-later links, PDF export, and WhatsApp or email updates as jobs move.', ar: 'فواتير برمز QR الخاص بهيئة الزكاة، وفواتير مبدئية (منها واحدة لكل مرحلة)، وروابط الدفع الآجل من تابي وتمارا، وتصدير PDF، وتحديثات عبر واتساب أو البريد مع تقدّم المهام.' } },
-                  desktop: { text: { en: 'E-invoices with the ZATCA QR, proforma invoices, milestone billing, BNPL payment links, PDF export, WhatsApp sharing and email notifications.', ar: 'فواتير إلكترونية برمز QR الخاص بهيئة الزكاة، وفواتير مبدئية، وفوترة على مراحل، وروابط الدفع الآجل، وتصدير PDF، ومشاركة عبر واتساب، وإشعارات بالبريد.' } },
+                  mac: { name: { en: 'Jobs', ar: 'الأعمال' }, text: { en: 'Invoices with a QR code, proformas (including one per milestone), Tabby and Tamara pay-later links, PDF export, and WhatsApp or email updates as jobs move.', ar: 'فواتير برمز QR الخاص بهيئة الزكاة، وفواتير مبدئية (منها واحدة لكل مرحلة)، وروابط الدفع الآجل من تابي وتمارا، وتصدير PDF، وتحديثات عبر واتساب أو البريد مع تقدّم المهام.' } },
+                  desktop: { text: { en: 'E-invoices with a QR code, proforma invoices, milestone billing, BNPL payment links, PDF export, WhatsApp sharing and email notifications.', ar: 'فواتير إلكترونية برمز QR الخاص بهيئة الزكاة، وفواتير مبدئية، وفوترة على مراحل، وروابط الدفع الآجل، وتصدير PDF، ومشاركة عبر واتساب، وإشعارات بالبريد.' } },
                   name: { en: 'Orders Log', ar: 'سجل الطلبات' }, cap: { en: 'From quote to paid, in one log', ar: 'من العرض إلى السداد في سجل واحد' }, text: { en: 'Every order tracked end-to-end with e-invoices, TLV QR codes, proforma invoices, milestone billing, BNPL payment links, PDF export and WhatsApp or email delivery.', ar: 'كل طلب متتبّع من البداية للنهاية بفواتير برمز QR وفواتير مبدئية وفوترة بالمراحل وروابط دفع آجل وتصدير PDF وإرسال عبر واتساب أو البريد.' } },
     inventory:  { mac: { text: { en: 'Spools and resin bottles that deduct themselves as jobs finish, with low-stock alerts, draft purchase orders, re-dry reminders and what you\u2019ve paid over time.', ar: 'بكرات وزجاجات راتنج تُخصم تلقائياً مع إنجاز المهام، مع تنبيهات انخفاض المخزون ومسودات أوامر الشراء وتذكيرات إعادة التجفيف وما دفعته عبر الوقت.' } },
                   desktop: { text: { en: 'FDM spools and resin bottles with auto-deduction on completion, per-spool cost and lot tracking, reorder alerts with draft purchase orders, drying logs and price history.', ar: 'بكرات FDM وزجاجات الراتنج مع الخصم التلقائي عند الإنجاز، وتكلفة كل بكرة وتتبّع الدفعات، وتنبيهات إعادة الطلب مع مسودات أوامر الشراء، وسجلات التجفيف، وتاريخ الأسعار.' } },
@@ -399,7 +400,7 @@
     machines:   { name: { en: 'Machines', ar: 'الآلات' }, cap: { en: 'Every printer, live', ar: 'كل طابعة، مباشرة' }, text: { en: 'Each printer\u2019s state, the job on it and the time left, with pause, resume and stop for printers your Mac is connected to.', ar: 'حالة كل طابعة والمهمة عليها والوقت المتبقي، مع الإيقاف المؤقت والاستئناف والإيقاف للطابعات المتصلة بجهاز ماك لديك.' } },
     lockscreen: { name: { en: 'Lock Screen', ar: 'شاشة القفل' }, cap: { en: 'A print, without opening the app', ar: 'الطباعة دون فتح التطبيق' }, text: { en: 'The printer, the file, the time left, when it ends and how far along it is, on the Lock Screen and in the Dynamic Island, updating with the app closed when the Mac\u2019s \u201cSend print progress to my iPhone (Live Activities)\u201d option is on.', ar: 'الطابعة والملف والوقت المتبقي وموعد الانتهاء ومقدار ما أُنجز، على شاشة القفل وفي الجزيرة التفاعلية، ويتحدّث والتطبيق مغلق حين يكون خيار «إرسال تقدّم الطباعة إلى الآيفون (الأنشطة المباشرة)» في تطبيق ماك مفعّلاً.' } },
     hueforge:   { name: { en: 'HueForge', ar: 'HueForge' }, cap: { en: 'Pictures as printed reliefs, for the Snapmaker U1', ar: 'صور تُطبع نقوشاً بارزة، لطابعة Snapmaker U1' }, text: { en: 'Turn any picture into a layered filament painting for the Snapmaker U1\u2019s four heads: Khayt picks the filaments, shows how it will print and where each swap falls. Calibrate with a printed card, fix one area\u2019s colour, add a hanger hole or keychain loop, and tile reliefs bigger than the bed.', ar: 'حوّل أي صورة إلى لوحة من طبقات الخيوط لرؤوس Snapmaker U1 الأربعة: يختار «خيط» الخيوط، ويريك كيف ستُطبع وأين يقع كل تبديل. عايِر ببطاقة مطبوعة، وصحّح لون منطقة واحدة، وأضف ثقب تعليق أو حلقة ميدالية، وقسّم النقوش الأكبر من سطح الطباعة إلى بلاطات.' } },
-    invoice:    { name: { en: 'Invoice', ar: 'الفاتورة' }, cap: { en: 'A tax invoice in two languages', ar: 'فاتورة ضريبية بلغتين' }, text: { en: 'Bilingual Arabic and English tax invoices with the ZATCA QR, ready to print, save as a PDF or send on WhatsApp.', ar: 'فواتير ضريبية بالعربية والإنجليزية مع رمز QR الخاص بهيئة الزكاة، جاهزة للطباعة أو الحفظ بصيغة PDF أو الإرسال عبر واتساب.' } }
+    invoice:    { name: { en: 'Invoice', ar: 'الفاتورة' }, cap: { en: 'A tax invoice in two languages', ar: 'فاتورة ضريبية بلغتين' }, text: { en: 'Bilingual Arabic and English tax invoices with a QR code, ready to print, save as a PDF or send on WhatsApp.', ar: 'فواتير ضريبية بالعربية والإنجليزية مع رمز QR الخاص بهيئة الزكاة، جاهزة للطباعة أو الحفظ بصيغة PDF أو الإرسال عبر واتساب.' } }
   };
 
   /* ---------- Release history (descriptions; dates refreshed from GitHub) ----------
@@ -424,17 +425,36 @@
   ];
 
   var lang = 'en', curKey = 'queue', channel = 'stable', curPlat = 'mac';
-  // The Arabic home page is its own file at /ar/ (scripts/make-ar.js), so a
-  // crawler reads Arabic as HTML. Here the language follows the URL: /ar/ is
-  // Arabic, / is English, and switching moves between them.
-  var AR_PAGE = /^\/ar(\/|$)/.test(window.location.pathname);
+  // Each home page is its own file: / in English, /ar/ in Arabic and
+  // /<code>/ in each other language the app speaks (scripts/make-ar.js), so a
+  // crawler reads every language as HTML. Here the language follows the URL,
+  // and the nav's language menu moves between them.
+  var PAGE_LANGS = ['ar', 'de', 'es', 'fr', 'ja', 'pt-br', 'tr', 'zh'];
+  var PAGE_LANG = (window.location.pathname.match(/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(\/|$)/) || [])[1] || 'en';
+  var AR_PAGE = PAGE_LANG === 'ar';
   function goLang(next) {
     try { localStorage.setItem('khayt-lang', next); } catch (e) {}
-    window.location.href = (next === 'ar' ? '/ar/' : '/') + window.location.hash;
+    window.location.href = (next === 'en' ? '/' : '/' + next + '/') + window.location.hash;
   }
   var CHANNELS = { stable: null, beta: null }; // filled from GitHub
 
-  function t(key) { return DICT[key] ? DICT[key][lang] : key; }
+  // On a page in one of the seven other languages, scripts/make-ar.js loads
+  // its strings (/<code>/home-text.js) before this file, as a map from each
+  // English string to its translation. Every { en, ar } pair the page shows
+  // gets that language beside them; a string with no translation shows in
+  // English. DICT, SCREENS, CHANGELOG and PLAT_NAME are below or above; the
+  // data.js lists and render.js's own strings are done by render.js.
+  function addLang(o) {
+    var T = window.KHAYT_T;
+    if (!T || !o || typeof o !== 'object') return;
+    if (typeof o.en === 'string' && typeof o.ar === 'string') { o[PAGE_LANG] = T[o.en] || o.en; return; }
+    for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) addLang(o[k]);
+  }
+
+  function t(key) { return DICT[key] ? (DICT[key][lang] || DICT[key].en) : key; }
+  // Screenshots and the demo video exist in English and Arabic; every other
+  // language shows the English captures.
+  function shotLang() { return lang === 'ar' ? 'ar' : 'en'; }
 
   // The CSS reduces every transition to ~0 under prefers-reduced-motion, which
   // would leave the gallery image sitting at opacity 0 for the length of the
@@ -525,13 +545,13 @@
                keys: ['home', 'orders', 'order', 'machines', 'inventory', 'calculator', 'lockscreen'] }
   };
   function shotPath(key, plat) {
-    return PLATS[plat || curPlat].dir + key + '-' + lang + '.png';
+    return PLATS[plat || curPlat].dir + key + '-' + shotLang() + '.png';
   }
   // The hero is the Mac demo's first frame (screenshots/mac/, 1920px), with
   // the video over it — see heroVideo().
-  function heroPath() { return 'screenshots/mac/demo-' + lang + '.png'; }
+  function heroPath() { return 'screenshots/mac/demo-' + shotLang() + '.png'; }
   function heroSrcset() {
-    var b = 'screenshots/mac/demo-' + lang;
+    var b = 'screenshots/mac/demo-' + shotLang();
     return b + '-640w.webp 640w, ' + b + '-1080w.webp 1080w, ' + b + '-1600w.webp 1600w, ' + b + '.webp 1920w';
   }
 
@@ -652,7 +672,7 @@
   }
 
   function applyLang(next) {
-    lang = (next === 'ar') ? 'ar' : 'en';
+    lang = PAGE_LANGS.indexOf(next) !== -1 ? next : 'en';
     var html = document.documentElement;
     html.setAttribute('lang', lang);
     html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
@@ -679,7 +699,7 @@
     // anchor opens /privacy in English, so follow the page's language.
     var pol = document.querySelectorAll('a[href*="privacy/#"], a[href*="terms/#"]');
     for (var q = 0; q < pol.length; q++) {
-      pol[q].setAttribute('href', pol[q].getAttribute('href').replace(/-(en|ar)$/, '-' + lang));
+      pol[q].setAttribute('href', pol[q].getAttribute('href').replace(/-(en|ar)$/, '-' + shotLang()));
     }
     buildFeatures();
     buildFlow();
@@ -699,7 +719,7 @@
     }
     var hv = document.getElementById('heroVid');
     if (hv) {
-      var vsrc = '/video/mac-demo-' + lang + '.mp4';
+      var vsrc = '/video/mac-demo-' + shotLang() + '.mp4';
       if (hv.getAttribute('data-src') !== vsrc) {
         hv.setAttribute('data-src', vsrc);
         if (hv.getAttribute('src')) { hv.classList.remove('on'); hv.src = vsrc; if (!hv.hasAttribute('data-paused')) hv.play().catch(function () {}); }
@@ -710,7 +730,7 @@
     // capture's base path is in data-shot, its alt key in data-alt.
     var shots = document.querySelectorAll('img[data-shot]');
     for (var sh = 0; sh < shots.length; sh++) {
-      var sp = shots[sh].getAttribute('data-shot') + '-' + lang + '.png';
+      var sp = shots[sh].getAttribute('data-shot') + '-' + shotLang() + '.png';
       setSrcset(shots[sh].parentElement.querySelector('source'), sp);
       shots[sh].src = sp;
       shots[sh].alt = t(shots[sh].getAttribute('data-alt'));
@@ -719,22 +739,11 @@
     // srcset rather than going through shotSrcset's 2160px landscape set.
     var phones = document.querySelectorAll('img[data-phone]');
     for (var ph = 0; ph < phones.length; ph++) {
-      var pb = phones[ph].getAttribute('data-phone') + '-' + lang;
+      var pb = phones[ph].getAttribute('data-phone') + '-' + shotLang();
       var psrc = phones[ph].parentElement.querySelector('source');
       if (psrc) psrc.srcset = pb + '-640w.webp 640w, ' + pb + '-1080w.webp 1080w, ' + pb + '.webp 1206w';
       phones[ph].src = pb + '.png';
       phones[ph].alt = t(phones[ph].getAttribute('data-alt'));
-    }
-    var btn = document.getElementById('navLang');
-    if (btn) {
-      // The label is the language you are switching TO, written in that
-      // language, so it carries its own lang or an English screen reader
-      // voices Arabic glyphs with an English voice. No aria-label: the name is
-      // the hidden phrase plus that visible word, so it contains what a
-      // voice-control user reads off the button (WCAG 2.5.3).
-      var toAr = lang !== 'ar';
-      btn.innerHTML = '<span aria-hidden="true">🌐</span> <span class="sr-only">' + t('a11y.lang') + ' </span>' +
-        (toAr ? '<span lang="ar">العربية</span>' : '<span lang="en">English</span>');
     }
 
     // The page's own metadata was staying English while the page turned
@@ -748,7 +757,7 @@
     var ogd = document.querySelector('meta[property="og:description"]');
     if (ogd) ogd.setAttribute('content', t('meta.desc'));
     var ogl = document.querySelector('meta[property="og:locale"]');
-    if (ogl) ogl.setAttribute('content', lang);
+    if (ogl) ogl.setAttribute('content', lang === 'pt-br' ? 'pt_BR' : lang);
 
     // The language is the URL (/ or /ar/), so an old ?lang= is dropped.
     try {
@@ -802,8 +811,7 @@
   /* ---------- Screen gallery ---------- */
   var PLAT_NAME = { mac: { en: 'Mac', ar: 'ماك' }, desktop: { en: 'Windows and Linux', ar: 'ويندوز ولينكس' }, iphone: { en: 'iPhone', ar: 'آيفون' } };
   function shotAlt(key) {
-    var on = PLAT_NAME[curPlat][lang], nm = screenText(key, 'name');
-    return lang === 'ar' ? 'لقطة شاشة خيط على ' + on + ': ' + nm : 'Khayt on ' + on + ': ' + nm + ' screenshot';
+    return t('gal.alt').replace('{p}', PLAT_NAME[curPlat][lang]).replace('{n}', screenText(key, 'name'));
   }
   // A screen's caption can differ by app: SCREENS[key][plat] overrides
   // cap/text where that app does it differently.
@@ -998,11 +1006,18 @@
     if (links) links.addEventListener('click', function (e) { if (e.target.tagName === 'A') setOpen(false); });
   }
 
-  /* ---------- Language toggle ---------- */
+  /* ---------- Language menu ----------
+     Plain links to each language's home page. Choosing one is remembered, so
+     / does not send the reader straight back to the language they left. */
   function langToggle() {
-    var btn = document.getElementById('navLang');
-    if (!btn) return;
-    btn.addEventListener('click', function () { goLang(lang === 'ar' ? 'en' : 'ar'); });
+    var menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    menu.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[data-lang]');
+      if (!a) return;
+      e.preventDefault();
+      goLang(a.getAttribute('data-lang'));
+    });
   }
 
   /* ---------- Download channel (stable / beta) ---------- */
@@ -1392,16 +1407,19 @@
     // An explicit ?lang= in the link beats whatever this browser last chose:
     // someone following an Arabic link wants the Arabic page, even if they
     // read the site in English yesterday.
-    // On / a reader who chose Arabic (or followed an old ?lang=ar link) is
-    // sent to /ar/; /ar/ itself is always Arabic.
+    // On / a reader who chose another language (or followed an old ?lang=ar
+    // link) is sent to that language's page; /ar/, /de/ and the rest are
+    // always their own language.
     var saved = 'en';
     try { saved = localStorage.getItem('khayt-lang') || 'en'; } catch (e) {}
     try {
       var q = new URL(window.location.href).searchParams.get('lang');
-      if (q === 'ar' || q === 'en') saved = q;
+      if (q === 'en' || PAGE_LANGS.indexOf(q) !== -1) saved = q;
     } catch (e) {}
-    if (AR_PAGE) saved = 'ar';
-    else if (saved === 'ar') { goLang('ar'); return; }
+    if (PAGE_LANG !== 'en') saved = PAGE_LANG;
+    else if (PAGE_LANGS.indexOf(saved) !== -1) { goLang(saved); return; }
+    else saved = 'en';
+    addLang(DICT); addLang(SCREENS); addLang(CHANGELOG); addLang(PLAT_NAME);
     tabs();
     flip();
     nav();

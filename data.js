@@ -76,7 +76,8 @@
     ] },
     { g: { en: 'Production business', ar: 'أعمال الإنتاج' }, rows: [
       { l: { en: 'Full analytics & forecasting', ar: 'تحليلات وتوقّعات كاملة' }, t: [0, 1] },
-      { l: { en: 'ZATCA e-invoicing', ar: 'الفوترة الإلكترونية لهيئة الزكاة' }, t: [0, 1] },
+      // arOnly: Turki, 12 Dec 2026 — ZATCA is named in Arabic only; the row is left out in every other language.
+      { l: { en: 'ZATCA e-invoicing', ar: 'الفوترة الإلكترونية لهيئة الزكاة' }, t: [0, 1], arOnly: true },
       { l: { en: 'Proforma, milestone & credit notes', ar: 'فواتير مبدئية ومراحل وإشعارات دائنة' }, t: [0, 1] },
       { l: { en: 'Purchase orders & payables', ar: 'أوامر الشراء والذمم الدائنة' }, t: [0, 1] },
       { l: { en: 'Multiple locations & print-farm view', ar: 'فروع متعددة وعرض مزرعة الطباعة' }, t: [0, 1] },

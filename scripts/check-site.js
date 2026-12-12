@@ -485,9 +485,9 @@ function navTarget(page, href) {
   t = t.replace(/^\.\//, '');
   if (t === '' || t === '.') t = 'index.html';
   if (t.endsWith('/')) t += 'index.html';
-  // ar/ is the site in Arabic: "/ar/#screens" is the same destination as
-  // the English page's "#screens", and "/ar/blog/" as "../blog/".
-  if (t.startsWith('ar/')) t = t.slice(3);
+  // Each language's copy is the same destination: "/de/#screens" is the
+  // English page's "#screens", and "/ar/blog/" is "../blog/".
+  t = pages.localeOf(t).en;
   return t;
 }
 

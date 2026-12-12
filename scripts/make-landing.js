@@ -67,7 +67,7 @@ function page(slug, loc) {
     if (ar) return up + arHref(target).replace(/^\//, '');
     return up + target;
   };
-  const home = ar ? up + 'ar/' : up;
+  const home = L === 'en' ? up : up + L + '/'; // every language has its own home page
   // The sections' text comes from this locale; screenshots and link targets
   // from English, so a translation cannot point somewhere else.
   const sections = en.sections.map((es, i) => {
