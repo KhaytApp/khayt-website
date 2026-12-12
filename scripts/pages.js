@@ -121,27 +121,4 @@ module.exports.localeOf = function localeOf(p) {
 // to ZATCA-in-Arabic-only (Turki, 12 Dec 2026), as it describes data sent.
 module.exports.EN_AR_LEGAL = new Set(["privacy/index.html", "terms/index.html"]);
 module.exports.EN_AR_BACKLOG = new Set([
-  'help/index.html',
-  'help/vault/index.html',
-  'help/tracking/index.html',
-  'help/team/index.html',
-  'help/sync/index.html',
-  'help/notifications/index.html',
-  'help/iphone-away/index.html',
-  'help/spools/index.html',
-  'help/cost/index.html',
-  'help/setup/index.html',
-  'help/feedback/index.html',
-  'help/vat-return/index.html',
-  'help/move-to-mac/index.html',
-  'help/vat/index.html',
-  'help/invoice/index.html',
-  'help/credit-note/index.html',
-  'help/backup/index.html',
-  'help/printer/index.html',
-  'help/library/index.html',
-  'help/iphone/index.html',
-  'help/quote/index.html',
-  'help/payment/index.html',
-  'help/job/index.html'
 ]);
