@@ -486,6 +486,11 @@ if (si !== -1) {
 }
 
 const check = process.argv.includes('--check');
+// --draft (scripts/new-post.js): a page whose text is not translated yet is
+// skipped in that language, with its sitemap entry, instead of failing the
+// run. check-site still fails until every language is there.
+const draft = process.argv.includes('--draft');
+const skipped = new Set();
 const stale = [];
 for (const file of pages.AR_SOURCES()) {
   const before = fs.readFileSync(file, 'utf8');
@@ -505,7 +510,14 @@ for (const file of pages.AR_SOURCES()) {
   }
   if (!nine(file)) continue;
   for (const l of OTHER) {
-    const o = l.code + '/' + file, w = buildIn(l.code, file, en);
+    const o = l.code + '/' + file;
+    let w;
+    try { w = buildIn(l.code, file, en); } catch (e) {
+      if (!draft || !/has no translation/.test(e.message)) throw e;
+      skipped.add(o);
+      for (const p of Object.keys(EXTRA)) delete EXTRA[p];
+      continue;
+    }
     for (const [p, c] of Object.entries(EXTRA)) {
       delete EXTRA[p];
       if (fs.existsSync(p) && fs.readFileSync(p, 'utf8') === c) continue;
@@ -538,6 +550,7 @@ for (const file of pages.AR_SOURCES()) {
     if (!enOld) throw new Error(`make-ar-pages: sitemap.xml has no entry for ${enUrl(file)}`);
     const field = (e, n, d) => (e && (e[0].match(new RegExp('<' + n + '>([^<]*)</' + n + '>')) || [])[1]) || d;
     for (const l of LOCALES) {
+      if (skipped.has(l.code + '/' + file)) continue;
       const u = urlIn(l.code, file), old = xml.match(entryRe(u));
       const src = old || enOld;
       const entry = `  <url>\n    <loc>${u}</loc>\n${alts}    <lastmod>${field(src, 'lastmod', new Date().toISOString().slice(0, 10))}</lastmod>\n`
@@ -559,4 +572,8 @@ if (check) {
   console.log(pages.AR_SOURCES().length + ' Arabic copies are up to date');
 } else {
   console.log(pages.AR_SOURCES().length + ' Arabic copies current');
+}
+if (skipped.size) {
+  console.log('draft: not translated yet, so not written: ' + [...skipped].join(', '));
+  console.log('draft: list what each language lacks with  node scripts/make-ar-pages.js --strings <code>');
 }
