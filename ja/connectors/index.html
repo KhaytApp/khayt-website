@@ -102,7 +102,8 @@
       </div>
       <div class="cx-card">
         <h3>キューを、Khaytタブで</h3>
-        <p>OrcaのKhaytタブには、工房の未完了のジョブが一覧表示されます：ジョブ番号、段階、マシン、そのジョブのために送ったファイルの名前。さらに、マシンとそれぞれが稼働中かメンテナンス中か、工房の名前、受信箱で待っているファイルの数も表示されます。ジョブのタイトルは決して表示されません。タイトルには顧客の名前が入っていることがあるからです。顧客、価格、メモも決して表示されません。</p>
+        <div class="cx-pending"><p class="cx-pending-k">下書き、公開不可：Turkiの承認（「101 ok」）待ちで、次の週次Mac/デスクトップリリースと一緒に公開します（価格機能はmainで有効：#3196 Mac、#3186 デスクトップ）。</p></div>
+        <p>OrcaのKhaytタブには、工房の未完了のジョブが一覧表示されます：ジョブ番号、段階、マシン、そのジョブのために送ったファイルの名前。さらに、マシンとそれぞれが稼働中かメンテナンス中か、工房の名前、受信箱で待っているファイルの数も表示されます。ジョブのタイトルは決して表示されません。タイトルには顧客の名前が入っていることがあるからです。顧客やメモも決して表示されません。Khaytの接続済みアプリで価格をオンにし、このスライサーを許可すると、タブには書き出したプレートに対してKhaytが算出した価格が表示されます。そのプレートの原価と利益率は、「価格と原価」を選んだ場合にのみ表示されます。価格はタブのメモリーに保持され、ディスクには決して保存されません。</p>
       </div>
     </div>
     </div>
@@ -150,7 +151,7 @@
         <ol class="cx-install">
             <li>下からプラグインのファイル（.whl）をダウンロードします。</li>
             <li>OrcaSlicerで<strong>ファイル ▸ プラグイン</strong>を開き、<strong>ローカルプラグインをインストール</strong>でインストールして、<strong>アクティブ化</strong>でオンにします。Orcaは、プラグインがスレッド（バックグラウンドのタスク）を作成してよいかを一度だけ尋ねます：<strong>はい</strong>を選んでください。プラグインはバックグラウンドでファイルを送り、Khaytとやり取りするため、いいえを選ぶとオフのままになり、次にオンにするときOrcaが再び尋ねます。</li>
-            <li>送信をオンにします：<strong>準備</strong>でプロセス設定を開き、<strong>高度な設定</strong>をオンにしてから、<strong>その他</strong>の<strong>スライスパイプラインプラグイン</strong>の横にある<strong>プラグインを追加</strong>を押し、<strong>Khayt: send to inbox</strong>を選びます。これをするまで、何も送信されません。</li>
+            <li>送信をオンにします：<strong>準備</strong>でプロセス設定を開き、<strong>高度な設定</strong>をオンにしてから、<strong>その他</strong>の<strong>スライスパイプラインプラグイン</strong>の横にある<strong>プラグインを追加</strong>を押し、<strong>Khayt: send to inbox</strong>を選びます。これをするまで、何も送信されません。G-codeを書き出すと、Khaytタブに工房の価格が表示されます。</li>
             <li>Khaytとペアリングします：上の3つの手順を、「スライサーからのファイルを受け付ける」のスイッチから始めます。最初にPairを押したとき、OrcaはKhaytのコンピューターのアドレスへのネットワークアクセスを許可するかを一度だけ尋ねます。フルアクセスではなく<strong>Allow</strong>を選んでください：プラグインに必要なのはそのアドレス1つだけです。</li>
         </ol>
         <p class="cx-p">Khaytタブは、コンピューターの言語に合わせて英語またはアラビア語で表示されます。OrcaSlicer自身の言語リストにはアラビア語がないため、タブはそちらには合わせません。</p>
@@ -169,7 +170,7 @@
         <p class="cx-never-t">そのキーで開けるのはスライサー用のルートだけで、それ以外は開けません。</p>
         <ul>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>顧客：名前、電話番号、メールアドレス、住所</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>ジョブのタイトル、価格、原価、メモ</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>ジョブのタイトル、ジョブの価格と原価、メモ</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>あなたの帳簿と、LAN PIN</span></li>
         </ul>
         <p class="cx-note">Khaytはプラグインのキーを、ペアリングしたコンピューターの、システムの保護されたストレージに保管します。スライサーが送ったものはそのコンピューター上の、帳簿の外にある「スライサーから」フォルダに留まり、そのどれもKhayt Cloudには送られません。</p>

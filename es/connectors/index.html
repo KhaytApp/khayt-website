@@ -102,7 +102,8 @@
       </div>
       <div class="cx-card">
         <h3>Tu cola, en una pestaña de Khayt</h3>
-        <p>Una pestaña de Khayt en Orca muestra los trabajos abiertos del taller: el número de trabajo, su etapa, la máquina y el nombre del archivo que enviaste para él. También muestra tus máquinas y si cada una está activa o en mantenimiento, el nombre del taller y cuántos archivos esperan en la bandeja. Nunca el título de un trabajo, porque un título puede contener el nombre de un cliente. Nunca un cliente, un precio ni una nota.</p>
+        <div class="cx-pending"><p class="cx-pending-k">BORRADOR, no publicar: espera a Turki («101 ok») y sale con la próxima versión semanal de Mac/escritorio (los precios están activos en main: #3196 Mac, #3186 escritorio).</p></div>
+        <p>Una pestaña de Khayt en Orca muestra los trabajos abiertos del taller: el número de trabajo, su etapa, la máquina y el nombre del archivo que enviaste para él. También muestra tus máquinas y si cada una está activa o en mantenimiento, el nombre del taller y cuántos archivos esperan en la bandeja. Nunca el título de un trabajo, porque un título puede contener el nombre de un cliente. Nunca un cliente ni una nota. Si activas los precios en Apps conectadas de Khayt y permites este laminador, la pestaña muestra el precio que Khayt calcula para la placa que exportaste, y su coste y su margen solo si eliges «Precio y coste». El precio se guarda en la memoria de la pestaña, nunca en el disco.</p>
       </div>
     </div>
     </div>
@@ -150,7 +151,7 @@
         <ol class="cx-install">
             <li>Descarga el archivo del plugin (.whl) de abajo.</li>
             <li>En OrcaSlicer, abre <strong>Archivo ▸ Plugins</strong>, instálalo con <strong>Instalar plugin local</strong> y actívalo con <strong>Activar</strong>. Orca pregunta una vez si el plugin puede crear hilos (tareas en segundo plano): elige <strong>Sí</strong>. El plugin envía archivos y se comunica con Khayt en segundo plano, así que si eliges No se queda desactivado, y Orca vuelve a preguntar la próxima vez que lo actives.</li>
-            <li>Activa el envío: en <strong>Preparar</strong>, abre los ajustes del proceso, activa <strong>Avanzado</strong> y, en <strong>Otros</strong>, junto a <strong>Plugin de la canalización de laminado</strong>, pulsa <strong>Añadir plugin</strong> y elige <strong>Khayt: send to inbox</strong>. Hasta que lo hagas, no se envía nada.</li>
+            <li>Activa el envío: en <strong>Preparar</strong>, abre los ajustes del proceso, activa <strong>Avanzado</strong> y, en <strong>Otros</strong>, junto a <strong>Plugin de la canalización de laminado</strong>, pulsa <strong>Añadir plugin</strong> y elige <strong>Khayt: send to inbox</strong>. Hasta que lo hagas, no se envía nada. Exporta el G-code y la pestaña de Khayt muestra el precio del taller.</li>
             <li>Emparéjalo con Khayt: los tres pasos de arriba, empezando por el interruptor Aceptar archivos de laminadores. En el primer Pair, Orca pide una vez permiso para acceder por red a la dirección de tu ordenador con Khayt. Elige <strong>Allow</strong>, no Acceso completo: el plugin solo necesita esa dirección.</li>
         </ol>
         <p class="cx-p">La pestaña Khayt está en inglés o en árabe, según el idioma de tu ordenador. La propia lista de idiomas de OrcaSlicer no tiene árabe, así que la pestaña no la sigue.</p>
@@ -169,7 +170,7 @@
         <p class="cx-never-t">Su clave abre las rutas propias del laminador y nada más.</p>
         <ul>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Clientes: nombres, teléfonos, correos electrónicos, direcciones</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Títulos de trabajos, precios, costes y notas</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Títulos de trabajos, precios y costes de trabajos, y notas</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Tu libro y tu PIN de LAN</span></li>
         </ul>
         <p class="cx-note">Khayt guarda la clave del plugin en el ordenador que emparejaste, en el almacenamiento protegido del sistema. Lo que envía el laminador se queda en ese ordenador, en una carpeta Desde el laminador fuera de tu libro, y nada de ello va a Khayt Cloud.</p>

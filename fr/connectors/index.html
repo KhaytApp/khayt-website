@@ -102,7 +102,8 @@
       </div>
       <div class="cx-card">
         <h3>Votre file, dans un onglet Khayt</h3>
-        <p>Un onglet Khayt dans Orca liste les tâches ouvertes de l’atelier : le numéro de la tâche, son étape, la machine et le nom du fichier que vous avez envoyé pour elle. Il affiche aussi vos machines et si chacune est active ou en maintenance, le nom de l’atelier et le nombre de fichiers en attente dans la boîte. Jamais le titre d’une tâche, car un titre peut contenir le nom d’un client. Jamais un client, un prix ou une note.</p>
+        <div class="cx-pending"><p class="cx-pending-k">BROUILLON, à ne pas publier : attend Turki (« 101 ok ») et sortira avec la prochaine version hebdomadaire Mac/bureau (les prix sont activés dans main : #3196 Mac, #3186 bureau).</p></div>
+        <p>Un onglet Khayt dans Orca liste les tâches ouvertes de l’atelier : le numéro de la tâche, son étape, la machine et le nom du fichier que vous avez envoyé pour elle. Il affiche aussi vos machines et si chacune est active ou en maintenance, le nom de l’atelier et le nombre de fichiers en attente dans la boîte. Jamais le titre d’une tâche, car un titre peut contenir le nom d’un client. Jamais un client ou une note. Si vous activez les prix dans Apps connectées de Khayt et autorisez ce trancheur, l’onglet affiche le prix que Khayt calcule pour le plateau que vous avez exporté, et son coût et sa marge uniquement si vous choisissez « Prix et coût ». Le prix est gardé dans la mémoire de l’onglet, jamais sur le disque.</p>
       </div>
     </div>
     </div>
@@ -150,7 +151,7 @@
         <ol class="cx-install">
             <li>Téléchargez le fichier du plugin (.whl) ci-dessous.</li>
             <li>Dans OrcaSlicer, ouvrez <strong>Fichier ▸ Plugins</strong>, installez-le avec <strong>Installer un plugin local</strong> et activez-le avec <strong>Activer</strong>. Orca demande une fois si le plugin peut créer des threads (tâches en arrière-plan) : choisissez <strong>Oui</strong>. Le plugin envoie les fichiers et dialogue avec Khayt en arrière-plan ; si vous choisissez Non, il reste donc désactivé, et Orca redemande la prochaine fois que vous l’activez.</li>
-            <li>Activez l’envoi : dans <strong>Préparer</strong>, ouvrez les paramètres de traitement, activez <strong>Avancé</strong>, puis sous <strong>Autres</strong>, à côté de <strong>Plugin de pipeline de découpe</strong>, appuyez sur <strong>Ajouter un plugin</strong> et choisissez <strong>Khayt: send to inbox</strong>. Tant que vous ne l’avez pas fait, rien n’est envoyé.</li>
+            <li>Activez l’envoi : dans <strong>Préparer</strong>, ouvrez les paramètres de traitement, activez <strong>Avancé</strong>, puis sous <strong>Autres</strong>, à côté de <strong>Plugin de pipeline de découpe</strong>, appuyez sur <strong>Ajouter un plugin</strong> et choisissez <strong>Khayt: send to inbox</strong>. Tant que vous ne l’avez pas fait, rien n’est envoyé. Exportez le G-code et l’onglet Khayt affiche le prix de l’atelier.</li>
             <li>Associez-le à Khayt : les trois étapes ci-dessus, en commençant par l’interrupteur Accepter les fichiers des trancheurs. Au premier Pair, Orca demande une fois d’autoriser l’accès réseau à l’adresse de votre ordinateur Khayt. Choisissez <strong>Allow</strong>, et non Accès complet : le plugin n’a besoin que de cette seule adresse.</li>
         </ol>
         <p class="cx-p">L’onglet Khayt est en anglais ou en arabe, selon la langue de votre ordinateur. La liste des langues d’OrcaSlicer ne comporte pas l’arabe, donc l’onglet ne la suit pas.</p>
@@ -169,7 +170,7 @@
         <p class="cx-never-t">Sa clé ouvre les routes propres au trancheur et rien d’autre.</p>
         <ul>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Les clients : noms, téléphones, e-mails, adresses</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Les titres des tâches, les prix, les coûts et les notes</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Les titres des tâches, les prix et coûts des tâches, et les notes</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Votre livre, et votre PIN LAN</span></li>
         </ul>
         <p class="cx-note">Khayt conserve la clé du plugin sur l’ordinateur que vous avez associé, dans le stockage protégé du système. Ce que le trancheur envoie reste sur cet ordinateur, dans un dossier Depuis le trancheur en dehors de votre livre, et rien de tout cela ne va vers Khayt Cloud.</p>

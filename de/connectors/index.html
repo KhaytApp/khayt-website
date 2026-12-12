@@ -102,7 +102,8 @@
       </div>
       <div class="cx-card">
         <h3>Ihre Warteschlange, in einem Khayt-Tab</h3>
-        <p>Ein Khayt-Tab in Orca listet die offenen Aufträge der Werkstatt: die Auftragsnummer, ihre Stufe, die Maschine und den Namen der Datei, die Sie dafür gesendet haben. Er zeigt auch Ihre Maschinen und ob jede aktiv oder in Wartung ist, den Namen der Werkstatt und wie viele Dateien im Eingang warten. Nie einen Auftragstitel, denn ein Titel kann den Namen eines Kunden enthalten. Nie einen Kunden, einen Preis oder eine Notiz.</p>
+        <div class="cx-pending"><p class="cx-pending-k">ENTWURF, nicht zur Veröffentlichung: wartet auf Turki („101 ok“) und erscheint mit dem nächsten wöchentlichen Mac-/Desktop-Release (Preise sind in main aktiv: #3196 Mac, #3186 Desktop).</p></div>
+        <p>Ein Khayt-Tab in Orca listet die offenen Aufträge der Werkstatt: die Auftragsnummer, ihre Stufe, die Maschine und den Namen der Datei, die Sie dafür gesendet haben. Er zeigt auch Ihre Maschinen und ob jede aktiv oder in Wartung ist, den Namen der Werkstatt und wie viele Dateien im Eingang warten. Nie einen Auftragstitel, denn ein Titel kann den Namen eines Kunden enthalten. Nie einen Kunden oder eine Notiz. Wenn Sie in Khayt unter „Verbundene Apps“ die Preise einschalten und diesen Slicer zulassen, zeigt der Tab den Preis, den Khayt für die von Ihnen exportierte Platte berechnet, und deren Kosten und Marge nur, wenn Sie „Preis und Kosten“ wählen. Der Preis wird im Arbeitsspeicher des Tabs gehalten, nie auf der Festplatte.</p>
       </div>
     </div>
     </div>
@@ -150,7 +151,7 @@
         <ol class="cx-install">
             <li>Laden Sie die Plugin-Datei (.whl) unten herunter.</li>
             <li>Öffnen Sie in OrcaSlicer <strong>Datei ▸ Plugins</strong>, installieren Sie es mit <strong>Lokales Plugin installieren</strong> und schalten Sie es mit <strong>Aktivieren</strong> ein. Orca fragt einmal, ob das Plugin Threads (Hintergrundaufgaben) erstellen darf: Wählen Sie <strong>Ja</strong>. Das Plugin sendet Dateien und spricht im Hintergrund mit Khayt; wählen Sie also Nein, bleibt es aus, und Orca fragt erneut, wenn Sie es das nächste Mal einschalten.</li>
-            <li>Schalten Sie das Senden ein: Öffnen Sie in <strong>Vorbereiten</strong> die Prozesseinstellungen, schalten Sie <strong>Erweiterte Einstellungen</strong> ein, drücken Sie dann unter <strong>Sonstiges</strong> neben <strong>Slicing-Pipeline-Plugin</strong> auf <strong>Plugin hinzufügen</strong> und wählen Sie <strong>Khayt: send to inbox</strong>. Bis Sie das tun, wird nichts gesendet.</li>
+            <li>Schalten Sie das Senden ein: Öffnen Sie in <strong>Vorbereiten</strong> die Prozesseinstellungen, schalten Sie <strong>Erweiterte Einstellungen</strong> ein, drücken Sie dann unter <strong>Sonstiges</strong> neben <strong>Slicing-Pipeline-Plugin</strong> auf <strong>Plugin hinzufügen</strong> und wählen Sie <strong>Khayt: send to inbox</strong>. Bis Sie das tun, wird nichts gesendet. Exportieren Sie den G-Code, und der Khayt-Tab zeigt den Preis der Werkstatt.</li>
             <li>Koppeln Sie es mit Khayt: die drei Schritte oben, beginnend mit dem Schalter „Dateien von Slicern annehmen“. Beim ersten Pair fragt Orca einmal, ob es Netzwerkzugriff auf die Adresse Ihres Khayt-Computers erlauben soll. Wählen Sie <strong>Allow</strong>, nicht Vollzugriff: Das Plugin braucht nur diese eine Adresse.</li>
         </ol>
         <p class="cx-p">Der Khayt-Tab ist auf Englisch oder Arabisch, je nach Sprache Ihres Computers. Die Sprachliste von OrcaSlicer selbst enthält kein Arabisch, daher folgt der Tab ihr nicht.</p>
@@ -169,7 +170,7 @@
         <p class="cx-never-t">Sein Schlüssel öffnet die eigenen Routen des Slicers und sonst nichts.</p>
         <ul>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Kunden: Namen, Telefonnummern, E-Mail-Adressen, Anschriften</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Auftragstitel, Preise, Kosten und Notizen</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Auftragstitel, Auftragspreise und -kosten sowie Notizen</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Ihr Geschäftsbuch und Ihre LAN-PIN</span></li>
         </ul>
         <p class="cx-note">Khayt bewahrt den Schlüssel des Plugins auf dem gekoppelten Computer auf, im geschützten Speicher des Systems. Was der Slicer sendet, bleibt auf diesem Computer, in einem Ordner „Vom Slicer“ außerhalb Ihres Geschäftsbuchs, und nichts davon geht an Khayt Cloud.</p>
