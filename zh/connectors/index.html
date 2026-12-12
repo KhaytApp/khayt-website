@@ -102,7 +102,8 @@
       </div>
       <div class="cx-card">
         <h3>你的队列，就在 Khayt 标签页里</h3>
-        <p>Orca 中的 Khayt 标签页会列出工作室未完成的作业：作业编号、所处阶段、机器，以及你为它发送的文件名。它还会显示你的机器以及每台是在运行还是在维护中、工作室名称，以及收件箱中有多少文件在等待。绝不显示作业标题，因为标题中可能含有客户的名字。也绝不显示客户、价格或备注。</p>
+        <div class="cx-pending"><p class="cx-pending-k">草稿，不发布：等待 Turki 确认（“101 ok”），随下一次每周 Mac/桌面版发布一起上线（价格功能已在 main 中开启：#3196 Mac，#3186 桌面版）。</p></div>
+        <p>Orca 中的 Khayt 标签页会列出工作室未完成的作业：作业编号、所处阶段、机器，以及你为它发送的文件名。它还会显示你的机器以及每台是在运行还是在维护中、工作室名称，以及收件箱中有多少文件在等待。绝不显示作业标题，因为标题中可能含有客户的名字。也绝不显示客户或备注。如果你在 Khayt 的已连接的应用中开启价格并允许这个切片软件，标签页会显示 Khayt 为你导出的打印盘算出的价格；只有当你选择“价格和成本”时，才会显示它的成本和利润率。价格保存在标签页的内存中，绝不保存在磁盘上。</p>
       </div>
     </div>
     </div>
@@ -150,7 +151,7 @@
         <ol class="cx-install">
             <li>下载下面的插件文件（.whl）。</li>
             <li>在 OrcaSlicer 中，打开<strong>文件 ▸ 插件</strong>，用<strong>安装本地插件</strong>安装它，再用<strong>激活</strong>启用它。Orca 会询问一次是否允许该插件创建线程（后台任务）：选择<strong>是</strong>。插件在后台发送文件并与 Khayt 通信，所以如果你选择“否”，它会保持关闭，下次你启用它时 Orca 会再次询问。</li>
-            <li>开启发送：在<strong>准备</strong>中打开工艺设置，打开<strong>高级</strong>，然后在<strong>其他</strong>下、<strong>切片流水线插件</strong>旁边按<strong>添加插件</strong>，并选择<strong>Khayt: send to inbox</strong>。在你完成这一步之前，不会发送任何内容。</li>
+            <li>开启发送：在<strong>准备</strong>中打开工艺设置，打开<strong>高级</strong>，然后在<strong>其他</strong>下、<strong>切片流水线插件</strong>旁边按<strong>添加插件</strong>，并选择<strong>Khayt: send to inbox</strong>。在你完成这一步之前，不会发送任何内容。导出 G-code 后，Khayt 标签页会显示工作室的价格。</li>
             <li>与 Khayt 配对：按照上面的三个步骤，从“接受来自切片软件的文件”开关开始。第一次点击 Pair 时，Orca 会询问一次是否允许网络访问你 Khayt 电脑的地址。选择<strong>Allow</strong>，而不是“完全访问”：插件只需要那一个地址。</li>
         </ol>
         <p class="cx-p">Khayt 标签页为英语或阿拉伯语，跟随你电脑的语言。OrcaSlicer 自己的语言列表中没有阿拉伯语，因此该标签页不跟随它。</p>
@@ -169,7 +170,7 @@
         <p class="cx-never-t">它的密钥只能打开切片软件自己的路由，别的什么都打不开。</p>
         <ul>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>客户：姓名、电话、电子邮件、地址</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>作业标题、价格、成本和备注</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>作业标题、作业价格和成本，以及备注</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>你的账本，以及你的局域网 PIN</span></li>
         </ul>
         <p class="cx-note">Khayt 把插件的密钥保存在你配对的那台电脑上，存放在系统的受保护存储中。切片软件发送的内容留在那台电脑上，存放在你账本之外的“来自切片软件”文件夹中，其中任何内容都不会发送到 Khayt Cloud。</p>

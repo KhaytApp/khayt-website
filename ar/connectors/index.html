@@ -102,7 +102,8 @@
       </div>
       <div class="cx-card">
         <h3>Your queue, in a Khayt tab</h3>
-        <p>A Khayt tab in Orca lists the shop’s open jobs: the job number, its stage, the machine, and the name of the file you sent for it. It also shows your machines and whether each is active or out for service, the shop’s name, and how many files wait in the inbox. Never a job title, because a title can hold a customer’s name. Never a customer, a price or a note.</p>
+        <div class="cx-pending"><p class="cx-pending-k">DRAFT, not for release: waits for Turki (“101 ok”) and ships with the next weekly Mac/desktop release (prices are on in main: #3196 Mac, #3186 desktop).</p></div>
+        <p>A Khayt tab in Orca lists the shop’s open jobs: the job number, its stage, the machine, and the name of the file you sent for it. It also shows your machines and whether each is active or out for service, the shop’s name, and how many files wait in the inbox. Never a job title, because a title can hold a customer’s name. Never a customer or a note. If you turn on prices in Khayt’s Connected apps and allow this slicer, the tab shows the price Khayt works out for the plate you exported, and its cost and margin only if you choose “Price and cost”. The price is kept in the tab’s memory, never on disk.</p>
       </div>
     </div>
     </div>
@@ -150,7 +151,7 @@
         <ol class="cx-install">
             <li>Download the plugin file (.whl) below.</li>
             <li>In OrcaSlicer, open <strong>File ▸ Plugins</strong>, install it with <strong>Install local plugin</strong>, and turn it on with <strong>Activate</strong>. Orca asks once whether the plugin may create threads (background tasks): choose <strong>Yes</strong>. The plugin sends files and talks to Khayt in the background, so if you choose No it stays off, and Orca asks again the next time you turn it on.</li>
-            <li>Turn sending on: in <strong>Prepare</strong>, open the process settings, switch <strong>Advanced</strong> on, then under <strong>Others</strong> beside <strong>Slicing Pipeline Plugin</strong> press <strong>Add plugin</strong> and choose <strong>Khayt: send to inbox</strong>. Until you do, nothing is sent.</li>
+            <li>Turn sending on: in <strong>Prepare</strong>, open the process settings, switch <strong>Advanced</strong> on, then under <strong>Others</strong> beside <strong>Slicing Pipeline Plugin</strong> press <strong>Add plugin</strong> and choose <strong>Khayt: send to inbox</strong>. Until you do, nothing is sent. Export the G-code and the Khayt tab shows the shop’s price.</li>
             <li>Pair it with Khayt: the three steps above, starting with the Accept files from slicers switch. At the first Pair, Orca asks once to allow network access to your Khayt computer’s address. Choose <strong>Allow</strong>, not Full access: the plugin needs only that one address.</li>
         </ol>
         <p class="cx-p">The Khayt tab is in English or Arabic, following your computer’s language. OrcaSlicer’s own language list has no Arabic, so the tab does not follow it.</p>
@@ -169,7 +170,7 @@
         <p class="cx-never-t">Its key opens the slicer’s own routes and nothing else.</p>
         <ul>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Customers: names, phones, emails, addresses</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Job titles, prices, costs and notes</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Job titles, job prices and costs, and notes</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Your book, and your LAN PIN</span></li>
         </ul>
         <p class="cx-note">Khayt keeps the plugin’s key on the computer you paired, in the system’s protected storage. What the slicer sends stays on that computer, in a From slicer folder outside your book, and none of it goes to Khayt Cloud.</p>
@@ -192,7 +193,8 @@
       </div>
       <div class="cx-card">
         <h3>قائمة طلباتك في تبويب Khayt</h3>
-        <p>يعرض تبويب Khayt داخل Orca طلبات الورشة المفتوحة: رقم الطلب ومرحلته والآلة واسم الملف الذي أرسلته له. ويعرض أيضًا آلاتك وهل كل منها عاملة أم خارج الخدمة، واسم المتجر، وعدد الملفات المنتظرة في الصندوق. لا يظهر عنوان الطلب أبدًا، لأن العنوان قد يحمل اسم عميل. ولا عميل ولا سعر ولا ملاحظة.</p>
+        <div class="cx-pending"><p class="cx-pending-k">مسودة لا تُنشر: بانتظار موافقة تركي على البند 101، وتُنشر مع إصدار ماك وسطح المكتب الأسبوعي القادم.</p></div>
+        <p>يعرض تبويب Khayt داخل Orca طلبات الورشة المفتوحة: رقم الطلب ومرحلته والآلة واسم الملف الذي أرسلته له. ويعرض أيضًا آلاتك وهل كل منها عاملة أم خارج الخدمة، واسم الورشة، وعدد الملفات المنتظرة في الصندوق. لا يظهر عنوان الطلب أبدًا، لأن العنوان قد يحمل اسم عميل. ولا عميل ولا ملاحظة أبدًا. وإن شغّلت الأسعار في «التطبيقات المتصلة» في خيط وسمحت لهذا البرنامج، يعرض التبويب السعر الذي يحسبه خيط للوحة التي صدّرتها، ولا يعرض تكلفتها وهامشها إلا إن اخترت «السعر والتكلفة». ويبقى السعر في ذاكرة التبويب، ولا يُحفظ على القرص أبدًا.</p>
       </div>
     </div>
     </div>
@@ -240,7 +242,7 @@
         <ol class="cx-install">
             <li>نزّل ملف الإضافة (.whl) من الأسفل.</li>
             <li>في OrcaSlicer افتح <strong>File ← Plugins</strong>، وثبّته من <strong>Install local plugin</strong>، ثم شغّله من <strong>Activate</strong>. يسألك Orca مرة واحدة هل تسمح للإضافة بتشغيل مهام في الخلفية (threads): اختر <strong>Yes</strong>. فالإضافة ترسل الملفات وتتواصل مع خيط في الخلفية، فإن اخترت No بقيت متوقفة، وسيسألك Orca مجددًا حين تشغّلها في المرة القادمة.</li>
-            <li>شغّل الإرسال: في <strong>Prepare</strong> افتح إعدادات المعالجة، وفعّل <strong>Advanced</strong>، ثم من <strong>Others</strong> انقر <strong>Add plugin</strong> بجانب <strong>Slicing Pipeline Plugin</strong> واختر <strong>Khayt: send to inbox</strong>. وقبل ذلك لا يُرسل شيء.</li>
+            <li>شغّل الإرسال: في <strong>Prepare</strong> افتح إعدادات المعالجة، وفعّل <strong>Advanced</strong>، ثم من <strong>Others</strong> انقر <strong>Add plugin</strong> بجانب <strong>Slicing Pipeline Plugin</strong> واختر <strong>Khayt: send to inbox</strong>. وقبل ذلك لا يُرسل شيء. صدّر ملف G-code، فيعرض تبويب Khayt سعر الورشة.</li>
             <li>اقرنه بخيط: الخطوات الثلاث أعلاه، بدءًا بمفتاح «قبول الملفات من برامج التقطيع». وعند أول إقران يسألك Orca مرة واحدة أن تسمح بالوصول إلى عنوان حاسوب خيط عبر الشبكة. اختر <strong>Allow</strong> لا Full access، فالإضافة لا تحتاج إلا ذلك العنوان.</li>
         </ol>
         <p class="cx-p">يظهر تبويب Khayt بالعربية أو الإنجليزية، تبعًا للغة حاسوبك. فقائمة اللغات في OrcaSlicer نفسه ليس فيها العربية، ولذلك لا يتبعها التبويب.</p>
@@ -259,7 +261,7 @@
         <p class="cx-never-t">مفتاحه يفتح مسارات برنامج التقطيع وحدها، ولا شيء غيرها.</p>
         <ul>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>العملاء: الأسماء والهواتف والبريد والعناوين</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>عناوين الطلبات والأسعار والتكاليف والملاحظات</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>عناوين الطلبات وأسعارها وتكاليفها، والملاحظات</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>دفترك، ورمز الشبكة المحلية</span></li>
         </ul>
         <p class="cx-note">يحفظ خيط مفتاح الإضافة على الحاسوب الذي قرنته، في التخزين المحمي للنظام. وما يرسله برنامج التقطيع يبقى على ذلك الحاسوب، في مجلد «من برنامج التقطيع» خارج دفترك، ولا يذهب شيء منه إلى سحابة خيط.</p>
