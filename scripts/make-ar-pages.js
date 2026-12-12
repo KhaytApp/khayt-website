@@ -24,8 +24,20 @@
        has an Arabic copy points at that copy (/ar/...). In-page "#x" links
        are left alone: there is no <base>, so they stay on this page.
 
-   It also writes the English page's own hreflang="ar" alternate, so the pair
-   always names each other (en <-> ar, x-default = en).
+   It also writes the English page's own hreflang alternates, so the copies
+   always name each other (x-default = en).
+
+   A page that is in all nine languages (in AR_SOURCES and off
+   pages.EN_AR_BACKLOG and EN_AR_LEGAL) also gets a copy in each of the seven
+   others, at /<code>/<same path>, from scripts/page-text/<code>/*.json: maps
+   from each English string to its translation, for every [data-lang="en"]
+   block (its inner HTML, whole), every data-i18n string (CHROME, the page's
+   PAGE_STRINGS), the page's title and description. Those copies are marked
+   data-static-lang: they are in their language as HTML, and site.js gives
+   them the nav and nothing else. All nine carry the landing pages' language
+   menu instead of the en/ar button. A string missing from a translation
+   fails the build; `--strings <code>` prints the ones a language still lacks,
+   as a JSON object to fill in.
 
    site.js still runs on the copy, starts it in Arabic because it is under
    /ar/, and its language button navigates to the English page.
@@ -113,14 +125,135 @@ const arUrl = file => SITE + '/ar/' + publicPath(file);
 // The English page's alternates: itself, its Arabic copy, and itself again
 // as the default. Written here so the pair can never disagree.
 function alternates(file) {
-  return `<link rel="alternate" hreflang="en" href="${enUrl(file)}">\n` +
-    `<link rel="alternate" hreflang="ar" href="${arUrl(file)}">\n` +
+  const langs = nine(file) ? pages.LOCALES : pages.LOCALES.filter(l => l.code === 'en' || l.code === 'ar');
+  return langs.map(l => `<link rel="alternate" hreflang="${l.hreflang}" href="${urlIn(l.code, file)}">\n`).join('') +
     `<link rel="alternate" hreflang="x-default" href="${enUrl(file)}">`;
 }
 function withAlternates(file, html) {
   return one(html,
-    /<link rel="alternate" hreflang="en" href="[^"]*">\n<link rel="alternate" hreflang="ar" href="[^"]*">\n<link rel="alternate" hreflang="x-default" href="[^"]*">/g,
-    () => alternates(file), 'hreflang trio', file);
+    /<link rel="alternate" hreflang="en" href="[^"]*">\n(?:<link rel="alternate" hreflang="[^"x]*" href="[^"]*">\n)*<link rel="alternate" hreflang="x-default" href="[^"]*">/g,
+    () => alternates(file), 'hreflang alternates', file);
+}
+
+// ---------- The seven other languages ----------
+const LOCALES = pages.LOCALES;
+const OTHER = LOCALES.filter(l => l.code !== 'en' && l.code !== 'ar');
+const nine = file => !pages.EN_AR_BACKLOG.has(file) && !pages.EN_AR_LEGAL.has(file);
+const urlIn = (code, file) => SITE + '/' + (code === 'en' ? '' : code + '/') + publicPath(file);
+const MENU_NAME = Object.assign({}, require('./landing-text-intl.js').CHROME, { en: require('./landing-text.js').CHROME.en });
+
+// scripts/page-text/<code>/*.json, merged: English string -> translation.
+const TEXT = {};
+for (const l of OTHER) {
+  TEXT[l.code] = {};
+  const dir = path.join('scripts', 'page-text', l.code);
+  if (!fs.existsSync(dir)) continue;
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
+    Object.assign(TEXT[l.code], JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
+  }
+}
+
+// The nav's language menu (the landing pages' markup): a plain link to the
+// page in each language, the current one marked.
+function langMenu(code, file) {
+  const loc = LOCALES.find(l => l.code === code);
+  const items = LOCALES.map(l => `<li><a href="/${l.code === 'en' ? '' : l.code + '/'}${publicPath(file)}" hreflang="${l.hreflang}" lang="${l.hreflang}"${l.code === code ? ' aria-current="page"' : ''}>${esc(l.name)}</a></li>`).join('');
+  return `<details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only">${esc(MENU_NAME[code].language)}: </span><span lang="${loc.hreflang}">${esc(loc.name)}</span></summary><ul class="lang-menu-list">${items}</ul></details>`;
+}
+const MENU_RE = /<button class="lang-toggle" id="navLang">[\s\S]*?<\/button>|<details class="lang-menu">[\s\S]*?<\/details>/g;
+
+// Every element carrying data-lang="en" or "ar", whole (nested tags of the
+// same name counted), handed to fn and replaced by what it returns.
+function langBlocks(html, file, fn) {
+  const re = /<(\w+)\b([^>]*\sdata-lang="(en|ar)"[^>]*)>/g;
+  let out = '', last = 0, m;
+  while ((m = re.exec(html))) {
+    const tag = m[1], start = m.index, openEnd = re.lastIndex;
+    const tagRe = new RegExp('<(/?)' + tag + '\\b[^>]*>', 'g');
+    tagRe.lastIndex = openEnd;
+    let depth = 1, t, end = -1;
+    while ((t = tagRe.exec(html))) {
+      if (t[1]) { if (--depth === 0) { end = t.index; break; } } else if (!/\/>$/.test(t[0])) depth++;
+    }
+    if (end === -1) throw new Error(`make-ar-pages: ${file}: unclosed <${tag} data-lang>`);
+    out += html.slice(last, start) + fn({ tag, attrs: m[2], lang: m[3], inner: html.slice(openEnd, end) });
+    last = end + tag.length + 3;
+    re.lastIndex = last;
+  }
+  return out + html.slice(last);
+}
+
+// The English strings a page shows, which each translation must cover.
+function englishOf(file, en) {
+  const dict = Object.assign({}, pageStrings(file, en), CHROME);
+  const out = new Set([OG_ALT.en]);
+  for (const m of en.matchAll(/data-i18n(?:-aria)?="([^"]+)"/g)) if (dict[m[1]]) out.add(dict[m[1]].en);
+  langBlocks(en, file, b => { if (b.lang === 'en') out.add(b.inner); return ''; });
+  const attrOf = n => { const m = en.match(new RegExp('data-page-' + n + '="([^"]*)"')); return m && unattr(m[1]); };
+  out.add(attrOf('title-en')); out.add(attrOf('desc-en'));
+  return [...out].filter(Boolean);
+}
+
+function buildIn(code, file, en) {
+  const loc = LOCALES.find(l => l.code === code);
+  const T = TEXT[code];
+  const dict = Object.assign({}, pageStrings(file, en), CHROME);
+  const tr = s => {
+    if (typeof T[s] !== 'string' || !T[s]) throw new Error(`make-ar-pages: ${file}: scripts/page-text/${code}/ has no translation of ${JSON.stringify(s.slice(0, 80))}`);
+    return T[s];
+  };
+  let html = en;
+  html = html.replace(/(data-i18n="([^"]+)"[^>]*>)([^<]*)</g, (whole, open, key) => open + esc(tr(dict[key].en)) + '<');
+  html = html.replace(/<[^>]*\sdata-i18n-aria="([^"]+)"[^>]*>/g, (tag, key) =>
+    tag.replace(/aria-label="[^"]*"/, 'aria-label="' + attr(tr(dict[key].en)) + '"'));
+  // Prose: the English block, translated, and no Arabic one.
+  html = langBlocks(html, file, b => b.lang === 'ar' ? '' :
+    '<' + b.tag + b.attrs.replace(/\sdata-lang="en"/, '').replace(/\shidden(?=\s|$)/g, '') + '>' + tr(b.inner) + '</' + b.tag + '>');
+  // Dates in this language.
+  html = html.replace(/(<time datetime="(\d{4}-\d{2}-\d{2})"[^>]*>)[^<]*(<\/time>)/g, (m, a, iso, b) =>
+    a + esc(new Intl.DateTimeFormat(loc.hreflang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(new Date(iso + 'T00:00:00Z'))) + b);
+  const pageAttr = name => {
+    const m = html.match(new RegExp('data-page-' + name + '="([^"]*)"'));
+    if (!m) throw new Error(`make-ar-pages: ${file}: no data-page-${name}`);
+    return unattr(m[1]);
+  };
+  const title = tr(pageAttr('title-en')), desc = tr(pageAttr('desc-en'));
+  // The en/ar title pair is for site.js's in-place switch, which this copy does not do.
+  html = html.replace(/\sdata-page-(?:title|desc)-(?:en|ar)="[^"]*"/g, '');
+  html = one(html, /<html lang="en">/g, () => `<html lang="${loc.hreflang}" data-static-lang>`, '<html>', file);
+  html = one(html, /<title>[^<]*<\/title>/g, () => `<title>${esc(title)}</title>`, '<title>', file);
+  html = one(html, /<meta name="description" content="[^"]*">/g, () => `<meta name="description" content="${attr(desc)}">`, 'description', file);
+  html = one(html, /<meta property="og:title" content="[^"]*">/g, () => `<meta property="og:title" content="${attr(title)}">`, 'og:title', file);
+  html = one(html, /<meta property="og:description" content="[^"]*">/g, () => `<meta property="og:description" content="${attr(desc)}">`, 'og:description', file);
+  html = one(html, /<meta property="og:url" content="[^"]*">/g, () => `<meta property="og:url" content="${urlIn(code, file)}">`, 'og:url', file);
+  const ogLocale = loc.hreflang === 'pt-BR' ? 'pt_BR' : loc.hreflang === 'zh-Hans' ? 'zh_CN' : loc.hreflang;
+  html = one(html, /<meta property="og:type" content="[^"]*">\n/g,
+    m => m + `<meta property="og:locale" content="${ogLocale}">\n<meta property="og:locale:alternate" content="en">\n`, 'og:type', file);
+  html = one(html, /<link rel="canonical" href="[^"]*">/g, () => `<link rel="canonical" href="${urlIn(code, file)}">`, 'canonical', file);
+  html = one(html, /<meta property="og:image:alt" content="[^"]*">/g, () => `<meta property="og:image:alt" content="${attr(tr(OG_ALT.en))}">`, 'og:image:alt', file);
+  if (/<!-- PRERENDER:/.test(html)) throw new Error(`make-ar-pages: ${file}: prerendered blocks are not built in ${code} yet`);
+  if (/"@type":\s*"BlogPosting"/.test(html)) throw new Error(`make-ar-pages: ${file}: a post's JSON-LD is not built in ${code} yet`);
+  // URLs: root-absolute, and onto this language's copy where there is one.
+  const dir = path.posix.dirname(file);
+  html = html.replace(/(\s(?:href|src)=")(?!https?:|mailto:|data:|#)([^"]+)"/g, (m, a, url) => {
+    const [, p, rest] = /^([^?#]*)(.*)$/.exec(url);
+    let t = p.startsWith('/') ? p.slice(1) : path.posix.normalize(path.posix.join(dir, p));
+    if (t === '.' || t === './') t = '';
+    if (p.endsWith('/') && t && !t.endsWith('/')) t += '/';
+    return a + pages.hrefIn(code, t + rest) + '"';
+  });
+  html = html.replace(/(\ssrcset=")([^"]+)"/g, (m, a, list) => {
+    if (/data:|https?:/.test(list)) throw new Error(`make-ar-pages: ${file}: a srcset with an absolute or data: URL is not rewritten yet`);
+    return a + list.split(',').map(part => {
+      const [url, ...d] = part.trim().split(/\s+/);
+      const t = url.startsWith('/') ? url.slice(1) : path.posix.normalize(path.posix.join(dir, url));
+      return ['/' + t, ...d].join(' ');
+    }).join(', ') + '"';
+  });
+  html = one(html, MENU_RE, () => langMenu(code, file), 'language menu', file);
+  html = one(html, /<!DOCTYPE html>\n/gi, m => m +
+    `<!-- GENERATED by scripts/make-ar-pages.js from ${file} and scripts/page-text/${code}/. Do not edit: edit those and re-run it. -->\n`, 'doctype', file);
+  return colorScheme(html);
 }
 
 function build(file, en) {
@@ -151,8 +284,10 @@ function build(file, en) {
   html = html.replace(/(<time datetime="(\d{4}-\d{2}-\d{2})"[^>]*>)[^<]*(<\/time>)/g,
     (m, a, iso, b) => a + esc(RENDER.postDate(iso, 'ar')) + b);
 
-  // The language button names the language you switch TO.
-  html = one(html, /(<button class="lang-toggle" id="navLang">)[\s\S]*?(<\/button>)/g,
+  // The language button names the language you switch TO; a page in all
+  // nine has the menu instead, with Arabic marked.
+  if (nine(file)) html = one(html, MENU_RE, () => langMenu('ar', file), 'language menu', file);
+  else html = one(html, /(<button class="lang-toggle" id="navLang">)[\s\S]*?(<\/button>)/g,
     (m, a, b) => a + '<span aria-hidden="true">🌐</span> <span class="sr-only">' + esc(ar('a11y.lang')) + ' </span><span lang="en">English</span>' + b,
     'language button', file);
 
@@ -258,26 +393,82 @@ function build(file, en) {
   return colorScheme(html);
 }
 
+// --strings <code>: what that language still lacks, for the pages in all nine.
+const si = process.argv.indexOf('--strings');
+if (si !== -1) {
+  const code = process.argv[si + 1];
+  // Grouped by the page that first shows each string, so it can be done a page at a time.
+  const need = {}, seen = new Set();
+  for (const file of pages.AR_SOURCES().filter(nine)) {
+    for (const s of englishOf(file, fs.readFileSync(file, 'utf8'))) {
+      if (TEXT[code][s] || seen.has(s)) continue;
+      seen.add(s);
+      (need[file] = need[file] || {})[s] = '';
+    }
+  }
+  process.stdout.write(JSON.stringify(need, null, 1) + '\n');
+  process.exit(0);
+}
+
 const check = process.argv.includes('--check');
 const stale = [];
 for (const file of pages.AR_SOURCES()) {
   const before = fs.readFileSync(file, 'utf8');
-  const en = withAlternates(file, before);
+  let en = withAlternates(file, before);
+  if (nine(file)) en = one(en, MENU_RE, () => langMenu('en', file), 'language menu', file);
   const out = 'ar/' + file;
   const want = build(file, en);
   const have = fs.existsSync(out) ? fs.readFileSync(out, 'utf8') : null;
   if (check) {
     if (en !== before) stale.push(file + ' (its hreflang alternates)');
     if (have !== want) stale.push(out);
-    continue;
-  }
-  if (en !== before) { fs.writeFileSync(file, en); console.log('updated ' + file + ' (hreflang)'); }
-  if (have !== want) {
+  } else if (en !== before) { fs.writeFileSync(file, en); console.log('updated ' + file + ' (hreflang)'); }
+  if (!check && have !== want) {
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, want);
     console.log('wrote ' + out);
   }
+  if (!nine(file)) continue;
+  for (const l of OTHER) {
+    const o = l.code + '/' + file, w = buildIn(l.code, file, en);
+    const h = fs.existsSync(o) ? fs.readFileSync(o, 'utf8') : null;
+    if (h === w) continue;
+    if (check) { stale.push(o); continue; }
+    fs.mkdirSync(path.dirname(o), { recursive: true });
+    fs.writeFileSync(o, w);
+    console.log('wrote ' + o);
+  }
 }
+
+// sitemap.xml: a page in all nine has an entry per language, each naming all
+// nine and the x-default. An entry already there keeps its <lastmod>,
+// changefreq and priority (stamp-sitemap.js owns the date); a new one takes
+// them from the English page’s entry, and goes before </urlset>.
+{
+  let xml = fs.readFileSync('sitemap.xml', 'utf8');
+  const before = xml;
+  const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const entryRe = u => new RegExp('  <url>\\n    <loc>' + reEsc(u) + '</loc>\\n[\\s\\S]*?  </url>\\n');
+  for (const file of pages.AR_SOURCES().filter(nine)) {
+    const alts = LOCALES.map(l => `    <xhtml:link rel="alternate" hreflang="${l.hreflang}" href="${urlIn(l.code, file)}"/>\n`).join('')
+      + `    <xhtml:link rel="alternate" hreflang="x-default" href="${enUrl(file)}"/>\n`;
+    const enOld = xml.match(entryRe(enUrl(file)));
+    if (!enOld) throw new Error(`make-ar-pages: sitemap.xml has no entry for ${enUrl(file)}`);
+    const field = (e, n, d) => (e && (e[0].match(new RegExp('<' + n + '>([^<]*)</' + n + '>')) || [])[1]) || d;
+    for (const l of LOCALES) {
+      const u = urlIn(l.code, file), old = xml.match(entryRe(u));
+      const src = old || enOld;
+      const entry = `  <url>\n    <loc>${u}</loc>\n${alts}    <lastmod>${field(src, 'lastmod', new Date().toISOString().slice(0, 10))}</lastmod>\n`
+        + `    <changefreq>${field(src, 'changefreq', 'monthly')}</changefreq>\n    <priority>${field(src, 'priority', '0.6')}</priority>\n  </url>\n`;
+      xml = old ? xml.replace(entryRe(u), () => entry) : xml.replace('</urlset>', () => entry + '</urlset>');
+    }
+  }
+  if (xml !== before) {
+    if (check) stale.push('sitemap.xml');
+    else { fs.writeFileSync('sitemap.xml', xml); console.log('wrote sitemap.xml'); }
+  }
+}
+
 if (check) {
   if (stale.length) {
     console.error('STALE: ' + stale.join(', ') + '\nRun `node scripts/make-ar-pages.js` and commit the result.');

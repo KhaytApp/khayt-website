@@ -30,7 +30,7 @@ const LANDING_FILES = Object.keys(LANDING).flatMap(slug =>
 const HOME_FILES = LOCALES.filter(l => l.code !== 'en' && l.code !== 'ar').map(l => l.code + '/index.html');
 
 module.exports = function pages() {
-  const out = [...FLAT, ...HOME_FILES, ...LANDING_FILES];
+  const out = [...FLAT, ...HOME_FILES, ...LANDING_FILES, ...module.exports.NINE_COPIES()];
   for (const d of DIRS) {
     if (!fs.existsSync(path.join(ROOT, d, 'index.html'))) continue;
     out.push(d + '/index.html');
@@ -72,15 +72,27 @@ module.exports.arHref = function arHref(file) {
   return '/' + (localised ? 'ar/' : '') + p + rest;
 };
 
+// A page with an Arabic copy that is off both en + ar lists below is in all
+// nine: scripts/make-ar-pages.js writes it at /<code>/<same path> too.
+module.exports.inNine = function inNine(file) {
+  return !module.exports.EN_AR_BACKLOG.has(file) && !module.exports.EN_AR_LEGAL.has(file);
+};
+module.exports.NINE_COPIES = function nineCopies() {
+  const src = module.exports.AR_SOURCES().filter(module.exports.inNine);
+  return LOCALES.filter(l => l.code !== 'en' && l.code !== 'ar').flatMap(l => src.map(f => l.code + '/' + f));
+};
+
 // Where an internal link to `file` should point from a page in `code`: that
 // language's copy when there is one, else the file itself (still English).
-// Arabic is arHref; the other seven have the home page and the landing pages.
+// Arabic is arHref; the other seven have the landing pages, and every page
+// that is in all nine.
 module.exports.hrefIn = function hrefIn(code, file) {
   if (code === 'ar') return module.exports.arHref(file);
   const m = /^([^?#]*)(.*)$/.exec(file);
   let p = m[1], rest = m[2];
   const asFile = p === '' || p.endsWith('/') ? p + 'index.html' : p;
-  const localised = asFile === 'index.html' || LANDING_FILES.includes(asFile);
+  const localised = LANDING_FILES.includes(asFile) ||
+    ((asFile === 'index.html' || module.exports.AR_SOURCES().includes(asFile)) && module.exports.inNine(asFile));
   if (localised) rest = rest.replace(/^\?lang=ar(?=#|$)/, '');
   return '/' + (localised && code !== 'en' ? code + '/' : '') + p + rest;
 };
