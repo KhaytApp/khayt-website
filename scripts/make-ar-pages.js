@@ -193,6 +193,9 @@ function englishOf(file, en) {
   const attrOf = n => { const m = en.match(new RegExp('data-page-' + n + '="([^"]*)"')); return m && unattr(m[1]); };
   out.add(attrOf('title-en')); out.add(attrOf('desc-en'));
   if (usesServices(en)) for (const s of servicesEnglish()) out.add(s);
+  for (const p of postsShown(file, en)) for (const s of [p.tag.en, p.t.en, p.d.en]) out.add(s);
+  // The index's cards carry two dictionary strings of their own.
+  if (postsShown(file, en).length) for (const k of ['bl.more', 'bl.latest']) if (dict[k]) out.add(dict[k].en);
   return [...out].filter(Boolean);
 }
 
@@ -210,6 +213,15 @@ function servicesEnglish() {
   })([DATA.plans, DATA.betaFree, DATA.cloud, SERVICES.pairs()]);
   return [...out].filter(Boolean);
 }
+// The posts whose card strings a page carries: the index shows every card; a
+// post names itself in its structured data.
+const postOf = file => POSTS.find(p => file === 'blog/' + p.slug + '.html');
+function postsShown(file, html) {
+  if (/<!-- PRERENDER:postList:START -->/.test(html)) return POSTS;
+  const p = postOf(file);
+  return p ? [p] : [];
+}
+
 // Files a copy needs beside its page (path -> content); the main loop writes them.
 const EXTRA = {};
 
@@ -274,8 +286,29 @@ function buildIn(code, file, en) {
       + 'window.KHAYT_T_LANG = ' + JSON.stringify(code) + ';\nwindow.KHAYT_T = ' + JSON.stringify(map) + ';\n';
     EXTRA[code + '/services-text.js'] = js;
     textJs = '<script src="/' + code + '/services-text.js?v=' + crypto.createHash('sha256').update(js).digest('hex').slice(0, 10) + '"></script>\n';
-  } else if (/<!-- PRERENDER:/.test(html)) throw new Error(`make-ar-pages: ${file}: prerendered blocks are not built in ${code} yet`);
-  if (/"@type":\s*"BlogPosting"/.test(html)) throw new Error(`make-ar-pages: ${file}: a post's JSON-LD is not built in ${code} yet`);
+  } else if (/<!-- PRERENDER:postList:START -->/.test(html)) {
+    // The blog index's cards, in this language (blog/index.html only redraws
+    // them when site.js switches language, which a static copy never does).
+    const map = {};
+    for (const p of POSTS) for (const s of [p.tag.en, p.t.en, p.d.en]) map[s] = tr(s);
+    RENDER.addLang(POSTS, code, map);
+    const a = '<!-- PRERENDER:postList:START -->', b = '<!-- PRERENDER:postList:END -->';
+    const i = html.indexOf(a), j = html.indexOf(b);
+    html = html.slice(0, i + a.length) + RENDER.postCards(POSTS, code, { more: tr(dict['bl.more'].en), latest: tr(dict['bl.latest'].en) }) + html.slice(j);
+  }
+  if (!usesServices(en) && /<!-- PRERENDER:(?!postList:)/.test(html)) throw new Error(`make-ar-pages: ${file}: prerendered blocks are not built in ${code} yet`);
+  // A post's structured data describes this language's page.
+  html = html.replace(/(<script type="application\/ld\+json">\n)([\s\S]*?)(\n<\/script>)/g, (m, a, json, b) => {
+    const ld = JSON.parse(json);
+    if (ld['@type'] !== 'BlogPosting') return m;
+    const post = postOf(file);
+    if (!post) throw new Error(`make-ar-pages: ${file}: BlogPosting with no entry in posts.js`);
+    ld.headline = tr(post.t.en);
+    ld.description = tr(post.d.en);
+    ld.inLanguage = loc.hreflang;
+    ld.mainEntityOfPage = urlIn(code, file);
+    return a + JSON.stringify(ld, null, 2) + b;
+  });
   // URLs: root-absolute, and onto this language's copy where there is one.
   const dir = path.posix.dirname(file);
   html = html.replace(/(\s(?:href|src)=")(?!https?:|mailto:|data:|#)([^"]+)"/g, (m, a, url) => {
@@ -455,6 +488,11 @@ if (si !== -1) {
 }
 
 const check = process.argv.includes('--check');
+// --draft (scripts/new-post.js): a page whose text is not translated yet is
+// skipped in that language, with its sitemap entry, instead of failing the
+// run. check-site still fails until every language is there.
+const draft = process.argv.includes('--draft');
+const skipped = new Set();
 const stale = [];
 for (const file of pages.AR_SOURCES()) {
   const before = fs.readFileSync(file, 'utf8');
@@ -474,7 +512,14 @@ for (const file of pages.AR_SOURCES()) {
   }
   if (!nine(file)) continue;
   for (const l of OTHER) {
-    const o = l.code + '/' + file, w = buildIn(l.code, file, en);
+    const o = l.code + '/' + file;
+    let w;
+    try { w = buildIn(l.code, file, en); } catch (e) {
+      if (!draft || !/has no translation/.test(e.message)) throw e;
+      skipped.add(o);
+      for (const p of Object.keys(EXTRA)) delete EXTRA[p];
+      continue;
+    }
     for (const [p, c] of Object.entries(EXTRA)) {
       delete EXTRA[p];
       if (fs.existsSync(p) && fs.readFileSync(p, 'utf8') === c) continue;
@@ -507,6 +552,7 @@ for (const file of pages.AR_SOURCES()) {
     if (!enOld) throw new Error(`make-ar-pages: sitemap.xml has no entry for ${enUrl(file)}`);
     const field = (e, n, d) => (e && (e[0].match(new RegExp('<' + n + '>([^<]*)</' + n + '>')) || [])[1]) || d;
     for (const l of LOCALES) {
+      if (skipped.has(l.code + '/' + file)) continue;
       const u = urlIn(l.code, file), old = xml.match(entryRe(u));
       const src = old || enOld;
       const entry = `  <url>\n    <loc>${u}</loc>\n${alts}    <lastmod>${field(src, 'lastmod', new Date().toISOString().slice(0, 10))}</lastmod>\n`
@@ -528,4 +574,8 @@ if (check) {
   console.log(pages.AR_SOURCES().length + ' Arabic copies are up to date');
 } else {
   console.log(pages.AR_SOURCES().length + ' Arabic copies current');
+}
+if (skipped.size) {
+  console.log('draft: not translated yet, so not written: ' + [...skipped].join(', '));
+  console.log('draft: list what each language lacks with  node scripts/make-ar-pages.js --strings <code>');
 }
