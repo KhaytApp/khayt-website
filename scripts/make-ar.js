@@ -91,6 +91,7 @@ function englishStrings() {
   const out = new Set();
   const walk = o => {
     if (!o || typeof o !== 'object') return;
+    if (o.arOnly) return; // shown in Arabic only (data.js)
     if (typeof o.en === 'string' && typeof o.ar === 'string') { out.add(o.en); return; }
     for (const k in o) walk(o[k]);
   };

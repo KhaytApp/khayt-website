@@ -118,6 +118,7 @@
       h += '<tr class="cmp-grouprow"><td colspan="3"><span>' + esc(grp.g[lang]) + '</span></td></tr>';
       for (var r = 0; r < grp.rows.length; r++) {
         var row = grp.rows[r];
+        if (row.arOnly && lang !== 'ar') continue; // named in Arabic only (data.js)
         h += '<tr><th class="cmp-feat" scope="row">' + esc(row.l[lang]) + '</th>';
         for (var m = 0; m < 2; m++) {
           h += '<td class="cmp-cell' + (m === 1 ? ' cmp-col-hl' : '') + '">' + (row.t[m] ? yes : no) + '</td>';
