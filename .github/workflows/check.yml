@@ -34,6 +34,10 @@ jobs:
       - name: Run the site checks
         run: node scripts/check-site.js
 
+      # A new post must build in all nine languages, not only the posts there are.
+      - name: A new post goes through all nine languages
+        run: node scripts/test-new-post.js
+
       - name: Check the connector list and manifests
         run: node .github/scripts/check-connectors.js
 

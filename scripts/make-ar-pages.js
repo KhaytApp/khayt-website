@@ -194,6 +194,8 @@ function englishOf(file, en) {
   out.add(attrOf('title-en')); out.add(attrOf('desc-en'));
   if (usesServices(en)) for (const s of servicesEnglish()) out.add(s);
   for (const p of postsShown(file, en)) for (const s of [p.tag.en, p.t.en, p.d.en]) out.add(s);
+  // The index's cards carry two dictionary strings of their own.
+  if (postsShown(file, en).length) for (const k of ['bl.more', 'bl.latest']) if (dict[k]) out.add(dict[k].en);
   return [...out].filter(Boolean);
 }
 
