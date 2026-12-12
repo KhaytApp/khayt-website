@@ -104,6 +104,9 @@ module.exports.localeOf = function localeOf(p) {
 //
 // Privacy and terms stay English and Arabic until Turki approves their
 // translations, so they are kept apart from the backlog.
+// privacy/index.html keeps its "ZATCA invoicing" usage-counts line in every
+// language, including the translations this list waits on: the one exception
+// to ZATCA-in-Arabic-only (Turki, 12 Dec 2026), as it describes data sent.
 module.exports.EN_AR_LEGAL = new Set(["privacy/index.html", "terms/index.html"]);
 module.exports.EN_AR_BACKLOG = new Set([
   'services.html',
