@@ -26,7 +26,8 @@
     },
 
     'a11y.skip': { en: 'Skip to content', ar: 'تخطّ إلى المحتوى' },
-    'a11y.lang': { en: 'Switch language to', ar: 'تغيير اللغة إلى' },
+    'a11y.lang': { en: 'Language', ar: 'اللغة' },
+    'gal.alt':   { en: 'Khayt on {p}: {n} screenshot', ar: 'لقطة شاشة خيط على {p}: {n}' },
 
     'dl.nobeta': { en: 'No beta build published yet', ar: 'لا يوجد إصدار تجريبي منشور بعد' },
 
@@ -424,17 +425,36 @@
   ];
 
   var lang = 'en', curKey = 'queue', channel = 'stable', curPlat = 'mac';
-  // The Arabic home page is its own file at /ar/ (scripts/make-ar.js), so a
-  // crawler reads Arabic as HTML. Here the language follows the URL: /ar/ is
-  // Arabic, / is English, and switching moves between them.
-  var AR_PAGE = /^\/ar(\/|$)/.test(window.location.pathname);
+  // Each home page is its own file: / in English, /ar/ in Arabic and
+  // /<code>/ in each other language the app speaks (scripts/make-ar.js), so a
+  // crawler reads every language as HTML. Here the language follows the URL,
+  // and the nav's language menu moves between them.
+  var PAGE_LANGS = ['ar', 'de', 'es', 'fr', 'ja', 'pt-br', 'tr', 'zh'];
+  var PAGE_LANG = (window.location.pathname.match(/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(\/|$)/) || [])[1] || 'en';
+  var AR_PAGE = PAGE_LANG === 'ar';
   function goLang(next) {
     try { localStorage.setItem('khayt-lang', next); } catch (e) {}
-    window.location.href = (next === 'ar' ? '/ar/' : '/') + window.location.hash;
+    window.location.href = (next === 'en' ? '/' : '/' + next + '/') + window.location.hash;
   }
   var CHANNELS = { stable: null, beta: null }; // filled from GitHub
 
-  function t(key) { return DICT[key] ? DICT[key][lang] : key; }
+  // On a page in one of the seven other languages, scripts/make-ar.js loads
+  // its strings (/<code>/home-text.js) before this file, as a map from each
+  // English string to its translation. Every { en, ar } pair the page shows
+  // gets that language beside them; a string with no translation shows in
+  // English. DICT, SCREENS, CHANGELOG and PLAT_NAME are below or above; the
+  // data.js lists and render.js's own strings are done by render.js.
+  function addLang(o) {
+    var T = window.KHAYT_T;
+    if (!T || !o || typeof o !== 'object') return;
+    if (typeof o.en === 'string' && typeof o.ar === 'string') { o[PAGE_LANG] = T[o.en] || o.en; return; }
+    for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) addLang(o[k]);
+  }
+
+  function t(key) { return DICT[key] ? (DICT[key][lang] || DICT[key].en) : key; }
+  // Screenshots and the demo video exist in English and Arabic; every other
+  // language shows the English captures.
+  function shotLang() { return lang === 'ar' ? 'ar' : 'en'; }
 
   // The CSS reduces every transition to ~0 under prefers-reduced-motion, which
   // would leave the gallery image sitting at opacity 0 for the length of the
@@ -525,13 +545,13 @@
                keys: ['home', 'orders', 'order', 'machines', 'inventory', 'calculator', 'lockscreen'] }
   };
   function shotPath(key, plat) {
-    return PLATS[plat || curPlat].dir + key + '-' + lang + '.png';
+    return PLATS[plat || curPlat].dir + key + '-' + shotLang() + '.png';
   }
   // The hero is the Mac demo's first frame (screenshots/mac/, 1920px), with
   // the video over it — see heroVideo().
-  function heroPath() { return 'screenshots/mac/demo-' + lang + '.png'; }
+  function heroPath() { return 'screenshots/mac/demo-' + shotLang() + '.png'; }
   function heroSrcset() {
-    var b = 'screenshots/mac/demo-' + lang;
+    var b = 'screenshots/mac/demo-' + shotLang();
     return b + '-640w.webp 640w, ' + b + '-1080w.webp 1080w, ' + b + '-1600w.webp 1600w, ' + b + '.webp 1920w';
   }
 
@@ -652,7 +672,7 @@
   }
 
   function applyLang(next) {
-    lang = (next === 'ar') ? 'ar' : 'en';
+    lang = PAGE_LANGS.indexOf(next) !== -1 ? next : 'en';
     var html = document.documentElement;
     html.setAttribute('lang', lang);
     html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
@@ -679,7 +699,7 @@
     // anchor opens /privacy in English, so follow the page's language.
     var pol = document.querySelectorAll('a[href*="privacy/#"], a[href*="terms/#"]');
     for (var q = 0; q < pol.length; q++) {
-      pol[q].setAttribute('href', pol[q].getAttribute('href').replace(/-(en|ar)$/, '-' + lang));
+      pol[q].setAttribute('href', pol[q].getAttribute('href').replace(/-(en|ar)$/, '-' + shotLang()));
     }
     buildFeatures();
     buildFlow();
@@ -699,7 +719,7 @@
     }
     var hv = document.getElementById('heroVid');
     if (hv) {
-      var vsrc = '/video/mac-demo-' + lang + '.mp4';
+      var vsrc = '/video/mac-demo-' + shotLang() + '.mp4';
       if (hv.getAttribute('data-src') !== vsrc) {
         hv.setAttribute('data-src', vsrc);
         if (hv.getAttribute('src')) { hv.classList.remove('on'); hv.src = vsrc; if (!hv.hasAttribute('data-paused')) hv.play().catch(function () {}); }
@@ -710,7 +730,7 @@
     // capture's base path is in data-shot, its alt key in data-alt.
     var shots = document.querySelectorAll('img[data-shot]');
     for (var sh = 0; sh < shots.length; sh++) {
-      var sp = shots[sh].getAttribute('data-shot') + '-' + lang + '.png';
+      var sp = shots[sh].getAttribute('data-shot') + '-' + shotLang() + '.png';
       setSrcset(shots[sh].parentElement.querySelector('source'), sp);
       shots[sh].src = sp;
       shots[sh].alt = t(shots[sh].getAttribute('data-alt'));
@@ -719,22 +739,11 @@
     // srcset rather than going through shotSrcset's 2160px landscape set.
     var phones = document.querySelectorAll('img[data-phone]');
     for (var ph = 0; ph < phones.length; ph++) {
-      var pb = phones[ph].getAttribute('data-phone') + '-' + lang;
+      var pb = phones[ph].getAttribute('data-phone') + '-' + shotLang();
       var psrc = phones[ph].parentElement.querySelector('source');
       if (psrc) psrc.srcset = pb + '-640w.webp 640w, ' + pb + '-1080w.webp 1080w, ' + pb + '.webp 1206w';
       phones[ph].src = pb + '.png';
       phones[ph].alt = t(phones[ph].getAttribute('data-alt'));
-    }
-    var btn = document.getElementById('navLang');
-    if (btn) {
-      // The label is the language you are switching TO, written in that
-      // language, so it carries its own lang or an English screen reader
-      // voices Arabic glyphs with an English voice. No aria-label: the name is
-      // the hidden phrase plus that visible word, so it contains what a
-      // voice-control user reads off the button (WCAG 2.5.3).
-      var toAr = lang !== 'ar';
-      btn.innerHTML = '<span aria-hidden="true">🌐</span> <span class="sr-only">' + t('a11y.lang') + ' </span>' +
-        (toAr ? '<span lang="ar">العربية</span>' : '<span lang="en">English</span>');
     }
 
     // The page's own metadata was staying English while the page turned
@@ -748,7 +757,7 @@
     var ogd = document.querySelector('meta[property="og:description"]');
     if (ogd) ogd.setAttribute('content', t('meta.desc'));
     var ogl = document.querySelector('meta[property="og:locale"]');
-    if (ogl) ogl.setAttribute('content', lang);
+    if (ogl) ogl.setAttribute('content', lang === 'pt-br' ? 'pt_BR' : lang);
 
     // The language is the URL (/ or /ar/), so an old ?lang= is dropped.
     try {
@@ -802,8 +811,7 @@
   /* ---------- Screen gallery ---------- */
   var PLAT_NAME = { mac: { en: 'Mac', ar: 'ماك' }, desktop: { en: 'Windows and Linux', ar: 'ويندوز ولينكس' }, iphone: { en: 'iPhone', ar: 'آيفون' } };
   function shotAlt(key) {
-    var on = PLAT_NAME[curPlat][lang], nm = screenText(key, 'name');
-    return lang === 'ar' ? 'لقطة شاشة خيط على ' + on + ': ' + nm : 'Khayt on ' + on + ': ' + nm + ' screenshot';
+    return t('gal.alt').replace('{p}', PLAT_NAME[curPlat][lang]).replace('{n}', screenText(key, 'name'));
   }
   // A screen's caption can differ by app: SCREENS[key][plat] overrides
   // cap/text where that app does it differently.
@@ -998,11 +1006,18 @@
     if (links) links.addEventListener('click', function (e) { if (e.target.tagName === 'A') setOpen(false); });
   }
 
-  /* ---------- Language toggle ---------- */
+  /* ---------- Language menu ----------
+     Plain links to each language's home page. Choosing one is remembered, so
+     / does not send the reader straight back to the language they left. */
   function langToggle() {
-    var btn = document.getElementById('navLang');
-    if (!btn) return;
-    btn.addEventListener('click', function () { goLang(lang === 'ar' ? 'en' : 'ar'); });
+    var menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    menu.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[data-lang]');
+      if (!a) return;
+      e.preventDefault();
+      goLang(a.getAttribute('data-lang'));
+    });
   }
 
   /* ---------- Download channel (stable / beta) ---------- */
@@ -1392,16 +1407,19 @@
     // An explicit ?lang= in the link beats whatever this browser last chose:
     // someone following an Arabic link wants the Arabic page, even if they
     // read the site in English yesterday.
-    // On / a reader who chose Arabic (or followed an old ?lang=ar link) is
-    // sent to /ar/; /ar/ itself is always Arabic.
+    // On / a reader who chose another language (or followed an old ?lang=ar
+    // link) is sent to that language's page; /ar/, /de/ and the rest are
+    // always their own language.
     var saved = 'en';
     try { saved = localStorage.getItem('khayt-lang') || 'en'; } catch (e) {}
     try {
       var q = new URL(window.location.href).searchParams.get('lang');
-      if (q === 'ar' || q === 'en') saved = q;
+      if (q === 'en' || PAGE_LANGS.indexOf(q) !== -1) saved = q;
     } catch (e) {}
-    if (AR_PAGE) saved = 'ar';
-    else if (saved === 'ar') { goLang('ar'); return; }
+    if (PAGE_LANG !== 'en') saved = PAGE_LANG;
+    else if (PAGE_LANGS.indexOf(saved) !== -1) { goLang(saved); return; }
+    else saved = 'en';
+    addLang(DICT); addLang(SCREENS); addLang(CHANGELOG); addLang(PLAT_NAME);
     tabs();
     flip();
     nav();

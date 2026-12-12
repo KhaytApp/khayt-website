@@ -63,18 +63,19 @@ const DIRS = [
   { dir: 'ar/', ext: ['.html'] },
   // The landing pages (scripts/make-landing.js), in English at the root and in
   // a folder per language the app speaks. A page added to every language is
-  // served by these; a new language needs its folder here too.
+  // served by these; a new language needs its folder here too. The .js in
+  // each is the home page's strings (home-text.js, from scripts/make-ar.js).
   { dir: 'filament-inventory/', ext: ['.html'] },
   { dir: '3d-print-shop-software/', ext: ['.html'] },
   { dir: '3d-print-pricing/', ext: ['.html'] },
   { dir: '3d-print-vat-invoices/', ext: ['.html'] },
-  { dir: 'de/', ext: ['.html'] },
-  { dir: 'es/', ext: ['.html'] },
-  { dir: 'fr/', ext: ['.html'] },
-  { dir: 'ja/', ext: ['.html'] },
-  { dir: 'pt-br/', ext: ['.html'] },
-  { dir: 'tr/', ext: ['.html'] },
-  { dir: 'zh/', ext: ['.html'] },
+  { dir: 'de/', ext: ['.html', '.js'] },
+  { dir: 'es/', ext: ['.html', '.js'] },
+  { dir: 'fr/', ext: ['.html', '.js'] },
+  { dir: 'ja/', ext: ['.html', '.js'] },
+  { dir: 'pt-br/', ext: ['.html', '.js'] },
+  { dir: 'tr/', ext: ['.html', '.js'] },
+  { dir: 'zh/', ext: ['.html', '.js'] },
   { dir: 'blog/', ext: ['.html'] },
   { dir: 'help/', ext: ['.html'] },
   { dir: 'fonts/', ext: ['.woff2', '.css', '.txt'] },   // .txt = the OFL licences

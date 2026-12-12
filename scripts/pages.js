@@ -25,8 +25,12 @@ const { LOCALES, PAGES: LANDING } = require('./landing-text.js');
 const LANDING_FILES = Object.keys(LANDING).flatMap(slug =>
   LOCALES.map(l => (l.code === 'en' ? '' : l.code + '/') + slug + '/index.html'));
 
+// The home page in the seven other languages (scripts/make-ar.js writes
+// them with ar/index.html): /de/, /es/, /fr/, /ja/, /pt-br/, /tr/, /zh/.
+const HOME_FILES = LOCALES.filter(l => l.code !== 'en' && l.code !== 'ar').map(l => l.code + '/index.html');
+
 module.exports = function pages() {
-  const out = [...FLAT, ...LANDING_FILES];
+  const out = [...FLAT, ...HOME_FILES, ...LANDING_FILES];
   for (const d of DIRS) {
     if (!fs.existsSync(path.join(ROOT, d, 'index.html'))) continue;
     out.push(d + '/index.html');
@@ -68,6 +72,19 @@ module.exports.arHref = function arHref(file) {
   return '/' + (localised ? 'ar/' : '') + p + rest;
 };
 
+// Where an internal link to `file` should point from a page in `code`: that
+// language's copy when there is one, else the file itself (still English).
+// Arabic is arHref; the other seven have the home page and the landing pages.
+module.exports.hrefIn = function hrefIn(code, file) {
+  if (code === 'ar') return module.exports.arHref(file);
+  const m = /^([^?#]*)(.*)$/.exec(file);
+  let p = m[1], rest = m[2];
+  const asFile = p === '' || p.endsWith('/') ? p + 'index.html' : p;
+  const localised = asFile === 'index.html' || LANDING_FILES.includes(asFile);
+  if (localised) rest = rest.replace(/^\?lang=ar(?=#|$)/, '');
+  return '/' + (localised && code !== 'en' ? code + '/' : '') + p + rest;
+};
+
 // Every language the app speaks, from scripts/landing-text.js: en at the root,
 // the rest in a folder each (ar/, de/, es/, fr/, ja/, pt-br/, tr/, zh/).
 module.exports.LOCALES = LOCALES;
@@ -89,7 +106,6 @@ module.exports.localeOf = function localeOf(p) {
 // translations, so they are kept apart from the backlog.
 module.exports.EN_AR_LEGAL = new Set(["privacy/index.html", "terms/index.html"]);
 module.exports.EN_AR_BACKLOG = new Set([
-  'index.html',
   'services.html',
   'blog/index.html',
   'blog/axiloop-referral.html',

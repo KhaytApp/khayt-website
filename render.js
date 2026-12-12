@@ -174,5 +174,24 @@
     return '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>';
   };
 
+  /* ---------- A third language beside English and Arabic ----------
+     The home page in de, es, fr, ja, pt-br, tr and zh (scripts/make-ar.js)
+     carries a map from each English string to its translation. addLang gives
+     every { en, ar } pair under `o` that language, falling back to English
+     where the map has no entry, so the functions above can be called with
+     lang = 'de' like any other. localise does it for render.js's own strings
+     and the data.js lists; app.js does its own. In the browser it runs once,
+     from the map /<code>/home-text.js puts on window before this file. */
+  R.addLang = function addLang(o, code, T) {
+    if (!o || typeof o !== 'object') return;
+    if (typeof o.en === 'string' && typeof o.ar === 'string') { o[code] = T[o.en] || o.en; return; }
+    for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) addLang(o[k], code, T);
+  };
+  R.localise = function (code, T, data) {
+    R.addLang(PLAT, code, T);
+    if (data) R.addLang(data, code, T);
+  };
+  if (root.KHAYT_T && root.KHAYT_T_LANG) R.localise(root.KHAYT_T_LANG, root.KHAYT_T, root.KHAYT_DATA);
+
   root.KHAYT_RENDER = R;
 })(typeof window !== 'undefined' ? window : globalThis);
