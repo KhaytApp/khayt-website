@@ -190,6 +190,16 @@
     if (links) links.addEventListener('click', function (e) { if (e.target.tagName === 'A') setOpen(false); });
   }
 
+  // The language menu (a page in all nine languages, and the landing pages) is
+  // plain links. Picking one is remembered, so the en/ar pages a reader moves
+  // on to do not switch back to the language they just left.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('.lang-menu a[hreflang]');
+    if (!a) return;
+    var l = a.getAttribute('hreflang').toLowerCase().replace(/^zh-hans$/, 'zh');
+    try { localStorage.setItem(KEY, l); } catch (err) {}
+  });
+
   document.addEventListener('DOMContentLoaded', function () {
     // A page built in one language per URL (scripts/make-landing.js: the
     // landing pages, in all nine) is already in its language, with its own
