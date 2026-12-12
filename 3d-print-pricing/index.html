@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-static-lang>
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<title>How to price 3D prints: cost calculator and quotes — Khayt</title>
+<meta name="description" content="Price a 3D print from its filament, printer wear, electricity, labour and failures, then send a quote the customer can approve. Free for print shops.">
+<meta property="og:title" content="How to price 3D prints: cost calculator and quotes — Khayt">
+<meta property="og:description" content="Price a 3D print from its filament, printer wear, electricity, labour and failures, then send a quote the customer can approve. Free for print shops.">
+<meta property="og:image" content="https://khaytapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
+<meta property="og:url" content="https://khaytapp.com/3d-print-pricing/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khayt">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2a50">
+<link rel="canonical" href="https://khaytapp.com/3d-print-pricing/">
+<link rel="alternate" hreflang="en" href="https://khaytapp.com/3d-print-pricing/">
+<link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/3d-print-pricing/">
+<link rel="alternate" hreflang="de" href="https://khaytapp.com/de/3d-print-pricing/">
+<link rel="alternate" hreflang="es" href="https://khaytapp.com/es/3d-print-pricing/">
+<link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/3d-print-pricing/">
+<link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/3d-print-pricing/">
+<link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/3d-print-pricing/">
+<link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/3d-print-pricing/">
+<link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/3d-print-pricing/">
+<link rel="alternate" hreflang="x-default" href="https://khaytapp.com/3d-print-pricing/">
+<link rel="alternate" type="application/atom+xml" title="Khayt blog" href="../blog/feed.xml">
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../khayt-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../khayt-favicon-16.png">
+<link rel="apple-touch-icon" href="../khayt-apple-icon.png">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css?v=46abfcad90">
+<link rel="stylesheet" href="../styles.css?v=3c37ad96dc">
+</head>
+<body class="page" dir="ltr">
+
+<a class="skip-link" href="#top">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="../" class="brand"><img src="../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../#screens" data-i18n="nav.screens">Screens</a>
+      <a href="../#modes" data-i18n="nav.modes">Modes</a>
+      <a href="../#features" data-i18n="nav.features">Features</a>
+      <a href="../#languages" data-i18n="nav.languages">Languages</a>
+      <a href="../services.html" data-i18n="nav.services">Pricing</a>
+      <a href="../blog/" data-i18n="nav.blog">Blog</a>
+      <a href="../#download" data-i18n="nav.download">Download</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
+      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only">Language: </span><span>English</span></summary><ul class="lang-menu-list"><li><a href="../3d-print-pricing/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="../ar/3d-print-pricing/" hreflang="ar" lang="ar">العربية</a></li><li><a href="../de/3d-print-pricing/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../es/3d-print-pricing/" hreflang="es" lang="es">Español</a></li><li><a href="../fr/3d-print-pricing/" hreflang="fr" lang="fr">Français</a></li><li><a href="../ja/3d-print-pricing/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../pt-br/3d-print-pricing/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../tr/3d-print-pricing/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../zh/3d-print-pricing/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details>
+      <a href="../#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm">Download</span></a>
+      <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hc-head">
+  <div class="wrap">
+    <span class="eyebrow">Pricing and quotes</span>
+    <h1>Price every 3D print from what it costs you</h1>
+    <p class="lede">A part’s cost is more than its filament. Khayt adds the printer’s wear, its electricity and your time, then allows for failed prints, and the price goes out as a quote your customer can approve.</p>
+    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../#download">Download Khayt, free</a> <a class="btn btn-ghost btn-lg" href="../help/cost/">How printer usage becomes your cost</a></p>
+    <div class="hc-applies"><span class="k">Works on</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows and Linux</span></span></div>
+    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../screenshots/mac/calculator-en-640w.webp 640w, ../screenshots/mac/calculator-en-1080w.webp 1080w, ../screenshots/mac/calculator-en-1600w.webp 1600w, ../screenshots/mac/calculator-en.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../screenshots/mac/calculator-en.png" width="2160" height="1319" alt="Khayt’s calculator on the Mac: a part’s weight and print time, and what to charge" fetchpriority="high"></picture></figure>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(36px,4.5vw,56px)">
+  <div class="wrap">
+      <div class="hc-main" style="max-width:820px;margin-inline:auto">
+        <h2 id="s1">What goes into a print’s cost</h2>
+        <p>Drop in an STL, 3MF or g-code and Khayt prices the geometry itself, or slices it with OrcaSlicer, Bambu Studio or Snapmaker Orca for an exact quote.</p>
+        <ul class="hc-list"><li>Filament: the grams the part uses, at the spool’s price.</li><li>Wear: print hours × the printer’s wear rate per hour.</li><li>Electricity: print hours × the printer’s power × your price per kWh.</li><li>Labour: preparation once per line, plus finishing per piece, × your labour rate.</li><li>Extras: other materials, packaging and consumables.</li><li>Failures: the total is raised by your failure allowance.</li></ul>
+        <figure class="cx-shot hc-shot"><img src="../screenshots/help/mac-cost-where.webp" alt="The calculator’s Cost rates, with a printer preset" width="1024" height="674" loading="lazy" decoding="async"></figure>
+        <h2 id="s2">Your own rates</h2>
+        <p>Your electricity price is set in Settings ▸ Pricing &amp; Tax. A printer’s power and wear come from its machine sheet, and labour, preparation, finishing and failures from the calculator; save them as a printer preset to reuse them. A value typed on a part wins over the machine, which wins over a preset, which wins over the defaults.</p>
+        <ul class="hc-list"><li>Until you set your own, the defaults are plain numbers in your shop’s currency, not converted, so set your own.</li><li>To spread rent and other monthly costs over your prints, turn on Add my fixed costs to quotes, per print hour. It is off unless you turn it on, and adds a line to the quote rather than to the part’s cost.</li></ul>
+        <p class="hc-more"><a href="../help/cost/">How printer usage becomes your cost <span aria-hidden="true">→</span></a></p>
+        <h2 id="s3">After the print</h2>
+        <p>Printers running Moonraker or Duet report the grams they used, and Khayt fills them in. The actual time and grams change how much filament comes off the spools and the machine’s hours, and so the wear rate on later quotes. The job’s own cost stays as it was estimated.</p>
+        <h2 id="s4">Send the quote and get it approved</h2>
+        <p>Send the customer your price as a PDF or a link. When they approve, the quote becomes a job, with an invoice number, in the queue.</p>
+        <ul class="hc-list"><li>As a PDF, sent however you like.</li><li>As a link on your Wi-Fi, with no Khayt Cloud.</li><li>As a link that works anywhere, with Khayt Cloud. On the Mac you can ask for a deposit and add a payment link.</li><li>A quote is valid for 7 days unless you set another validity in Settings.</li><li>A quote form for your own website prices a customer’s file and sends you the request, which the Mac can turn into a quote automatically.</li></ul>
+        <figure class="cx-shot hc-shot"><img src="../screenshots/help/mac-quote-ways.webp" alt="A quote’s page, with Quotation and Copy quote link under Money" width="1024" height="674" loading="lazy" decoding="async"></figure>
+        <p class="hc-more"><a href="../help/quote/">Send a quote and get it approved <span aria-hidden="true">→</span></a></p>
+        <h2 id="s5">One part of the whole shop</h2>
+        <p>Pricing is one part of Khayt, a free app that runs a 3D print shop: quotes, the production queue, invoices and payments, on your own Mac and iPhone, or Windows and Linux.</p>
+        <p class="hc-more"><a href="../3d-print-shop-software/">Everything Khayt does for a print shop <span aria-hidden="true">→</span></a></p>
+      </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--paper-2);border-block:1px solid var(--line);text-align:center">
+  <div class="wrap">
+    <h2 class="h2">Price your next print in Khayt</h2>
+    <p class="lede" style="margin-inline:auto">Free to download for Mac, Windows and Linux. The iPhone app is in beta on TestFlight.</p>
+    <p><a class="btn btn-accent btn-lg" href="../#download">Download Khayt, free</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="../" class="brand"><img src="../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+        <p>The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h2>Product</h2>
+          <a href="../#screens">Screens</a>
+          <a href="../#features">Features</a>
+          <a href="../#beta">Cloud</a>
+          <a href="../services.html">Pricing</a>
+          <a href="../blog/">Blog</a>
+          <a href="../connectors/" data-i18n="foot.orca">OrcaSlicer plugin</a>
+          <a href="../filament-inventory/" data-i18n="foot.inv">Filament inventory</a>
+          <a href="../3d-print-shop-software/" data-i18n="foot.soft">3D print shop software</a>
+          <a href="../3d-print-pricing/" data-i18n="foot.price">Pricing and quotes</a>
+          <a href="../3d-print-vat-invoices/" data-i18n="foot.vat">VAT invoices</a>
+          <a href="../help/">Help centre</a>
+          <a href="../#download">Download</a>
+        </div>
+        <div class="foot-col">
+          <h2>Project</h2>
+          <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">Releases</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">Community</a>
+          <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">Sponsor</a>
+          <a href="../#open-source">License</a>
+          <a href="../privacy/" data-i18n="foot.privacy">Privacy</a>
+          <a href="../terms/" data-i18n="foot.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Made with ♥ for the 3D printing community · Built with the help of AI</span>
+      <span>FSL-1.1-Apache-2.0 · © 2026 Khayt</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../site.js?v=c73853bdb2"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
+</body>
+</html>

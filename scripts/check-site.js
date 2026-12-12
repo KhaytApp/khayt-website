@@ -131,6 +131,18 @@ check('The Arabic sub-pages under ar/ are generated from the English ones', () =
   return pages.AR_SOURCES().length + ' copies in sync';
 });
 
+check('The landing pages are built from their text, in every language', () => {
+  // scripts/make-landing.js writes each landing page once per language, and
+  // their sitemap entries with all nine alternates. Edit landing-text*.js
+  // without re-running it and the pages say something else.
+  try {
+    execFileSync(process.execPath, ['scripts/make-landing.js', '--check'], { stdio: 'pipe' });
+  } catch (e) {
+    throw new Error(String(e.stderr || e.message).trim());
+  }
+  return 'current, sitemap entries included';
+});
+
 check('Every page carries a current Content-Security-Policy', () => {
   // scripts/csp.js writes it, with a SHA-256 for each inline <script>. Edit an
   // inline script without re-running it and the browser refuses that script.
@@ -389,6 +401,13 @@ check('Sitemap lists every page', () => {
     .map(p => p === 'index.html' ? '' : p.replace(/(^|\/)index\.html$/, '$1'));
   const missing = want.filter(w => !listed.has(w));
   if (missing.length) throw new Error('not listed: ' + missing.join(', '));
+  // Each entry names its English and Arabic URL and the x-default, the same
+  // three every page's <head> declares; the x-default was missing here for
+  // months while the pages had it.
+  const noAlt = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+    .filter(m => ['en', 'ar', 'x-default'].some(l => !m[1].includes(`hreflang="${l}"`)))
+    .map(m => (m[1].match(/<loc>([^<]*)/) || [])[1]);
+  if (noAlt.length) throw new Error('missing an en, ar or x-default alternate: ' + noAlt.join(', '));
   return listed.size + ' URLs';
 });
 
@@ -859,26 +878,44 @@ check('robots.txt still lets crawlers in', () => {
   return 'crawlable, sitemap declared';
 });
 
-check('Every page can be linked in Arabic', () => {
+check('Every page is in each language it must be, and names them all', () => {
   // Arabic used to be a localStorage flag with no URL, so it could not be
   // shared or indexed. Then it was ?lang=ar — the same file, whose canonical
   // is the English URL, so search engines folded it into the English page.
   // Every page has a real Arabic copy at /ar/<same path> now, and both halves
   // of each pair name both: en, ar, and x-default = en.
+  //
+  // Since 11 Dec 2026 (Turki) the site is in every language the app speaks:
+  // a page ships in all nine, each copy at /<locale>/<same path>, and every
+  // copy names every other one. Only the pages in pages.EN_AR_BACKLOG (not yet
+  // translated) and pages.EN_AR_LEGAL (privacy and terms, waiting on Turki)
+  // may be English and Arabic alone; any other page missing a language fails.
   const bad = [];
+  const all = new Set(pages());
+  let nine = 0;
   // 404.html is excluded: it is noindex, so it has no canonical to alternate.
   for (const p of pages().filter(f => !pages.NOINDEX.has(f))) {
     const html = fs.readFileSync(p, 'utf8');
-    const en = p.startsWith('ar/') ? p.slice(3) : p;
-    if (!fs.existsSync('ar/' + en)) { bad.push(p + ': no Arabic copy at ar/' + en); continue; }
-    const want = { en: publicUrl(en), ar: publicUrl('ar/' + en), 'x-default': publicUrl(en) };
+    const { en } = pages.localeOf(p);
+    const pair = pages.EN_AR_BACKLOG.has(en) || pages.EN_AR_LEGAL.has(en);
+    const need = pages.LOCALES.filter(l => !pair || l.code === 'en' || l.code === 'ar');
+    if (!pair && p === en) nine++;
+    const fileIn = code => (code === 'en' ? '' : code + '/') + en;
+    for (const l of need) {
+      if (!fs.existsSync(fileIn(l.code)) || !all.has(fileIn(l.code))) { if (p === en) bad.push(`${en}: no ${l.hreflang} copy at ${fileIn(l.code)}`); continue; }
+    }
+    const want = Object.fromEntries(need.map(l => [l.hreflang, publicUrl(fileIn(l.code))]));
+    want['x-default'] = publicUrl(en);
     for (const [l, url] of Object.entries(want)) {
       const got = [...html.matchAll(new RegExp('<link rel="alternate" hreflang="' + l + '" href="([^"]*)">', 'g'))].map(m => m[1]);
       if (got.length !== 1 || got[0] !== url) bad.push(`${p}: hreflang="${l}" is ${got.join(', ') || 'missing'}, should be ${url}`);
     }
+    // And nothing extra: a hreflang for a language this page is not in.
+    const declared = [...html.matchAll(/<link rel="alternate" hreflang="([^"]*)"/g)].map(m => m[1]);
+    for (const d of declared) if (!(d in want)) bad.push(`${p}: declares hreflang="${d}", which this page is not in`);
   }
   if (bad.length) throw new Error(bad.join('\n'));
-  return 'every pair declared both ways';
+  return `${nine} page(s) in all ${pages.LOCALES.length} languages; ${pages.EN_AR_BACKLOG.size} still en + ar (backlog), ${pages.EN_AR_LEGAL.size} en + ar until approved`;
 });
 
 /* ---------- 7. What search engines and share cards read ---------- */
@@ -933,8 +970,9 @@ check('Titles and descriptions fit a search result, and are unique', () => {
   const bad = [];
   const seen = { title: new Map(), desc: new Map() };
   const len = s => [...s].length;
+  const CJK = { title: [8, 40], desc: [30, 100] };
   function take(p, kind, lang, value) {
-    const [lo, hi] = LIMIT[kind];
+    const [lo, hi] = (lang === 'ja' || lang === 'zh' ? CJK : LIMIT)[kind];
     const n = len(value);
     if (n < lo || n > hi) bad.push(`${p}: ${lang} ${kind} is ${n} characters (want ${lo}-${hi}): ${value}`);
     const key = lang + ' ' + kind + ' ' + value;
@@ -954,8 +992,12 @@ check('Titles and descriptions fit a search result, and are unique', () => {
       if (attr('desc-ar') !== decode(desc[1])) bad.push(`${p}: the meta description is not data-page-desc-ar`);
       continue;
     }
-    take(p, 'title', 'en', decode(title[1]));
-    take(p, 'desc', 'en', decode(desc[1]));
+    // A one-language-per-URL page (the landing pages) is held to its own
+    // language's limits: Chinese and Japanese fit about half as many
+    // characters in a result as Latin script.
+    const code = pages.localeOf(p).code;
+    take(p, 'title', code, decode(title[1]));
+    take(p, 'desc', code, decode(desc[1]));
     if (attr('title-en') !== null || attr('desc-en') !== null) {
       if (attr('title-en') !== decode(title[1])) bad.push(`${p}: data-page-title-en differs from <title>`);
       if (attr('desc-en') !== decode(desc[1])) bad.push(`${p}: data-page-desc-en differs from the meta description`);

@@ -61,11 +61,28 @@ const FILES = [
 // a srcset of -640w/-1080w/-1600w .webp copies beside each .png.
 const DIRS = [
   { dir: 'ar/', ext: ['.html'] },
+  // The landing pages (scripts/make-landing.js), in English at the root and in
+  // a folder per language the app speaks. A page added to every language is
+  // served by these; a new language needs its folder here too.
+  { dir: 'filament-inventory/', ext: ['.html'] },
+  { dir: '3d-print-shop-software/', ext: ['.html'] },
+  { dir: '3d-print-pricing/', ext: ['.html'] },
+  { dir: '3d-print-vat-invoices/', ext: ['.html'] },
+  { dir: 'de/', ext: ['.html'] },
+  { dir: 'es/', ext: ['.html'] },
+  { dir: 'fr/', ext: ['.html'] },
+  { dir: 'ja/', ext: ['.html'] },
+  { dir: 'pt-br/', ext: ['.html'] },
+  { dir: 'tr/', ext: ['.html'] },
+  { dir: 'zh/', ext: ['.html'] },
   { dir: 'blog/', ext: ['.html'] },
   { dir: 'help/', ext: ['.html'] },
   { dir: 'fonts/', ext: ['.woff2', '.css', '.txt'] },   // .txt = the OFL licences
   { dir: 'screenshots/', ext: ['.png', '.webp'] },
   { dir: 'video/', ext: ['.mp4'] },
+  // TEMPORARY referral banner (Dec 11): the makers' product pictures, cropped and self-hosted.
+  // Remove with the banner.
+  { dir: 'ref-banner/', ext: ['.webp'] },
   // connectors/ holds three things. The pages (/connectors/, /connectors/help/).
   // The signed list the apps poll once a day (index.json) and the signed
   // manifests it names: static JSON, which GitHub Pages sends as

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr" data-static-lang>
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<title>3D-Druckwerkstatt-Software: Aufträge, Lager, Rechnungen — Khayt</title>
+<meta name="description" content="Eine 3D-Druckwerkstatt in einer kostenlosen App: Angebote, Warteschlange mit Live-Druckern, Filament-Lager, Rechnungen, Zahlungen. Mac, Windows, Linux, iPhone.">
+<meta property="og:title" content="3D-Druckwerkstatt-Software: Aufträge, Lager, Rechnungen — Khayt">
+<meta property="og:description" content="Eine 3D-Druckwerkstatt in einer kostenlosen App: Angebote, Warteschlange mit Live-Druckern, Filament-Lager, Rechnungen, Zahlungen. Mac, Windows, Linux, iPhone.">
+<meta property="og:image" content="https://khaytapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
+<meta property="og:url" content="https://khaytapp.com/de/3d-print-shop-software/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khayt">
+<meta property="og:locale" content="de">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2a50">
+<link rel="canonical" href="https://khaytapp.com/de/3d-print-shop-software/">
+<link rel="alternate" hreflang="en" href="https://khaytapp.com/3d-print-shop-software/">
+<link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/3d-print-shop-software/">
+<link rel="alternate" hreflang="de" href="https://khaytapp.com/de/3d-print-shop-software/">
+<link rel="alternate" hreflang="es" href="https://khaytapp.com/es/3d-print-shop-software/">
+<link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/3d-print-shop-software/">
+<link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/3d-print-shop-software/">
+<link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/3d-print-shop-software/">
+<link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/3d-print-shop-software/">
+<link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/3d-print-shop-software/">
+<link rel="alternate" hreflang="x-default" href="https://khaytapp.com/3d-print-shop-software/">
+<link rel="alternate" type="application/atom+xml" title="Khayt blog" href="../../blog/feed.xml">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../khayt-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../khayt-favicon-16.png">
+<link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
+<link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
+<link rel="stylesheet" href="../../styles.css?v=3c37ad96dc">
+</head>
+<body class="page" dir="ltr">
+
+<a class="skip-link" href="#top">Zum Inhalt springen</a>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../../#screens" data-i18n="nav.screens">Ansichten</a>
+      <a href="../../#modes" data-i18n="nav.modes">Betriebsarten</a>
+      <a href="../../#features" data-i18n="nav.features">Funktionen</a>
+      <a href="../../#languages" data-i18n="nav.languages">Sprachen</a>
+      <a href="../../services.html" data-i18n="nav.services">Preise</a>
+      <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+      <a href="../../#download" data-i18n="nav.download">Download</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Zum dunklen Design wechseln</span><span class="sr-only when-dark">Zum hellen Design wechseln</span></button>
+      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only">Sprache: </span><span>Deutsch</span></summary><ul class="lang-menu-list"><li><a href="../../3d-print-shop-software/" hreflang="en" lang="en">English</a></li><li><a href="../../ar/3d-print-shop-software/" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../de/3d-print-shop-software/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../es/3d-print-shop-software/" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/3d-print-shop-software/" hreflang="fr" lang="fr">Français</a></li><li><a href="../../ja/3d-print-shop-software/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-br/3d-print-shop-software/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../tr/3d-print-shop-software/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../zh/3d-print-shop-software/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details>
+      <a href="../../#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm">Download</span></a>
+      <button class="nav-burger" id="burger" aria-label="Menü" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hc-head">
+  <div class="wrap">
+    <span class="eyebrow">Software für 3D-Druckwerkstätten</span>
+    <h1>Führen Sie Ihre 3D-Druckwerkstatt von einem Schreibtisch aus</h1>
+    <p class="lede">Khayt ist eine kostenlose App für 3D-Druckwerkstätten. Sie begleitet einen Auftrag vom ersten Angebot bis zum Geld auf der Bank, auf Ihrem eigenen Mac und iPhone oder unter Windows und Linux, ohne Konto und mit Ihren Daten auf Ihrem Computer.</p>
+    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../#download">Khayt kostenlos laden</a> <a class="btn btn-ghost btn-lg" href="../../help/sample/">Die Beispielwerkstatt ausprobieren</a></p>
+    <div class="hc-applies"><span class="k">Läuft auf</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span></div>
+    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/demo-en-640w.webp 640w, ../../screenshots/mac/demo-en-1080w.webp 1080w, ../../screenshots/mac/demo-en-1600w.webp 1600w, ../../screenshots/mac/demo-en.webp 1920w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/demo-en.png" width="1920" height="1172" alt="Die Beispielwerkstatt der Khayt-App für den Mac: Heute, die Produktionstafel, ein Auftrag, die Modellbibliothek und die Berichte" fetchpriority="high"></picture></figure>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(36px,4.5vw,56px)">
+  <div class="wrap">
+      <div class="hc-main" style="max-width:820px;margin-inline:auto">
+        <h2 id="s1">Angebote, die zu Aufträgen werden</h2>
+        <p>Legen Sie einen Auftrag oder ein Angebot mit seinen Teilen und seinem Preis an. Senden Sie das Angebot als PDF oder Link an Ihren Kunden und machen Sie daraus einen Auftrag, wenn er zustimmt. Ist ein Druck fertig, liest Khayt, was der Drucker gemeldet hat, damit das nächste Angebot nach dem tatsächlichen Verbrauch kalkuliert wird.</p>
+        <p class="hc-more"><a href="../../help/quote/">Ein Angebot senden und bestätigen lassen (Englisch) <span aria-hidden="true">→</span></a></p>
+        <h2 id="s2">Eine Warteschlange, die Ihre Drucker kennt</h2>
+        <p>Aufträge durchlaufen Phasen vom Angebot bis zur Übergabe. Khayt spricht mit OctoPrint, Klipper (über Moonraker), Bambu Lab, PrusaLink, Duet, Repetier und Elegoo, und ihre Temperatur und ihr Fortschritt erscheinen in der Warteschlange.</p>
+        <figure class="cx-shot hc-shot"><img src="../../screenshots/help/order-flow-production-board.webp" alt="Die Produktionstafel mit Aufträgen in ihren Phasen" width="1440" height="940" loading="lazy" decoding="async"></figure>
+        <p class="hc-more"><a href="../../help/order-flow/">Vom Auftrag über die Warteschlange zur Auslieferung (Englisch) <span aria-hidden="true">→</span></a> &nbsp; <a href="../../help/printer/">Einen 3D-Drucker verbinden (Englisch) <span aria-hidden="true">→</span></a></p>
+        <h2 id="s3">Ein Filament-Lager, das mitzählt</h2>
+        <p>Jede Spule führt ein Gewicht, und das Filament wird abgebucht, wenn Aufträge abgeschlossen sind. Knappe Spulen werden zusammen aufgelistet, bevor Sie eine Farbe zusagen.</p>
+        <p class="hc-more"><a href="../../de/filament-inventory/">Filament-Lager <span aria-hidden="true">→</span></a></p>
+        <h2 id="s4">Rechnungen und Zahlungen</h2>
+        <p>Nummerieren Sie die Rechnung eines Auftrags, und drucken, speichern oder senden Sie sie. Erfassen Sie, was der Kunde bezahlt hat, Anzahlungen eingeschlossen. Rechnungen und Ausgaben lassen sich als CSV für Ihre Buchhaltung exportieren.</p>
+        <p class="hc-more"><a href="../../help/invoice/">Die Rechnung (Englisch) <span aria-hidden="true">→</span></a> &nbsp; <a href="../../help/payment/">Eine Zahlung oder Anzahlung erfassen (Englisch) <span aria-hidden="true">→</span></a></p>
+        <h2 id="s5">Die Werkstatt auf Ihrem iPhone</h2>
+        <p>Die iPhone-App ist als Beta auf TestFlight. Sie zeigt Ihre Warteschlange und Ihre Drucker und kann mit der Mac-App einen Druck pausieren, fortsetzen oder abbrechen.</p>
+        <p class="hc-more"><a href="../../help/iphone/">Das iPhone mit dem Mac koppeln (Englisch) <span aria-hidden="true">→</span></a></p>
+        <h2 id="s6">Ihre Daten, offline und kostenlos</h2>
+        <p>Ihre Werkstatt liegt in einer Datei auf Ihrem eigenen Computer. Khayt funktioniert offline und braucht kein Konto. Khayt Cloud ist optional, für die Synchronisierung zwischen Geräten, Teammitglieder und Kundenseiten.</p>
+        <p class="hc-more"><a href="../../services.html">Online-Dienste (Englisch) <span aria-hidden="true">→</span></a></p>
+      </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--paper-2);border-block:1px solid var(--line);text-align:center">
+  <div class="wrap">
+    <h2 class="h2">In zwei Minuten startklar</h2>
+    <p class="lede" style="margin-inline:auto">Laden Sie Khayt für Mac, Windows oder Linux, oder sehen Sie sich zuerst die Beispielwerkstatt an.</p>
+    <p><a class="btn btn-accent btn-lg" href="../../#download">Khayt kostenlos laden</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+        <p>Der Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager, vollständig offline.</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h2>Produkt</h2>
+          <a href="../../#screens">Ansichten</a>
+          <a href="../../#features">Funktionen</a>
+          <a href="../../#beta">Cloud</a>
+          <a href="../../services.html">Preise</a>
+          <a href="../../blog/">Blog</a>
+          <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer-Plugin</a>
+          <a href="../../de/filament-inventory/" data-i18n="foot.inv">Filament-Lager</a>
+          <a href="../../de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
+          <a href="../../de/3d-print-pricing/" data-i18n="foot.price">Kalkulation und Angebote</a>
+          <a href="../../de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
+          <a href="../../help/">Hilfe</a>
+          <a href="../../#download">Download</a>
+        </div>
+        <div class="foot-col">
+          <h2>Projekt</h2>
+          <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">Versionen</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">Community</a>
+          <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">Unterstützen</a>
+          <a href="../../#open-source">Lizenz</a>
+          <a href="../../privacy/" data-i18n="foot.privacy">Datenschutz</a>
+          <a href="../../terms/" data-i18n="foot.terms">Nutzungsbedingungen</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Mit ♥ für die 3D-Druck-Community gemacht · Mit Hilfe von KI gebaut</span>
+      <span>FSL-1.1-Apache-2.0 · © 2026 Khayt</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=c73853bdb2"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
+</body>
+</html>

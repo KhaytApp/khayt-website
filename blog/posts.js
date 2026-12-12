@@ -20,6 +20,57 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'axiloop-referral',
+    date: '2026-12-11',
+    tag: { en: 'Referral', ar: 'إحالة' },
+    t: {
+      en: 'Axiloop (referral link)',
+      ar: 'Axiloop (رابط إحالة)'
+    },
+    d: {
+      en: 'A link to Axiloop. This is a referral link; we may earn a reward if you use it.',
+      ar: 'رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.'
+    },
+    m: {
+      en: 'A link to Axiloop. This is a referral link; we may earn a reward if you use it.',
+      ar: 'رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.'
+    }
+  },
+  {
+    slug: 'revopoint-referral',
+    date: '2026-12-10',
+    tag: { en: 'Referral', ar: 'إحالة' },
+    t: {
+      en: 'Revopoint (referral link)',
+      ar: 'Revopoint (رابط إحالة)'
+    },
+    d: {
+      en: 'A link to a Revopoint campaign. This is a referral link; we may earn a reward if you back it.',
+      ar: 'رابط إلى حملة من Revopoint. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.'
+    },
+    m: {
+      en: 'A link to a Revopoint campaign. This is a referral link; we may earn a reward if you back it.',
+      ar: 'رابط إلى حملة من Revopoint. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.'
+    }
+  },
+  {
+    slug: 'snowpod-referral',
+    date: '2026-12-10',
+    tag: { en: 'Referral', ar: 'إحالة' },
+    t: {
+      en: 'Snowpod: real metal 3D printing (referral link)',
+      ar: 'Snowpod: طباعة ثلاثية الأبعاد بالمعدن الحقيقي (رابط إحالة)'
+    },
+    d: {
+      en: 'A link to the Snowpod campaign, for real metal 3D printing. This is a referral link; we may earn a reward if you back it.',
+      ar: 'رابط إلى حملة Snowpod للطباعة ثلاثية الأبعاد بالمعدن الحقيقي. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.'
+    },
+    m: {
+      en: 'A link to the Snowpod campaign for real metal 3D printing. This is a referral link; we may earn a reward if you back it.',
+      ar: 'رابط إلى حملة Snowpod للطباعة ثلاثية الأبعاد بالمعدن الحقيقي. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.'
+    }
+  },
+  {
     slug: 'khayt-4-14',
     date: '2026-12-09',
     tag: { en: 'Release', ar: 'إصدار' },

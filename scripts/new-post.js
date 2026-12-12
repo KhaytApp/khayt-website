@@ -114,6 +114,7 @@ const sitemapEntry = loc =>
     <loc>${loc}</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/${slug}.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/${slug}.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/${slug}.html"/>
     <lastmod>${date}</lastmod>
     <priority>0.6</priority>
   </url>

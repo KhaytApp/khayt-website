@@ -2052,3 +2052,114 @@ body[dir="rtl"] .hc-stuck h2 { font-size: 15.5px; }
   .hc-toc-m li { margin-top: 6px; font-size: 14.5px; }
   .hc-toc-m a { color: var(--brand-2); text-decoration: none; }
 }
+
+/* ===== TEMPORARY referral banner (Turki, Dec 11; Figma 99:828) =====
+   Snowpod, Revopoint, Axiloop, one slide each, under the header and above the
+   hero. Switched off by the hidden attribute on #refBanner (index.html); delete
+   this block with it when the banner ends. Heights are fixed, so the hero never
+   moves when the banner loads or turns. */
+.ref-banner[hidden] { display: none; }
+.ref-banner {
+  background: #061a33;            /* the top of --hero-grad, so the two read as one band */
+  margin-top: calc(-1 * var(--nav-h, 64px));
+  padding-top: calc(var(--nav-h, 64px) + 12px); padding-bottom: 4px;
+  color: var(--on-dark);
+}
+.ref-banner:not([hidden]) + .hero { margin-top: 0; padding-top: 0; }
+.ref-track {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain; scrollbar-width: none; touch-action: manipulation;
+  border-radius: var(--radius);
+}
+.ref-track::-webkit-scrollbar { display: none; }
+@media (prefers-reduced-motion: no-preference) { .ref-track { scroll-behavior: smooth; } }
+/* position: relative keeps each slide's .sr-only text inside the track; without it that text is placed
+   against the page and, in Arabic, widens the whole page by the off-screen slides. */
+.ref-slide { position: relative; flex: 0 0 100%; scroll-snap-align: center; }
+.ref-link {
+  display: flex; align-items: center; gap: 28px; block-size: 168px; padding-inline: 12px 28px;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14); border-radius: var(--radius);
+  color: var(--on-dark); text-decoration: none; transition: background .15s, border-color .15s;
+}
+.ref-link:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.26); }
+.ref-link:focus-visible { outline: 2px solid var(--thread); outline-offset: -2px; }
+/* The makers' own pictures (Dev Hub's picks, Dec 11), cropped only, self-hosted in ref-banner/. The slot is
+   fixed, so a picture's shape never moves the layout; a portrait one sits centred in it. */
+.ref-art { flex: none; inline-size: 200px; block-size: 144px; display: flex; align-items: center; justify-content: center; }
+.ref-art img { max-inline-size: 100%; max-block-size: 100%; inline-size: auto; block-size: auto; object-fit: contain; border-radius: 10px; }
+.ref-name { font: 800 30px/1.1 var(--font-display); letter-spacing: -0.02em; }
+.ref-pill { padding: 4px 10px; border-radius: 999px; background: var(--callout); color: var(--callout-ink);
+  font: 500 12px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+body[dir="rtl"] .ref-pill { font: 700 13px/1.4 var(--font-ar); letter-spacing: 0; text-transform: none; }
+/* "Kickstarter project": a plain text tag in the site's own colours. Not
+   Kickstarter's logo or green; their logo needs their written permission. */
+.ref-tag { padding: 2px 8px; border: 1px solid rgba(255,255,255,0.32); border-radius: 6px; color: var(--on-dark-soft);
+  font: 500 11.5px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+body[dir="rtl"] .ref-tag { font: 700 12.5px/1.4 var(--font-ar); letter-spacing: 0; text-transform: none; }
+/* Name and "Referral link", then the maker's own line (Turki's copy), then the call to action. */
+.ref-text { flex: 1; min-width: 0; display: grid; gap: 8px; justify-items: start; }
+.ref-head { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; }
+.ref-desc { font-size: 17px; line-height: 1.5; color: var(--on-dark-soft); }
+.ref-go { font-size: 15px; font-weight: 600; color: var(--thread); }
+.ref-link:hover .ref-go { text-decoration: underline; text-underline-offset: 3px; }
+.ref-bar { display: flex; align-items: center; gap: 12px; min-block-size: 40px; }
+.ref-disc { flex: 1; min-width: 0; font-size: 13px; line-height: 1.4; color: var(--on-dark-soft); }
+.ref-ctl { display: flex; align-items: center; gap: 8px; }
+/* The controls do nothing without the script, so they keep their space but stay out of sight until it runs. */
+.ref-banner:not(.is-live) .ref-ctl { visibility: hidden; }
+.ref-dots { display: flex; gap: 4px; }
+.ref-dot { inline-size: 24px; block-size: 24px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; touch-action: manipulation; }
+.ref-dot::before { content: ""; inline-size: 8px; block-size: 8px; border-radius: 4px; border: 1.5px solid var(--on-dark-soft); box-sizing: border-box; transition: inline-size .2s; }
+.ref-dot[aria-current="true"] { inline-size: 28px; }
+.ref-dot[aria-current="true"]::before { inline-size: 20px; background: var(--on-dark); border-color: var(--on-dark); }
+.ref-pause { inline-size: 32px; block-size: 32px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.35); background: none;
+  color: var(--on-dark); display: grid; place-items: center; cursor: pointer; touch-action: manipulation; }
+.ref-pause:hover { border-color: rgba(255,255,255,0.6); }
+.ref-pause svg { fill: currentColor; }
+.ref-pause .i-play, .ref-pause.is-paused .i-pause { display: none; }
+.ref-pause.is-paused .i-play { display: block; }
+:is(.ref-dot, .ref-pause):focus-visible { outline: 2px solid var(--thread); outline-offset: 2px; border-radius: 999px; }
+@media (max-width: 900px) {
+  .ref-link { gap: 20px; padding-inline-end: 20px; }
+  .ref-art { inline-size: 160px; block-size: 116px; }
+  .ref-name { font-size: 26px; }
+  .ref-desc { font-size: 16px; }
+}
+/* Phones: the picture and the name side by side, and the line under them at full width, so it wraps to
+   two or three lines and is never cut. The slide's height is still fixed (room for three lines). */
+@media (max-width: 640px) {
+  .ref-link { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; gap: 8px 12px;
+    align-content: center; block-size: 196px; padding: 12px; }
+  .ref-art { inline-size: 92px; block-size: 66px; }
+  .ref-text { display: contents; }
+  .ref-head { flex-direction: column; align-items: start; gap: 6px; }
+  .ref-name { font-size: 19px; }
+  .ref-desc { grid-column: 1 / -1; font-size: 14px; line-height: 1.45; }
+  .ref-go { grid-column: 1 / -1; font-size: 14px; }
+  .ref-bar { align-items: start; padding-top: 4px; }
+}
+.foot-col a.foot-ref small { display: block; font-size: 12px; color: var(--muted); }
+
+/* ---------- Language menu (pages in all nine languages) ----------
+   The en/ar pages flip with one button (.lang-toggle). A page that exists in
+   every language the app speaks lists them all instead: a native <details>,
+   so it opens with the keyboard and works with no script, and each item is a
+   plain link to that page's copy (scripts/make-landing.js). Figma: website
+   file, "Landing pages … 9-language menu (Dec 11)", node 103:1073. */
+.lang-menu { position: relative; }
+.lang-menu > summary { list-style: none; }
+.lang-menu > summary::-webkit-details-marker { display: none; }
+.lang-menu > summary::after { content: "▾"; font-size: 10px; opacity: .7; }
+.lang-menu-list {
+  position: absolute; inset-inline-end: 0; top: calc(100% + 8px); z-index: 60;
+  min-width: 220px; margin: 0; padding: 8px; list-style: none;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+.lang-menu-list a {
+  display: block; padding: 9px 14px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 15px;
+}
+.lang-menu-list a:hover, .lang-menu-list a:focus-visible { background: var(--paper-2); }
+.lang-menu-list a[aria-current="page"] { background: var(--paper-3); font-weight: 600; }
+body:is(.home, .page) .nav .lang-menu > summary { color: var(--on-dark-soft); border-color: rgba(255,255,255,0.18); background: transparent; }
+@media (max-width: 720px) { .lang-menu-list { position: fixed; inset-inline: 16px; top: 64px; } }

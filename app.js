@@ -159,6 +159,32 @@
     'oss.lede':  { en: 'Khayt is free to use and will remain free. The source is on GitHub — read it, fork it, run it and modify it for your own shop. Licensed under the Functional Source License (FSL-1.1-Apache-2.0): the only thing you can’t do is repackage it to compete with Khayt — and each release converts to the permissive Apache-2.0 license two years after it ships. If it helps your business, consider sponsoring.', ar: 'خيط مجاني وسيبقى مجانياً. المصدر على GitHub — اقرأه وانسخه وشغّله وعدّله لورشتك. مرخّص بموجب رخصة Functional Source License‏ (FSL-1.1-Apache-2.0): الممنوع الوحيد هو إعادة تغليفه لمنافسة خيط — ويتحوّل كل إصدار إلى رخصة Apache-2.0 المتساهلة بعد عامين من صدوره. إن ساعد عملك فكّر في الدعم.' },
     'oss.star':   { en: 'Star on GitHub', ar: 'أضِف نجمة على GitHub' },
     'oss.sponsor':{ en: 'Sponsor', ar: 'ادعم' },
+    'foot.snowpod':{ en: 'real metal 3D printing', ar: 'طباعة بالمعدن الحقيقي' },
+    'foot.referral':{ en: '(referral link)', ar: '(رابط إحالة)' },
+    'ban.label':{ en: 'Referral links', ar: 'روابط إحالة' },
+    'ban.pill':{ en: 'Referral link', ar: 'رابط إحالة' },
+    // Turki, Dec 11: a text tag, not Kickstarter's logo (its use needs their
+    // written permission). The other languages wait for the home page's.
+    'ban.tag':{ en: 'Kickstarter project', ar: 'مشروع على Kickstarter',
+      de: 'Kickstarter-Projekt', es: 'Proyecto de Kickstarter', fr: 'Projet Kickstarter', ja: 'Kickstarterプロジェクト',
+      'pt-br': 'Projeto do Kickstarter', tr: 'Kickstarter projesi', zh: 'Kickstarter 项目' },
+    'ban.newtab':{ en: '(opens in a new tab)', ar: '(يُفتح في نافذة جديدة)' },
+    'ban.disc':{ en: 'We may earn a reward if you use these links.', ar: 'قد نحصل على مكافأة إن استخدمت هذه الروابط.' },
+    'ban.choose':{ en: 'Choose a slide', ar: 'اختر شريحة' },
+    'ban.s1':{ en: '1 of 3', ar: '1 من 3' },
+    'ban.s2':{ en: '2 of 3', ar: '2 من 3' },
+    'ban.s3':{ en: '3 of 3', ar: '3 من 3' },
+    'ban.go1':{ en: 'Show slide 1', ar: 'اعرض الشريحة 1' },
+    'ban.go2':{ en: 'Show slide 2', ar: 'اعرض الشريحة 2' },
+    'ban.go3':{ en: 'Show slide 3', ar: 'اعرض الشريحة 3' },
+    'ban.pause':{ en: 'Pause the slides', ar: 'أوقف تبديل الشرائح' },
+    'ban.play':{ en: 'Play the slides', ar: 'شغّل تبديل الشرائح' },
+    'ban.status':{ en: 'Slide {n} of 3', ar: 'الشريحة {n} من 3' },
+    'ban.cta':{ en: 'See it on Kickstarter', ar: 'شاهده على Kickstarter' },
+    'ban.arrow':{ en: '→', ar: '←' },
+    'ban.d_sp':{ en: 'Metal 3D printing on your desktop — prints real stainless-steel parts.', ar: 'طباعة ثلاثية الأبعاد بالمعدن على مكتبك، تطبع قطعًا حقيقية من الفولاذ المقاوم للصدأ.' },
+    'ban.d_rv':{ en: 'Standalone 3D scanner — scan without a computer.', ar: 'ماسح ضوئي ثلاثي الأبعاد مستقل، يمسح دون حاجة إلى حاسوب.' },
+    'ban.d_ax':{ en: 'Multi-colour 3D printer with 8 independent tool heads.', ar: 'طابعة ثلاثية الأبعاد متعددة الألوان بثمانية رؤوس طباعة مستقلة.' },
     'faq.eyebrow':{ en: 'Questions', ar: 'أسئلة' },
     'faq.h2':    { en: 'Before you move your shop over', ar: 'قبل أن تنقل ورشتك إلى خيط' },
     'faq.q1':   { en: 'Where is my shop’s data kept?', ar: 'أين تُحفظ بيانات ورشتي؟' },
@@ -174,6 +200,8 @@
     'faq.a5':   { en: 'OctoPrint, Klipper (through Moonraker), Bambu Lab, PrusaLink, Duet, Repetier and Elegoo. Their temperature and progress show in the queue, and when a print finishes Khayt reads what the printer reported, so the next quote is costed from real use.', ar: 'OctoPrint وKlipper (عبر Moonraker) وBambu Lab وPrusaLink وDuet وRepetier وElegoo. تظهر حرارتها وتقدّمها في قائمة الإنتاج، وحين تنتهي الطباعة يقرأ تطبيق خيط ما أبلغت عنه الطابعة، فتُحسب تكلفة العرض التالي من الاستخدام الفعلي.' },
     'faq.q6':   { en: 'Is there an iPhone app?', ar: 'هل يوجد تطبيق للآيفون؟' },
     'faq.a6':   { en: 'Yes, in beta on TestFlight. It shows your queue and your printers, and with the Mac app it can pause, resume or stop a print.', ar: 'نعم، وهو تجريبي على TestFlight. يعرض قائمة الإنتاج وطابعاتك، ومع تطبيق الماك يستطيع إيقاف الطباعة مؤقتاً أو استئنافها أو إيقافها.' },
+    'faq.q7':   { en: 'What does Khayt mean?', ar: 'ما معنى اسم خيط؟' },
+    'faq.a7':   { en: 'Khayt (خيط) is Arabic for “thread”. Filament is the thread a 3D printer builds every part from, so the app is named after what a print shop runs on.', ar: 'الخيط هو ما تبني منه الطابعة ثلاثية الأبعاد كل قطعة، فبكرة الفلامنت خيطٌ ملفوف. لذلك سُمّي التطبيق باسم المادة التي تعمل بها كل ورشة طباعة.' },
     'stat.free': { en: 'Free to use', ar: 'مجاني للاستخدام' },
     'stat.langs':{ en: 'Languages', ar: 'لغات' },
     'stat.telemetry': { en: 'Accounts needed', ar: 'حسابات مطلوبة' },
@@ -308,6 +336,10 @@
     'foot.community':{ en: 'Community', ar: 'المجتمع' },
     'foot.license': { en: 'License', ar: 'الرخصة' },
     'foot.orca':    { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
+    'foot.inv':     { en: 'Filament inventory', ar: 'مخزون الخيط' },
+    'foot.soft':    { en: '3D print shop software', ar: 'برنامج لورش الطباعة ثلاثية الأبعاد' },
+    'foot.price':   { en: 'Pricing and quotes', ar: 'التسعير وعروض الأسعار' },
+    'foot.vat':     { en: 'VAT invoices', ar: 'الفواتير الضريبية' },
     'foot.help':     { en: 'Help centre', ar: 'مركز المساعدة' },
     'foot.privacy': { en: 'Privacy', ar: 'الخصوصية' },
     'foot.terms':   { en: 'Terms', ar: 'الشروط' },
@@ -1273,6 +1305,89 @@
       .catch(function () {});
   }
 
+  // TEMPORARY referral banner (Turki, Dec 11; #refBanner in index.html; Figma 99:828). Delete
+  // with it. CSS scroll-snap does the moving; this only turns it about every
+  // 6 s, wires the dots and the pause button, and says "Slide n of 3" when the
+  // visitor changes slide (never for the automatic turns, which would chatter).
+  // It stops while the pointer is over it or focus is in it, and never turns by
+  // itself for someone who asked for reduced motion.
+  function refBanner() {
+    var box = document.getElementById('refBanner');
+    if (!box || box.hidden) return;
+    var track = document.getElementById('refTrack');
+    var slides = track.children, dots = box.querySelectorAll('.ref-dot');
+    var btn = document.getElementById('refPause'), status = document.getElementById('refStatus');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var paused = false, hover = false, focus = false, cur = 0, settled = 0, byUser = true, pending = -1, raf = 0;
+    function nearest() {
+      var tr = track.getBoundingClientRect(), c = tr.left + tr.width / 2, best = 0, d = Infinity;
+      for (var i = 0; i < slides.length; i++) {
+        var r = slides[i].getBoundingClientRect(), x = Math.abs(r.left + r.width / 2 - c);
+        if (x < d) { d = x; best = i; }
+      }
+      return best;
+    }
+    function mark(i) {
+      if (i === cur) return;
+      cur = i;
+      for (var k = 0; k < dots.length; k++) {
+        if (k === i) dots[k].setAttribute('aria-current', 'true'); else dots[k].removeAttribute('aria-current');
+      }
+    }
+    // Scroll the track only (never scrollIntoView, which can move the page).
+    // The behaviour comes from the CSS: smooth, unless reduced motion is asked for.
+    function go(i, user) {
+      byUser = user; pending = i; mark(i);
+      track.scrollBy({ left: slides[i].getBoundingClientRect().left - track.getBoundingClientRect().left });
+    }
+    function settle() {
+      pending = -1;
+      var i = nearest();
+      mark(i);
+      if (i !== settled) {
+        settled = i;
+        if (byUser) status.textContent = t('ban.status').replace('{n}', String(i + 1));
+      }
+      byUser = true;
+    }
+    track.addEventListener('scroll', function () {
+      if (pending >= 0 || raf) return;
+      raf = requestAnimationFrame(function () { raf = 0; mark(nearest()); });
+    }, { passive: true });
+    if ('onscrollend' in window) track.addEventListener('scrollend', settle);
+    else {
+      var still = 0;
+      track.addEventListener('scroll', function () { clearTimeout(still); still = setTimeout(settle, 150); }, { passive: true });
+    }
+    for (var k = 0; k < dots.length; k++) {
+      dots[k].addEventListener('click', function () {
+        var i = +this.getAttribute('data-go');
+        if (i !== nearest()) go(i, true);
+      });
+    }
+    function setPaused(p) {
+      paused = p;
+      btn.classList.toggle('is-paused', p);
+      var key = p ? 'ban.play' : 'ban.pause';
+      btn.setAttribute('data-i18n-aria', key);
+      btn.setAttribute('aria-label', t(key));
+    }
+    btn.addEventListener('click', function () { setPaused(!paused); });
+    setPaused(reduce.matches);
+    if (reduce.addEventListener) reduce.addEventListener('change', function () { if (reduce.matches) setPaused(true); });
+    box.addEventListener('mouseenter', function () { hover = true; });
+    box.addEventListener('mouseleave', function () { hover = false; });
+    // Focus on a slide or a dot stops it; focus on the pause button itself
+    // doesn't, so "Play" plays straight away.
+    box.addEventListener('focusin', function (e) { focus = e.target !== btn; });
+    box.addEventListener('focusout', function (e) { focus = !!(e.relatedTarget && box.contains(e.relatedTarget) && e.relatedTarget !== btn); });
+    setInterval(function () {
+      if (paused || hover || focus || document.hidden || pending >= 0) return;
+      go((nearest() + 1) % slides.length, false);
+    }, 6000);
+    box.classList.add('is-live');
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     // An explicit ?lang= in the link beats whatever this browser last chose:
     // someone following an Arabic link wants the Arabic page, even if they
@@ -1296,6 +1411,7 @@
     wireGrids();
     heroForOS();
     applyLang(saved);
+    refBanner();
     heroVideo();
     fetchReleases();
     macFeed();

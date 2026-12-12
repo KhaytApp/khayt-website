@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-static-lang>
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<title>Inventaire de filament pour ateliers d’impression 3D — Khayt</title>
+<meta name="description" content="Suivez chaque bobine de filament au poids. Khayt retire les grammes à la fin des tâches, regroupe les bobines en stock bas, importe de Spoolman ou CSV.">
+<meta property="og:title" content="Inventaire de filament pour ateliers d’impression 3D — Khayt">
+<meta property="og:description" content="Suivez chaque bobine de filament au poids. Khayt retire les grammes à la fin des tâches, regroupe les bobines en stock bas, importe de Spoolman ou CSV.">
+<meta property="og:image" content="https://khaytapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
+<meta property="og:url" content="https://khaytapp.com/fr/filament-inventory/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khayt">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2a50">
+<link rel="canonical" href="https://khaytapp.com/fr/filament-inventory/">
+<link rel="alternate" hreflang="en" href="https://khaytapp.com/filament-inventory/">
+<link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/filament-inventory/">
+<link rel="alternate" hreflang="de" href="https://khaytapp.com/de/filament-inventory/">
+<link rel="alternate" hreflang="es" href="https://khaytapp.com/es/filament-inventory/">
+<link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/filament-inventory/">
+<link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/filament-inventory/">
+<link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/filament-inventory/">
+<link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/filament-inventory/">
+<link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/filament-inventory/">
+<link rel="alternate" hreflang="x-default" href="https://khaytapp.com/filament-inventory/">
+<link rel="alternate" type="application/atom+xml" title="Khayt blog" href="../../blog/feed.xml">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../../khayt-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../khayt-favicon-16.png">
+<link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
+<link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
+<link rel="stylesheet" href="../../styles.css?v=3c37ad96dc">
+</head>
+<body class="page" dir="ltr">
+
+<a class="skip-link" href="#top">Aller au contenu</a>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../../#screens" data-i18n="nav.screens">Écrans</a>
+      <a href="../../#modes" data-i18n="nav.modes">Modes</a>
+      <a href="../../#features" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="../../#languages" data-i18n="nav.languages">Langues</a>
+      <a href="../../services.html" data-i18n="nav.services">Tarifs</a>
+      <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+      <a href="../../#download" data-i18n="nav.download">Télécharger</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Passer au thème sombre</span><span class="sr-only when-dark">Passer au thème clair</span></button>
+      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only">Langue: </span><span>Français</span></summary><ul class="lang-menu-list"><li><a href="../../filament-inventory/" hreflang="en" lang="en">English</a></li><li><a href="../../ar/filament-inventory/" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../de/filament-inventory/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/filament-inventory/" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/filament-inventory/" hreflang="fr" lang="fr" aria-current="page">Français</a></li><li><a href="../../ja/filament-inventory/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-br/filament-inventory/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../tr/filament-inventory/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../zh/filament-inventory/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details>
+      <a href="../../#download" class="btn btn-accent" aria-label="Télécharger" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm">Télécharger</span></a>
+      <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hc-head">
+  <div class="wrap">
+    <span class="eyebrow">Inventaire de filament</span>
+    <h1>Un inventaire de filament qui suit le rythme de vos imprimantes</h1>
+    <p class="lede">Khayt garde un poids pour chaque bobine et retire le filament quand une tâche est terminée, pour savoir ce que vous avez avant de promettre une couleur.</p>
+    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../#download">Télécharger Khayt, gratuit</a> <a class="btn btn-ghost btn-lg" href="../../help/spools/">Comment fonctionne le suivi des bobines</a></p>
+    <div class="hc-applies"><span class="k">Fonctionne sur</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span></div>
+    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/inventory-en-640w.webp 640w, ../../screenshots/mac/inventory-en-1080w.webp 1080w, ../../screenshots/mac/inventory-en-1600w.webp 1600w, ../../screenshots/mac/inventory-en.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/inventory-en.png" width="2160" height="1319" alt="L’inventaire de Khayt sur Mac : les bobines avec leur matière, leur couleur et le poids restant" fetchpriority="high"></picture></figure>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(36px,4.5vw,56px)">
+  <div class="wrap">
+      <div class="hc-main" style="max-width:820px;margin-inline:auto">
+        <h2 id="s1">Le filament est retiré quand les tâches sont terminées</h2>
+        <p>Quand une tâche est terminée, Khayt retire les grammes de chaque pièce, supports compris, de la bobine choisie pour cette pièce. Si vous saisissez le filament réellement utilisé, il retire cette valeur à la place. Les imprimantes sous Moonraker ou Duet indiquent les grammes utilisés, et Khayt les remplit.</p>
+        <ul class="hc-list"><li>Si une bobine est vide, le reste est retiré d’autres bobines de la même matière.</li><li>Ramener une tâche terminée en arrière peut remettre les grammes.</li><li>Une impression ratée enregistrée comme déchet peut retirer ses grammes de la bobine.</li></ul>
+        <h2 id="s2">Sachez ce qui va manquer</h2>
+        <p>Donnez un seuil de réapprovisionnement à une bobine, ou utilisez le seuil de stock bas de l’atelier, qui est de 200 g sauf si vous le changez. Les bobines sous leur seuil sont listées ensemble.</p>
+        <figure class="cx-shot hc-shot"><img src="../../screenshots/help/spools-low-stock.webp" alt="L’inventaire avec l’alerte de stock bas" width="1440" height="940" loading="lazy" decoding="async"></figure>
+        <h2 id="s3">Apportez l’étagère que vous avez déjà</h2>
+        <ul class="hc-list"><li>Depuis Spoolman : Khayt copie vos bobines en une fois. Spoolman est seulement lu, jamais modifié.</li><li>Depuis un tableur : enregistrez-le en fichier CSV et importez vos bobines. Seule la colonne de la matière est obligatoire.</li><li>À la main, sur Mac, Windows, Linux ou iPhone. Sur l’iPhone, vous pouvez aussi scanner un code-barres ou une étiquette.</li></ul>
+        <p class="hc-more"><a href="../../help/spoolman/">Importer depuis Spoolman (en anglais) <span aria-hidden="true">→</span></a> &nbsp; <a href="../../help/csv/">Importer depuis un fichier CSV (en anglais) <span aria-hidden="true">→</span></a></p>
+        <h2 id="s4">Étiquettes, tags NFC et têtes d’impression</h2>
+        <ul class="hc-list"><li>Imprimez une étiquette QR pour une bobine. L’iPhone la scanne pour ouvrir la bobine.</li><li>L’iPhone peut écrire une bobine sur un tag NFC.</li><li>Liez une bobine à une tête de la machine ; une bobine n’est que dans une tête à la fois. Sur une Snapmaker U1, Khayt lit le tag RFID de la bobine.</li></ul>
+        <h2 id="s5">Une partie de tout l’atelier</h2>
+        <p>Les bobines sont une partie de Khayt, une app gratuite qui fait tourner un atelier d’impression 3D : devis, file de production, factures et paiements, sur votre propre Mac et iPhone, ou sous Windows et Linux. Votre atelier est gardé dans un fichier sur votre ordinateur, et Khayt n’a besoin d’aucun compte.</p>
+        <p class="hc-more"><a href="../../fr/3d-print-shop-software/">Tout ce que Khayt fait pour un atelier d’impression <span aria-hidden="true">→</span></a></p>
+      </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--paper-2);border-block:1px solid var(--line);text-align:center">
+  <div class="wrap">
+    <h2 class="h2">Mettez vos bobines dans Khayt</h2>
+    <p class="lede" style="margin-inline:auto">Téléchargement gratuit pour Mac, Windows et Linux. L’app iPhone est en bêta sur TestFlight.</p>
+    <p><a class="btn btn-accent btn-lg" href="../../#download">Télécharger Khayt, gratuit</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="../../" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+        <p>Le bureau de production des ateliers d’impression 3D : devis, file, facturation et inventaire, entièrement hors ligne.</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h2>Produit</h2>
+          <a href="../../#screens">Écrans</a>
+          <a href="../../#features">Fonctionnalités</a>
+          <a href="../../#beta">Cloud</a>
+          <a href="../../services.html">Tarifs</a>
+          <a href="../../blog/">Blog</a>
+          <a href="../../connectors/" data-i18n="foot.orca">Plugin OrcaSlicer</a>
+          <a href="../../fr/filament-inventory/" data-i18n="foot.inv">Inventaire de filament</a>
+          <a href="../../fr/3d-print-shop-software/" data-i18n="foot.soft">Logiciel pour atelier d’impression 3D</a>
+          <a href="../../fr/3d-print-pricing/" data-i18n="foot.price">Prix et devis</a>
+          <a href="../../fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures avec TVA</a>
+          <a href="../../help/">Centre d’aide</a>
+          <a href="../../#download">Télécharger</a>
+        </div>
+        <div class="foot-col">
+          <h2>Projet</h2>
+          <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">Versions</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">Communauté</a>
+          <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">Soutenir</a>
+          <a href="../../#open-source">Licence</a>
+          <a href="../../privacy/" data-i18n="foot.privacy">Confidentialité</a>
+          <a href="../../terms/" data-i18n="foot.terms">Conditions</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Fait avec ♥ pour la communauté de l’impression 3D · Conçu avec l’aide de l’IA</span>
+      <span>FSL-1.1-Apache-2.0 · © 2026 Khayt</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=c73853bdb2"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
+</body>
+</html>

@@ -46,7 +46,13 @@
     'foot.community':{ en: 'Community', ar: 'المجتمع' },
     'foot.license':  { en: 'License', ar: 'الرخصة' },
     'foot.sponsor':  { en: 'Sponsor', ar: 'ادعم المشروع' },
+    'foot.snowpod':  { en: 'real metal 3D printing', ar: 'طباعة بالمعدن الحقيقي' },
+    'foot.referral': { en: '(referral link)', ar: '(رابط إحالة)' },
     'foot.orca':     { en: 'OrcaSlicer plugin', ar: 'إضافة OrcaSlicer' },
+    'foot.inv':      { en: 'Filament inventory', ar: 'مخزون الخيط' },
+    'foot.soft':     { en: '3D print shop software', ar: 'برنامج لورش الطباعة ثلاثية الأبعاد' },
+    'foot.price':    { en: 'Pricing and quotes', ar: 'التسعير وعروض الأسعار' },
+    'foot.vat':      { en: 'VAT invoices', ar: 'الفواتير الضريبية' },
     'foot.help':     { en: 'Help centre', ar: 'مركز المساعدة' },
     'foot.privacy':  { en: 'Privacy', ar: 'الخصوصية' },
     'foot.terms':    { en: 'Terms', ar: 'الشروط' },
@@ -185,6 +191,18 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    // A page built in one language per URL (scripts/make-landing.js: the
+    // landing pages, in all nine) is already in its language, with its own
+    // language menu of plain links. Switching it here would put an English nav
+    // on the German page, so it gets the nav and nothing else. Remember the
+    // choice, so the en/ar pages a reader moves on to open in Arabic if they
+    // picked Arabic.
+    if (document.documentElement.hasAttribute('data-static-lang')) {
+      nav();
+      var own = document.documentElement.getAttribute('lang');
+      if (own === 'en' || own === 'ar') { try { localStorage.setItem(KEY, own); } catch (e) {} }
+      return;
+    }
     var saved = 'en';
     // A page marked data-lang-auto (the payment-return pages) is reached by a
     // shop's customer straight from a checkout, with no choice saved here yet,
