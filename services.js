@@ -249,6 +249,20 @@
   // The Arabic copy (make-ar-pages.js) starts in riyals; see curTouched below.
   V.INITIAL_AR = { cycle: 'monthly', cur: 'SAR' };
 
+  // A third language (/<code>/services.html, written by make-ar-pages.js): the
+  // { en, ar } pairs this file owns, and a way to give them that language from
+  // a map of English -> translation. /<code>/services-text.js puts the map on
+  // window before data.js; render.js does data.js's lists, this does ours.
+  V.pairs = function () { return [SENDS, BETA, window.PAGE_STRINGS]; };
+  V.localise = function (code, T) {
+    (function add(o) {
+      if (!o || typeof o !== 'object') return;
+      if (typeof o.en === 'string' && typeof o.ar === 'string') { o[code] = T[o.en] || o.en; return; }
+      for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) add(o[k]);
+    })(V.pairs());
+  };
+  if (window.KHAYT_T && window.KHAYT_T_LANG) V.localise(window.KHAYT_T_LANG, window.KHAYT_T);
+
   window.KHAYT_SERVICES = V;
 
   // In Node (prerender.js, make-ar-pages.js) the markup is all that is wanted.
@@ -262,7 +276,13 @@
   // are mostly Saudi shops, and the plans are priced in SAR at checkout.
   var curTouched = false;
 
-  function lang() { return document.documentElement.getAttribute('lang') === 'ar' ? 'ar' : 'en'; }
+  // The language copies (de, ja, …) are static: site.js never switches them,
+  // so their language is the one services-text.js named.
+  function lang() {
+    var root = document.documentElement;
+    if (root.getAttribute('lang') === 'ar') return 'ar';
+    return root.hasAttribute('data-static-lang') && window.KHAYT_T_LANG ? window.KHAYT_T_LANG : 'en';
+  }
 
   // Which service cards are showing their "this sends" panel. The switches are
   // a preview of the app's own switchboard and nothing more: this page has no

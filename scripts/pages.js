@@ -121,7 +121,6 @@ module.exports.localeOf = function localeOf(p) {
 // to ZATCA-in-Arabic-only (Turki, 12 Dec 2026), as it describes data sent.
 module.exports.EN_AR_LEGAL = new Set(["privacy/index.html", "terms/index.html"]);
 module.exports.EN_AR_BACKLOG = new Set([
-  'services.html',
   'blog/index.html',
   'blog/axiloop-referral.html',
   'blog/khayt-3-7.html',
@@ -136,6 +135,4 @@ module.exports.EN_AR_BACKLOG = new Set([
   'blog/snowpod-referral.html',
   'blog/version-4.html',
   'blog/what-the-cloud-sends.html',
-  'connectors/index.html',
-  'connectors/help/index.html'
 ]);
