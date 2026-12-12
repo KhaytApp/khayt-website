@@ -158,4 +158,7 @@ console.log('  4. The seven other languages, in the same PR. For each of de es f
 console.log('       node scripts/make-ar-pages.js --strings <code>');
 console.log('     lists the strings that language lacks; add them, translated, to');
 console.log('     scripts/page-text/<code>/blog.json. Translate faithfully: no new claims.');
-console.log('  5. node scripts/make-ar-pages.js && node scripts/stamp-sitemap.js && node scripts/check-site.js');
+console.log('  5. Rebuild in this order, then check:');
+console.log('       node scripts/stamp-posts.js && node scripts/make-feed.js && node scripts/prerender.js \\');
+console.log('       && node scripts/make-ar-pages.js && node scripts/color-scheme.js && node scripts/csp.js \\');
+console.log('       && node scripts/stamp-assets.js && node scripts/stamp-sitemap.js && node scripts/check-site.js');

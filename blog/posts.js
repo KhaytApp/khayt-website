@@ -109,16 +109,16 @@
     date: '2026-12-03',
     tag: { en: 'Release', ar: 'إصدار' },
     t: {
-      en: 'Khayt for OrcaSlicer: slice, and it is in your inbox',
-      ar: 'خيط لبرنامج OrcaSlicer: قطّع، فيصل الملف إلى صندوقك'
+      en: 'Khayt for OrcaSlicer: export or send, it is in your inbox',
+      ar: 'خيط لبرنامج OrcaSlicer: صدّر أو أرسل، فيصل الملف إلى صندوقك'
     },
     d: {
-      en: 'A plugin for OrcaSlicer sends the plate you just sliced straight to Khayt, with its print time and grams, and shows your queue in a tab. It pairs on your own network, on Mac, Windows and Linux, and never sees a customer.',
-      ar: 'إضافة لبرنامج OrcaSlicer ترسل اللوح الذي قطّعته للتو مباشرة إلى خيط، مع مدة الطباعة والغرامات، وتعرض قائمة طلباتك في تبويب. تقترن عبر شبكتك أنت، على ماك وويندوز ولينكس، ولا ترى أي عميل أبداً.'
+      en: 'A plugin for OrcaSlicer sends the plate you export or send straight to Khayt, with its print time and grams, and shows your queue in a tab. It pairs on your own network, on Mac, Windows and Linux, and never sees a customer.',
+      ar: 'إضافة لبرنامج OrcaSlicer ترسل اللوح الذي تصدّره أو ترسله مباشرة إلى خيط، مع مدة الطباعة والغرامات، وتعرض قائمة طلباتك في تبويب. تقترن عبر شبكتك أنت، على ماك وويندوز ولينكس، ولا ترى أي عميل أبداً.'
     },
     m: {
-      en: 'Khayt for OrcaSlicer sends the plate you sliced straight to your shop’s inbox and shows your queue in a tab. It pairs on your own network.',
-      ar: 'خيط لبرنامج OrcaSlicer يرسل اللوح الذي قطّعته مباشرة إلى صندوق ورشتك، ويعرض قائمة طلباتك في تبويب. ويقترن عبر شبكتك أنت.'
+      en: 'Khayt for OrcaSlicer sends the plate you export or send straight to your shop’s inbox and shows your queue in a tab. It pairs on your own network.',
+      ar: 'خيط لبرنامج OrcaSlicer يرسل اللوح الذي تصدّره أو ترسله مباشرة إلى صندوق ورشتك، ويعرض قائمة طلباتك في تبويب. ويقترن عبر شبكتك أنت.'
     }
   },
   {
