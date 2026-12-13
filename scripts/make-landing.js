@@ -96,8 +96,8 @@ function page(slug, loc) {
   const menu = LOCALES.map(l => `<li><a href="${up}${l.code === 'en' ? '' : l.code + '/'}${slug}/" hreflang="${l.hreflang}" lang="${l.hreflang}"${l.code === L ? ' aria-current="page"' : ''}>${esc(l.name)}</a></li>`).join('');
   const ogImg = ar ? 'og-image-ar.png' : 'og-image.png';
   const ogAlt = ar
-    ? 'خيط، «مكتب واحد يدير الورشة كلها»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، ومصدره متاح، لماك وآيفون وويندوز ولينكس.'
-    : 'Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.';
+    ? 'خيط، «مكتب واحد يدير الورشة كلها»: نافذة «الطلبات» بجانب الشعار — مجاني، ومصدره متاح، لماك وآيفون وويندوز ولينكس.'
+    : 'Khayt, “One desk runs the whole shop”: the Jobs window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.';
   // The same six links, keyed the same way, as every other page's nav
   // (check-site compares them). site.js leaves the words alone on these pages.
   const svc0 = ar ? up + 'ar/services.html' : up + 'services.html';
