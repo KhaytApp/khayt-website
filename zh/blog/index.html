@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=2f7c71f38d">
+<link rel="stylesheet" href="/styles.css?v=65b6c851b1">
 </head>
 <body class="page">
 
@@ -56,11 +56,10 @@
   <div class="nav-in">
     <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/zh/#screens" data-i18n="nav.screens">界面</a>
-      <a href="/zh/#modes" data-i18n="nav.modes">模式</a>
       <a href="/zh/#features" data-i18n="nav.features">功能</a>
-      <a href="/zh/#languages" data-i18n="nav.languages">语言</a>
+      <a href="/zh/#platforms" data-i18n="nav.platforms">平台</a>
       <a href="/zh/services.html" data-i18n="nav.services">价格</a>
+      <a href="/zh/help/" data-i18n="nav.help">帮助</a>
       <a href="/zh/blog/" class="here" aria-current="page" data-i18n="nav.blog">博客</a>
       <a href="/zh/#download" data-i18n="nav.download">下载</a>
     </nav>
@@ -109,9 +108,7 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">产品</h2>
-          <a href="/zh/#screens" data-i18n="nav.screens">界面</a>
           <a href="/zh/#features" data-i18n="nav.features">功能</a>
-          <a href="/zh/#beta" data-i18n="nav.beta">云服务</a>
           <a href="/zh/services.html" data-i18n="nav.services">价格</a>
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
@@ -131,7 +128,7 @@
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">真正的金属 3D 打印</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
           <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
-          <a href="/zh/#open-source" data-i18n="foot.license">许可证</a>
+          <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">许可证</a>
           <a href="/privacy/" data-i18n="foot.privacy">隐私</a>
           <a href="/terms/" data-i18n="foot.terms">条款</a>
         </div>
@@ -177,7 +174,7 @@
   document.addEventListener('khayt:lang', render);
 })();
 </script>
-<script src="/site.js?v=63639d8448"></script>
+<script src="/site.js?v=1e7e8de0ed"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

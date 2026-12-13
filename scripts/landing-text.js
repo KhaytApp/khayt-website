@@ -27,7 +27,7 @@ const LOCALES = [
 // The nav and footer, which on the en/ar pages come from site.js's dictionary.
 const CHROME = {
   en: {
-    brand: 'Khayt', modes: 'Modes', languages: 'Languages', screens: 'Screens', features: 'Features', pricing: 'Pricing', blog: 'Blog', download: 'Download',
+    brand: 'Khayt', modes: 'Modes', languages: 'Languages', screens: 'Screens', features: 'Features', platforms: 'Platforms', helpNav: 'Help', pricing: 'Pricing', blog: 'Blog', download: 'Download',
     help: 'Help centre', cloud: 'Cloud', orca: 'OrcaSlicer plugin', menu: 'Menu', language: 'Language',
     product: 'Product', project: 'Project', releases: 'Releases', community: 'Community', sponsor: 'Sponsor',
     license: 'License', privacy: 'Privacy', terms: 'Terms', referral: '(referral link)', snowpod: 'real metal 3D printing',

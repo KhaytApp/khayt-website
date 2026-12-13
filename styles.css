@@ -2176,3 +2176,136 @@ body:is(.home, .page) .nav .lang-menu > summary { color: var(--on-dark-soft); bo
    uso de la impresora se convierte en tu coste"), and a .btn never wraps: on a phone the Spanish, French and
    German pricing pages scrolled sideways by up to 64px. These may wrap, inside the column. */
 .hc-ctas .btn { white-space: normal; max-inline-size: 100%; }
+
+/* ===== HOME, as approved 13 Dec 2026 (Figma gOsfKt1QtHxY5GCUhJ3Rsm, node 147:828) =====
+   Hero, three proof blocks, platforms, three questions, "Which computer?".
+   Colours are the tokens above, so the dark scheme follows them. */
+
+/* The referral banner as a thin strip: one line on a computer, two on a phone,
+   so the headline and the download button are both on a phone's first screen.
+   Overrides the tall layout in the TEMPORARY block above. */
+body.home .ref-banner { padding-top: calc(var(--nav-h, 64px) + 4px); padding-bottom: 2px; }
+body.home .ref-track { border-radius: 12px; }
+body.home .ref-link { min-block-size: 0; block-size: 44px; gap: 12px; padding: 0 16px; border-radius: 12px; }
+body.home .ref-art { display: none; }
+body.home .ref-text { display: flex; align-items: center; gap: 12px; flex-wrap: nowrap; min-width: 0; }
+body.home .ref-head { flex-wrap: nowrap; gap: 10px; flex: none; }
+body.home .ref-name { font: 700 15px/1.2 var(--font-display); letter-spacing: 0; }
+body.home .ref-pill { padding: 2px 8px; font-size: 10.5px; }
+body.home .ref-tag { order: -1; flex: none; padding: 1px 6px; font-size: 10.5px; }
+body[dir="rtl"].home .ref-pill, body[dir="rtl"].home .ref-tag { font-size: 12px; }
+body.home .ref-desc { flex: 1; min-width: 0; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.home .ref-go { flex: none; font-size: 13.5px; }
+body.home .ref-bar { min-block-size: 30px; }
+body.home .ref-disc { font-size: 12px; }
+body.home .ref-dot { inline-size: 20px; block-size: 20px; }
+body.home .ref-pause { inline-size: 26px; block-size: 26px; }
+@media (max-width: 900px) {
+  body.home .ref-link { padding: 0 12px; }
+  body.home .ref-desc { display: none; }
+}
+@media (max-width: 640px) {
+  body.home .ref-link { display: flex; block-size: 40px; min-block-size: 0; padding: 0 12px; }
+  body.home .ref-text { display: flex; }
+  body.home .ref-head { flex-direction: row; align-items: center; }
+  body.home .ref-tag { display: none; }
+  body.home .ref-go { margin-inline-start: auto; font-size: 13px; }
+  body.home .ref-bar { align-items: center; padding-top: 0; min-block-size: 28px; }
+  body.home .ref-disc { font-size: 11.5px; }
+}
+
+/* ---- hero ---- */
+.hero .hero-tag { margin-bottom: 0; }
+.hero-meta { margin-top: 14px; font-size: 13.5px; color: var(--on-dark-soft); }
+.hero-all { margin-top: 10px; font-size: 14.5px; font-weight: 600; }
+.hero-all a { color: var(--on-dark); text-decoration: underline; text-decoration-color: rgba(255,255,255,0.35); text-underline-offset: 4px; }
+.hero-all a:hover { text-decoration-color: var(--thread); }
+.hero-r { padding-bottom: 40px; }
+
+/* ---- proof: money, jobs, invoices ---- */
+.proof .h2 { margin-top: 16px; max-width: 18ch; }
+body[dir="rtl"] .proof .h2 { max-width: none; }
+.proof-row { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 80px); align-items: center; margin-top: clamp(48px, 7vw, 96px); }
+.proof-flip .proof-text { order: 2; }
+.proof-k { display: flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 12.5px; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--brand-ink); }
+body[dir="rtl"] .proof-k { font-family: var(--font-ar); letter-spacing: 0; font-size: 14px; }
+.proof-n { font-family: var(--font-mono); color: var(--muted); }
+.proof-text h3 { font: 800 clamp(26px, 3vw, 36px)/1.1 var(--font-display); letter-spacing: -0.02em; margin-top: 14px; color: var(--ink); text-wrap: balance; }
+body[dir="rtl"] .proof-text h3 { font-family: var(--font-ar); font-weight: 700; letter-spacing: 0; line-height: 1.35; }
+.proof-text > p:not(.proof-k) { margin-top: 14px; font-size: 17px; line-height: 1.6; color: var(--ink-soft); max-width: calc(46 * var(--ch)); text-wrap: pretty; }
+.proof-go { display: inline-flex; gap: 6px; margin-top: 18px; font-weight: 600; font-size: 15px; color: var(--brand-2); }
+.proof-go:hover span:first-child { text-decoration: underline; text-underline-offset: 3px; }
+.proof-pic.frame { box-shadow: var(--shadow-lg); }
+.proof-pic.flip-wrap { max-width: 520px; justify-self: center; inline-size: 100%; }
+@media (max-width: 900px) {
+  .proof-row { grid-template-columns: 1fr; gap: 24px; }
+  .proof-flip .proof-text { order: 0; }
+}
+
+/* ---- platforms ---- */
+.plats { background: var(--paper-2); border-block: 1px solid var(--line); text-align: center; }
+.plats .h2 { margin: 16px auto 0; }
+.plats .eyebrow { justify-content: center; }
+.plat-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 48px; text-align: start; }
+.plat-card { display: grid; align-content: start; gap: 10px; padding: 28px; border-radius: 18px; background: var(--card);
+  border: 1px solid var(--line); color: var(--ink); transition: box-shadow .2s, border-color .2s, transform .12s; }
+.plat-card:hover { box-shadow: var(--shadow-md); border-color: var(--muted); }
+.plat-card:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.plat-card.is-start { border: 2px solid var(--brand); padding: 27px; }
+.plat-top { display: flex; align-items: center; justify-content: space-between; color: var(--brand-ink); margin-bottom: 6px; }
+.plat-start { padding: 3px 10px; border-radius: 999px; background: var(--callout); color: var(--callout-ink);
+  font: 600 11px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+body[dir="rtl"] .plat-start { font: 700 12.5px/1.4 var(--font-ar); letter-spacing: 0; }
+.plat-t { font: 800 22px/1.2 var(--font-display); letter-spacing: -0.01em; }
+body[dir="rtl"] .plat-t { font-family: var(--font-ar); font-weight: 700; letter-spacing: 0; }
+.plat-d { font-size: 15.5px; line-height: 1.55; color: var(--ink-soft); }
+.plat-m { font-size: 13px; color: var(--muted); }
+@media (max-width: 900px) { .plat-cards { grid-template-columns: 1fr; } }
+
+/* ---- questions ---- */
+.faq-in { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: clamp(28px, 6vw, 96px); align-items: start; }
+.faq-head .h2 { margin-top: 16px; }
+.faq-in .faq-list { margin-top: 0; max-width: none; }
+@media (max-width: 900px) { .faq-in { grid-template-columns: 1fr; } }
+
+/* ---- download: which computer? ---- */
+.dl-headline { text-align: center; }
+.dl-headline .eyebrow { justify-content: center; }
+.dl-headline .h2 { margin-top: 16px; }
+.dl-headline .lede { margin: 16px auto 0; }
+.dl-pick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 40px; text-align: start; }
+.dl-pc { display: flex; flex-direction: column; gap: 18px; padding: 24px; border-radius: 16px; scroll-margin-top: 100px;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14); }
+.dl-pc.is-lead { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 30px 34px; background: rgba(255,255,255,0.08); border: 2px solid var(--brand); }
+.dl-pc-text { display: grid; gap: 6px; min-width: 0; }
+.dl-pc h3 { font: 800 21px/1.2 var(--font-display); color: var(--on-dark); }
+.dl-pc.is-lead h3 { font-size: clamp(24px, 3vw, 32px); }
+body[dir="rtl"] .dl-pc h3 { font-family: var(--font-ar); font-weight: 700; }
+.dl-pc-m { font-size: 13.5px; color: var(--on-dark-soft); }
+.dl-you { display: none; font: 600 12px/1.4 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--thread); }
+body[dir="rtl"] .dl-you { font: 700 13px/1.4 var(--font-ar); letter-spacing: 0; }
+.dl-pc.is-you .dl-you { display: block; }
+.dl-pc-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.dl-pc.is-lead .dl-pc-btns { margin-top: 0; flex: none; }
+.dl .btn { border-radius: 999px; white-space: normal; }
+.dl .btn-primary { background: var(--brand); color: var(--on-brand); box-shadow: 0 10px 30px rgba(33,109,202,0.4); }
+.dl .btn-primary:hover { background: #2b7ad8; }
+.btn-dl { background: transparent; color: var(--on-dark); border-color: rgba(255,255,255,0.32); }
+.btn-dl:hover { border-color: var(--on-dark); }
+.dl :is(.btn, .plat-card):focus-visible { outline: 2px solid var(--thread); outline-offset: 2px; }
+.dl-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 28px; font-size: 14px; color: var(--on-dark-soft); }
+.dl-links a { color: #9cc2f2; }
+.dl-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .dl-pick { grid-template-columns: 1fr; }
+  .dl-pc.is-lead { flex-direction: column; align-items: stretch; padding: 24px; }
+  .dl-pc.is-lead .btn-primary { justify-content: center; }
+}
+/* The invoice card sat on navy before; on the proof block's paper its header takes the paper's colours. */
+.proof .flip-head .lab { color: var(--muted); }
+.proof .flip-switch { background: var(--paper-2); border-color: var(--line); }
+.proof .flip-switch button:not(.on) { color: var(--ink-soft); }
+/* The flipped row keeps the picture in the wide column. */
+@media (min-width: 901px) { .proof-flip { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); } }

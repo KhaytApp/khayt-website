@@ -98,12 +98,13 @@ function page(slug, loc) {
   const ogAlt = ar
     ? 'خيط، «مكتب واحد يدير الورشة كلها»: نافذة قائمة الإنتاج بجانب الشعار — مجاني، ومصدره متاح، لماك وآيفون وويندوز ولينكس.'
     : 'Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.';
-  // The same seven links, keyed the same way, as every other page's nav
+  // The same six links, keyed the same way, as every other page's nav
   // (check-site compares them). site.js leaves the words alone on these pages.
   const svc0 = ar ? up + 'ar/services.html' : up + 'services.html';
   const blog0 = ar ? up + 'ar/blog/' : up + 'blog/';
-  const nav = [['screens', home + '#screens', c.screens], ['modes', home + '#modes', c.modes], ['features', home + '#features', c.features],
-    ['languages', home + '#languages', c.languages], ['services', svc0, c.pricing], ['blog', blog0, c.blog], ['download', home + '#download', c.download]]
+  const help0 = ar ? up + 'ar/help/' : up + 'help/';
+  const nav = [['features', home + '#features', c.features], ['platforms', home + '#platforms', c.platforms],
+    ['services', svc0, c.pricing], ['help', help0, c.helpNav], ['blog', blog0, c.blog], ['download', home + '#download', c.download]]
     .map(([k, h, t]) => `      <a href="${h}" data-i18n="nav.${k}">${esc(t)}</a>`).join('\n');
   const svc = ar ? up + 'ar/services.html' : up + 'services.html';
   const blog = ar ? up + 'ar/blog/' : up + 'blog/';
@@ -195,9 +196,7 @@ ${sections}      </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2>${esc(c.product)}</h2>
-          <a href="${home}#screens">${esc(c.screens)}</a>
           <a href="${home}#features">${esc(c.features)}</a>
-          <a href="${home}#beta">${esc(c.cloud)}</a>
           <a href="${svc}">${esc(c.pricing)}</a>
           <a href="${blog}">${esc(c.blog)}</a>
           <a href="${ar ? up + 'ar/connectors/' : up + 'connectors/'}" data-i18n="foot.orca">${esc(c.orca)}</a>
@@ -211,7 +210,7 @@ ${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s
           <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">${esc(c.releases)}</a>
           <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">${esc(c.community)}</a>
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">${esc(c.sponsor)}</a>
-          <a href="${home}#open-source">${esc(c.license)}</a>
+          <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener">${esc(c.license)}</a>
           <a href="${ar ? up + 'ar/privacy/' : up + 'privacy/'}" data-i18n="foot.privacy">${esc(c.privacy)}</a>
           <a href="${ar ? up + 'ar/terms/' : up + 'terms/'}" data-i18n="foot.terms">${esc(c.terms)}</a>
         </div>

@@ -152,14 +152,7 @@ function build(code) {
 
   // The prerendered blocks, in this language.
   const blocks = {
-    faqLd: () => RENDER.faqLd([1, 2, 3, 4, 5, 6, 7].map(n => [tr('faq.q' + n), tr('faq.a' + n)]), loc.hreflang === 'ar' ? 'ar' : loc.hreflang),
-    featGrid: () => RENDER.features(DATA.features, code),
-    flowSteps: () => RENDER.flow(DATA.flow, code),
-    betaGrid: () => RENDER.cloud(DATA.cloud, code, tr('beta.pill')),
-    modesTable: () => RENDER.modesTable(DATA.modes, code, {
-      simple: tr('modes.sim.pill'), professional: tr('modes.pro.pill'), caption: tr('modes.cmp.caption'),
-      featcol: tr('modes.cmp.featcol'), yes: tr('modes.cmp.yes'), no: tr('modes.cmp.no')
-    })
+    faqLd: () => RENDER.faqLd([1, 2, 3].map(n => [tr('fq.q' + n), tr('fq.a' + n)]), loc.hreflang === 'ar' ? 'ar' : loc.hreflang)
   };
   for (const [id, fn] of Object.entries(blocks)) {
     const a = `<!-- PRERENDER:${id}:START -->`, b = `<!-- PRERENDER:${id}:END -->`;
@@ -178,6 +171,7 @@ function build(code) {
   });
   html = html.replace(/<img\b[^>]*\bdata-shot="([^"]+)"[^>]*>/g, (tag, base) => {
     const key = (tag.match(/\bdata-alt="([^"]+)"/) || [])[1];
+    if (isAr) base = (tag.match(/\bdata-shot-ar="([^"]+)"/) || [])[1] || base;
     return tag.replace(/\bsrc="[^"]*"/, `src="${base}-${sl}.png"`)
       .replace(/\balt="[^"]*"/, key ? `alt="${attr(tr(key))}"` : '$&');
   });
@@ -185,6 +179,8 @@ function build(code) {
     html = html.replace(/(<source\b[^>]*\bsrcset=")screenshots\/iphone\/([a-z]+)-([a-z]+)-en-/g, '$1screenshots/iphone/$2-$3-ar-')
       .replace(/screenshots\/iphone\/([a-z]+)-([a-z]+)-en(-\d+w)?\.(webp|png)/g, 'screenshots/iphone/$1-$2-ar$3.$4');
     html = html.replace(/(screenshots\/desktop\/analytics-(?:simple|professional))-en(-\d+w)?\.webp/g, '$1-ar$2.webp');
+    html = html.replace(/(screenshots\/mac\/calculator)-en(-\d+w)?\.webp/g, '$1-ar$2.webp');
+    html = html.replace(/screenshots\/mac\/queue-en(-\d+w)?\.webp/g, 'screenshots/mac/orders-ar$1.webp');
     // Policy links: the Arabic section. An -en anchor opens /privacy in English.
     html = html.replace(/(href="[^"]*(?:privacy|terms)\/#[a-z-]+)-en"/g, '$1-ar"');
   }
@@ -194,17 +190,6 @@ function build(code) {
       tag => (isAr ? tag.replace(/(screenshots\/mac\/demo|video\/mac-demo)-en/g, '$1-ar') : tag)
         .replace(/\balt="[^"]*"/, () => `alt="${attr(tr('hero.vid'))}"`), '#' + id);
   }
-  const galAlt = tr('gal.alt').replace('{p}', inLang(platName.mac)).replace('{n}', inLang(screens.queue.mac.name));
-  for (const id of ['galSrc', 'galImg']) {
-    html = one(html, new RegExp(`<(?:source|img)\\b[^>]*\\bid="${id}"[^>]*>`, 'g'),
-      tag => (isAr ? tag.replace(/screenshots\/mac\/queue-en/g, 'screenshots/mac/queue-ar') : tag)
-        .replace(/\balt="[^"]*"/, () => `alt="${attr(galAlt)}"`), '#' + id);
-  }
-
-  // The gallery caption, which paintCaption() fills from SCREENS, not DICT.
-  html = one(html, /(<h3 id="capTitle">)[^<]*(<\/h3>)/g, (m, a, b) => a + esc(inLang(screens.queue.cap)) + b, '#capTitle');
-  html = one(html, /(<p id="capText">)[^<]*(<\/p>)/g, (m, a, b) => a + esc(inLang((screens.queue.mac && screens.queue.mac.text) || screens.queue.text)) + b, '#capText');
-
   // Head and document.
   html = one(html, /<html lang="en">/g, () => `<html lang="${loc.hreflang}"${isAr ? ' dir="rtl"' : ''}>`, '<html>');
   if (isAr) html = one(html, /<body class="home">/g, () => '<body class="home" dir="rtl">', '<body>');
