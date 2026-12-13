@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=2f7c71f38d">
+<link rel="stylesheet" href="/styles.css?v=65b6c851b1">
 </head>
 <body class="page">
 
@@ -56,11 +56,10 @@
   <div class="nav-in">
     <a href="/ja/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/ja/#screens" data-i18n="nav.screens">画面</a>
-      <a href="/ja/#modes" data-i18n="nav.modes">モード</a>
       <a href="/ja/#features" data-i18n="nav.features">機能</a>
-      <a href="/ja/#languages" data-i18n="nav.languages">言語</a>
+      <a href="/ja/#platforms" data-i18n="nav.platforms">対応環境</a>
       <a href="/ja/services.html" data-i18n="nav.services">料金</a>
+      <a href="/ja/help/" data-i18n="nav.help">ヘルプ</a>
       <a href="/ja/blog/" data-i18n="nav.blog">ブログ</a>
       <a href="/ja/#download" data-i18n="nav.download">ダウンロード</a>
     </nav>
@@ -125,9 +124,7 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">製品</h2>
-          <a href="/ja/#screens" data-i18n="nav.screens">画面</a>
           <a href="/ja/#features" data-i18n="nav.features">機能</a>
-          <a href="/ja/#beta" data-i18n="nav.beta">クラウド</a>
           <a href="/ja/services.html" data-i18n="nav.services">料金</a>
           <a href="/ja/blog/" data-i18n="nav.blog">ブログ</a>
           <a href="/ja/connectors/" data-i18n="foot.orca">OrcaSlicer プラグイン</a>
@@ -147,7 +144,7 @@
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">本物の金属で3Dプリント</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（紹介リンク）</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（紹介リンク）</small></a>
           <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（紹介リンク）</small></a>
-          <a href="/ja/#open-source" data-i18n="foot.license">ライセンス</a>
+          <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">ライセンス</a>
           <a href="/privacy/" data-i18n="foot.privacy">プライバシー</a>
           <a href="/terms/" data-i18n="foot.terms">利用規約</a>
         </div>
@@ -160,7 +157,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=63639d8448"></script>
+<script src="/site.js?v=1e7e8de0ed"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

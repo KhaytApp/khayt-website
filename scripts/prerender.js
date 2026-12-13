@@ -70,18 +70,7 @@ function dictEn(key, file = 'app.js') {
 const PAGES = {};
 
 PAGES['index.html'] = {
-  faqLd: () => RENDER.faqLd([1, 2, 3, 4, 5, 6, 7].map(n => [dictEn('faq.q' + n), dictEn('faq.a' + n)]), 'en'),
-  featGrid: () => RENDER.features(DATA.features, 'en'),
-  flowSteps: () => RENDER.flow(DATA.flow, 'en'),
-  betaGrid: () => RENDER.cloud(DATA.cloud, 'en', dictEn('beta.pill')),
-  modesTable: () => RENDER.modesTable(DATA.modes, 'en', {
-    simple: dictEn('modes.sim.pill'),
-    professional: dictEn('modes.pro.pill'),
-    caption: dictEn('modes.cmp.caption'),
-    featcol: dictEn('modes.cmp.featcol'),
-    yes: dictEn('modes.cmp.yes'),
-    no: dictEn('modes.cmp.no')
-  })
+  faqLd: () => RENDER.faqLd([1, 2, 3].map(n => [dictEn('fq.q' + n), dictEn('fq.a' + n)]), 'en')
 };
 
 PAGES['blog/index.html'] = {

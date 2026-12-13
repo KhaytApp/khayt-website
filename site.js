@@ -29,6 +29,8 @@
     'nav.languages': { en: 'Languages', ar: 'اللغات' },
     'nav.services':  { en: 'Pricing', ar: 'الأسعار' },
     'nav.blog':      { en: 'Blog', ar: 'المدوّنة' },
+    'nav.platforms': { en: 'Platforms', ar: 'الأجهزة' },
+    'nav.help':      { en: 'Help', ar: 'المساعدة' },
     'nav.download':  { en: 'Download', ar: 'تحميل' },
     'nav.menu':      { en: 'Menu', ar: 'القائمة' },
     'sv.seg.cycle':  { en: 'Billing period', ar: 'فترة الفوترة' },
@@ -75,13 +77,13 @@
   var NINE = ['en', 'ar', 'de', 'es', 'fr', 'ja', 'pt-br', 'tr', 'zh'];
   var HREFLANG = { 'pt-br': 'pt-BR', zh: 'zh-Hans' };
   var MORE = {
-    de: { 'nav.screens': 'Ansichten', 'nav.modes': 'Betriebsarten', 'nav.features': 'Funktionen', 'nav.languages': 'Sprachen', 'nav.services': 'Preise', 'nav.blog': 'Blog', 'nav.download': 'Download', 'nav.menu': 'Menü', 'a11y.skip': 'Zum Inhalt springen', 'a11y.language': 'Sprache', 'foot.made': 'Mit ♥ für die 3D-Druck-Community gemacht · Mit Hilfe von KI gebaut' },
-    es: { 'nav.screens': 'Pantallas', 'nav.modes': 'Modos', 'nav.features': 'Funciones', 'nav.languages': 'Idiomas', 'nav.services': 'Precios', 'nav.blog': 'Blog', 'nav.download': 'Descargar', 'nav.menu': 'Menú', 'a11y.skip': 'Saltar al contenido', 'a11y.language': 'Idioma', 'foot.made': 'Hecho con ♥ para la comunidad de la impresión 3D · Creado con ayuda de IA' },
-    fr: { 'nav.screens': 'Écrans', 'nav.modes': 'Modes', 'nav.features': 'Fonctionnalités', 'nav.languages': 'Langues', 'nav.services': 'Tarifs', 'nav.blog': 'Blog', 'nav.download': 'Télécharger', 'nav.menu': 'Menu', 'a11y.skip': 'Aller au contenu', 'a11y.language': 'Langue', 'foot.made': 'Fait avec ♥ pour la communauté de l’impression 3D · Conçu avec l’aide de l’IA' },
-    ja: { 'nav.screens': '画面', 'nav.modes': 'モード', 'nav.features': '機能', 'nav.languages': '言語', 'nav.services': '料金', 'nav.blog': 'ブログ', 'nav.download': 'ダウンロード', 'nav.menu': 'メニュー', 'a11y.skip': '本文へスキップ', 'a11y.language': '言語', 'foot.made': '3Dプリントのコミュニティのために ♥ を込めて · AIの助けを借りて開発' },
-    'pt-br': { 'nav.screens': 'Telas', 'nav.modes': 'Modos', 'nav.features': 'Recursos', 'nav.languages': 'Idiomas', 'nav.services': 'Preços', 'nav.blog': 'Blog', 'nav.download': 'Baixar', 'nav.menu': 'Menu', 'a11y.skip': 'Pular para o conteúdo', 'a11y.language': 'Idioma', 'foot.made': 'Feito com ♥ para a comunidade de impressão 3D · Construído com a ajuda de IA' },
-    tr: { 'nav.screens': 'Ekranlar', 'nav.modes': 'Modlar', 'nav.features': 'Özellikler', 'nav.languages': 'Diller', 'nav.services': 'Fiyatlar', 'nav.blog': 'Blog', 'nav.download': 'İndir', 'nav.menu': 'Menü', 'a11y.skip': 'İçeriğe geç', 'a11y.language': 'Dil', 'foot.made': '3D baskı topluluğu için ♥ ile yapıldı · Yapay zekâ yardımıyla geliştirildi' },
-    zh: { 'nav.screens': '界面', 'nav.modes': '模式', 'nav.features': '功能', 'nav.languages': '语言', 'nav.services': '价格', 'nav.blog': '博客', 'nav.download': '下载', 'nav.menu': '菜单', 'a11y.skip': '跳到内容', 'a11y.language': '语言', 'foot.made': '为 3D 打印社区用 ♥ 打造 · 借助 AI 构建' }
+    de: { 'nav.platforms': 'Plattformen', 'nav.help': 'Hilfe', 'nav.screens': 'Ansichten', 'nav.modes': 'Betriebsarten', 'nav.features': 'Funktionen', 'nav.languages': 'Sprachen', 'nav.services': 'Preise', 'nav.blog': 'Blog', 'nav.download': 'Download', 'nav.menu': 'Menü', 'a11y.skip': 'Zum Inhalt springen', 'a11y.language': 'Sprache', 'foot.made': 'Mit ♥ für die 3D-Druck-Community gemacht · Mit Hilfe von KI gebaut' },
+    es: { 'nav.platforms': 'Plataformas', 'nav.help': 'Ayuda', 'nav.screens': 'Pantallas', 'nav.modes': 'Modos', 'nav.features': 'Funciones', 'nav.languages': 'Idiomas', 'nav.services': 'Precios', 'nav.blog': 'Blog', 'nav.download': 'Descargar', 'nav.menu': 'Menú', 'a11y.skip': 'Saltar al contenido', 'a11y.language': 'Idioma', 'foot.made': 'Hecho con ♥ para la comunidad de la impresión 3D · Creado con ayuda de IA' },
+    fr: { 'nav.platforms': 'Plateformes', 'nav.help': 'Aide', 'nav.screens': 'Écrans', 'nav.modes': 'Modes', 'nav.features': 'Fonctionnalités', 'nav.languages': 'Langues', 'nav.services': 'Tarifs', 'nav.blog': 'Blog', 'nav.download': 'Télécharger', 'nav.menu': 'Menu', 'a11y.skip': 'Aller au contenu', 'a11y.language': 'Langue', 'foot.made': 'Fait avec ♥ pour la communauté de l’impression 3D · Conçu avec l’aide de l’IA' },
+    ja: { 'nav.platforms': '対応環境', 'nav.help': 'ヘルプ', 'nav.screens': '画面', 'nav.modes': 'モード', 'nav.features': '機能', 'nav.languages': '言語', 'nav.services': '料金', 'nav.blog': 'ブログ', 'nav.download': 'ダウンロード', 'nav.menu': 'メニュー', 'a11y.skip': '本文へスキップ', 'a11y.language': '言語', 'foot.made': '3Dプリントのコミュニティのために ♥ を込めて · AIの助けを借りて開発' },
+    'pt-br': { 'nav.platforms': 'Plataformas', 'nav.help': 'Ajuda', 'nav.screens': 'Telas', 'nav.modes': 'Modos', 'nav.features': 'Recursos', 'nav.languages': 'Idiomas', 'nav.services': 'Preços', 'nav.blog': 'Blog', 'nav.download': 'Baixar', 'nav.menu': 'Menu', 'a11y.skip': 'Pular para o conteúdo', 'a11y.language': 'Idioma', 'foot.made': 'Feito com ♥ para a comunidade de impressão 3D · Construído com a ajuda de IA' },
+    tr: { 'nav.platforms': 'Platformlar', 'nav.help': 'Yardım', 'nav.screens': 'Ekranlar', 'nav.modes': 'Modlar', 'nav.features': 'Özellikler', 'nav.languages': 'Diller', 'nav.services': 'Fiyatlar', 'nav.blog': 'Blog', 'nav.download': 'İndir', 'nav.menu': 'Menü', 'a11y.skip': 'İçeriğe geç', 'a11y.language': 'Dil', 'foot.made': '3D baskı topluluğu için ♥ ile yapıldı · Yapay zekâ yardımıyla geliştirildi' },
+    zh: { 'nav.platforms': '平台', 'nav.help': '帮助', 'nav.screens': '界面', 'nav.modes': '模式', 'nav.features': '功能', 'nav.languages': '语言', 'nav.services': '价格', 'nav.blog': '博客', 'nav.download': '下载', 'nav.menu': '菜单', 'a11y.skip': '跳到内容', 'a11y.language': '语言', 'foot.made': '为 3D 打印社区用 ♥ 打造 · 借助 AI 构建' }
   };
   var nine = document.documentElement.hasAttribute('data-langs');
 

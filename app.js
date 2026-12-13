@@ -15,6 +15,52 @@
     'nav.download':  { en: 'Download', ar: 'تحميل' },
     'nav.services':  { en: 'Pricing', ar: 'الأسعار' },
     'nav.blog':      { en: 'Blog', ar: 'المدوّنة' },
+    'plat.macapp': { en: 'Khayt for Mac', ar: 'خيط لماك' },
+    'nav.platforms': { en: 'Platforms', ar: 'الأجهزة' },
+    'nav.help': { en: 'Help', ar: 'المساعدة' },
+    'hero.eye': { en: 'Free · Source available · No account', ar: 'مجاني · المصدر متاح · بلا حساب' },
+    'hero.lede': { en: 'Quotes, jobs, invoices and filament for 3D print shops. On your Mac, with your iPhone beside it.', ar: 'عروض الأسعار والطلبات والفواتير ومخزون الخيوط لورش الطباعة ثلاثية الأبعاد. على ماك، وآيفونك إلى جانبه.' },
+    'hero.meta.mac': { en: 'macOS 26 or later · Apple silicon · beta', ar: 'macOS 26 أو أحدث · معالجات آبل · تجريبي' },
+    'hero.meta.win': { en: 'Windows 10 or 11 · x64', ar: 'ويندوز 10 أو 11 · x64' },
+    'hero.meta.linux': { en: 'AppImage or .deb · x64', ar: 'AppImage أو ‎.deb · x64' },
+    'hero.meta.ios': { en: 'Beta on TestFlight · iOS 27 or later', ar: 'تجريبي عبر TestFlight · iOS 27 أو أحدث' },
+    'hero.meta.other': { en: 'For Mac, Windows, Linux and iPhone', ar: 'لماك وويندوز ولينكس وآيفون' },
+    'hero.all': { en: 'Another computer? All downloads ↓', ar: 'حاسوب آخر؟ كل التحميلات ↓' },
+    'proof.eyebrow': { en: 'What it does', ar: 'ما يفعله' },
+    'proof.h2': { en: 'Three things every print shop runs on.', ar: 'ثلاثة أشياء تقوم عليها كل ورشة.' },
+    'proof.k1': { en: 'Money', ar: 'المال' },
+    'proof.t1': { en: 'Know what every job earns', ar: 'اعرف كم يربح كل طلب' },
+    'proof.d1': { en: 'Each job is priced from its material, printer time, electricity, labour and a failure allowance, and shows what has been paid and what is still owed.', ar: 'يُسعَّر كل طلب من مادته ووقت الطابعة والكهرباء والعمل وهامش للطباعات الفاشلة، ويُظهر ما دُفع وما بقي مستحقًا.' },
+    'proof.go1': { en: 'How pricing works', ar: 'كيف يعمل التسعير' },
+    'proof.alt1': { en: 'Khayt on Mac: the calculator', ar: 'خيط على ماك: الحاسبة' },
+    'proof.k2': { en: 'Jobs', ar: 'الطلبات' },
+    'proof.t2': { en: 'Every job, from quote to done', ar: 'كل طلب، من عرض السعر حتى الإنجاز' },
+    'proof.d2': { en: 'A quote the customer approves becomes a job, and the board carries it through every stage, from waiting to printing to done.', ar: 'عرض السعر الذي يوافق عليه العميل يصبح طلبًا، وتنقله اللوحة عبر كل مرحلة، من الانتظار إلى الطباعة حتى الإنجاز.' },
+    'proof.go2': { en: 'More about running the shop', ar: 'المزيد عن إدارة الورشة' },
+    'proof.alt2': { en: 'Khayt on Mac: the production board', ar: 'خيط على ماك: قائمة الطلبات' },
+    'proof.k3': { en: 'Invoices', ar: 'الفواتير' },
+    'proof.t3': { en: 'Invoices ready to send', ar: 'فواتير جاهزة للإرسال' },
+    'proof.d3': { en: 'Tax invoices with VAT and a QR code, credit notes, and a VAT return for each month or quarter.', ar: 'فواتير ضريبية بضريبة القيمة المضافة ورمز QR، وإشعارات دائنة، وإقرار ضريبي لكل شهر أو ربع سنة.' },
+    'proof.go3': { en: 'Invoices and VAT', ar: 'الفواتير والضريبة' },
+    'plat.eyebrow': { en: 'One book, every device', ar: 'دفتر واحد، كل الأجهزة' },
+    'plat.h2': { en: 'Runs on your Mac, your iPhone, your PC.', ar: 'يعمل على ماك وآيفون وحاسوبك الشخصي.' },
+    'plat.start': { en: 'Start here', ar: 'ابدأ من هنا' },
+    'plat.mac.d': { en: 'The native Mac app. Start here.', ar: 'تطبيق ماك الأصلي. ابدأ من هنا.' },
+    'plat.ip.d': { en: 'The shop in your pocket: jobs, inventory, machines and customers, paired with your Mac or PC.', ar: 'الورشة في جيبك: الطلبات والمخزون والآلات والعملاء، مقترنًا بماك أو الحاسوب.' },
+    'plat.pc': { en: 'Windows and Linux', ar: 'ويندوز ولينكس' },
+    'plat.pc.d': { en: 'The desktop app, for a shop that runs on a PC.', ar: 'تطبيق سطح المكتب، لورشة تعمل على حاسوب شخصي.' },
+    'plat.pc.m': { en: 'Windows 10 or 11 · Linux · x64', ar: 'ويندوز 10 أو 11 · لينكس · x64' },
+    'fq.h2': { en: 'Questions, answered.', ar: 'أسئلة وأجوبة.' },
+    'fq.more': { en: 'More in the Help centre', ar: 'المزيد في مركز المساعدة' },
+    'fq.q1': { en: 'Is Khayt free?', ar: 'هل خيط مجاني؟' },
+    'fq.a1': { en: 'Yes. The apps are free to use, with no account. Khayt Cloud is optional, and its plans are on the Pricing page.', ar: 'نعم. التطبيقات مجانية، بلا حساب. وسحابة خيط اختيارية، وخططها في صفحة الأسعار.' },
+    'fq.q2': { en: 'Where does my shop’s data live?', ar: 'أين تُحفظ بيانات ورشتي؟' },
+    'fq.a2': { en: 'On your own computer. It is sent nowhere unless you turn on Khayt Cloud, and the privacy policy says what each service keeps.', ar: 'على حاسوبك. لا تُرسل إلى أي مكان إلا إن شغّلت سحابة خيط، وتذكر سياسة الخصوصية ما تحتفظ به كل خدمة.' },
+    'fq.q3': { en: 'Which languages does it speak?', ar: 'بأي لغات يعمل؟' },
+    'fq.a3': { en: 'Nine: English, Arabic, German, Spanish, French, Japanese, Portuguese (Brazil), Turkish and Chinese.', ar: 'تسع: العربية والإنجليزية والألمانية والإسبانية والفرنسية واليابانية والبرتغالية (البرازيل) والتركية والصينية.' },
+    'dl.h2b': { en: 'Which computer?', ar: 'أي حاسوب؟' },
+    'dl.sub': { en: 'We matched your computer from your browser. Not right? Every computer is below.', ar: 'تعرّفنا على حاسوبك من متصفحك. ليس صحيحًا؟ كل الأجهزة في الأسفل.' },
+    'dl.you': { en: 'Your computer', ar: 'حاسوبك' },
 
     'meta.title': {
       en: 'Khayt \u2014 Free 3D Print Shop Management Software',
@@ -730,7 +776,7 @@
     // capture's base path is in data-shot, its alt key in data-alt.
     var shots = document.querySelectorAll('img[data-shot]');
     for (var sh = 0; sh < shots.length; sh++) {
-      var sp = shots[sh].getAttribute('data-shot') + '-' + shotLang() + '.png';
+      var sp = ((shotLang() === 'ar' && shots[sh].getAttribute('data-shot-ar')) || shots[sh].getAttribute('data-shot')) + '-' + shotLang() + '.png';
       setSrcset(shots[sh].parentElement.querySelector('source'), sp);
       shots[sh].src = sp;
       shots[sh].alt = t(shots[sh].getAttribute('data-alt'));
@@ -973,11 +1019,27 @@
     var s = document.getElementById('heroDlText');
     if (!a || !s) return;
     var os = visitorOS();
-    var map = { win: ['hero.dl.win', '#desktop'], linux: ['hero.dl.linux', '#desktop'], ios: ['hero.dl.ios', '#iphone'], other: ['hero.dl.other', '#download'] };
+    var map = { win: ['hero.dl.win', '#windows', 'hero.meta.win'], linux: ['hero.dl.linux', '#linux', 'hero.meta.linux'], ios: ['hero.dl.ios', '#iphone', 'hero.meta.ios'], other: ['hero.dl.other', '#download', 'hero.meta.other'] };
     if (!map[os]) return;
     s.setAttribute('data-i18n', map[os][0]);
+    var meta = document.getElementById('heroMeta');
+    if (meta) meta.setAttribute('data-i18n', map[os][2]);
     // On /ar/ links are "/ar/#x" (make-ar.js); keep that prefix.
     a.setAttribute('href', a.getAttribute('href').replace(/#.*$/, map[os][1]));
+  }
+  /* The download section, "Which computer?": the visitor's own card goes first
+     and is marked "Your computer". Android and ChromeOS have nothing to install,
+     so the Mac keeps the lead there, unmarked. */
+  function pickComputer() {
+    var box = document.getElementById('dlPick');
+    if (!box) return;
+    var os = visitorOS();
+    var card = box.querySelector('[data-os="' + os + '"]');
+    var cards = box.querySelectorAll('.dl-pc');
+    for (var i = 0; i < cards.length; i++) cards[i].classList.toggle('is-lead', cards[i] === (card || cards[0]));
+    if (!card) return;
+    card.classList.add('is-you');
+    if (box.firstElementChild !== card) box.insertBefore(card, box.firstElementChild);
   }
   function setFlip(card, sw, back) {
     card.classList.toggle('flipped', back);
@@ -1428,6 +1490,7 @@
     platSwitch();
     wireGrids();
     heroForOS();
+    pickComputer();
     applyLang(saved);
     refBanner();
     heroVideo();
