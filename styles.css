@@ -306,6 +306,10 @@ body[dir="rtl"] .h2, body[dir="rtl"] .hero h1 { letter-spacing: -0.01em; }
 .hero h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.04em; line-height: 0.94; font-size: clamp(46px, 6.6vw, 80px); margin: 22px 0 0; text-wrap: balance; }
 .hero h1 .hl { color: var(--brand-2); }
 .hero h1 .ar { font-family: var(--font-ar); font-weight: 700; letter-spacing: 0; }
+/* Arabic: 0.94 is a Latin display leading, and Arabic's tall marks and descenders (يُدير over الورشة) collided
+   at it. Archivo has no Arabic letters, so the line fell back glyph by glyph and its full stop came out as a
+   heavy Archivo Black square: set the whole line in the Arabic face, as .ar already does. */
+body[dir="rtl"] .hero h1 { font-family: var(--font-ar); font-weight: 700; letter-spacing: 0; line-height: 1.2; }
 .hero .sub { font-size: clamp(17px, 1.7vw, 19px); color: var(--ink-soft); margin: 20px 0 0; max-width: calc(44 * var(--ch)); text-wrap: pretty; }
 .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; max-width: calc(42 * var(--ch)); }
 .hero-pills span { font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--ink-soft); background: var(--paper-2); border: 1px solid var(--line); border-radius: 100px; padding: 6px 12px; }
@@ -542,9 +546,12 @@ body[dir="rtl"] .feat p.feat-link .arr { display: inline-block; transform: scale
 .flip-switch { display: inline-flex; background: rgba(255,255,255,0.08); border-radius: 100px; padding: 3px; gap: 2px; border: 1px solid rgba(255,255,255,0.14); }
 .flip-switch button { font-family: var(--font-mono); font-size: 12px; font-weight: 600; padding: 6px 14px; border-radius: 100px; border: 0; background: transparent; color: rgba(230,247,250,0.8); cursor: pointer; transition: .2s; }
 .flip-switch button.on { background: var(--brand); color: var(--on-brand); }
-.flip-card { position: relative; transform-style: preserve-3d; transition: transform .7s cubic-bezier(.6,.04,.2,1); min-height: 340px; }
+/* Both faces share one grid cell, so the card is as tall as its taller face. They used to be absolutely
+   positioned over a fixed min-height, and a longer invoice (or a phone width) pushed the total and the QR
+   row out of the card, where the QR label sat as grey on navy. */
+.flip-card { position: relative; display: grid; transform-style: preserve-3d; transition: transform .7s cubic-bezier(.6,.04,.2,1); min-height: 340px; }
 .flip-card.flipped { transform: rotateY(180deg); }
-.flip-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--card); color: var(--ink); border-radius: 16px; padding: 22px; box-shadow: var(--shadow-lg); }
+.flip-face { grid-area: 1 / 1; position: relative; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--card); color: var(--ink); border-radius: 16px; padding: 22px; box-shadow: var(--shadow-lg); }
 .flip-face.back { transform: rotateY(180deg); }
 .flip-face[dir="rtl"] { font-family: var(--font-ar); }
 .receipt-top { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px dashed var(--line); margin-bottom: 6px; }
@@ -2075,9 +2082,9 @@ body[dir="rtl"] .hc-stuck h2 { font-size: 15.5px; }
 @media (prefers-reduced-motion: no-preference) { .ref-track { scroll-behavior: smooth; } }
 /* position: relative keeps each slide's .sr-only text inside the track; without it that text is placed
    against the page and, in Arabic, widens the whole page by the off-screen slides. */
-.ref-slide { position: relative; flex: 0 0 100%; scroll-snap-align: center; }
+.ref-slide { position: relative; flex: 0 0 100%; scroll-snap-align: center; display: grid; }
 .ref-link {
-  display: flex; align-items: center; gap: 28px; block-size: 168px; padding-inline: 12px 28px;
+  display: flex; align-items: center; gap: 28px; min-block-size: 168px; padding-inline: 12px 28px;
   background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14); border-radius: var(--radius);
   color: var(--on-dark); text-decoration: none; transition: background .15s, border-color .15s;
 }
@@ -2126,10 +2133,12 @@ body[dir="rtl"] .ref-tag { font: 700 12.5px/1.4 var(--font-ar); letter-spacing: 
   .ref-desc { font-size: 16px; }
 }
 /* Phones: the picture and the name side by side, and the line under them at full width, so it wraps to
-   two or three lines and is never cut. The slide's height is still fixed (room for three lines). */
+   two or three lines and is never cut. The height is a floor, not a cap: a longer line (German) grows
+   the slide, and since the slides sit in one flex row, every slide grows with the tallest, so the
+   banner keeps one height as it turns. */
 @media (max-width: 640px) {
   .ref-link { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; gap: 8px 12px;
-    align-content: center; block-size: 196px; padding: 12px; }
+    align-content: center; min-block-size: 196px; padding: 12px; }
   .ref-art { inline-size: 92px; block-size: 66px; }
   .ref-text { display: contents; }
   .ref-head { flex-direction: column; align-items: start; gap: 6px; }
@@ -2163,3 +2172,7 @@ body[dir="rtl"] .ref-tag { font: 700 12.5px/1.4 var(--font-ar); letter-spacing: 
 .lang-menu-list a[aria-current="page"] { background: var(--paper-3); font-weight: 600; }
 body:is(.home, .page) .nav .lang-menu > summary { color: var(--on-dark-soft); border-color: rgba(255,255,255,0.18); background: transparent; }
 @media (max-width: 720px) { .lang-menu-list { position: fixed; inset-inline: 16px; top: 64px; } }
+/* The landing pages' calls to action (make-landing.js) carry a whole sentence in some languages ("Cómo el
+   uso de la impresora se convierte en tu coste"), and a .btn never wraps: on a phone the Spanish, French and
+   German pricing pages scrolled sideways by up to 64px. These may wrap, inside the column. */
+.hc-ctas .btn { white-space: normal; max-inline-size: 100%; }

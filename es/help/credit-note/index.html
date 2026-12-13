@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=3c37ad96dc">
+<link rel="stylesheet" href="/styles.css?v=2f7c71f38d">
 </head>
 <body class="page">
 
@@ -107,7 +107,6 @@
         <ul class="hc-list"><li>Reduce lo que el cliente debe por el trabajo. Lo que ya ha pagado se queda como estaba. Puedes emitir varias, hasta agotar el precio del trabajo.</li><li>Si se abona por completo, el trabajo cuenta como anulado en tus informes, y lo que ya se haya pagado aparece como una cantidad que se debe devolver al cliente.</li><li>A efectos del IVA, el abono cae en el período de la factura original. Si ya has marcado ese período como presentado, aparece en el siguiente período abierto como un ajuste de un período presentado.</li><li>Cuando un trabajo tiene una nota de crédito, ya no se puede cambiar su cliente.</li></ul>
         <h2 id="doc-en">El documento</h2>
         <p>Se titula <strong>Simplified tax credit note</strong> cuando las facturas con impuestos saudíes están activadas, y Nota de crédito en caso contrario. Hace referencia a la factura original y, como la factura con impuestos, muestra el número de IVA y la dirección de tu taller, y el IVA que revierte: el importe sin IVA, el IVA y el total del abono. Lleva un código QR, como la factura. Su número sale de la propia secuencia del taller: <code>CN-</code>, el año y un número correlativo, como <code>CN-2026-0001</code>. Las notas de crédito emitidas antes de esta versión conservan el número con el que se imprimieron: <code>CN-</code> seguido del número del trabajo.</p>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/credit-note.webp" alt="Una nota de crédito, con la factura que revierte" width="1440" height="718" loading="lazy" decoding="async"><figcaption>Una nota de crédito indica la factura que revierte.</figcaption></figure>
         <div class="hc-foot"><p>¿Algo está mal o falta en esta página? Cuéntanoslo en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o en <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/es/help/">← Todos los temas de ayuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Acerca de esta página">
@@ -168,7 +167,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=98005df9b8"></script>
+<script src="/site.js?v=63639d8448"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

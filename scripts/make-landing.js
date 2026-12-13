@@ -146,7 +146,7 @@ ${(ar ? ASSETS_AR : ASSETS).replace(/\.\.\/\.\.\//g, up)}
 ${nav}
     </nav>
     <div class="nav-right">
-      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only">${esc(c.language)}: </span><span>${esc(loc.name)}</span></summary><ul class="lang-menu-list">${menu}</ul></details>
+      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only">${esc(c.language)}: </span><span lang="${loc.hreflang}">${esc(loc.name)}</span></summary><ul class="lang-menu-list">${menu}</ul></details>
       <a href="${home}#download" class="btn btn-accent" aria-label="${esc(c.download)}" data-i18n-aria="nav.download">${ARROW_DL}<span class="hide-sm">${esc(c.download)}</span></a>
       <button class="nav-burger" id="burger" aria-label="${esc(c.menu)}" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
     </div>
