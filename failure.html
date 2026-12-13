@@ -3,10 +3,10 @@
      app's payment links name https://khaytapp.com/failure (lib/main/payment-links.js
      in the app repo). Before this page existed that customer, having just
      dealt with money, landed on "page not found". See scripts/pages.js. -->
-<html lang="en" data-lang-auto>
+<html lang="en" data-lang-auto data-langs>
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-b7Oaued7pVLDi0+ofKkI7rHPUBele1lVoP3yposO+5Y=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-bzAEzWtptqRohZouMESkGD24Kg5735cOpbgj7T8Zd4A=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=3c37ad96dc">
+<link rel="stylesheet" href="/styles.css?v=2f7c71f38d">
 </head>
 <body class="page">
 
@@ -31,7 +31,21 @@
   data-page-title-en="Payment not completed — Khayt"
   data-page-title-ar="تعذّر الدفع — خيط"
   data-page-desc-en="The payment provider could not complete this payment. Try the shop’s payment link again, or ask the shop for another way to pay."
-  data-page-desc-ar="تعذّر على مزوّد الدفع إتمام هذه العملية. جرّب رابط الدفع من الورشة مجدداً، أو اطلب منها طريقة دفع أخرى."></span>
+  data-page-desc-ar="تعذّر على مزوّد الدفع إتمام هذه العملية. جرّب رابط الدفع من الورشة مجدداً، أو اطلب منها طريقة دفع أخرى."
+  data-page-title-de="Zahlung nicht abgeschlossen — Khayt"
+  data-page-desc-de="Der Zahlungsanbieter konnte diese Zahlung nicht abschließen. Versuchen Sie den Zahlungslink der Werkstatt erneut, oder fragen Sie die Werkstatt nach einer anderen Zahlungsart."
+  data-page-title-es="Pago no completado — Khayt"
+  data-page-desc-es="El proveedor de pagos no pudo completar este pago. Vuelve a probar el enlace de pago del taller o pide al taller otra forma de pagar."
+  data-page-title-fr="Paiement non effectué — Khayt"
+  data-page-desc-fr="Le prestataire de paiement n’a pas pu effectuer ce paiement. Réessayez le lien de paiement de l’atelier, ou demandez-lui un autre moyen de payer."
+  data-page-title-ja="支払い未完了 — Khayt"
+  data-page-desc-ja="決済事業者はこの支払いを完了できませんでした。工房の支払いリンクをもう一度試すか、別の支払い方法を工房に尋ねてください。"
+  data-page-title-pt-br="Pagamento não concluído — Khayt"
+  data-page-desc-pt-br="O provedor de pagamento não conseguiu concluir este pagamento. Tente o link de pagamento da oficina de novo ou peça à oficina outra forma de pagar."
+  data-page-title-tr="Ödeme tamamlanmadı — Khayt"
+  data-page-desc-tr="Ödeme sağlayıcısı bu ödemeyi tamamlayamadı. Atölyenin ödeme bağlantısını yeniden deneyin ya da atölyeden başka bir ödeme yolu isteyin."
+  data-page-title-zh="付款未完成 — Khayt"
+  data-page-desc-zh="支付服务商无法完成这笔付款。请再次尝试工作室的付款链接，或向工作室询问其他付款方式。"></span>
 
 <!-- Absolute paths, like 404.html: the payment provider may append its own
      path or query, and a relative href would follow it. -->
@@ -49,7 +63,7 @@
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
-      <button class="lang-toggle" id="navLang"><span aria-hidden="true">🌐</span> <span class="sr-only">Switch language to </span><span lang="ar">العربية</span></button>
+      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only"><span data-i18n="a11y.language">Language</span>: </span><span lang="en">English</span></summary><ul class="lang-menu-list"><li><a href="?lang=en" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="?lang=ar" hreflang="ar" lang="ar">العربية</a></li><li><a href="?lang=de" hreflang="de" lang="de">Deutsch</a></li><li><a href="?lang=es" hreflang="es" lang="es">Español</a></li><li><a href="?lang=fr" hreflang="fr" lang="fr">Français</a></li><li><a href="?lang=ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="?lang=pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="?lang=tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="?lang=zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details>
       <a href="/#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm" data-i18n="nav.download">Download</span></a>
       <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
     </div>
@@ -80,19 +94,64 @@
 
 <script>
 window.PAGE_STRINGS = {
-  'pay.about': { en: 'This page belongs to Khayt, the software the shop uses to run its orders. Khayt does not take, hold or see payments — the payment itself is between you, the shop and the payment provider.',
-               ar: 'هذه الصفحة تابعة لخيط، البرنامج الذي تدير به الورشة طلباتها. وخيط لا يتسلّم المدفوعات ولا يحتفظ بها ولا يطّلع عليها — فالدفع نفسه بينك وبين الورشة ومزوّد الدفع.' },
-  'pay.close': { en: 'You can close this page.',
-               ar: 'يمكنك إغلاق هذه الصفحة.' },
-  'pay.eyebrow': { en: 'Payment not completed',
-                 ar: 'تعذّر الدفع' },
-  'pay.h1': { en: 'The payment did not go through',
-            ar: 'لم تتمّ عملية الدفع' },
-  'pay.lede': { en: 'The payment provider could not complete it. Try the payment link the shop sent you again, or ask the shop for another way to pay.',
-              ar: 'تعذّر على مزوّد الدفع إتمامها. جرّب رابط الدفع الذي أرسلته إليك الورشة مرة أخرى، أو اطلب منها طريقة دفع أخرى.' }
+  'pay.about': {
+    'en': 'This page belongs to Khayt, the software the shop uses to run its orders. Khayt does not take, hold or see payments — the payment itself is between you, the shop and the payment provider.',
+    'ar': 'هذه الصفحة تابعة لخيط، البرنامج الذي تدير به الورشة طلباتها. وخيط لا يتسلّم المدفوعات ولا يحتفظ بها ولا يطّلع عليها — فالدفع نفسه بينك وبين الورشة ومزوّد الدفع.',
+    'de': 'Diese Seite gehört zu Khayt, der Software, mit der die Werkstatt ihre Aufträge verwaltet. Khayt nimmt keine Zahlungen entgegen, verwahrt sie nicht und sieht sie nicht — die Zahlung selbst ist eine Sache zwischen Ihnen, der Werkstatt und dem Zahlungsanbieter.',
+    'es': 'Esta página pertenece a Khayt, el software con el que el taller gestiona sus pedidos. Khayt no cobra, no guarda ni ve los pagos: el pago es cosa tuya, del taller y del proveedor de pagos.',
+    'fr': 'Cette page appartient à Khayt, le logiciel avec lequel l’atelier gère ses commandes. Khayt n’encaisse pas, ne détient pas et ne voit pas les paiements — le paiement lui-même se fait entre vous, l’atelier et le prestataire de paiement.',
+    'ja': 'このページは、工房が注文の管理に使っているソフトウェアKhaytのものです。Khaytは支払いを受け取らず、預からず、見ることもありません。支払いそのものは、お客様、工房、決済事業者の間で行われます。',
+    'pt-br': 'Esta página pertence ao Khayt, o software que a oficina usa para gerenciar os pedidos. O Khayt não recebe, não guarda e não vê pagamentos — o pagamento em si é entre você, a oficina e o provedor de pagamento.',
+    'tr': 'Bu sayfa, atölyenin siparişlerini yönettiği yazılım olan Khayt’a aittir. Khayt ödemeleri almaz, tutmaz ve görmez — ödemenin kendisi sizinle atölye ve ödeme sağlayıcısı arasındadır.',
+    'zh': '本页面属于 Khayt，即工作室用来管理订单的软件。Khayt 不收取、不持有、也看不到付款——付款本身是你、工作室和支付服务商之间的事。'
+  },
+  'pay.close': {
+    'en': 'You can close this page.',
+    'ar': 'يمكنك إغلاق هذه الصفحة.',
+    'de': 'Sie können diese Seite schließen.',
+    'es': 'Puedes cerrar esta página.',
+    'fr': 'Vous pouvez fermer cette page.',
+    'ja': 'このページは閉じてかまいません。',
+    'pt-br': 'Você pode fechar esta página.',
+    'tr': 'Bu sayfayı kapatabilirsiniz.',
+    'zh': '你可以关闭此页面。'
+  },
+  'pay.eyebrow': {
+    'en': 'Payment not completed',
+    'ar': 'تعذّر الدفع',
+    'de': 'Zahlung nicht abgeschlossen',
+    'es': 'Pago no completado',
+    'fr': 'Paiement non effectué',
+    'ja': '支払い未完了',
+    'pt-br': 'Pagamento não concluído',
+    'tr': 'Ödeme tamamlanmadı',
+    'zh': '付款未完成'
+  },
+  'pay.h1': {
+    'en': 'The payment did not go through',
+    'ar': 'لم تتمّ عملية الدفع',
+    'de': 'Die Zahlung ist nicht durchgegangen',
+    'es': 'El pago no se realizó',
+    'fr': 'Le paiement n’est pas passé',
+    'ja': '支払いは完了しませんでした',
+    'pt-br': 'O pagamento não foi concluído',
+    'tr': 'Ödeme gerçekleşmedi',
+    'zh': '付款没有成功'
+  },
+  'pay.lede': {
+    'en': 'The payment provider could not complete it. Try the payment link the shop sent you again, or ask the shop for another way to pay.',
+    'ar': 'تعذّر على مزوّد الدفع إتمامها. جرّب رابط الدفع الذي أرسلته إليك الورشة مرة أخرى، أو اطلب منها طريقة دفع أخرى.',
+    'de': 'Der Zahlungsanbieter konnte sie nicht abschließen. Versuchen Sie den Zahlungslink, den Ihnen die Werkstatt geschickt hat, erneut, oder fragen Sie die Werkstatt nach einer anderen Zahlungsart.',
+    'es': 'El proveedor de pagos no pudo completarlo. Vuelve a probar el enlace de pago que te envió el taller o pide al taller otra forma de pagar.',
+    'fr': 'Le prestataire de paiement n’a pas pu l’effectuer. Réessayez le lien de paiement que l’atelier vous a envoyé, ou demandez-lui un autre moyen de payer.',
+    'ja': '決済事業者が支払いを完了できませんでした。工房から届いた支払いリンクをもう一度試すか、別の支払い方法を工房に尋ねてください。',
+    'pt-br': 'O provedor de pagamento não conseguiu concluí-lo. Tente de novo o link de pagamento que a oficina enviou ou peça à oficina outra forma de pagar.',
+    'tr': 'Ödeme sağlayıcısı ödemeyi tamamlayamadı. Atölyenin size gönderdiği ödeme bağlantısını yeniden deneyin ya da atölyeden başka bir ödeme yolu isteyin.',
+    'zh': '支付服务商无法完成付款。请再次尝试工作室发给你的付款链接，或向工作室询问其他付款方式。'
+  }
 };
 </script>
-<script src="/site.js?v=98005df9b8"></script>
+<script src="/site.js?v=63639d8448"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

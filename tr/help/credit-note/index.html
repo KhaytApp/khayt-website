@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=3c37ad96dc">
+<link rel="stylesheet" href="/styles.css?v=2f7c71f38d">
 </head>
 <body class="page">
 
@@ -107,7 +107,6 @@
         <ul class="hc-list"><li>Müşterinin iş için borcunu azaltır. Ödedikleri olduğu gibi kalır. İşin fiyatı tükenene kadar birden fazla düzenleyebilirsiniz.</li><li>Tamamı iade edildiğinde iş raporlarınızda iptal edilmiş sayılır ve önceden ödenmiş her şey müşteriye geri ödenecek tutar olarak görünür.</li><li>KDV açısından iade, asıl faturanın dönemine düşer. O dönemi zaten verildi olarak işaretlediyseniz, sonraki açık dönemde verilmiş bir dönem için düzeltme olarak görünür.</li><li>Bir işin iade dekontu olduğunda müşterisi değiştirilemez.</li></ul>
         <h2 id="doc-en">Belge</h2>
         <p>Suudi vergi faturaları açıkken başlığı <strong>Simplified tax credit note</strong> (basitleştirilmiş vergi iade dekontu), aksi halde Credit Note’tur. Asıl faturaya atıfta bulunur ve vergi faturası gibi atölyenizin KDV numarasını ve adresini ve geri aldığı KDV’yi gösterir: KDV öncesi tutar, KDV ve iade toplamı. Fatura gibi bir QR kodu taşır. Numarası atölyenin kendi sırasından gelir: <code>CN-</code>, yıl ve sıra numarası; örneğin <code>CN-2026-0001</code>. Bu sürümden önce düzenlenen iade dekontları, basıldıkları numarayı korur: <code>CN-</code> ve ardından işin numarası.</p>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/credit-note.webp" alt="Geri aldığı faturayı gösteren bir iade dekontu" width="1440" height="718" loading="lazy" decoding="async"><figcaption>İade dekontu, geri aldığı faturayı belirtir.</figcaption></figure>
         <div class="hc-foot"><p>Bu sayfada yanlış veya eksik bir şey mi var? <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>’ta ya da <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>’da bize bildirin.</p><p><a href="/tr/help/">← Tüm yardım konuları</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Bu sayfa hakkında">
@@ -168,7 +167,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=98005df9b8"></script>
+<script src="/site.js?v=63639d8448"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=3c37ad96dc">
+<link rel="stylesheet" href="/styles.css?v=2f7c71f38d">
 </head>
 <body class="page">
 
@@ -107,7 +107,6 @@
         <ul class="hc-list"><li>ジョブで顧客が支払うべき金額が減ります。顧客がすでに支払った金額はそのままです。ジョブの価格を使い切るまで、何枚でも発行できます。</li><li>全額をクレジットすると、そのジョブはレポートで無効として数えられ、すでに支払われた分は顧客に返すべき金額として表示されます。</li><li>VATについては、クレジットは元の請求書の期間に計上されます。その期間をすでに申告済みにしている場合は、次の未申告の期間に、申告済み期間の調整として表示されます。</li><li>ジョブにクレジットノートがあると、そのジョブの顧客は変更できなくなります。</li></ul>
         <h2 id="doc-en">書類</h2>
         <p>サウジアラビアの税額請求書がオンの場合、タイトルは<strong>Simplified tax credit note</strong>（簡易税額クレジットノート）となり、それ以外の場合は「クレジットノート」となります。元の請求書を参照し、税額請求書と同じく工房のVAT番号と住所、そして取り消すVAT（VAT前の金額、VAT額、クレジットの合計）を表示します。請求書と同じくQRコードも付きます。番号は工房独自の連番から振られます：<code>CN-</code>、年、通し番号の組み合わせで、例えば<code>CN-2026-0001</code>のようになります。このバージョンより前に発行したクレジットノートは、印刷されたときの番号（<code>CN-</code>の後にジョブの番号）のままです。</p>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/credit-note.webp" alt="取り消す請求書が示されたクレジットノート" width="1440" height="718" loading="lazy" decoding="async"><figcaption>クレジットノートには、取り消す請求書が記載されます。</figcaption></figure>
         <div class="hc-foot"><p>このページに誤りや不足がありますか？<a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>または<a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>でお知らせください。</p><p><a href="/ja/help/">← すべてのヘルプトピック</a></p></div>
       </div>
       <aside class="hc-side" aria-label="このページについて">
@@ -168,7 +167,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=98005df9b8"></script>
+<script src="/site.js?v=63639d8448"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

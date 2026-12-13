@@ -38,6 +38,7 @@
 
     'a11y.skip': { en: 'Skip to content', ar: 'تخطّ إلى المحتوى' },
     'a11y.lang': { en: 'Switch language to', ar: 'تغيير اللغة إلى' },
+    'a11y.language': { en: 'Language', ar: 'اللغة' },
 
     'foot.desc':     { en: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.', ar: 'مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.' },
     'foot.product':  { en: 'Product', ar: 'المنتج' },
@@ -61,6 +62,42 @@
     'back.blog':  { en: '← All posts', ar: 'كل المقالات →' },
     'post.share': { en: 'Read this in', ar: 'اقرأ هذا بـ' }
   };
+
+  /* ---------- Pages in all nine languages, at one URL ----------
+     The 404, the three payment-return pages and the spool-label page cannot
+     have a copy per language: GitHub Pages answers every missing path with the
+     one 404.html, a checkout returns to the fixed /success, /cancel or
+     /failure, and a printed label carries one link. So those pages carry all
+     nine languages and pick one here (<html data-langs>), with a language menu
+     of ?lang= links instead of the en/ar toggle. Their own text is in
+     PAGE_STRINGS; the chrome they share is CHROME's en/ar plus MORE below
+     (the same words scripts/page-text/<code>/ gives the help pages). */
+  var NINE = ['en', 'ar', 'de', 'es', 'fr', 'ja', 'pt-br', 'tr', 'zh'];
+  var HREFLANG = { 'pt-br': 'pt-BR', zh: 'zh-Hans' };
+  var MORE = {
+    de: { 'nav.screens': 'Ansichten', 'nav.modes': 'Betriebsarten', 'nav.features': 'Funktionen', 'nav.languages': 'Sprachen', 'nav.services': 'Preise', 'nav.blog': 'Blog', 'nav.download': 'Download', 'nav.menu': 'Menü', 'a11y.skip': 'Zum Inhalt springen', 'a11y.language': 'Sprache', 'foot.made': 'Mit ♥ für die 3D-Druck-Community gemacht · Mit Hilfe von KI gebaut' },
+    es: { 'nav.screens': 'Pantallas', 'nav.modes': 'Modos', 'nav.features': 'Funciones', 'nav.languages': 'Idiomas', 'nav.services': 'Precios', 'nav.blog': 'Blog', 'nav.download': 'Descargar', 'nav.menu': 'Menú', 'a11y.skip': 'Saltar al contenido', 'a11y.language': 'Idioma', 'foot.made': 'Hecho con ♥ para la comunidad de la impresión 3D · Creado con ayuda de IA' },
+    fr: { 'nav.screens': 'Écrans', 'nav.modes': 'Modes', 'nav.features': 'Fonctionnalités', 'nav.languages': 'Langues', 'nav.services': 'Tarifs', 'nav.blog': 'Blog', 'nav.download': 'Télécharger', 'nav.menu': 'Menu', 'a11y.skip': 'Aller au contenu', 'a11y.language': 'Langue', 'foot.made': 'Fait avec ♥ pour la communauté de l’impression 3D · Conçu avec l’aide de l’IA' },
+    ja: { 'nav.screens': '画面', 'nav.modes': 'モード', 'nav.features': '機能', 'nav.languages': '言語', 'nav.services': '料金', 'nav.blog': 'ブログ', 'nav.download': 'ダウンロード', 'nav.menu': 'メニュー', 'a11y.skip': '本文へスキップ', 'a11y.language': '言語', 'foot.made': '3Dプリントのコミュニティのために ♥ を込めて · AIの助けを借りて開発' },
+    'pt-br': { 'nav.screens': 'Telas', 'nav.modes': 'Modos', 'nav.features': 'Recursos', 'nav.languages': 'Idiomas', 'nav.services': 'Preços', 'nav.blog': 'Blog', 'nav.download': 'Baixar', 'nav.menu': 'Menu', 'a11y.skip': 'Pular para o conteúdo', 'a11y.language': 'Idioma', 'foot.made': 'Feito com ♥ para a comunidade de impressão 3D · Construído com a ajuda de IA' },
+    tr: { 'nav.screens': 'Ekranlar', 'nav.modes': 'Modlar', 'nav.features': 'Özellikler', 'nav.languages': 'Diller', 'nav.services': 'Fiyatlar', 'nav.blog': 'Blog', 'nav.download': 'İndir', 'nav.menu': 'Menü', 'a11y.skip': 'İçeriğe geç', 'a11y.language': 'Dil', 'foot.made': '3D baskı topluluğu için ♥ ile yapıldı · Yapay zekâ yardımıyla geliştirildi' },
+    zh: { 'nav.screens': '界面', 'nav.modes': '模式', 'nav.features': '功能', 'nav.languages': '语言', 'nav.services': '价格', 'nav.blog': '博客', 'nav.download': '下载', 'nav.menu': '菜单', 'a11y.skip': '跳到内容', 'a11y.language': '语言', 'foot.made': '为 3D 打印社区用 ♥ 打造 · 借助 AI 构建' }
+  };
+  var nine = document.documentElement.hasAttribute('data-langs');
+
+  // One of NINE from a ?lang= value, a saved choice or a browser language.
+  function pickLang(v) {
+    v = String(v || '').toLowerCase();
+    if (/^zh\b/.test(v)) return 'zh';
+    if (/^pt\b/.test(v)) return 'pt-br';
+    v = v.split('-')[0];
+    return NINE.indexOf(v) !== -1 ? v : null;
+  }
+  // /de/… — the 404 answers any path, so a dead link under a language's folder says which.
+  function pathLang() {
+    var m = /^\/(ar|de|es|fr|ja|pt-br|tr|zh)\//.exec(window.location.pathname);
+    return m ? m[1] : null;
+  }
 
   var lang = 'en';
 
@@ -89,15 +126,18 @@
 
   function t(key) {
     var e = CHROME[key];
-    return e ? e[lang] : (window.PAGE_STRINGS && window.PAGE_STRINGS[key] ? window.PAGE_STRINGS[key][lang] : key);
+    var p = window.PAGE_STRINGS && window.PAGE_STRINGS[key];
+    var v = (e && e[lang]) || (MORE[lang] && MORE[lang][key]) || (p && p[lang]);
+    if (v) return v;
+    return e ? e.en : (p ? p.en : key);
   }
 
   /* ---------- Language ---------- */
 
   function applyLang(next) {
-    lang = (next === 'ar') ? 'ar' : 'en';
+    lang = nine ? (pickLang(next) || 'en') : ((next === 'ar') ? 'ar' : 'en');
     var html = document.documentElement;
-    html.setAttribute('lang', lang);
+    html.setAttribute('lang', HREFLANG[lang] || lang);
     html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
     document.body.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
 
@@ -123,7 +163,7 @@
       var iso = times[d].getAttribute('datetime');
       if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) continue;
       try {
-        times[d].textContent = new Intl.DateTimeFormat(lang === 'ar' ? 'ar' : 'en-GB',
+        times[d].textContent = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : (HREFLANG[lang] || lang),
           { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
           .format(new Date(iso + 'T00:00:00Z'));
       } catch (e) {}
@@ -138,14 +178,26 @@
     // The page's own metadata follows the page, the same as on index.html.
     var titles = document.querySelector('[data-page-title-ar]');
     if (titles) {
-      var ar = titles.getAttribute('data-page-title-ar');
-      var en = titles.getAttribute('data-page-title-en');
-      if (ar && en) document.title = (lang === 'ar' ? ar : en);
+      var tt = titles.getAttribute('data-page-title-' + lang) || titles.getAttribute('data-page-title-en');
+      if (tt) document.title = tt;
     }
     var md = document.querySelector('meta[name="description"]');
     var descEl = document.querySelector('[data-page-desc-ar]');
     if (md && descEl) {
-      md.setAttribute('content', descEl.getAttribute(lang === 'ar' ? 'data-page-desc-ar' : 'data-page-desc-en') || md.content);
+      md.setAttribute('content', descEl.getAttribute('data-page-desc-' + lang) || descEl.getAttribute('data-page-desc-en') || md.content);
+    }
+
+    // The nine-language menu names the language on screen and marks it current.
+    if (nine) {
+      var items = document.querySelectorAll('.lang-menu a[hreflang]');
+      for (var li = 0; li < items.length; li++) {
+        var mine = pickLang(items[li].getAttribute('hreflang')) === lang;
+        if (mine) items[li].setAttribute('aria-current', 'page'); else items[li].removeAttribute('aria-current');
+        if (mine) {
+          var shown = document.querySelector('.lang-menu summary span[lang]');
+          if (shown) { shown.textContent = items[li].textContent; shown.setAttribute('lang', items[li].getAttribute('lang')); }
+        }
+      }
     }
 
     var btn = document.getElementById('navLang');
@@ -161,7 +213,9 @@
     try {
       var u = new URL(window.location.href);
       // On /ar/ the path already says Arabic; ?lang= is for the English URL.
-      if (lang === 'ar' && !onArabicPath()) u.searchParams.set('lang', 'ar'); else u.searchParams.delete('lang');
+      if (nine) {
+        if (lang !== 'en' && pathLang() !== lang) u.searchParams.set('lang', lang); else u.searchParams.delete('lang');
+      } else if (lang === 'ar' && !onArabicPath()) u.searchParams.set('lang', 'ar'); else u.searchParams.delete('lang');
       history.replaceState(null, '', u.pathname + (u.search || '') + u.hash);
     } catch (e) {}
 
@@ -214,6 +268,22 @@
       return;
     }
     var saved = 'en';
+    if (nine) {
+      // ?lang= (the menu's own links) first, then the folder a dead link was
+      // under, then the reader's saved choice, then — for a page a stranger
+      // lands on from a checkout or a label — the browser's languages.
+      var s = null;
+      try { s = pickLang(new URL(window.location.href).searchParams.get('lang')); } catch (e) {}
+      if (!s) s = pathLang();
+      if (!s) { try { s = pickLang(localStorage.getItem(KEY)); } catch (e) {} }
+      if (!s && document.documentElement.hasAttribute('data-lang-auto')) {
+        var bl = navigator.languages || [navigator.language];
+        for (var bi = 0; !s && bi < bl.length; bi++) s = pickLang(bl[bi]);
+      }
+      nav();
+      applyLang(s || 'en');
+      return;
+    }
     // A page marked data-lang-auto (the payment-return pages) is reached by a
     // shop's customer straight from a checkout, with no choice saved here yet,
     // so it starts in the browser's language rather than in English.

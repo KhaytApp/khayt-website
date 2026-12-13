@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=3c37ad96dc">
+<link rel="stylesheet" href="/styles.css?v=2f7c71f38d">
 </head>
 <body class="page">
 
@@ -100,7 +100,6 @@
         <ul class="hc-list"><li><strong>Mac：</strong>ジョブを右クリックして<strong>請求書</strong>を選ぶか、<strong>ジョブ ▸ 請求書</strong>（⌥⌘P）を選びます。請求書シートには<strong>共有…</strong>、<strong>PDFを保存</strong>、「支払いリンク付きで送信」があります。ジョブのページにも同じ請求書があり、<strong>印刷</strong>、<strong>PDFを保存</strong>と<strong>メール</strong>があります。</li><li><strong>WindowsとLinux：</strong><strong>注文ログ</strong>で、ジョブの行にある<strong>印刷</strong>または<strong>PDF</strong>を使います。⋯ <strong>その他の操作</strong> ▸ <strong>書類</strong>から<strong>WhatsAppで共有</strong>できるほか、顧客にメールアドレスがあれば<strong>請求書をメール送信</strong>もできます。</li></ul>
         <h2 id="qr-en">QRコード</h2>
         <p>サウジアラビアの税額請求書がオンの場合、請求書のタイトルは<strong>Simplified tax invoice</strong>（簡易税額請求書）となり、合計の横に、スキャンして確認するよう示すラベル付きでQRコードが印刷されます。QRコードには5つの項目が含まれます：販売者の名前、VAT番号、日時、VAT込みの合計、VAT額。金額はリヤルです。</p>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/invoice-tax-qr.webp" alt="QRコード付きの税額請求書" width="1440" height="831" loading="lazy" decoding="async"><figcaption>リヤル建ての税額請求書にはQRコードが付きます。</figcaption></figure>
         <div class="hc-callout" role="note"><h2 id="noqr-en">赤い枠のある請求書にはQRコードがありません</h2><p>事業名またはVAT番号が入力されていない場合、Khaytは請求書にQRコードがないことと、入力すべき項目を示す赤い枠を印刷します。別の通貨で価格を付けたジョブで、為替レートが保存されていない場合も、QRコードは付きません。</p></div>
         <h2 id="language-en">請求書の言語</h2>
         <p>設定 ▸ 請求書と支払い ▸ <strong>書類の言語</strong>：自動、自分の言語のみ、バイリンガル。サウジアラビアの税額請求書がオンの間、請求書は常にアラビア語と英語になります。</p>
@@ -164,7 +163,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=98005df9b8"></script>
+<script src="/site.js?v=63639d8448"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
