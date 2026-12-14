@@ -13,7 +13,7 @@
    in every .css: url(...);
    in sitemap.xml, blog/feed.xml and mac/appcast.xml: khaytapp.com URLs;
    and the files app.js builds at runtime: the gallery (PLATS), the hero
-   frame and video, releases.json and mac/appcast.xml.
+   still, releases.json and mac/appcast.xml.
 
      node .github/scripts/check-site-refs.js _site
    ============================================================ */
@@ -161,7 +161,7 @@ for (const f of ['sitemap.xml', 'blog/feed.xml', 'mac/appcast.xml']) {
 const RUNTIME = ['releases.json', 'mac/appcast.xml', 'CNAME', '404.html', 'robots.txt'];
 for (const lang of LANGS) {
   // The hero still is a 1280px capture (SITE_SHOTS in app.js), so no 1600w copy.
-  RUNTIME.push('video/mac-demo-' + lang + '.mp4', 'screenshots/site/home-hero-' + lang + '.png',
+  RUNTIME.push('screenshots/site/home-hero-' + lang + '.png',
     'screenshots/site/home-hero-' + lang + '.webp');
   for (const w of [640, 1080]) RUNTIME.push('screenshots/site/home-hero-' + lang + '-' + w + 'w.webp');
 }

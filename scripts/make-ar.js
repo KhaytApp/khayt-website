@@ -184,11 +184,11 @@ function build(code) {
     // Policy links: the Arabic section. An -en anchor opens /privacy in English.
     html = html.replace(/(href="[^"]*(?:privacy|terms)\/#[a-z-]+)-en"/g, '$1-ar"');
   }
-  // The hero: the Mac demo (Arabic take on the Arabic page), its first frame and its alt.
-  for (const id of ['heroSrc', 'heroShot', 'heroVid']) {
-    html = one(html, new RegExp(`<(?:source|img|video)\\b[^>]*\\bid="${id}"[^>]*>`, 'g'),
-      tag => (isAr ? tag.replace(/(screenshots\/site\/home-hero|video\/mac-demo)-en/g, '$1-ar') : tag)
-        .replace(/\balt="[^"]*"/, () => `alt="${attr(tr('hero.vid'))}"`), '#' + id);
+  // The hero: the Mac's Today screen (the Arabic capture on the Arabic page) and its alt.
+  for (const id of ['heroSrc', 'heroShot']) {
+    html = one(html, new RegExp(`<(?:source|img)\\b[^>]*\\bid="${id}"[^>]*>`, 'g'),
+      tag => (isAr ? tag.replace(/(screenshots\/site\/home-hero)-en/g, '$1-ar') : tag)
+        .replace(/\balt="[^"]*"/, () => `alt="${attr(tr('hero.alt'))}"`), '#' + id);
   }
   // Head and document.
   html = one(html, /<html lang="en">/g, () => `<html lang="${loc.hreflang}"${isAr ? ' dir="rtl"' : ''}>`, '<html>');

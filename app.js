@@ -89,11 +89,9 @@
       ar: 'تطبيق خيط لماك صار أصليًا — جرّب النسخة التجريبية ←'
     },
 
-    'hero.vid':   { en: 'The Khayt Mac app’s sample shop: Today, the production board, a job, the model library and the reports', ar: 'الورشة التجريبية في تطبيق خيط لماك: شاشة اليوم، ولوحة الإنتاج، ومهمة، ومكتبة المجسّمات، والتقارير' },
+    'hero.alt':   { en: 'Khayt on Mac: Today, in the sample shop', ar: 'خيط على ماك: اليوم، في الورشة التجريبية' },
     'tabs.aria': { en: 'App screens', ar: 'شاشات التطبيق' },
     'dl.channel': { en: 'Release channel', ar: 'قناة الإصدار' },
-    'hero.vid.pause': { en: 'Pause the video', ar: 'أوقف الفيديو مؤقتاً' },
-    'hero.vid.play':  { en: 'Play the video', ar: 'شغّل الفيديو' },
     'hero.pill':  { en: 'Free to use · Source available', ar: 'مجاني · المصدر متاح' },
     'hero.h1':    { en: 'One desk runs the <span class="hl">whole shop</span>.', ar: 'مكتب واحد يُدير <span class="hl">الورشة كاملة</span>.' },
     'hero.desc':  { en: 'Khayt runs a 3D print shop from your own Mac and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, and tax invoices with VAT, a QR code and credit notes. Your shop’s data stays on your machine, and is sent nowhere unless you opt in. Free, with no account.', ar: 'يدير خيط ورشة الطباعة ثلاثية الأبعاد من ماك وآيفون الخاصّين بك: عروض أسعار محسوبة مما استهلكته طابعاتك فعلاً، وقائمة إنتاج، ومخزون الخيوط، وفواتير ضريبية بالقيمة المضافة ورمز QR الخاص بهيئة الزكاة وإشعارات دائنة. بيانات ورشتك تبقى على جهازك، ولا تُرسل إلى أي مكان ما لم تختر ذلك. مجاناً، وبلا حساب.' },
@@ -597,8 +595,8 @@
   function shotPath(key, plat) {
     return PLATS[plat || curPlat].dir + key + '-' + shotLang() + '.png';
   }
-  // The hero is the main window on Today (screenshots/site/, 1280px), with
-  // the video over it — see heroVideo().
+  // The hero is the main window on Today (screenshots/site/, 1280px), a
+  // still: the old video showed a take the app has moved on from.
   function heroPath() { return SITE_SHOTS.dir + 'home-hero-' + shotLang() + '.png'; }
   function heroSrcset() {
     return shotSrcset(heroPath());
@@ -763,18 +761,9 @@
     var hs = document.getElementById('heroShot');
     if (hs) {
       hs.src = heroPath();
-      hs.alt = t('hero.vid');
+      hs.alt = t('hero.alt');
       var hsrc = document.getElementById('heroSrc');
       if (hsrc && hsrc.getAttribute('srcset') !== heroSrcset()) hsrc.srcset = heroSrcset();
-    }
-    var hv = document.getElementById('heroVid');
-    if (hv) {
-      var vsrc = '/video/mac-demo-' + shotLang() + '.mp4';
-      if (hv.getAttribute('data-src') !== vsrc) {
-        hv.setAttribute('data-src', vsrc);
-        if (hv.getAttribute('src')) { hv.classList.remove('on'); hv.src = vsrc; if (!hv.hasAttribute('data-paused')) hv.play().catch(function () {}); }
-      }
-      vidLabel();
     }
     // Other screenshots that follow the language (the two modes): the
     // capture's base path is in data-shot, its alt key in data-alt.
@@ -1324,44 +1313,6 @@
   // release list instead of a file. The feed's enclosure is the file Sparkle
   // itself installs, so the button and the updater cannot disagree. The static
   // href (the release list) is what a reader without JS gets.
-  /* ---------- The hero video ----------
-     The picture under it is the video's first frame, so nothing moves until
-     the video is really playing, and a visitor who asked for less motion, or
-     whose browser will not autoplay, keeps the picture. The button pauses it
-     (WCAG 2.2.2: anything moving for over 5 seconds needs a way to stop). */
-  function vidLabel() {
-    var v = document.getElementById('heroVid'), b = document.getElementById('heroVidBtn');
-    if (!v || !b) return;
-    var paused = v.hasAttribute('data-paused');
-    b.classList.toggle('paused', paused);
-    b.querySelector('.sr-only').textContent = t(paused ? 'hero.vid.play' : 'hero.vid.pause');
-  }
-  function heroVideo() {
-    var v = document.getElementById('heroVid'), b = document.getElementById('heroVidBtn');
-    if (!v || !b || calmed() || !v.play) return;
-    // The first frame is already on screen as a picture, so a phone, or a
-    // visitor who asked to save data, keeps the picture and skips the 1.9 MB.
-    var conn = navigator.connection;
-    if ((conn && conn.saveData) || !window.matchMedia('(min-width: 700px)').matches) return;
-    v.addEventListener('playing', function () { v.classList.add('on'); });
-    // Stop decoding while it is scrolled away; resume only if the visitor
-    // did not pause it themselves.
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) {
-        var e = es[es.length - 1];
-        if (!v.getAttribute('src') || v.hasAttribute('data-paused')) return;
-        if (e.isIntersecting) v.play().catch(function () {}); else v.pause();
-      }).observe(v);
-    }
-    b.addEventListener('click', function () {
-      if (v.hasAttribute('data-paused')) { v.removeAttribute('data-paused'); v.play().catch(function () {}); }
-      else { v.setAttribute('data-paused', ''); v.pause(); }
-      vidLabel();
-    });
-    v.src = v.getAttribute('data-src');
-    v.play().then(function () { b.hidden = false; vidLabel(); }).catch(function () { v.removeAttribute('src'); v.load(); });
-  }
-
   function macFeed() {
     var links = document.querySelectorAll('[data-mac-feed]');
     if (!links.length || !window.fetch || !window.DOMParser) return;
@@ -1497,7 +1448,6 @@
     pickComputer();
     applyLang(saved);
     refBanner();
-    heroVideo();
     fetchReleases();
     macFeed();
   });
