@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=65b6c851b1">
+<link rel="stylesheet" href="/styles.css?v=d7d6c7fdc9">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"Khayt 免费吗？","acceptedAnswer":{"@type":"Answer","text":"是的。应用免费使用，无需账户。Khayt Cloud 是可选的，套餐见价格页面。"}},{"@type":"Question","name":"我工坊的数据存在哪里？","acceptedAnswer":{"@type":"Answer","text":"在你自己的电脑上。除非你开启 Khayt Cloud，否则不会发送到任何地方；隐私政策说明了每项服务保存什么。"}},{"@type":"Question","name":"它支持哪些语言？","acceptedAnswer":{"@type":"Answer","text":"九种：英语、阿拉伯语、德语、西班牙语、法语、日语、葡萄牙语（巴西）、土耳其语和中文。"}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -176,16 +176,9 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="frame">
           <div class="frame-img-wrap">
             <picture>
-              <source id="heroSrc" type="image/webp" srcset="/screenshots/mac/demo-en-640w.webp 640w, /screenshots/mac/demo-en-1080w.webp 1080w, /screenshots/mac/demo-en-1600w.webp 1600w, /screenshots/mac/demo-en.webp 1920w" sizes="(max-width: 1000px) 92vw, 611px">
-              <img class="shot" id="heroShot" src="/screenshots/mac/demo-en.png" width="1920" height="1172" alt="Khayt Mac 应用的示例工作室：今天、生产看板、一项作业、模型库和报表" loading="eager" fetchpriority="high">
+              <source id="heroSrc" type="image/webp" srcset="/screenshots/site/home-hero-en-640w.webp 640w, /screenshots/site/home-hero-en-1080w.webp 1080w, /screenshots/site/home-hero-en.webp 1280w" sizes="(max-width: 1000px) 92vw, 611px">
+              <img class="shot" id="heroShot" src="/screenshots/site/home-hero-en.png" width="1280" height="677" alt="Mac 上的 Khayt：示例工作室的今天" loading="eager" fetchpriority="high">
             </picture>
-            <!-- 22 seconds of the Mac app on its sample shop, no sound, the
-                 same first frame as the picture under it. heroVideo() in
-                 app.js starts it, unless the visitor asked for less motion,
-                 and the button pauses it (WCAG 2.2.2). /ar/ plays the
-                 Arabic take. -->
-            <video class="hero-vid" id="heroVid" muted loop playsinline preload="none" width="1920" height="1172" aria-hidden="true" data-src="/video/mac-demo-en.mp4"></video>
-            <button type="button" class="vid-btn" id="heroVidBtn" hidden><span aria-hidden="true" class="vid-ico"></span><span class="sr-only" data-i18n="hero.vid.pause">暂停视频</span></button>
           </div>
         </div>
       </div>
@@ -219,7 +212,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <p data-i18n="proof.d2">客户批准的报价会变成任务，看板带它走过每个阶段，从等待到打印再到完成。</p>
         <a class="proof-go" href="/zh/3d-print-shop-software/"><span data-i18n="proof.go2">了解更多工坊管理</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
-      <div class="proof-pic frame"><div class="frame-img-wrap"><picture><source type="image/webp" srcset="/screenshots/mac/queue-en-640w.webp 640w, /screenshots/mac/queue-en-1080w.webp 1080w, /screenshots/mac/queue-en-1600w.webp 1600w, /screenshots/mac/queue-en.webp 2160w" sizes="(max-width: 900px) 92vw, 640px"><img class="shot" src="/screenshots/mac/queue-en.png" width="2160" height="1243" alt="Mac 上的 Khayt：生产看板" data-shot="screenshots/mac/queue" data-shot-ar="screenshots/mac/orders" data-alt="proof.alt2" loading="lazy" decoding="async"></picture></div></div>
+      <div class="proof-pic frame"><div class="frame-img-wrap"><picture><source type="image/webp" srcset="/screenshots/site/board-en-640w.webp 640w, /screenshots/site/board-en-1080w.webp 1080w, /screenshots/site/board-en.webp 1280w" sizes="(max-width: 900px) 92vw, 640px"><img class="shot" src="/screenshots/site/board-en.png" width="1280" height="677" alt="Mac 上的 Khayt：生产看板" data-shot="screenshots/site/board" data-alt="proof.alt2" loading="lazy" decoding="async"></picture></div></div>
     </div>
 
     <div class="proof-row">
@@ -448,10 +441,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/zh/home-text.js?v=48a15aadf8"></script>
+<script src="/zh/home-text.js?v=de8d50c827"></script>
 <script src="/data.js?v=a5eaf3e620"></script>
 <script src="/render.js?v=a3be372463"></script>
-<script src="/app.js?v=8c948290ff"></script>
+<script src="/app.js?v=4b3a0579f8"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
