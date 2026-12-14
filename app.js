@@ -37,7 +37,7 @@
     'proof.t2': { en: 'Every job, from quote to done', ar: 'كل طلب، من عرض السعر حتى الإنجاز' },
     'proof.d2': { en: 'A quote the customer approves becomes a job, and the board carries it through every stage, from waiting to printing to done.', ar: 'عرض السعر الذي يوافق عليه العميل يصبح طلبًا، وتنقله اللوحة عبر كل مرحلة، من الانتظار إلى الطباعة حتى الإنجاز.' },
     'proof.go2': { en: 'More about running the shop', ar: 'المزيد عن إدارة الورشة' },
-    'proof.alt2': { en: 'Khayt on Mac: the production board', ar: 'خيط على ماك: قائمة الطلبات' },
+    'proof.alt2': { en: 'Khayt on Mac: the production board', ar: 'خيط على ماك: لوحة الطلبات' },
     'proof.k3': { en: 'Invoices', ar: 'الفواتير' },
     'proof.t3': { en: 'Invoices ready to send', ar: 'فواتير جاهزة للإرسال' },
     'proof.d3': { en: 'Tax invoices with VAT and a QR code, credit notes, and a VAT return for each month or quarter.', ar: 'فواتير ضريبية بضريبة القيمة المضافة ورمز QR، وإشعارات دائنة، وإقرار ضريبي لكل شهر أو ربع سنة.' },
@@ -590,15 +590,18 @@
     iphone:  { dir: 'screenshots/iphone/iphone-', w: 1206, h: 2622, note: 'gal.note.iphone', tall: true,
                keys: ['home', 'orders', 'order', 'machines', 'inventory', 'calculator', 'lockscreen'] }
   };
+  // The homepage's own captures (the hero and the board beside the proof
+  // text), taken by the Mac app's CI for the site: 1280px wide, because the
+  // runner's screen is that size. Not gallery tabs, so not in PLATS.
+  var SITE_SHOTS = { dir: 'screenshots/site/', w: 1280 };
   function shotPath(key, plat) {
     return PLATS[plat || curPlat].dir + key + '-' + shotLang() + '.png';
   }
-  // The hero is the Mac demo's first frame (screenshots/mac/, 1920px), with
+  // The hero is the main window on Today (screenshots/site/, 1280px), with
   // the video over it — see heroVideo().
-  function heroPath() { return 'screenshots/mac/demo-' + shotLang() + '.png'; }
+  function heroPath() { return SITE_SHOTS.dir + 'home-hero-' + shotLang() + '.png'; }
   function heroSrcset() {
-    var b = 'screenshots/mac/demo-' + shotLang();
-    return b + '-640w.webp 640w, ' + b + '-1080w.webp 1080w, ' + b + '-1600w.webp 1600w, ' + b + '.webp 1920w';
+    return shotSrcset(heroPath());
   }
 
   // The WebP srcset for a screenshot PNG. scripts/make-webp.js writes a copy
@@ -610,6 +613,7 @@
     var base = png.replace(/\.png$/, '');
     var full = 2160;
     for (var p in PLATS) if (png.indexOf(PLATS[p].dir) === 0) full = PLATS[p].w;
+    if (png.indexOf(SITE_SHOTS.dir) === 0) full = SITE_SHOTS.w;
     var out = [];
     for (var i = 0; i < SHOT_WIDTHS.length; i++) {
       if (SHOT_WIDTHS[i] < full) out.push(base + '-' + SHOT_WIDTHS[i] + 'w.webp ' + SHOT_WIDTHS[i] + 'w');
