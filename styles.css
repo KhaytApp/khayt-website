@@ -1572,6 +1572,9 @@ body[dir="rtl"] .cx-sha-k { letter-spacing: 0; text-transform: none; }
   font-size: 16.5px; line-height: 1.66;
 }
 .policy .policy-note { font-size: 15px; color: var(--muted); }
+/* The English-governs note on a legal page's translation (make-ar-pages.js). */
+.page-head .governs-note { margin-top: 14px; font-size: 15px; padding: 10px 14px; border-inline-start: 3px solid var(--amber); background: rgba(255,255,255,.04); border-radius: 6px; }
+.page-head .governs-note a { text-decoration: underline; text-underline-offset: 3px; }
 /* The numbered headings carry their own number in the text, so the generous
    top margin .post-body gives an h2 is what separates one clause from the next. */
 .policy h2 { font-size: clamp(19px, 2vw, 22px); }

@@ -114,11 +114,17 @@ module.exports.localeOf = function localeOf(p) {
 // check-site then holds it to all nine. A page that is not on it and is
 // missing a language fails.
 //
-// Privacy and terms stay English and Arabic until Turki approves their
-// translations, so they are kept apart from the backlog.
+// Legal pages that are still English and Arabic only, kept apart from the
+// backlog because their translations go live only with Turki's approval.
+// Empty since privacy and terms were translated (16 Dec 2026, held for his
+// read before merge).
 // privacy/index.html keeps its "ZATCA invoicing" usage-counts line in every
 // language, including the translations this list waits on: the one exception
 // to ZATCA-in-Arabic-only (Turki, 12 Dec 2026), as it describes data sent.
-module.exports.EN_AR_LEGAL = new Set(["privacy/index.html", "terms/index.html"]);
+module.exports.EN_AR_LEGAL = new Set([]);
+// The legal pages' copies in the seven other languages say that the English
+// text governs, and link to it (Turki, 16 Dec 2026). Arabic is a reviewed
+// version of its own and carries no such note.
+module.exports.ENGLISH_GOVERNS = new Set(["privacy/index.html", "terms/index.html"]);
 module.exports.EN_AR_BACKLOG = new Set([
 ]);
