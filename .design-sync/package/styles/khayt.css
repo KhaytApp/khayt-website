@@ -76,7 +76,7 @@
   --font-display: "Archivo", "Archivo Fallback", system-ui, sans-serif;
   --font-body: "Hanken Grotesk", "Hanken Fallback", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --font-ar: "IBM Plex Sans Arabic", "Plex Arabic Fallback", "Hanken Grotesk", "Hanken Fallback", sans-serif;
+  --font-ar: "IBM Plex Sans Arabic", "Plex Arabic Fallback", "Plex Latin Fallback", "Hanken Grotesk", "Hanken Fallback", sans-serif;
   --font-wordmark: "Almarai", "IBM Plex Sans Arabic", sans-serif;
   /* One "ch" of the body face, pinned. A measure written as 74ch is read from
      whatever font is on screen, and until the webfont arrives that is the
