@@ -151,8 +151,12 @@
       })
       .then(function (res) {
         if (res.ok) {
-          // A report sent after the board froze is kept but does not score.
-          say(res.j && res.j.scores === false ? 'closed' : 'ok', true);
+          // 202: the email is new (or not yet confirmed). The report is kept
+          // but counts only once the emailed link is clicked; the cloud
+          // answers the same for a new, taken or unconfirmed name, so the
+          // page says the same too. A report sent after the board froze is
+          // kept but does not score.
+          say(res.code === 202 ? 'confirm' : res.j && res.j.scores === false ? 'closed' : 'ok', true);
           var keep = { handle: form.elements.handle.value, email: form.elements.email.value, app: form.elements.app.value, version: form.elements.version.value };
           form.reset();
           // The next report is usually from the same person and app.
