@@ -2373,6 +2373,10 @@ body[dir="rtl"] .gw-card h2, body[dir="rtl"] .gw-rules h2 { font-family: var(--f
 .gw-send { justify-self: start; padding: 13px 24px; font-size: 16px; }
 .gw-send:disabled { opacity: .6; cursor: progress; }
 .gw-status { font-size: 15px; padding: 10px 14px; border-radius: 8px; background: var(--paper-2); color: var(--ink); }
+.gw-status-line { display: block; margin-top: 6px; }
+.gw-status code { font-family: var(--font-mono, ui-monospace, monospace); font-size: 14px; padding: 1px 6px; border-radius: 4px; background: var(--paper); user-select: all; overflow-wrap: anywhere; }
+.gw-show { margin-top: 10px; font-size: 14px; }
+.gw-table .gw-gh { font-weight: 400; font-size: 13px; color: var(--muted, inherit); }
 .gw-status.ok { background: var(--tint); }
 .gw-status.bad { background: var(--callout); color: var(--callout-ink); }
 .gw-fine { font-size: 13.5px; color: var(--muted); }

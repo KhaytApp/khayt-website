@@ -33,7 +33,6 @@
  "Closed on {date}.": "Encerrado em {date}.",
  "Your name on the helpers list": "Seu nome na lista de colaboradores",
  "Shown on the list. Letters, numbers, spaces, dots, dashes and underscores. Don’t use your email or full name.": "Aparece na lista. Letras, números, espaços, pontos, hifens e sublinhados. Não use seu e-mail nem seu nome completo.",
- "Never shown. We use it to tell you if you’re one of the top 5, and Khayt Cloud Creator is tied to it.": "Nunca é mostrado. Usamos para avisar se você estiver entre os 5 primeiros, e o Khayt Cloud Creator fica vinculado a ele.",
  "I’m 18 or over, I use a Khayt beta, and I accept the terms below.": "Tenho 18 anos ou mais, uso um beta do Khayt e aceito os termos abaixo.",
  "Your name on the list is public; your email is not.": "Seu nome na lista é público; seu e-mail, não.",
  "Top helpers": "Quem mais ajuda",
@@ -54,5 +53,13 @@
  "That link has already been used, or it isn’t a valid link.": "Esse link já foi usado ou não é um link válido.",
  "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "Não foi possível adicionar essa captura de tela; talvez ela tenha mais de 2 MB. Envie o relato sem ela ou com uma menor.",
  "Thanks, your report is in. If it’s your first, check your email to confirm your address. Your reports count once you do.": "Obrigado, recebemos seu relato. Se for o primeiro, confira seu e-mail para confirmar seu endereço. Seus relatos contam assim que você fizer isso.",
- "Confirming your email…": "Confirmando seu e-mail…"
+ "Confirming your email…": "Confirmando seu e-mail…",
+ "GitHub username (optional)": "Usuário do GitHub (opcional)",
+ "Optional. After you confirm your email, we’ll show a code to post on GitHub.": "Opcional. Depois que você confirmar seu e-mail, mostraremos um código para publicar no GitHub.",
+ "Show my GitHub username on the helpers list": "Mostrar meu usuário do GitHub na lista de colaboradores",
+ "Never shown. We email you a link to confirm it, and Khayt Cloud Creator is tied to it.": "Nunca é mostrado. Enviamos um link para você confirmá-lo, e o Khayt Cloud Creator fica vinculado a ele.",
+ "To link your GitHub, post this on any issue at github.com/KhaytApp/Khayt:": "Para vincular seu GitHub, publique isto em qualquer issue de github.com/KhaytApp/Khayt:",
+ "That GitHub username is already linked to another helper, so it wasn’t added.": "Esse usuário do GitHub já está vinculado a outra pessoa, então não foi adicionado.",
+ "Your GitHub username is linked.": "Seu usuário do GitHub está vinculado.",
+ "We couldn’t confirm your email just now. Open the link from the email again in a few minutes.": "Não conseguimos confirmar seu e-mail agora. Abra o link do e-mail de novo daqui a alguns minutos."
 }

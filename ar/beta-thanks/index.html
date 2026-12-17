@@ -3,7 +3,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-mG7ZTctWFaIRalZGdgqX7/AmL3CPGwuvHyCQ+UAjTlI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-WkqglRD6Qx7cz5WB6HOnBvQ9jv2YFn6ool9PJhAhQ8c=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=ff397dba81">
+<link rel="stylesheet" href="/styles.css?v=8aa17406d4">
 </head>
 <body class="page gw-page" dir="rtl">
 
@@ -108,7 +108,14 @@
       <div class="gw-field">
         <label for="gwEmail" data-i18n="gw.f.email">البريد الإلكتروني</label>
         <input id="gwEmail" name="email" type="email" required maxlength="254" pattern="[ -~]+" autocomplete="email" spellcheck="false" placeholder="you@example.com" aria-describedby="gwEmailHint">
-        <p class="gw-hint" id="gwEmailHint" data-i18n="gw.f.emailHint">لا يظهر أبداً. نستخدمه لإبلاغك إن كنت من أكثر 5 مساعدين، وباقة المبدع في سحابة خيط مرتبطة به.</p>
+        <p class="gw-hint" id="gwEmailHint" data-i18n="gw.f.emailHint">لا يظهر أبداً. نرسل إليه رابطاً لتأكيده، وباقة المبدع في سحابة خيط مرتبطة به.</p>
+      </div>
+
+      <div class="gw-field">
+        <label for="gwGithub" data-i18n="gw.f.github">اسم المستخدم في GitHub (اختياري)</label>
+        <input id="gwGithub" name="github" type="text" maxlength="39" pattern="[A-Za-z0-9\-]+" autocomplete="username" autocapitalize="none" spellcheck="false" dir="ltr" placeholder="octocat" aria-describedby="gwGithubHint">
+        <p class="gw-hint" id="gwGithubHint" data-i18n="gw.f.githubHint">اختياري. بعد أن تؤكّد بريدك، نعرض لك رمزاً تنشره على GitHub.</p>
+        <label class="gw-agree gw-show"><input type="checkbox" name="showGithub"><span data-i18n="gw.f.showGithub">أظهر اسم المستخدم في GitHub في قائمة المساعدين</span></label>
       </div>
 
       <fieldset class="gw-field">
@@ -230,6 +237,10 @@
   <span data-msg="c-taken" data-i18n="gw.c.taken">تأكّد بريدك الإلكتروني، لكن أحداً أكّد ذلك الاسم قبلك. أرسل بلاغك التالي باسم آخر، فيصير لك.</span>
   <span data-msg="c-expired" data-i18n="gw.c.expired">مضى على ذلك الرابط أكثر من 7 أيام. أرسل بلاغاً آخر، وسنرسل إليك رابطاً جديداً.</span>
   <span data-msg="c-unknown" data-i18n="gw.c.unknown">ذلك الرابط استُخدم من قبل، أو ليس رابطاً صحيحاً.</span>
+  <span data-msg="gh" data-i18n="gw.c.gh">لربط حسابك في GitHub، انشر هذا في أي بلاغ على github.com/KhaytApp/Khayt:</span>
+  <span data-msg="ghTaken" data-i18n="gw.c.ghTaken">اسم المستخدم هذا في GitHub مربوط بمساعد آخر، فلم يُضَف.</span>
+  <span data-msg="ghOk" data-i18n="gw.c.ghOk">رُبط اسم المستخدم في GitHub.</span>
+  <span data-msg="c-fail" data-i18n="gw.c.fail">تعذّر تأكيد بريدك الآن. افتح الرابط الذي في الرسالة مرة أخرى بعد بضع دقائق.</span>
   <span data-msg="err" data-i18n="gw.m.err">لم يُرسَل البلاغ. تحقّق من اتصالك وحاول مرة أخرى.</span>
   <span data-msg="check" data-i18n="gw.m.check">أكمل التحقق الذي فوق الزر من فضلك.</span>
   <span data-msg="invalid" data-i18n="gw.m.invalid">في النموذج شيء غير صحيح. راجع كل حقل وحاول مرة أخرى.</span>
@@ -300,8 +311,14 @@
     'gw.f.handleHint':  { en: 'Shown on the list. Letters, numbers, spaces, dots, dashes and underscores. Don’t use your email or full name.',
                           ar: 'يظهر في القائمة. حروف وأرقام ومسافات ونقاط وشَرطات وشَرطات سفلية. لا تستخدم بريدك أو اسمك الكامل.' },
     'gw.f.email':       { en: 'Email', ar: 'البريد الإلكتروني' },
-    'gw.f.emailHint':   { en: 'Never shown. We use it to tell you if you’re one of the top 5, and Khayt Cloud Creator is tied to it.',
-                          ar: 'لا يظهر أبداً. نستخدمه لإبلاغك إن كنت من أكثر 5 مساعدين، وباقة المبدع في سحابة خيط مرتبطة به.' },
+    'gw.f.emailHint':   { en: 'Never shown. We email you a link to confirm it, and Khayt Cloud Creator is tied to it.',
+                          ar: 'لا يظهر أبداً. نرسل إليه رابطاً لتأكيده، وباقة المبدع في سحابة خيط مرتبطة به.' },
+    'gw.f.github': { en: 'GitHub username (optional)', ar: 'اسم المستخدم في GitHub (اختياري)' },
+    'gw.f.githubHint': { en: 'Optional. After you confirm your email, we’ll show a code to post on GitHub.', ar: 'اختياري. بعد أن تؤكّد بريدك، نعرض لك رمزاً تنشره على GitHub.' },
+    'gw.f.showGithub': { en: 'Show my GitHub username on the helpers list', ar: 'أظهر اسم المستخدم في GitHub في قائمة المساعدين' },
+    'gw.c.gh': { en: 'To link your GitHub, post this on any issue at github.com/KhaytApp/Khayt:', ar: 'لربط حسابك في GitHub، انشر هذا في أي بلاغ على github.com/KhaytApp/Khayt:' },
+    'gw.c.ghTaken': { en: 'That GitHub username is already linked to another helper, so it wasn’t added.', ar: 'اسم المستخدم هذا في GitHub مربوط بمساعد آخر، فلم يُضَف.' },
+    'gw.c.ghOk': { en: 'Your GitHub username is linked.', ar: 'رُبط اسم المستخدم في GitHub.' },
     'gw.f.app':         { en: 'App', ar: 'التطبيق' },
     'gw.app.mac':       { en: 'Mac', ar: 'ماك' },
     'gw.app.iphone':    { en: 'iPhone (TestFlight)', ar: 'آيفون (TestFlight)' },
@@ -338,6 +355,7 @@
     'gw.m.ok':          { en: 'Thanks, your report is in. If it’s your first, check your email to confirm your address. Your reports count once you do.', ar: 'شكراً، وصل بلاغك. وإن كان أول بلاغ لك، فتحقّق من بريدك لتأكيد عنوانك. وتُحتسب بلاغاتك بعد ذلك.' },
     'gw.m.shut':    { en: 'This form isn’t taking reports right now.', ar: 'لا يستقبل هذا النموذج بلاغات الآن.' },
     'gw.c.confirming': { en: 'Confirming your email…', ar: 'جارٍ تأكيد بريدك…' },
+    'gw.c.fail': { en: 'We couldn’t confirm your email just now. Open the link from the email again in a few minutes.', ar: 'تعذّر تأكيد بريدك الآن. افتح الرابط الذي في الرسالة مرة أخرى بعد بضع دقائق.' },
     'gw.c.ok':      { en: 'Your email is confirmed. Your reports count.', ar: 'تأكّد بريدك الإلكتروني. وصارت بلاغاتك تُحتسب.' },
     'gw.c.taken':   { en: 'Your email is confirmed, but someone confirmed that name first. Send your next report with a different name, and it’s yours.', ar: 'تأكّد بريدك الإلكتروني، لكن أحداً أكّد ذلك الاسم قبلك. أرسل بلاغك التالي باسم آخر، فيصير لك.' },
     'gw.c.expired': { en: 'That link is over 7 days old. Send another report, and we’ll email you a new one.', ar: 'مضى على ذلك الرابط أكثر من 7 أيام. أرسل بلاغاً آخر، وسنرسل إليك رابطاً جديداً.' },
@@ -353,7 +371,7 @@
 })();
 </script>
 <script src="/site.js?v=1e7e8de0ed"></script>
-<script src="/beta-thanks.js?v=013672f823"></script>
+<script src="/beta-thanks.js?v=68b85b3f2e"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

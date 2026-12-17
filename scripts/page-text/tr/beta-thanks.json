@@ -33,7 +33,6 @@
  "Closed on {date}.": "{date} tarihinde kapandı.",
  "Your name on the helpers list": "Yardım edenler listesindeki adınız",
  "Shown on the list. Letters, numbers, spaces, dots, dashes and underscores. Don’t use your email or full name.": "Listede gösterilir. Harf, rakam, boşluk, nokta, kısa çizgi ve alt çizgi kullanılabilir. E-posta adresinizi veya tam adınızı kullanmayın.",
- "Never shown. We use it to tell you if you’re one of the top 5, and Khayt Cloud Creator is tied to it.": "Asla gösterilmez. İlk 5 arasında olup olmadığınızı size bildirmek için kullanırız ve Khayt Cloud Creator bu adrese bağlanır.",
  "I’m 18 or over, I use a Khayt beta, and I accept the terms below.": "18 yaşında veya daha büyüğüm, bir Khayt betası kullanıyorum ve aşağıdaki koşulları kabul ediyorum.",
  "Your name on the list is public; your email is not.": "Listedeki adınız herkese açıktır; e-posta adresiniz değildir.",
  "Top helpers": "En çok yardım edenler",
@@ -54,5 +53,13 @@
  "That link has already been used, or it isn’t a valid link.": "Bu bağlantı daha önce kullanılmış ya da geçerli bir bağlantı değil.",
  "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "Bu ekran görüntüsü eklenemedi; 2 MB’tan büyük olabilir. Raporu ekran görüntüsü olmadan ya da daha küçük bir görüntüyle gönderin.",
  "Thanks, your report is in. If it’s your first, check your email to confirm your address. Your reports count once you do.": "Teşekkürler, raporunuz alındı. İlk raporunuzsa adresinizi onaylamak için e-postanızı kontrol edin. Onayladığınızda raporlarınız sayılır.",
- "Confirming your email…": "E-postanız onaylanıyor…"
+ "Confirming your email…": "E-postanız onaylanıyor…",
+ "GitHub username (optional)": "GitHub kullanıcı adı (isteğe bağlı)",
+ "Optional. After you confirm your email, we’ll show a code to post on GitHub.": "İsteğe bağlı. E-postanızı onayladıktan sonra GitHub’da paylaşmanız için bir kod gösteririz.",
+ "Show my GitHub username on the helpers list": "GitHub kullanıcı adımı yardım edenler listesinde göster",
+ "Never shown. We email you a link to confirm it, and Khayt Cloud Creator is tied to it.": "Asla gösterilmez. Onaylamanız için size bir bağlantı göndeririz ve Khayt Cloud Creator bu adrese bağlanır.",
+ "To link your GitHub, post this on any issue at github.com/KhaytApp/Khayt:": "GitHub hesabınızı bağlamak için github.com/KhaytApp/Khayt’taki herhangi bir issue’ya şunu yazın:",
+ "That GitHub username is already linked to another helper, so it wasn’t added.": "Bu GitHub kullanıcı adı zaten başka bir yardım edene bağlı, bu yüzden eklenmedi.",
+ "Your GitHub username is linked.": "GitHub kullanıcı adınız bağlandı.",
+ "We couldn’t confirm your email just now. Open the link from the email again in a few minutes.": "E-postanızı şu anda onaylayamadık. Birkaç dakika sonra e-postadaki bağlantıyı yeniden açın."
 }

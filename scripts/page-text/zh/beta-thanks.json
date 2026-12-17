@@ -33,7 +33,6 @@
  "Closed on {date}.": "已于 {date} 截止。",
  "Your name on the helpers list": "贡献者名单上的名字",
  "Shown on the list. Letters, numbers, spaces, dots, dashes and underscores. Don’t use your email or full name.": "显示在名单上。可以使用字母、数字、空格、点、短横线和下划线。不要使用你的电子邮件或全名。",
- "Never shown. We use it to tell you if you’re one of the top 5, and Khayt Cloud Creator is tied to it.": "绝不显示。我们用它通知你是否进入前 5 名，Khayt Cloud Creator 也与它绑定。",
  "I’m 18 or over, I use a Khayt beta, and I accept the terms below.": "我已年满 18 岁，正在使用 Khayt 测试版，并接受以下条款。",
  "Your name on the list is public; your email is not.": "你在名单上的名字是公开的；你的电子邮件不公开。",
  "Top helpers": "最佳贡献者",
@@ -54,5 +53,13 @@
  "That link has already been used, or it isn’t a valid link.": "该链接已被使用过，或不是有效链接。",
  "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "无法添加该截图，可能超过了 2 MB。请不带截图提交报告，或换一张更小的截图。",
  "Thanks, your report is in. If it’s your first, check your email to confirm your address. Your reports count once you do.": "谢谢，你的报告已收到。如果这是你的第一份报告，请查看邮箱确认你的地址。确认后，你的报告才会计入。",
- "Confirming your email…": "正在确认你的邮箱…"
+ "Confirming your email…": "正在确认你的邮箱…",
+ "GitHub username (optional)": "GitHub 用户名（可选）",
+ "Optional. After you confirm your email, we’ll show a code to post on GitHub.": "可选。确认邮箱后，我们会显示一个代码，供你发布到 GitHub。",
+ "Show my GitHub username on the helpers list": "在贡献者名单上显示我的 GitHub 用户名",
+ "Never shown. We email you a link to confirm it, and Khayt Cloud Creator is tied to it.": "绝不显示。我们会发送链接供你确认，Khayt Cloud Creator 与它绑定。",
+ "To link your GitHub, post this on any issue at github.com/KhaytApp/Khayt:": "要关联你的 GitHub，请在 github.com/KhaytApp/Khayt 的任意 issue 中发布以下内容：",
+ "That GitHub username is already linked to another helper, so it wasn’t added.": "该 GitHub 用户名已关联到另一位贡献者，因此未添加。",
+ "Your GitHub username is linked.": "你的 GitHub 用户名已关联。",
+ "We couldn’t confirm your email just now. Open the link from the email again in a few minutes.": "暂时无法确认你的邮箱。请过几分钟后再次打开邮件中的链接。"
 }

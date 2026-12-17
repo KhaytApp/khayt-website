@@ -33,7 +33,6 @@
  "Closed on {date}.": "Beendet am {date}.",
  "Your name on the helpers list": "Ihr Name auf der Helferliste",
  "Shown on the list. Letters, numbers, spaces, dots, dashes and underscores. Don’t use your email or full name.": "Wird auf der Liste angezeigt. Buchstaben, Zahlen, Leerzeichen, Punkte, Bindestriche und Unterstriche. Verwenden Sie nicht Ihre E-Mail-Adresse oder Ihren vollständigen Namen.",
- "Never shown. We use it to tell you if you’re one of the top 5, and Khayt Cloud Creator is tied to it.": "Wird nie angezeigt. Wir verwenden sie, um Ihnen mitzuteilen, ob Sie zu den Top 5 gehören, und Khayt Cloud Creator ist an sie gebunden.",
  "I’m 18 or over, I use a Khayt beta, and I accept the terms below.": "Ich bin 18 Jahre oder älter, nutze eine Beta von Khayt und akzeptiere die Bedingungen unten.",
  "Your name on the list is public; your email is not.": "Ihr Name auf der Liste ist öffentlich, Ihre E-Mail-Adresse nicht.",
  "Top helpers": "Top-Helfer",
@@ -54,5 +53,13 @@
  "That link has already been used, or it isn’t a valid link.": "Dieser Link wurde schon verwendet oder ist kein gültiger Link.",
  "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "Dieser Screenshot lässt sich nicht hinzufügen, vielleicht ist er größer als 2 MB. Senden Sie den Bericht ohne ihn oder mit einem kleineren.",
  "Thanks, your report is in. If it’s your first, check your email to confirm your address. Your reports count once you do.": "Danke, Ihr Bericht ist eingegangen. Wenn es Ihr erster ist, prüfen Sie Ihre E-Mails und bestätigen Sie Ihre Adresse. Danach zählen Ihre Berichte.",
- "Confirming your email…": "Ihre E-Mail-Adresse wird bestätigt…"
+ "Confirming your email…": "Ihre E-Mail-Adresse wird bestätigt…",
+ "GitHub username (optional)": "GitHub-Benutzername (optional)",
+ "Optional. After you confirm your email, we’ll show a code to post on GitHub.": "Optional. Nachdem Sie Ihre E-Mail-Adresse bestätigt haben, zeigen wir Ihnen einen Code, den Sie auf GitHub posten.",
+ "Show my GitHub username on the helpers list": "Meinen GitHub-Benutzernamen auf der Helferliste zeigen",
+ "Never shown. We email you a link to confirm it, and Khayt Cloud Creator is tied to it.": "Wird nie angezeigt. Wir senden Ihnen einen Link, um sie zu bestätigen, und Khayt Cloud Creator ist an sie gebunden.",
+ "To link your GitHub, post this on any issue at github.com/KhaytApp/Khayt:": "Um Ihr GitHub-Konto zu verknüpfen, posten Sie dies in einem beliebigen Issue auf github.com/KhaytApp/Khayt:",
+ "That GitHub username is already linked to another helper, so it wasn’t added.": "Dieser GitHub-Benutzername ist schon mit einem anderen Helfer verknüpft und wurde daher nicht hinzugefügt.",
+ "Your GitHub username is linked.": "Ihr GitHub-Benutzername ist verknüpft.",
+ "We couldn’t confirm your email just now. Open the link from the email again in a few minutes.": "Wir konnten Ihre E-Mail-Adresse gerade nicht bestätigen. Öffnen Sie den Link aus der E-Mail in ein paar Minuten noch einmal."
 }

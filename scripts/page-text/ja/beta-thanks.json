@@ -33,7 +33,6 @@
  "Closed on {date}.": "{date}に締め切りました。",
  "Your name on the helpers list": "協力者リストに載せる名前",
  "Shown on the list. Letters, numbers, spaces, dots, dashes and underscores. Don’t use your email or full name.": "リストに表示されます。使えるのは文字、数字、スペース、ピリオド、ハイフン、アンダースコアです。メールアドレスやフルネームは使わないでください。",
- "Never shown. We use it to tell you if you’re one of the top 5, and Khayt Cloud Creator is tied to it.": "表示されることはありません。上位5名に入ったかどうかをお知らせするために使い、Khayt Cloud Creatorはこのアドレスに紐づけられます。",
  "I’m 18 or over, I use a Khayt beta, and I accept the terms below.": "18歳以上で、Khaytのベータ版を使用しており、以下の条件に同意します。",
  "Your name on the list is public; your email is not.": "リストに載る名前は公開されますが、メールアドレスは公開されません。",
  "Top helpers": "上位の協力者",
@@ -54,5 +53,13 @@
  "That link has already been used, or it isn’t a valid link.": "このリンクはすでに使用済みか、有効なリンクではありません。",
  "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "このスクリーンショットは追加できません。2 MBを超えている可能性があります。スクリーンショットなしか、より小さいもので報告を送ってください。",
  "Thanks, your report is in. If it’s your first, check your email to confirm your address. Your reports count once you do.": "ありがとうございます。レポートを受け付けました。初めての報告の場合は、メールを確認してアドレスを確認してください。確認すると、報告がカウントされます。",
- "Confirming your email…": "メールアドレスを確認しています…"
+ "Confirming your email…": "メールアドレスを確認しています…",
+ "GitHub username (optional)": "GitHubユーザー名（任意）",
+ "Optional. After you confirm your email, we’ll show a code to post on GitHub.": "任意です。メールアドレスを確認すると、GitHubに投稿するコードを表示します。",
+ "Show my GitHub username on the helpers list": "協力者リストにGitHubユーザー名を表示する",
+ "Never shown. We email you a link to confirm it, and Khayt Cloud Creator is tied to it.": "表示されることはありません。確認用のリンクをお送りします。Khayt Cloud Creatorはこのアドレスに紐づけられます。",
+ "To link your GitHub, post this on any issue at github.com/KhaytApp/Khayt:": "GitHubを連携するには、github.com/KhaytApp/Khaytの任意のIssueに次を投稿してください：",
+ "That GitHub username is already linked to another helper, so it wasn’t added.": "このGitHubユーザー名はすでに別の協力者に連携されているため、追加されませんでした。",
+ "Your GitHub username is linked.": "GitHubユーザー名が連携されました。",
+ "We couldn’t confirm your email just now. Open the link from the email again in a few minutes.": "ただいまメールアドレスを確認できませんでした。数分後に、メールのリンクをもう一度開いてください。"
 }

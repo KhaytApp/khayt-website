@@ -76,6 +76,18 @@
       var b = document.createElement('bdi');
       b.textContent = String(e.handle || '');
       h.appendChild(b);
+      // github is there only for a verified login the helper chose to show.
+      if (e.github && /^[A-Za-z0-9-]{1,39}$/.test(e.github)) {
+        var gh = document.createElement('a');
+        gh.className = 'gw-gh';
+        gh.href = 'https://github.com/' + e.github;
+        gh.rel = 'nofollow noopener ugc';
+        gh.target = '_blank';
+        gh.dir = 'ltr';
+        gh.textContent = '@' + e.github;
+        h.appendChild(document.createTextNode(' '));
+        h.appendChild(gh);
+      }
       tr.appendChild(h);
       tr.appendChild(cell('td', String(e.points || 0), 'gw-pts'));
       rows.appendChild(tr);
@@ -155,6 +167,8 @@
     if (!token) return say('check');
     var body = new FormData(form);
     body.delete('agree');
+    if (!String(body.get('github') || '').trim()) body.delete('github');
+    body.set('showGithub', form.elements.showGithub && form.elements.showGithub.checked ? 'true' : 'false');
     if (!shot) body.delete('screenshot');
     body.set('cf-turnstile-response', token);
     // The cloud's emails come in Arabic or English.
@@ -171,11 +185,13 @@
           // (and does not say) whether this email is new, confirmed or whose
           // a name is. scores is false for everyone once the list froze.
           say(res.j && res.j.scores === false ? 'closed' : 'ok', true);
-          var keep = { handle: form.elements.handle.value, email: form.elements.email.value, app: form.elements.app.value, version: form.elements.version.value };
+          var keep = { handle: form.elements.handle.value, email: form.elements.email.value, github: form.elements.github.value, app: form.elements.app.value, version: form.elements.version.value };
+          var showGh = form.elements.showGithub.checked;
           form.reset();
           // The next report is usually from the same person and app.
           for (var k in keep) if (keep[k] && form.elements[k]) form.elements[k].value = keep[k];
           form.elements.agree.checked = true;
+          form.elements.showGithub.checked = showGh;
           loadBoard();
         } else {
           var e = res.j && res.j.reason;
@@ -201,6 +217,13 @@
       note.className = 'gw-status' + (ok ? ' ok' : name === 'confirming' ? '' : ' bad');
       note.hidden = false;
     };
+    var addLine = function (text) {
+      var el = document.createElement('span');
+      el.className = 'gw-status-line';
+      el.textContent = text;
+      note.appendChild(el);
+      return el;
+    };
     show('confirming');
     note.focus({ preventScroll: true });
     fetch(API + '/beta-thanks/confirm', { method: 'POST', body: new URLSearchParams({ token: confirmToken }) })
@@ -209,10 +232,22 @@
         return r.json().then(function (j) {
           var res = j && /^(ok|taken|expired|unknown)$/.test(j.result) ? j.result : 'unknown';
           show('c-' + res, res === 'ok');
+          // Only the mailbox owner reaches this answer, so only here does the
+          // page say what happened to the GitHub login the report asked for.
+          j = j || {};
+          if (j.githubTaken) addLine(msg('ghTaken'));
+          else if (j.githubVerified) addLine(msg('ghOk'));
+          else if (j.githubCode && /^[A-Za-z0-9]{4,32}$/.test(j.githubCode)) {
+            var line = addLine(msg('gh') + ' ');
+            var code = document.createElement('code');
+            code.dir = 'ltr';
+            code.textContent = 'khayt-helper: ' + j.githubCode;
+            line.appendChild(code);
+          }
           if (res === 'ok') loadBoard();
         });
       })
-      .catch(function () { show('err'); });
+      .catch(function () { show('c-fail'); });
   }
 
   // The apps open this page as ?app=mac&version=4.0.0-beta.46. Take only what
