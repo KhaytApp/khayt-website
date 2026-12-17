@@ -20,20 +20,20 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
-    slug: 'khayt-for-orcaslicer-0-2-1',
+    slug: 'khayt-for-orcaslicer-0-2-2',
     date: '2026-12-17',
     tag: { en: 'Release', ar: 'إصدار' },
     t: {
-      en: 'Khayt for OrcaSlicer 0.2.1: shop prices in the slicer',
-      ar: 'خيط لـ OrcaSlicer ‏0.2.1: أسعار متجرك في برنامج التقطيع'
+      en: 'Khayt for OrcaSlicer 0.2.2: shop prices in the slicer',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.2: أسعار متجرك في برنامج التقطيع'
     },
     d: {
       en: 'The Khayt tab in OrcaSlicer can now show your shop’s price for the plate you just exported, worked out by Khayt on the shop’s own computer. Prices stay off until the owner turns them on and chooses which slicers may see them.',
       ar: 'صار تبويب خيط في OrcaSlicer يعرض سعر متجرك للّوحة التي صدّرتها للتو، يحسبه خيط على حاسوب المتجر نفسه. تبقى الأسعار مطفأة حتى يفعّلها المالك ويختار برامج التقطيع التي يحق لها رؤيتها.'
     },
     m: {
-      en: 'Khayt for OrcaSlicer 0.2.1 shows your shop’s price for the plate you just exported, worked out by Khayt. Off until the owner turns it on.',
-      ar: 'خيط لـ OrcaSlicer ‏0.2.1 يعرض سعر متجرك للّوحة التي صدّرتها للتو، يحسبه خيط. مطفأ حتى يفعّله المالك.'
+      en: 'Khayt for OrcaSlicer 0.2.2 shows your shop’s price for the plate you just exported, worked out by Khayt. Off until the owner turns it on.',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.2 يعرض سعر متجرك للّوحة التي صدّرتها للتو، يحسبه خيط. مطفأ حتى يفعّله المالك.'
     }
   },
   {
