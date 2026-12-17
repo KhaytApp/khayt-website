@@ -1,9 +1,9 @@
 /* ============================================================
-   /giveaway/: the report form and the leaderboard.
+   /beta-thanks/: the report form and the list of top helpers.
    ------------------------------------------------------------
    Both talk to Khayt Cloud:
      POST https://cloud.khaytapp.com/v1/feedback            a report
-     GET  https://cloud.khaytapp.com/v1/giveaway/leaderboard handles + points
+     GET  https://cloud.khaytapp.com/v1/beta-thanks/helpers  names + points
    The form is checked by Cloudflare Turnstile, loaded only on this page (the
    CSP lets challenges.cloudflare.com in here and nowhere else; scripts/csp.js).
 
@@ -17,7 +17,7 @@
 
   var API = 'https://cloud.khaytapp.com/v1';
   // Cloudflare Turnstile's public site key for khaytapp.com (not a secret).
-  var SITE_KEY = '';
+  var SITE_KEY = '0x4AAAAAAGz3ktUOGIV00N4K';
   var TOP = 5;
 
   // site.js has set <html lang> by now (it runs first), on every copy.
@@ -85,7 +85,7 @@
 
   function loadBoard() {
     if (!window.fetch || !rows) return;
-    fetch(API + '/giveaway/leaderboard', { headers: { Accept: 'application/json' } })
+    fetch(API + '/beta-thanks/helpers', { headers: { Accept: 'application/json' } })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(showBoard)
       .catch(function () { lbStatus.textContent = msg('lbfail'); lbStatus.hidden = false; });
@@ -101,7 +101,7 @@
         sitekey: SITE_KEY,
         language: lang === 'pt-BR' ? 'pt-br' : lang === 'zh-Hans' ? 'zh-cn' : lang,
         theme: 'auto',
-        action: 'giveaway-report'
+        action: 'beta-thanks-report'
       });
     };
     var s = document.createElement('script');
@@ -124,7 +124,7 @@
 
   // Khayt Cloud's error reasons (khayt-cloud src/feedback.js), onto the
   // page's messages. "closed" (503) means the server is not ready to take
-  // reports, not that the giveaway ended, so it gets the generic message;
+  // reports, not that the thank-you ended, so it gets the generic message;
   // origin, bad-body and bad-type are the page's own fault, likewise.
   var ERRORS = {
     invalid: 'invalid', turnstile: 'check', screenshot_too_large: 'big', screenshot_type: 'type',

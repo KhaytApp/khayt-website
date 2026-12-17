@@ -35,10 +35,10 @@ const pages = require('./pages.js');
 
 const CONNECT = ['https://api.github.com', 'https://cloud.khaytapp.com'];
 
-// Cloudflare Turnstile checks the giveaway's report form: its script and the
-// frame it draws are let in on /giveaway/ (in every language) and nowhere else.
+// Cloudflare Turnstile checks the beta thank-you report form: its script and the
+// frame it draws are let in on /beta-thanks/ (in every language) and nowhere else.
 const TURNSTILE = 'https://challenges.cloudflare.com';
-const wantsTurnstile = file => /(^|\/)giveaway\/index\.html$/.test(file);
+const wantsTurnstile = file => /(^|\/)beta-thanks\/index\.html$/.test(file);
 
 function policy(html, file) {
   const ts = wantsTurnstile(file || '');
