@@ -225,6 +225,11 @@ function postsShown(file, html) {
 // Files a copy needs beside its page (path -> content); the main loop writes them.
 const EXTRA = {};
 
+// The note on the legal pages' translations (pages.ENGLISH_GOVERNS); each
+// language's wording is in scripts/page-text/<code>/legal-note.json.
+const GOVERNS = 'This page is a translation, provided for convenience. If it differs from the English version, the English version governs.';
+const GOVERNS_LINK = 'Read the English version';
+
 function buildIn(code, file, en) {
   const loc = LOCALES.find(l => l.code === code);
   const T = TEXT[code];
@@ -326,6 +331,10 @@ function buildIn(code, file, en) {
       return ['/' + t, ...d].join(' ');
     }).join(', ') + '"';
   });
+  if (pages.ENGLISH_GOVERNS.has(file)) {
+    const note = `<p class="lede governs-note" role="note">${esc(tr(GOVERNS))} <a href="/${path.posix.dirname(file)}/" hreflang="en">${esc(tr(GOVERNS_LINK))}</a></p>`;
+    html = one(html, /<p class="lede"[^>]*>[^<]*<\/p>\n/g, m => m + '    ' + note + '\n', 'lede (English-governs note)', file);
+  }
   if (textJs) html = one(html, /<script src="\/data\.js(?:\?v=[0-9a-f]+)?"><\/script>\n/g, m => textJs + m, 'data.js', file);
   html = one(html, MENU_RE, () => langMenu(code, file), 'language menu', file);
   html = one(html, /<!DOCTYPE html>\n/gi, m => m +
