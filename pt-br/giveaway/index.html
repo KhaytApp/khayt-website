@@ -3,7 +3,7 @@
 <html lang="pt-BR" data-static-lang>
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-g6MjcCkOKkNxk/SBy8zvdKWgSzDS9hEFaefNeOtDSfk=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-IkcNdZGFSMlCbJmdBVIHRrpir4Jt849OyFcb/s5ID/Y=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -95,7 +95,7 @@
 
       <div class="gw-field">
         <label for="gwHandle" data-i18n="gw.f.handle">Apelido no concurso</label>
-        <input id="gwHandle" name="handle" type="text" required minlength="2" maxlength="32" pattern="[A-Za-z0-9._\-]+" autocomplete="nickname" spellcheck="false" placeholder="layerlines" aria-describedby="gwHandleHint">
+        <input id="gwHandle" name="handle" type="text" required minlength="2" maxlength="24" pattern="[\p{L}\p{N} ._\-]+" autocomplete="nickname" spellcheck="false" placeholder="layerlines" aria-describedby="gwHandleHint">
         <p class="gw-hint" id="gwHandleHint" data-i18n="gw.f.handleHint">Aparece no ranking. Letras, números, pontos, hifens e sublinhados. Não use seu e-mail nem seu nome completo.</p>
       </div>
 
@@ -116,7 +116,7 @@
 
       <div class="gw-field">
         <label for="gwVersion" data-i18n="gw.f.version">Versão</label>
-        <input id="gwVersion" name="version" type="text" required maxlength="40" spellcheck="false" autocomplete="off" placeholder="4.0.0-beta.46" dir="ltr" aria-describedby="gwVersionHint">
+        <input id="gwVersion" name="version" type="text" required maxlength="32" spellcheck="false" autocomplete="off" placeholder="4.0.0-beta.46" dir="ltr" aria-describedby="gwVersionHint">
         <p class="gw-hint" id="gwVersionHint" data-i18n="gw.f.versionHint">No app, em Sobre.</p>
       </div>
 
@@ -138,7 +138,7 @@
       <div class="gw-field">
         <label for="gwShot" data-i18n="gw.f.shot">Captura de tela (opcional)</label>
         <input id="gwShot" name="screenshot" type="file" accept="image/png,image/jpeg" aria-describedby="gwShotHint">
-        <p class="gw-hint" id="gwShotHint" data-i18n="gw.f.shotHint">PNG ou JPG, até 5 MB.</p>
+        <p class="gw-hint" id="gwShotHint" data-i18n="gw.f.shotHint">PNG ou JPG, até 2 MB.</p>
       </div>
 
       <div class="gw-turnstile" id="gwTurnstile"></div>
@@ -199,7 +199,9 @@
   <span data-msg="err" data-i18n="gw.m.err">Não foi enviado. Verifique sua conexão e tente de novo.</span>
   <span data-msg="check" data-i18n="gw.m.check">Conclua a verificação acima do botão.</span>
   <span data-msg="invalid" data-i18n="gw.m.invalid">Algo no formulário não está certo. Confira cada campo e tente de novo.</span>
-  <span data-msg="big" data-i18n="gw.m.big">Essa captura de tela tem mais de 5 MB.</span>
+  <span data-msg="big" data-i18n="gw.m.big">Essa captura de tela tem mais de 2 MB.</span>
+  <span data-msg="taken" data-i18n="gw.m.taken">Esse apelido já está em uso. Escolha outro.</span>
+  <span data-msg="hasHandle" data-i18n="gw.m.hasHandle">Este e-mail já envia relatos com outro apelido. Use esse.</span>
   <span data-msg="type" data-i18n="gw.m.type">A captura de tela precisa ser PNG ou JPG.</span>
   <span data-msg="rate" data-i18n="gw.m.rate">Relatos demais de uma vez. Espere alguns minutos e tente de novo.</span>
   <span data-msg="closed" data-i18n="gw.m.closed">O ranking foi encerrado, então novos relatos não valem mais pontos.</span>
@@ -264,7 +266,7 @@
     'gw.form.sub':      { en: 'One thing per report: a bug, an idea or a wording fix.', ar: 'أمر واحد في كل بلاغ: خلل، أو فكرة، أو تصحيح صياغة.' },
     'gw.f.handle':      { en: 'Giveaway handle', ar: 'اسمك في المسابقة' },
     'gw.f.handleHint':  { en: 'Shown on the leaderboard. Letters, numbers, dots, dashes and underscores. Don’t use your email or full name.',
-                          ar: 'يظهر في لوحة المتصدرين. حروف لاتينية وأرقام ونقاط وشَرطات وشَرطات سفلية. لا تستخدم بريدك أو اسمك الكامل.' },
+                          ar: 'يظهر في لوحة المتصدرين. حروف وأرقام ونقاط وشَرطات وشَرطات سفلية. لا تستخدم بريدك أو اسمك الكامل.' },
     'gw.f.email':       { en: 'Email', ar: 'البريد الإلكتروني' },
     'gw.f.emailHint':   { en: 'Never shown. We use it to tell you if you win, and the prize is tied to it.', ar: 'لا يظهر أبداً. نستخدمه لإبلاغك إن فزت، والجائزة مرتبطة به.' },
     'gw.f.app':         { en: 'App', ar: 'التطبيق' },
@@ -280,7 +282,7 @@
     'gw.f.text':        { en: 'What happened?', ar: 'ماذا حدث؟' },
     'gw.f.textHint':    { en: 'For a bug: what you did, what you expected and what you saw instead.', ar: 'للخلل: ما الذي فعلته، وما الذي توقعته، وما الذي رأيته بدلاً منه.' },
     'gw.f.shot':        { en: 'Screenshot (optional)', ar: 'لقطة شاشة (اختياري)' },
-    'gw.f.shotHint':    { en: 'PNG or JPG, up to 5 MB.', ar: 'PNG أو JPG، حتى 5 ميغابايت.' },
+    'gw.f.shotHint':    { en: 'PNG or JPG, up to 2 MB.', ar: 'PNG أو JPG، حتى 2 ميغابايت.' },
     'gw.f.agree':       { en: 'I’m 18 or over, I use a Khayt beta, and I accept the rules below.', ar: 'عمري 18 سنة أو أكثر، وأستخدم نسخة تجريبية من خيط، وأقبل الشروط أدناه.' },
     'gw.send':          { en: 'Send report', ar: 'أرسل البلاغ' },
     'gw.fine':          { en: 'Your handle is public; your email is not.', ar: 'اسمك في المسابقة علني، وبريدك ليس كذلك.' },
@@ -304,7 +306,9 @@
     'gw.m.err':         { en: 'That didn’t send. Check your connection and try again.', ar: 'لم يُرسَل البلاغ. تحقّق من اتصالك وحاول مرة أخرى.' },
     'gw.m.check':       { en: 'Please complete the check above the button.', ar: 'أكمل التحقق الذي فوق الزر من فضلك.' },
     'gw.m.invalid':     { en: 'Something in the form isn’t right. Check each field and try again.', ar: 'في النموذج شيء غير صحيح. راجع كل حقل وحاول مرة أخرى.' },
-    'gw.m.big':         { en: 'That screenshot is over 5 MB.', ar: 'لقطة الشاشة أكبر من 5 ميغابايت.' },
+    'gw.m.taken':      { en: 'That handle is taken. Pick another.', ar: 'هذا الاسم مستخدم. اختر اسماً آخر.' },
+    'gw.m.hasHandle':  { en: 'This email already reports under a different handle. Use that one.', ar: 'هذا البريد يُبلّغ باسم آخر في المسابقة. استخدم ذلك الاسم.' },
+    'gw.m.big':         { en: 'That screenshot is over 2 MB.', ar: 'لقطة الشاشة أكبر من 2 ميغابايت.' },
     'gw.m.type':        { en: 'The screenshot must be a PNG or JPG.', ar: 'يجب أن تكون لقطة الشاشة PNG أو JPG.' },
     'gw.m.rate':        { en: 'Too many reports at once. Wait a few minutes and try again.', ar: 'بلاغات كثيرة في وقت واحد. انتظر بضع دقائق وحاول مرة أخرى.' },
     'gw.m.closed':      { en: 'The leaderboard has closed, so new reports no longer score.', ar: 'أُغلقت لوحة المتصدرين، فلم تعد البلاغات الجديدة تُحتسب.' }
@@ -312,7 +316,7 @@
 })();
 </script>
 <script src="/site.js?v=1e7e8de0ed"></script>
-<script src="/giveaway.js?v=7beb5cfcda"></script>
+<script src="/giveaway.js?v=7503f53a7f"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

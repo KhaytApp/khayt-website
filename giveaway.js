@@ -114,7 +114,7 @@
   var form = document.getElementById('gwForm');
   var status = document.getElementById('gwStatus');
   var send = document.getElementById('gwSend');
-  var MAX_SHOT = 5 * 1024 * 1024;
+  var MAX_SHOT = 2 * 1024 * 1024;   // the cloud's limit: 2 MiB
 
   function say(name, ok) {
     status.textContent = msg(name);
@@ -122,10 +122,13 @@
     status.hidden = false;
   }
 
-  // Khayt Cloud's error codes, onto the page's messages.
+  // Khayt Cloud's error reasons (khayt-cloud src/feedback.js), onto the
+  // page's messages. "closed" (503) means the server is not ready to take
+  // reports, not that the giveaway ended, so it gets the generic message;
+  // origin, bad-body and bad-type are the page's own fault, likewise.
   var ERRORS = {
     invalid: 'invalid', turnstile: 'check', screenshot_too_large: 'big', screenshot_type: 'type',
-    rate_limited: 'rate', closed: 'closed'
+    rate_limited: 'rate', 'handle-taken': 'taken', 'email-has-handle': 'hasHandle'
   };
 
   function submit(ev) {
@@ -140,7 +143,6 @@
     body.delete('agree');
     if (!shot) body.delete('screenshot');
     body.set('cf-turnstile-response', token);
-    body.set('lang', lang);
     send.disabled = true;
     say('sending');
     fetch(API + '/feedback', { method: 'POST', body: body })
@@ -149,7 +151,8 @@
       })
       .then(function (res) {
         if (res.ok) {
-          say('ok', true);
+          // A report sent after the board froze is kept but does not score.
+          say(res.j && res.j.scores === false ? 'closed' : 'ok', true);
           var keep = { handle: form.elements.handle.value, email: form.elements.email.value, app: form.elements.app.value, version: form.elements.version.value };
           form.reset();
           // The next report is usually from the same person and app.
@@ -157,8 +160,10 @@
           form.elements.agree.checked = true;
           loadBoard();
         } else {
-          var e = res.j && (res.j.error || res.j.code);
+          var e = res.j && res.j.reason;
           say(ERRORS[e] || (res.code === 429 ? 'rate' : 'err'));
+          var f = res.j && res.j.field && form.elements[res.j.field];
+          if (f && f.focus) f.focus();
         }
       })
       .catch(function () { say('err'); })
