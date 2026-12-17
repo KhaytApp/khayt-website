@@ -195,6 +195,18 @@
     }
   }
 
+  // The apps open this page as ?app=mac&version=4.0.0-beta.46. Take only what
+  // the cloud would accept; anything else is ignored, never shown.
+  if (form) {
+    var qs = new URLSearchParams(location.search);
+    var app = qs.get('app'), ver = qs.get('version');
+    if (app && /^(desktop|mac|iphone|bedready|cloud|website|other)$/.test(app)) {
+      var radio = form.querySelector('input[name="app"][value="' + app + '"]');
+      if (radio) radio.checked = true;
+    }
+    if (ver && /^[\x21-\x7e]{1,32}$/.test(ver) && form.elements.version) form.elements.version.value = ver;
+  }
+
   if (form) {
     form.addEventListener('submit', submit);
     loadTurnstile();
