@@ -3,7 +3,7 @@
 <html lang="ja" data-static-lang>
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-1Z94jfD7OPghUUQ5kSSAqv2HDwfTIN8d4JrzPfoPcmA=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-fGOn/CsZj4M2dvEM0lf8PeJ3neD3EOSzXNMI3gWzsOU=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -92,6 +92,7 @@
     <form class="gw-card gw-form" id="gwForm" aria-labelledby="gwFormH">
       <h2 id="gwFormH" data-i18n="gw.form.h">レポートを送る</h2>
       <p class="gw-sub" data-i18n="gw.form.sub">1件のレポートにつき1つ：バグ、アイデア、または文言の修正。</p>
+      <p class="gw-status ok" id="gwConfirmed" role="status" tabindex="-1" hidden></p>
 
       <div class="gw-field">
         <label for="gwHandle" data-i18n="gw.f.handle">協力者リストに載せる名前</label>
@@ -101,7 +102,7 @@
 
       <div class="gw-field">
         <label for="gwEmail" data-i18n="gw.f.email">メールアドレス</label>
-        <input id="gwEmail" name="email" type="email" required maxlength="254" autocomplete="email" spellcheck="false" placeholder="you@example.com" aria-describedby="gwEmailHint">
+        <input id="gwEmail" name="email" type="email" required maxlength="254" pattern="[ -~]+" autocomplete="email" spellcheck="false" placeholder="you@example.com" aria-describedby="gwEmailHint">
         <p class="gw-hint" id="gwEmailHint" data-i18n="gw.f.emailHint">表示されることはありません。上位5名に入ったかどうかをお知らせするために使い、Khayt Cloud Creatorはこのアドレスに紐づけられます。</p>
       </div>
 
@@ -197,10 +198,15 @@
   <span data-msg="sending" data-i18n="gw.m.sending">送信中…</span>
   <span data-msg="ok" data-i18n="gw.m.ok">ありがとうございます。レポートを受け付けました。確認され、承認されると1ポイントになります。</span>
   <span data-msg="confirm" data-i18n="gw.m.confirm">確認のためメールをご確認ください。リンクをクリックすると、報告がカウントされます。</span>
+  <span data-msg="shut" data-i18n="gw.m.shut">このフォームは現在、報告を受け付けていません。</span>
+  <span data-msg="c-ok" data-i18n="gw.c.ok">メールアドレスが確認されました。あなたの報告はカウントされます。</span>
+  <span data-msg="c-taken" data-i18n="gw.c.taken">メールアドレスは確認されましたが、その名前は先に別の人が確認しました。次の報告を別の名前で送ると、その名前があなたのものになります。</span>
+  <span data-msg="c-expired" data-i18n="gw.c.expired">このリンクは7日以上前のものです。もう一度報告を送ると、新しいリンクをメールでお送りします。</span>
+  <span data-msg="c-unknown" data-i18n="gw.c.unknown">このリンクはすでに使用済みか、有効なリンクではありません。</span>
   <span data-msg="err" data-i18n="gw.m.err">送信できませんでした。接続を確認して、もう一度お試しください。</span>
   <span data-msg="check" data-i18n="gw.m.check">ボタンの上の確認を完了してください。</span>
   <span data-msg="invalid" data-i18n="gw.m.invalid">フォームに正しくない項目があります。各項目を確認して、もう一度お試しください。</span>
-  <span data-msg="big" data-i18n="gw.m.big">このスクリーンショットは2 MBを超えています。</span>
+  <span data-msg="big" data-i18n="gw.m.big">このスクリーンショットは追加できません。2 MBを超えている可能性があります。スクリーンショットなしか、より小さいもので報告を送ってください。</span>
   <span data-msg="taken" data-i18n="gw.m.taken">その名前はすでに使われています。別の名前を選んでください。</span>
   <span data-msg="hasHandle" data-i18n="gw.m.hasHandle">このメールアドレスは別の名前で報告しています。そちらを使ってください。</span>
   <span data-msg="type" data-i18n="gw.m.type">スクリーンショットはPNGまたはJPGにしてください。</span>
@@ -306,10 +312,15 @@
     'gw.m.sending':     { en: 'Sending…', ar: 'جارٍ الإرسال…' },
     'gw.m.ok':          { en: 'Thanks, your report is in. It scores a point once it’s reviewed and accepted.', ar: 'شكراً، وصل بلاغك. ويُحتسب له نقطة بعد مراجعته وقبوله.' },
     'gw.m.confirm':    { en: 'Check your email to confirm. Your reports count once you click the link.', ar: 'تحقّق من بريدك للتأكيد. تُحتسب بلاغاتك بعد أن تضغط الرابط.' },
+    'gw.m.shut':    { en: 'This form isn’t taking reports right now.', ar: 'لا يستقبل هذا النموذج بلاغات الآن.' },
+    'gw.c.ok':      { en: 'Your email is confirmed. Your reports count.', ar: 'تأكّد بريدك الإلكتروني. وصارت بلاغاتك تُحتسب.' },
+    'gw.c.taken':   { en: 'Your email is confirmed, but someone confirmed that name first. Send your next report with a different name, and it’s yours.', ar: 'تأكّد بريدك الإلكتروني، لكن أحداً أكّد ذلك الاسم قبلك. أرسل بلاغك التالي باسم آخر، فيصير لك.' },
+    'gw.c.expired': { en: 'That link is over 7 days old. Send another report, and we’ll email you a new one.', ar: 'مضى على ذلك الرابط أكثر من 7 أيام. أرسل بلاغاً آخر، وسنرسل إليك رابطاً جديداً.' },
+    'gw.c.unknown': { en: 'That link has already been used, or it isn’t a valid link.', ar: 'ذلك الرابط استُخدم من قبل، أو ليس رابطاً صحيحاً.' },
     'gw.m.err':         { en: 'That didn’t send. Check your connection and try again.', ar: 'لم يُرسَل البلاغ. تحقّق من اتصالك وحاول مرة أخرى.' },
     'gw.m.check':       { en: 'Please complete the check above the button.', ar: 'أكمل التحقق الذي فوق الزر من فضلك.' },
     'gw.m.invalid':     { en: 'Something in the form isn’t right. Check each field and try again.', ar: 'في النموذج شيء غير صحيح. راجع كل حقل وحاول مرة أخرى.' },
-    'gw.m.big':         { en: 'That screenshot is over 2 MB.', ar: 'لقطة الشاشة أكبر من 2 ميغابايت.' },
+    'gw.m.big':         { en: 'That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.', ar: 'تعذّرت إضافة لقطة الشاشة، فربما تتجاوز 2 ميغابايت. أرسل البلاغ دونها، أو بلقطة أصغر.' },
     'gw.m.taken':       { en: 'That name is taken. Pick another.', ar: 'هذا الاسم مستخدم. اختر اسماً آخر.' },
     'gw.m.hasHandle':   { en: 'This email already reports under a different name. Use that one.', ar: 'هذا البريد يُبلّغ باسم آخر في القائمة. استخدم ذلك الاسم.' },
     'gw.m.type':        { en: 'The screenshot must be a PNG or JPG.', ar: 'يجب أن تكون لقطة الشاشة PNG أو JPG.' },
@@ -319,7 +330,7 @@
 })();
 </script>
 <script src="/site.js?v=1e7e8de0ed"></script>
-<script src="/beta-thanks.js?v=f0e7769890"></script>
+<script src="/beta-thanks.js?v=a4883f6428"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

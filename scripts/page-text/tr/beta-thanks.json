@@ -27,7 +27,6 @@
  "That didn’t send. Check your connection and try again.": "Gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin.",
  "Please complete the check above the button.": "Lütfen düğmenin üstündeki doğrulamayı tamamlayın.",
  "Something in the form isn’t right. Check each field and try again.": "Formda doğru olmayan bir şey var. Her alanı kontrol edip tekrar deneyin.",
- "That screenshot is over 2 MB.": "Bu ekran görüntüsü 2 MB’tan büyük.",
  "The screenshot must be a PNG or JPG.": "Ekran görüntüsü PNG veya JPG olmalıdır.",
  "Too many reports at once. Wait a few minutes and try again.": "Aynı anda çok fazla rapor gönderildi. Birkaç dakika bekleyip tekrar deneyin.",
  "No accepted reports yet.": "Henüz kabul edilen rapor yok.",
@@ -51,5 +50,11 @@
  "\n      <h2>Reporting somewhere else?</h2>\n      <p>Reports also count when they come by email, on r/Khayt or through TestFlight, as long as they include your name on the helpers list.</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">r/Khayt on Reddit</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">Without your name, we can’t tell whose report it is.</p>\n    ": "\n      <h2>Başka bir yerden mi bildiriyorsunuz?</h2>\n      <p>E-postayla, r/Khayt’ta veya TestFlight üzerinden gelen raporlar da yardım edenler listesindeki adınızı içerdiği sürece sayılır.</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">Reddit’te r/Khayt</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">Adınız olmadan raporun kime ait olduğunu bilemeyiz.</p>\n    ",
  "Beta thank-you: Khayt Cloud Creator for top helpers — Khayt": "Beta teşekkürü: en çok yardım edene Khayt Cloud Creator — Khayt",
  "Thank you for testing Khayt. Report bugs, ideas and wording fixes; the top 5 helpers get Khayt Cloud Creator, free for as long as Khayt Cloud runs.": "Test ettiğiniz için teşekkürler. Hata, fikir ve ifade düzeltmesi bildirin; en çok yardım eden 5 kişi, Khayt Cloud sürdükçe ücretsiz Khayt Cloud Creator alır.",
- "Check your email to confirm. Your reports count once you click the link.": "Onaylamak için e-postanızı kontrol edin. Bağlantıya tıkladığınızda raporlarınız sayılır."
+ "Check your email to confirm. Your reports count once you click the link.": "Onaylamak için e-postanızı kontrol edin. Bağlantıya tıkladığınızda raporlarınız sayılır.",
+ "This form isn’t taking reports right now.": "Bu form şu anda rapor kabul etmiyor.",
+ "Your email is confirmed. Your reports count.": "E-postanız onaylandı. Raporlarınız sayılıyor.",
+ "Your email is confirmed, but someone confirmed that name first. Send your next report with a different name, and it’s yours.": "E-postanız onaylandı, ancak o adı sizden önce başka biri onayladı. Sonraki raporunuzu başka bir adla gönderin, o ad sizin olsun.",
+ "That link is over 7 days old. Send another report, and we’ll email you a new one.": "Bu bağlantı 7 günden eski. Başka bir rapor gönderin, size yeni bir bağlantı e-postayla gönderelim.",
+ "That link has already been used, or it isn’t a valid link.": "Bu bağlantı daha önce kullanılmış ya da geçerli bir bağlantı değil.",
+ "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "Bu ekran görüntüsü eklenemedi; 2 MB’tan büyük olabilir. Raporu ekran görüntüsü olmadan ya da daha küçük bir görüntüyle gönderin."
 }

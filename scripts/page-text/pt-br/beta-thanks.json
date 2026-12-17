@@ -27,7 +27,6 @@
  "That didn’t send. Check your connection and try again.": "Não foi enviado. Verifique sua conexão e tente de novo.",
  "Please complete the check above the button.": "Conclua a verificação acima do botão.",
  "Something in the form isn’t right. Check each field and try again.": "Algo no formulário não está certo. Confira cada campo e tente de novo.",
- "That screenshot is over 2 MB.": "Essa captura de tela tem mais de 2 MB.",
  "The screenshot must be a PNG or JPG.": "A captura de tela precisa ser PNG ou JPG.",
  "Too many reports at once. Wait a few minutes and try again.": "Relatos demais de uma vez. Espere alguns minutos e tente de novo.",
  "No accepted reports yet.": "Ainda não há relatos aceitos.",
@@ -51,5 +50,11 @@
  "\n      <h2>Reporting somewhere else?</h2>\n      <p>Reports also count when they come by email, on r/Khayt or through TestFlight, as long as they include your name on the helpers list.</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">r/Khayt on Reddit</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">Without your name, we can’t tell whose report it is.</p>\n    ": "\n      <h2>Vai relatar em outro lugar?</h2>\n      <p>Relatos também contam quando chegam por e-mail, pelo r/Khayt ou pelo TestFlight, desde que incluam seu nome na lista de colaboradores.</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">r/Khayt no Reddit</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">Sem o seu nome, não temos como saber de quem é o relato.</p>\n    ",
  "Beta thank-you: Khayt Cloud Creator for top helpers — Khayt": "Agradecimento: Khayt Cloud Creator para quem mais ajuda — Khayt",
  "Thank you for testing Khayt. Report bugs, ideas and wording fixes; the top 5 helpers get Khayt Cloud Creator, free for as long as Khayt Cloud runs.": "Obrigado por testar o Khayt. Relate bugs, ideias e correções de texto; os 5 que mais ajudarem recebem o Khayt Cloud Creator grátis enquanto ele estiver no ar.",
- "Check your email to confirm. Your reports count once you click the link.": "Confira seu e-mail para confirmar. Seus relatos contam assim que você clicar no link."
+ "Check your email to confirm. Your reports count once you click the link.": "Confira seu e-mail para confirmar. Seus relatos contam assim que você clicar no link.",
+ "This form isn’t taking reports right now.": "Este formulário não está aceitando relatos no momento.",
+ "Your email is confirmed. Your reports count.": "Seu e-mail está confirmado. Seus relatos contam.",
+ "Your email is confirmed, but someone confirmed that name first. Send your next report with a different name, and it’s yours.": "Seu e-mail está confirmado, mas alguém confirmou esse nome antes. Envie seu próximo relato com outro nome, e ele será seu.",
+ "That link is over 7 days old. Send another report, and we’ll email you a new one.": "Esse link tem mais de 7 dias. Envie outro relato, e mandaremos um novo por e-mail.",
+ "That link has already been used, or it isn’t a valid link.": "Esse link já foi usado ou não é um link válido.",
+ "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "Não foi possível adicionar essa captura de tela; talvez ela tenha mais de 2 MB. Envie o relato sem ela ou com uma menor."
 }

@@ -27,7 +27,6 @@
  "That didn’t send. Check your connection and try again.": "No se ha enviado. Comprueba tu conexión y vuelve a intentarlo.",
  "Please complete the check above the button.": "Completa la verificación que hay encima del botón.",
  "Something in the form isn’t right. Check each field and try again.": "Algo del formulario no está bien. Revisa cada campo y vuelve a intentarlo.",
- "That screenshot is over 2 MB.": "Esa captura de pantalla supera los 2 MB.",
  "The screenshot must be a PNG or JPG.": "La captura de pantalla debe ser PNG o JPG.",
  "Too many reports at once. Wait a few minutes and try again.": "Demasiados informes a la vez. Espera unos minutos y vuelve a intentarlo.",
  "No accepted reports yet.": "Aún no hay informes aceptados.",
@@ -51,5 +50,11 @@
  "\n      <h2>Reporting somewhere else?</h2>\n      <p>Reports also count when they come by email, on r/Khayt or through TestFlight, as long as they include your name on the helpers list.</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">r/Khayt on Reddit</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">Without your name, we can’t tell whose report it is.</p>\n    ": "\n      <h2>¿Informas por otra vía?</h2>\n      <p>Los informes también cuentan si llegan por correo, en r/Khayt o a través de TestFlight, siempre que incluyan tu nombre en la lista de colaboradores.</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">r/Khayt en Reddit</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">Sin tu nombre, no podemos saber de quién es el informe.</p>\n    ",
  "Beta thank-you: Khayt Cloud Creator for top helpers — Khayt": "Agradecimiento: Khayt Cloud Creator a quien más ayuda — Khayt",
  "Thank you for testing Khayt. Report bugs, ideas and wording fixes; the top 5 helpers get Khayt Cloud Creator, free for as long as Khayt Cloud runs.": "Gracias por probar Khayt. Informa de fallos, ideas y correcciones de texto; los 5 que más ayuden reciben Khayt Cloud Creator gratis mientras funcione.",
- "Check your email to confirm. Your reports count once you click the link.": "Revisa tu correo para confirmar. Tus informes cuentan en cuanto hagas clic en el enlace."
+ "Check your email to confirm. Your reports count once you click the link.": "Revisa tu correo para confirmar. Tus informes cuentan en cuanto hagas clic en el enlace.",
+ "This form isn’t taking reports right now.": "Este formulario no acepta informes en este momento.",
+ "Your email is confirmed. Your reports count.": "Tu correo está confirmado. Tus informes cuentan.",
+ "Your email is confirmed, but someone confirmed that name first. Send your next report with a different name, and it’s yours.": "Tu correo está confirmado, pero alguien confirmó ese nombre antes. Envía tu próximo informe con otro nombre y será tuyo.",
+ "That link is over 7 days old. Send another report, and we’ll email you a new one.": "Ese enlace tiene más de 7 días. Envía otro informe y te mandaremos uno nuevo.",
+ "That link has already been used, or it isn’t a valid link.": "Ese enlace ya se usó o no es un enlace válido.",
+ "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "No se pudo añadir esa captura de pantalla; quizá supera los 2 MB. Envía el informe sin ella o con una más pequeña."
 }

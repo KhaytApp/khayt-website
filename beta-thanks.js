@@ -123,12 +123,12 @@
   }
 
   // Khayt Cloud's error reasons (khayt-cloud src/feedback.js), onto the
-  // page's messages. "closed" (503) means the server is not ready to take
-  // reports, not that the thank-you ended, so it gets the generic message;
-  // origin, bad-body and bad-type are the page's own fault, likewise.
+  // page's messages. "closed" means the form is not taking reports: the
+  // server is not ready yet, or the list froze over 90 days ago. origin,
+  // bad-body and bad-type are the page's own fault, so the generic message.
   var ERRORS = {
     invalid: 'invalid', turnstile: 'check', screenshot_too_large: 'big', screenshot_type: 'type',
-    rate_limited: 'rate', 'handle-taken': 'taken', 'email-has-handle': 'hasHandle'
+    rate_limited: 'rate', closed: 'shut', 'handle-taken': 'taken', 'email-has-handle': 'hasHandle'
   };
 
   function submit(ev) {
@@ -143,6 +143,8 @@
     body.delete('agree');
     if (!shot) body.delete('screenshot');
     body.set('cf-turnstile-response', token);
+    // The cloud's emails come in Arabic or English.
+    body.set('lang', /^ar/.test(lang) ? 'ar' : 'en');
     send.disabled = true;
     say('sending');
     fetch(API + '/feedback', { method: 'POST', body: body })
@@ -175,6 +177,22 @@
         send.disabled = false;
         if (widget !== null && window.turnstile) window.turnstile.reset(widget);
       });
+  }
+
+  // The emailed confirmation link lands back here as ?confirmed=ok|taken|
+  // expired|unknown. Say what happened, then drop it from the address so a
+  // reload or a shared link doesn't say it again.
+  var confirmed = (location.search.match(/[?&]confirmed=(ok|taken|expired|unknown)\b/) || [])[1];
+  var note = document.getElementById('gwConfirmed');
+  if (confirmed && note) {
+    note.textContent = msg('c-' + confirmed);
+    note.className = 'gw-status ' + (confirmed === 'ok' ? 'ok' : 'bad');
+    note.hidden = false;
+    note.focus({ preventScroll: true });
+    if (history.replaceState) {
+      var q = location.search.replace(/([?&])confirmed=[^&]*&?/, '$1').replace(/[?&]$/, '');
+      history.replaceState(null, '', location.pathname + q + location.hash);
+    }
   }
 
   if (form) {
