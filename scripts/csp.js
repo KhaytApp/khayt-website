@@ -35,7 +35,13 @@ const pages = require('./pages.js');
 
 const CONNECT = ['https://api.github.com', 'https://cloud.khaytapp.com'];
 
-function policy(html) {
+// Cloudflare Turnstile checks the giveaway's report form: its script and the
+// frame it draws are let in on /giveaway/ (in every language) and nowhere else.
+const TURNSTILE = 'https://challenges.cloudflare.com';
+const wantsTurnstile = file => /(^|\/)giveaway\/index\.html$/.test(file);
+
+function policy(html, file) {
+  const ts = wantsTurnstile(file || '');
   const hashes = [];
   for (const m of html.matchAll(/<script(\s[^>]*)?>([\s\S]*?)<\/script>/g)) {
     const attrs = m[1] || '';
@@ -44,12 +50,13 @@ function policy(html) {
   }
   return [
     "default-src 'self'",
-    "script-src 'self'" + (hashes.length ? ' ' + [...new Set(hashes)].join(' ') : ''),
+    "script-src 'self'" + (ts ? ' ' + TURNSTILE : '') + (hashes.length ? ' ' + [...new Set(hashes)].join(' ') : ''),
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data:",
     "media-src 'self'",
     "font-src 'self'",
     "connect-src 'self' " + CONNECT.join(' '),
+    ...(ts ? ['frame-src ' + TURNSTILE] : []),
     "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self'"
@@ -58,8 +65,8 @@ function policy(html) {
 
 const TAG = /<meta http-equiv="Content-Security-Policy" content="[^"]*">\n/;
 
-function apply(html) {
-  const tag = '<meta http-equiv="Content-Security-Policy" content="' + policy(html) + '">\n';
+function apply(html, file) {
+  const tag = '<meta http-equiv="Content-Security-Policy" content="' + policy(html, file) + '">\n';
   if (TAG.test(html)) return html.replace(TAG, tag);
   const at = html.search(/<meta charset="[^"]*">\n/i);
   if (at < 0) throw new Error('no <meta charset> line to put the policy after');
@@ -72,7 +79,7 @@ const stale = [];
 for (const f of pages()) {
   const html = fs.readFileSync(f, 'utf8');
   let next;
-  try { next = apply(html); } catch (e) { throw new Error(f + ': ' + e.message); }
+  try { next = apply(html, f); } catch (e) { throw new Error(f + ': ' + e.message); }
   if (next === html) continue;
   if (check) stale.push(f);
   else { fs.writeFileSync(f, next); console.log('csp: ' + f); }
