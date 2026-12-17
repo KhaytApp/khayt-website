@@ -3,6 +3,7 @@
    ------------------------------------------------------------
    Both talk to Khayt Cloud:
      POST https://cloud.khaytapp.com/v1/feedback            a report
+     POST https://cloud.khaytapp.com/v1/beta-thanks/confirm  the emailed link
      GET  https://cloud.khaytapp.com/v1/beta-thanks/helpers  names + points
    The form is checked by Cloudflare Turnstile, loaded only on this page (the
    CSP lets challenges.cloudflare.com in here and nowhere else; scripts/csp.js).
@@ -19,6 +20,19 @@
   // Cloudflare Turnstile's public site key for khaytapp.com (not a secret).
   var SITE_KEY = '0x4AAAAAAGz3ktUOGIV00N4K';
   var TOP = 5;
+
+  // The confirmation email links here as ?confirm=<token>. Take the token
+  // out of the address first, before Turnstile or the list load, so it never
+  // ends up in a Referer, a shared link, history or a screenshot.
+  var confirmToken = null;
+  (function () {
+    var qs = new URLSearchParams(location.search);
+    if (!qs.has('confirm')) return;
+    confirmToken = qs.get('confirm');
+    qs.delete('confirm');
+    var q = qs.toString();
+    if (history.replaceState) history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
+  })();
 
   // site.js has set <html lang> by now (it runs first), on every copy.
   var lang = document.documentElement.lang || 'en';
@@ -128,7 +142,7 @@
   // bad-body and bad-type are the page's own fault, so the generic message.
   var ERRORS = {
     invalid: 'invalid', turnstile: 'check', screenshot_too_large: 'big', screenshot_type: 'type',
-    rate_limited: 'rate', closed: 'shut', 'handle-taken': 'taken', 'email-has-handle': 'hasHandle'
+    rate_limited: 'rate', closed: 'shut'
   };
 
   function submit(ev) {
@@ -153,12 +167,10 @@
       })
       .then(function (res) {
         if (res.ok) {
-          // 202: the email is new (or not yet confirmed). The report is kept
-          // but counts only once the emailed link is clicked; the cloud
-          // answers the same for a new, taken or unconfirmed name, so the
-          // page says the same too. A report sent after the board froze is
-          // kept but does not score.
-          say(res.code === 202 ? 'confirm' : res.j && res.j.scores === false ? 'closed' : 'ok', true);
+          // Every accepted report gets the same 202, so the page cannot tell
+          // (and does not say) whether this email is new, confirmed or whose
+          // a name is. scores is false for everyone once the list froze.
+          say(res.j && res.j.scores === false ? 'closed' : 'ok', true);
           var keep = { handle: form.elements.handle.value, email: form.elements.email.value, app: form.elements.app.value, version: form.elements.version.value };
           form.reset();
           // The next report is usually from the same person and app.
@@ -179,20 +191,28 @@
       });
   }
 
-  // The emailed confirmation link lands back here as ?confirmed=ok|taken|
-  // expired|unknown. Say what happened, then drop it from the address so a
-  // reload or a shared link doesn't say it again.
-  var confirmed = (location.search.match(/[?&]confirmed=(ok|taken|expired|unknown)\b/) || [])[1];
+  // Confirm the emailed link: a POST, so a mail scanner that opens the link
+  // confirms nothing. Always 200 { ok, result: ok|taken|expired|unknown };
+  // a reload re-posting a used token gets "unknown".
   var note = document.getElementById('gwConfirmed');
-  if (confirmed && note) {
-    note.textContent = msg('c-' + confirmed);
-    note.className = 'gw-status ' + (confirmed === 'ok' ? 'ok' : 'bad');
-    note.hidden = false;
+  if (confirmToken !== null && note) {
+    var show = function (name, ok) {
+      note.textContent = msg(name);
+      note.className = 'gw-status' + (ok ? ' ok' : name === 'confirming' ? '' : ' bad');
+      note.hidden = false;
+    };
+    show('confirming');
     note.focus({ preventScroll: true });
-    if (history.replaceState) {
-      var q = location.search.replace(/([?&])confirmed=[^&]*&?/, '$1').replace(/[?&]$/, '');
-      history.replaceState(null, '', location.pathname + q + location.hash);
-    }
+    fetch(API + '/beta-thanks/confirm', { method: 'POST', body: new URLSearchParams({ token: confirmToken }) })
+      .then(function (r) {
+        if (r.status === 429) return show('rate');
+        return r.json().then(function (j) {
+          var res = j && /^(ok|taken|expired|unknown)$/.test(j.result) ? j.result : 'unknown';
+          show('c-' + res, res === 'ok');
+          if (res === 'ok') loadBoard();
+        });
+      })
+      .catch(function () { show('err'); });
   }
 
   // The apps open this page as ?app=mac&version=4.0.0-beta.46. Take only what

@@ -23,7 +23,6 @@
  "Points": "Points",
  "Equal points rank by who reached that score first. A duplicate counts for whoever reported it first. Spam scores 0.": "À égalité de points, le premier à atteindre ce score passe devant. Un doublon compte pour la personne qui l’a signalé en premier. Le spam rapporte 0 point.",
  "Sending…": "Envoi…",
- "Thanks, your report is in. It scores a point once it’s reviewed and accepted.": "Merci, votre signalement est bien reçu. Il rapporte un point une fois examiné et accepté.",
  "That didn’t send. Check your connection and try again.": "L’envoi a échoué. Vérifiez votre connexion et réessayez.",
  "Please complete the check above the button.": "Veuillez effectuer la vérification au-dessus du bouton.",
  "Something in the form isn’t right. Check each field and try again.": "Quelque chose ne va pas dans le formulaire. Vérifiez chaque champ et réessayez.",
@@ -40,8 +39,6 @@
  "Top helpers": "Meilleurs contributeurs",
  "Name": "Nom",
  "Loading the top helpers…": "Chargement des meilleurs contributeurs…",
- "That name is taken. Pick another.": "Ce nom est déjà pris. Choisissez-en un autre.",
- "This email already reports under a different name. Use that one.": "Cette adresse e-mail envoie déjà des signalements sous un autre nom. Utilisez celui-là.",
  "The helpers list has closed, so new reports no longer count.": "La liste des contributeurs est fermée : les nouveaux signalements ne comptent plus.",
  "The list of top helpers didn’t load. Try again later.": "La liste des meilleurs contributeurs n’a pas pu se charger. Réessayez plus tard.",
  "Top 5": "Top 5",
@@ -50,11 +47,12 @@
  "\n      <h2>Reporting somewhere else?</h2>\n      <p>Reports also count when they come by email, as a GitHub issue, on r/Khayt or through TestFlight, as long as they include your name on the helpers list.</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://github.com/KhaytApp/Khayt/issues\" target=\"_blank\" rel=\"noopener\">Issues on GitHub</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">r/Khayt on Reddit</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">Without your name, we can’t tell whose report it is.</p>\n    ": "\n      <h2>Vous signalez ailleurs ?</h2>\n      <p>Les signalements comptent aussi lorsqu’ils arrivent par e-mail, en issue sur GitHub, sur r/Khayt ou via TestFlight, à condition d’indiquer votre nom sur la liste des contributeurs.</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://github.com/KhaytApp/Khayt/issues\" target=\"_blank\" rel=\"noopener\">Issues sur GitHub</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">r/Khayt sur Reddit</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">Sans votre nom, nous ne pouvons pas savoir de qui vient le signalement.</p>\n    ",
  "Beta thank-you: Khayt Cloud Creator for top helpers — Khayt": "Merci aux testeurs : Khayt Cloud Creator pour le top 5 — Khayt",
  "Thank you for testing Khayt. Report bugs, ideas and wording fixes; the top 5 helpers get Khayt Cloud Creator, free for as long as Khayt Cloud runs.": "Merci de tester Khayt. Signalez bugs, idées, corrections de texte ; le top 5 des contributeurs reçoit Khayt Cloud Creator, gratuit tant que Khayt Cloud tourne.",
- "Check your email to confirm. Your reports count once you click the link.": "Vérifiez vos e-mails pour confirmer. Vos signalements comptent dès que vous cliquez sur le lien.",
  "This form isn’t taking reports right now.": "Ce formulaire n’accepte pas de signalements pour le moment.",
  "Your email is confirmed. Your reports count.": "Votre adresse e-mail est confirmée. Vos signalements comptent.",
  "Your email is confirmed, but someone confirmed that name first. Send your next report with a different name, and it’s yours.": "Votre adresse e-mail est confirmée, mais quelqu’un a confirmé ce nom avant vous. Envoyez votre prochain signalement avec un autre nom, et il sera à vous.",
  "That link is over 7 days old. Send another report, and we’ll email you a new one.": "Ce lien a plus de 7 jours. Envoyez un autre signalement, et nous vous enverrons un nouveau lien.",
  "That link has already been used, or it isn’t a valid link.": "Ce lien a déjà été utilisé, ou ce n’est pas un lien valide.",
- "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "Impossible d’ajouter cette capture d’écran : elle dépasse peut-être 2 Mo. Envoyez le signalement sans elle, ou avec une plus petite."
+ "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "Impossible d’ajouter cette capture d’écran : elle dépasse peut-être 2 Mo. Envoyez le signalement sans elle, ou avec une plus petite.",
+ "Thanks, your report is in. If it’s your first, check your email to confirm your address. Your reports count once you do.": "Merci, votre signalement est bien reçu. Si c’est le premier, vérifiez vos e-mails pour confirmer votre adresse. Vos signalements comptent dès que c’est fait.",
+ "Confirming your email…": "Confirmation de votre adresse e-mail…"
 }

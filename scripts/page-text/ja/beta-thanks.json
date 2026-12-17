@@ -23,7 +23,6 @@
  "Points": "ポイント",
  "Equal points rank by who reached that score first. A duplicate counts for whoever reported it first. Spam scores 0.": "同点の場合は、先にそのスコアに達した人が上位になります。重複したレポートは、最初に報告した人の分としてカウントされます。スパムは0ポイントです。",
  "Sending…": "送信中…",
- "Thanks, your report is in. It scores a point once it’s reviewed and accepted.": "ありがとうございます。レポートを受け付けました。確認され、承認されると1ポイントになります。",
  "That didn’t send. Check your connection and try again.": "送信できませんでした。接続を確認して、もう一度お試しください。",
  "Please complete the check above the button.": "ボタンの上の確認を完了してください。",
  "Something in the form isn’t right. Check each field and try again.": "フォームに正しくない項目があります。各項目を確認して、もう一度お試しください。",
@@ -40,8 +39,6 @@
  "Top helpers": "上位の協力者",
  "Name": "名前",
  "Loading the top helpers…": "上位の協力者を読み込んでいます…",
- "That name is taken. Pick another.": "その名前はすでに使われています。別の名前を選んでください。",
- "This email already reports under a different name. Use that one.": "このメールアドレスは別の名前で報告しています。そちらを使ってください。",
  "The helpers list has closed, so new reports no longer count.": "協力者リストは締め切られたため、新しいレポートはカウントされません。",
  "The list of top helpers didn’t load. Try again later.": "上位の協力者のリストを読み込めませんでした。後でもう一度お試しください。",
  "Top 5": "上位5名",
@@ -50,11 +47,12 @@
  "\n      <h2>Reporting somewhere else?</h2>\n      <p>Reports also count when they come by email, as a GitHub issue, on r/Khayt or through TestFlight, as long as they include your name on the helpers list.</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://github.com/KhaytApp/Khayt/issues\" target=\"_blank\" rel=\"noopener\">Issues on GitHub</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">r/Khayt on Reddit</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">Without your name, we can’t tell whose report it is.</p>\n    ": "\n      <h2>ほかの場所で報告しますか？</h2>\n      <p>メール、GitHubのIssue、r/Khayt、TestFlight経由で届いたレポートも、協力者リストに載せる名前が含まれていればカウントされます。</p>\n      <ul>\n        <li><a href=\"mailto:support@khaytapp.com\">support@khaytapp.com</a></li>\n        <li><a href=\"https://github.com/KhaytApp/Khayt/issues\" target=\"_blank\" rel=\"noopener\">GitHubのIssue</a></li>\n        <li><a href=\"https://www.reddit.com/r/khayt\" target=\"_blank\" rel=\"noopener\">Redditのr/Khayt</a></li>\n        <li>TestFlight: <strong>Send Beta Feedback</strong></li>\n      </ul>\n      <p class=\"gw-fine\">名前がないと、誰のレポートかわかりません。</p>\n    ",
  "Beta thank-you: Khayt Cloud Creator for top helpers — Khayt": "ベータのお礼：上位協力者にKhayt Cloud Creator — Khayt",
  "Thank you for testing Khayt. Report bugs, ideas and wording fixes; the top 5 helpers get Khayt Cloud Creator, free for as long as Khayt Cloud runs.": "Khaytのテストへのご協力に感謝します。バグ、アイデア、文言の修正を報告してください。上位5名の協力者はKhayt Cloudの運営中ずっとKhayt Cloud Creatorを無料で使えます。",
- "Check your email to confirm. Your reports count once you click the link.": "確認のためメールをご確認ください。リンクをクリックすると、報告がカウントされます。",
  "This form isn’t taking reports right now.": "このフォームは現在、報告を受け付けていません。",
  "Your email is confirmed. Your reports count.": "メールアドレスが確認されました。あなたの報告はカウントされます。",
  "Your email is confirmed, but someone confirmed that name first. Send your next report with a different name, and it’s yours.": "メールアドレスは確認されましたが、その名前は先に別の人が確認しました。次の報告を別の名前で送ると、その名前があなたのものになります。",
  "That link is over 7 days old. Send another report, and we’ll email you a new one.": "このリンクは7日以上前のものです。もう一度報告を送ると、新しいリンクをメールでお送りします。",
  "That link has already been used, or it isn’t a valid link.": "このリンクはすでに使用済みか、有効なリンクではありません。",
- "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "このスクリーンショットは追加できません。2 MBを超えている可能性があります。スクリーンショットなしか、より小さいもので報告を送ってください。"
+ "That screenshot can’t be added: it may be over 2 MB. Send the report without it, or with a smaller one.": "このスクリーンショットは追加できません。2 MBを超えている可能性があります。スクリーンショットなしか、より小さいもので報告を送ってください。",
+ "Thanks, your report is in. If it’s your first, check your email to confirm your address. Your reports count once you do.": "ありがとうございます。レポートを受け付けました。初めての報告の場合は、メールを確認してアドレスを確認してください。確認すると、報告がカウントされます。",
+ "Confirming your email…": "メールアドレスを確認しています…"
 }
