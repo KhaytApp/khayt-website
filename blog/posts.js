@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-15',
+    date: '2026-12-18',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.15 and Mac beta.46: report from the app',
+      ar: 'خيط 4.15 وماك beta.46: البلاغ من التطبيق'
+    },
+    d: {
+      en: 'Report a problem or idea from inside all three apps, for the beta thank-you. Today has one layout everywhere, Record payment takes this payment, money has thousands separators, and invoices print your own tax words. In the Windows and Linux app, the Mac beta and the iPhone app.',
+      ar: 'أبلغ عن مشكلة أو فكرة من داخل التطبيقات الثلاثة، ضمن شكرًا لمختبري خيط. وصار لشاشة «اليوم» ترتيب واحد في كل مكان، ويأخذ تسجيل الدفعة هذه الدفعة وحدها، وصارت المبالغ بفواصل الآلاف، وتطبع الفواتير اسم ضريبتك أنت. في تطبيق ويندوز ولينكس ونسخة ماك التجريبية وتطبيق آيفون.'
+    },
+    m: {
+      en: 'Khayt 4.15, Mac beta.46 and iPhone: report a problem or idea from the app, one Today everywhere, and invoices in your own tax words.',
+      ar: 'خيط 4.15 وماك beta.46 وآيفون: البلاغ عن مشكلة أو فكرة من التطبيق، و«اليوم» واحد في كل مكان، وفواتير باسم ضريبتك.'
+    }
+  },
+  {
     slug: 'khayt-for-orcaslicer-0-2-2',
     date: '2026-12-17',
     tag: { en: 'Release', ar: 'إصدار' },
