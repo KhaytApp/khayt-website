@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=8aa17406d4">
+<link rel="stylesheet" href="/styles.css?v=dafa377be4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,7 +89,7 @@
       <a href="/tr/#features" data-i18n="nav.features">Özellikler</a>
       <a href="/tr/#platforms" data-i18n="nav.platforms">Platformlar</a>
       <a href="/tr/services.html" data-i18n="nav.services">Fiyatlar</a>
-      <a href="/tr/help/" data-i18n="nav.help">Yardım</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">Yardım</summary><div class="nav-menu-list"><a href="/tr/help/" data-i18n="nav.center">Yardım merkezi</a><a href="/tr/beta-thanks/" data-i18n="nav.thanks">Beta teşekkürü</a></div></details>
       <a href="/tr/blog/" class="here" data-i18n="nav.blog">Blog</a>
       <a href="/tr/#download" data-i18n="nav.download">İndir</a>
     </nav>
@@ -116,14 +116,14 @@
 
       <div class="post-body">
         <p>Windows ve Linux için Khayt 4.15 ile Mac uygulamasının beta.46’sı bugün çıktı. iPhone uygulamasının yeni bir derlemesi de TestFlight’ta; önce dahili test kullanıcılarına geliyor. Bu yazı başlıca değişiklikleri ele alıyor. Tam notların bağlantısı sonda.</p>
+        <p>Bu sürümle birlikte betaları test eden herkese bir teşekkür geliyor. Kabul edilen her rapor sayılır ve en çok yardım eden 5 kişi ömür boyu Khayt Cloud Creator alır. İlk raporunuz, yardım edenler listesinde gösterilecek adı bir kez sorar. Koşullar ve liste <a href="/tr/beta-thanks/">beta teşekkürü sayfasında</a>.</p>
 
         <h2>Güncellemeden önce</h2>
         <p>Windows ve Linux uygulaması artık dokuz dilin hepsinde Mac’in sözcüklerini kullanıyor: Üretim Kuyruğu ve Siparişler artık <strong>İşler</strong>, Panel artık <strong>Bugün</strong>, Baskı Dosyaları artık <strong>Kitaplık</strong>, Analizler artık <strong>Raporlar</strong> ve İade edilecek artık <strong>Müşteri bakiyesi</strong>. Basılı faturalar ve hesap ekstreleri Toplam, Ödenen ve Kalan borç ifadelerini korur; müşterinin okuduğu metinler de hâlâ “sipariş” der.</p>
         <p><strong>Ödeme kaydet</strong> artık birikmiş toplam yerine <strong>Bu ödeme</strong>’yi, yani bugün alınan parayı soruyor. Kutu boş açılır ve şimdiye kadar ödeneni ve hâlâ borç kalacak olanı gösterir. Hiç dokunmadan kaydetmek hiçbir şey kaydetmez. Üç uygulamada da.</p>
 
-        <h2>Bir sorun veya fikir bildirin ve beta teşekkürü</h2>
+        <h2>Bir sorun veya fikir bildirin</h2>
         <p><strong>Yardım ▸ Sorun veya fikir bildir…</strong> üç uygulamada da yeni (iPhone’da Ayarlar’da, Hakkında altında). Sorun, Fikir veya İfade’yi seçin, ne olduğunu yazın ve gönderin. Uygulama ve sürümü rapora eklenir; atölyenizin defterinden hiçbir şey eklenmez. Pencerenin bir görüntüsü de gidebilir, ancak kapalı başlar; böylece önce müşteri bilgileri içerip içermediğini kontrol edebilirsiniz. Uygulamadan göndermek için Khayt Cloud gerekir; oturum açmadıysanız rapor, yazdıklarınız kopyalanmış olarak web sitemizde tamamlanır.</p>
-        <p>Bununla birlikte betaları test eden herkese bir teşekkür geliyor. Kabul edilen her rapor sayılır ve en çok yardım eden 5 kişi ömür boyu Khayt Cloud Creator alır. İlk raporunuz, yardım edenler listesinde gösterilecek adı bir kez sorar. Koşullar ve liste <a href="/tr/beta-thanks/">beta teşekkürü sayfasında</a>.</p>
 
         <h2>Bugün, her yerde aynı sırada</h2>
         <p>Bugün artık Windows, Linux, Mac ve iPhone’da aynı düzende. Sizi bekleyenlerle başlar ve her maddenin yanında onu kapatan tek işlem vardır: ödeme tarihi geçmiş bir fatura için Hatırlat, azalan bir makara için Yeniden sipariş, yanıtlanmamış bir teklif için Takip et. Ardından iki kart gelir. Para, size borçlu olunan tutarı, ödeme tarihi geçmiş iş sayısını ve tam olarak o işleri listeleyen bir <strong>Takip et</strong> düğmesini gösterir. Makineler, çalışan her baskının ilerlemesini ve ne zaman biteceğini gösterir. Bu hafta teslim en sonda gelir.</p>
@@ -193,6 +193,7 @@
           <a href="/tr/3d-print-pricing/" data-i18n="foot.price">Fiyatlandırma ve teklifler</a>
           <a href="/tr/3d-print-vat-invoices/" data-i18n="foot.vat">KDV’li faturalar</a>
           <a href="/tr/help/" data-i18n="foot.help">Yardım merkezi</a>
+          <a href="/tr/beta-thanks/" data-i18n="foot.thanks">Beta teşekkürü</a>
           <a href="/tr/#download" data-i18n="nav.download">İndir</a>
         </div>
         <div class="foot-col">
@@ -222,7 +223,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=1e7e8de0ed"></script>
+<script src="/site.js?v=84241c1701"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

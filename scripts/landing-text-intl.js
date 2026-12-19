@@ -12,7 +12,7 @@
 const CHROME = {
   ar: {
     brand: 'خيط', modes: 'الأوضاع', languages: 'اللغات', screens: 'الشاشات', features: 'المزايا', platforms: 'الأجهزة', helpNav: 'المساعدة', pricing: 'الأسعار', blog: 'المدوّنة', download: 'تحميل',
-    help: 'مركز المساعدة', cloud: 'السحابة', orca: 'إضافة OrcaSlicer', menu: 'القائمة', language: 'اللغة',
+    help: 'مركز المساعدة', thanks: 'شكرًا لمختبري خيط', cloud: 'السحابة', orca: 'إضافة OrcaSlicer', menu: 'القائمة', language: 'اللغة',
     product: 'المنتج', project: 'المشروع', releases: 'الإصدارات', community: 'المجتمع', sponsor: 'ادعم المشروع',
     license: 'الرخصة', privacy: 'الخصوصية', terms: 'الشروط', referral: '(رابط إحالة)', snowpod: 'طباعة بالمعدن الحقيقي',
     footDesc: 'مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.',
@@ -22,7 +22,7 @@ const CHROME = {
   },
   de: {
     brand: 'Khayt', modes: 'Betriebsarten', languages: 'Sprachen', screens: 'Ansichten', features: 'Funktionen', platforms: 'Plattformen', helpNav: 'Hilfe', pricing: 'Preise', blog: 'Blog', download: 'Download',
-    help: 'Hilfe', cloud: 'Cloud', orca: 'OrcaSlicer-Plugin', menu: 'Menü', language: 'Sprache',
+    help: 'Hilfe-Center', thanks: 'Beta-Dankeschön', cloud: 'Cloud', orca: 'OrcaSlicer-Plugin', menu: 'Menü', language: 'Sprache',
     product: 'Produkt', project: 'Projekt', releases: 'Versionen', community: 'Community', sponsor: 'Unterstützen',
     license: 'Lizenz', privacy: 'Datenschutz', terms: 'Nutzungsbedingungen', referral: '(Empfehlungslink)', snowpod: '3D-Druck mit echtem Metall',
     footDesc: 'Der Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager, vollständig offline.',
@@ -32,7 +32,7 @@ const CHROME = {
   },
   es: {
     brand: 'Khayt', modes: 'Modos', languages: 'Idiomas', screens: 'Pantallas', features: 'Funciones', platforms: 'Plataformas', helpNav: 'Ayuda', pricing: 'Precios', blog: 'Blog', download: 'Descargar',
-    help: 'Centro de ayuda', cloud: 'Nube', orca: 'Plugin para OrcaSlicer', menu: 'Menú', language: 'Idioma',
+    help: 'Centro de ayuda', thanks: 'Agradecimiento beta', cloud: 'Nube', orca: 'Plugin para OrcaSlicer', menu: 'Menú', language: 'Idioma',
     product: 'Producto', project: 'Proyecto', releases: 'Versiones', community: 'Comunidad', sponsor: 'Patrocinar',
     license: 'Licencia', privacy: 'Privacidad', terms: 'Términos', referral: '(enlace de referido)', snowpod: 'impresión 3D en metal real',
     footDesc: 'El escritorio de producción para talleres de impresión 3D: presupuestos, cola, facturación e inventario, totalmente sin conexión.',
@@ -42,7 +42,7 @@ const CHROME = {
   },
   fr: {
     brand: 'Khayt', modes: 'Modes', languages: 'Langues', screens: 'Écrans', features: 'Fonctionnalités', platforms: 'Plateformes', helpNav: 'Aide', pricing: 'Tarifs', blog: 'Blog', download: 'Télécharger',
-    help: 'Centre d’aide', cloud: 'Cloud', orca: 'Plugin OrcaSlicer', menu: 'Menu', language: 'Langue',
+    help: 'Centre d’aide', thanks: 'Merci aux testeurs', cloud: 'Cloud', orca: 'Plugin OrcaSlicer', menu: 'Menu', language: 'Langue',
     product: 'Produit', project: 'Projet', releases: 'Versions', community: 'Communauté', sponsor: 'Soutenir',
     license: 'Licence', privacy: 'Confidentialité', terms: 'Conditions', referral: '(lien de parrainage)', snowpod: 'impression 3D en vrai métal',
     footDesc: 'Le bureau de production des ateliers d’impression 3D : devis, file, facturation et inventaire, entièrement hors ligne.',
@@ -52,7 +52,7 @@ const CHROME = {
   },
   ja: {
     brand: 'Khayt', modes: 'モード', languages: '言語', screens: '画面', features: '機能', platforms: '対応環境', helpNav: 'ヘルプ', pricing: '料金', blog: 'ブログ', download: 'ダウンロード',
-    help: 'ヘルプセンター', cloud: 'クラウド', orca: 'OrcaSlicer プラグイン', menu: 'メニュー', language: '言語',
+    help: 'ヘルプセンター', thanks: 'ベータのお礼', cloud: 'クラウド', orca: 'OrcaSlicer プラグイン', menu: 'メニュー', language: '言語',
     product: '製品', project: 'プロジェクト', releases: 'リリース', community: 'コミュニティ', sponsor: 'スポンサー',
     license: 'ライセンス', privacy: 'プライバシー', terms: '利用規約', referral: '（紹介リンク）', snowpod: '本物の金属で3Dプリント',
     footDesc: '3Dプリント工房のための生産デスク。見積、キュー、請求、在庫を、すべてオフラインで。',
@@ -62,7 +62,7 @@ const CHROME = {
   },
   'pt-br': {
     brand: 'Khayt', modes: 'Modos', languages: 'Idiomas', screens: 'Telas', features: 'Recursos', platforms: 'Plataformas', helpNav: 'Ajuda', pricing: 'Preços', blog: 'Blog', download: 'Baixar',
-    help: 'Central de ajuda', cloud: 'Nuvem', orca: 'Plugin para OrcaSlicer', menu: 'Menu', language: 'Idioma',
+    help: 'Central de ajuda', thanks: 'Agradecimento beta', cloud: 'Nuvem', orca: 'Plugin para OrcaSlicer', menu: 'Menu', language: 'Idioma',
     product: 'Produto', project: 'Projeto', releases: 'Versões', community: 'Comunidade', sponsor: 'Patrocinar',
     license: 'Licença', privacy: 'Privacidade', terms: 'Termos', referral: '(link de indicação)', snowpod: 'impressão 3D em metal de verdade',
     footDesc: 'A mesa de produção para oficinas de impressão 3D: orçamentos, fila, faturamento e estoque, totalmente offline.',
@@ -72,7 +72,7 @@ const CHROME = {
   },
   tr: {
     brand: 'Khayt', modes: 'Modlar', languages: 'Diller', screens: 'Ekranlar', features: 'Özellikler', platforms: 'Platformlar', helpNav: 'Yardım', pricing: 'Fiyatlar', blog: 'Blog', download: 'İndir',
-    help: 'Yardım merkezi', cloud: 'Bulut', orca: 'OrcaSlicer eklentisi', menu: 'Menü', language: 'Dil',
+    help: 'Yardım merkezi', thanks: 'Beta teşekkürü', cloud: 'Bulut', orca: 'OrcaSlicer eklentisi', menu: 'Menü', language: 'Dil',
     product: 'Ürün', project: 'Proje', releases: 'Sürümler', community: 'Topluluk', sponsor: 'Destek ol',
     license: 'Lisans', privacy: 'Gizlilik', terms: 'Koşullar', referral: '(yönlendirme bağlantısı)', snowpod: 'gerçek metalle 3D baskı',
     footDesc: '3D baskı atölyeleri için üretim masası: teklif, kuyruk, faturalama ve envanter, tamamen çevrimdışı.',
@@ -82,7 +82,7 @@ const CHROME = {
   },
   zh: {
     brand: 'Khayt', modes: '模式', languages: '语言', screens: '界面', features: '功能', platforms: '平台', helpNav: '帮助', pricing: '价格', blog: '博客', download: '下载',
-    help: '帮助中心', cloud: '云服务', orca: 'OrcaSlicer 插件', menu: '菜单', language: '语言',
+    help: '帮助中心', thanks: '测试版致谢', cloud: '云服务', orca: 'OrcaSlicer 插件', menu: '菜单', language: '语言',
     product: '产品', project: '项目', releases: '版本发布', community: '社区', sponsor: '赞助',
     license: '许可证', privacy: '隐私', terms: '条款', referral: '（推荐链接）', snowpod: '真正的金属 3D 打印',
     footDesc: '面向 3D 打印工作室的生产工作台：报价、队列、开票和耗材库存，完全离线。',

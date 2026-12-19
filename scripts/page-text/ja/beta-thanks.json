@@ -61,5 +61,6 @@
  "To link your GitHub, post this on any issue at github.com/KhaytApp/Khayt:": "GitHubを連携するには、github.com/KhaytApp/Khaytの任意のIssueに次を投稿してください：",
  "That GitHub username is already linked to another helper, so it wasn’t added.": "このGitHubユーザー名はすでに別の協力者に連携されているため、追加されませんでした。",
  "Your GitHub username is linked.": "GitHubユーザー名が連携されました。",
- "We couldn’t confirm your email just now. Open the link from the email again in a few minutes.": "ただいまメールアドレスを確認できませんでした。数分後に、メールのリンクをもう一度開いてください。"
+ "We couldn’t confirm your email just now. Open the link from the email again in a few minutes.": "ただいまメールアドレスを確認できませんでした。数分後に、メールのリンクをもう一度開いてください。",
+ "Beta thank-you": "ベータのお礼"
 }

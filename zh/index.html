@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=8aa17406d4">
+<link rel="stylesheet" href="/styles.css?v=dafa377be4">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"Khayt 免费吗？","acceptedAnswer":{"@type":"Answer","text":"是的。应用免费使用，无需账户。Khayt Cloud 是可选的，套餐见价格页面。"}},{"@type":"Question","name":"我工坊的数据存在哪里？","acceptedAnswer":{"@type":"Answer","text":"在你自己的电脑上。除非你开启 Khayt Cloud，否则不会发送到任何地方；隐私政策说明了每项服务保存什么。"}},{"@type":"Question","name":"它支持哪些语言？","acceptedAnswer":{"@type":"Answer","text":"九种：英语、阿拉伯语、德语、西班牙语、法语、日语、葡萄牙语（巴西）、土耳其语和中文。"}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -108,7 +108,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <a href="/zh/#features" data-i18n="nav.features">功能</a>
       <a href="/zh/#platforms" data-i18n="nav.platforms">平台</a>
       <a href="/zh/services.html" data-i18n="nav.services">价格</a>
-      <a href="/zh/help/" data-i18n="nav.help">帮助</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">帮助</summary><div class="nav-menu-list"><a href="/zh/help/" data-i18n="nav.center">帮助中心</a><a href="/zh/beta-thanks/" data-i18n="nav.thanks">测试版致谢</a></div></details>
       <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
       <a href="/zh/#download" data-i18n="nav.download">下载</a>
     </nav>
@@ -122,6 +122,14 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 </header>
 
 <main id="top">
+
+<!-- ============ Beta thank-you strip (Dev Hub for Turki, Dec 19; Figma 161:828) ============
+     Above the referral strip, in the same dark band: one link to the beta thank-you page. -->
+<div class="ty-strip" id="tyStrip">
+  <div class="wrap">
+    <a class="ty-link" href="/zh/beta-thanks/"><span class="ty-tag" data-i18n="ty.tag">测试版致谢</span><span class="ty-text" data-i18n="ty.text">前 5 名贡献者将终身获得 Khayt Cloud Creator。</span><span class="ty-go"><span data-i18n="ty.cta">发送报告</span> <span class="ref-arrow" aria-hidden="true" data-i18n="ban.arrow">→</span></span></a>
+  </div>
+</div>
 
 <!-- ============ TEMPORARY referral banner (Turki, Dec 11; Figma 99:828) ============
      ONE SWITCH: add the hidden attribute to the <section> below and the banner is gone
@@ -343,7 +351,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">你的电脑</span>
           <h3 data-i18n="plat.macapp">Khayt for Mac</h3>
-          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.45 · macOS 26+ · notarized</p>
+          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.46 · macOS 26+ · notarized</p>
         </div>
         <div class="dl-pc-btns">
           <a class="btn btn-primary" href="https://github.com/KhaytApp/khayt-mac/releases" data-page data-mac-feed><span data-i18n="mn.dl">下载 Apple 芯片版</span></a>
@@ -354,10 +362,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">你的电脑</span>
           <h3>Windows</h3>
-          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.14.0</span> · x64 · Windows 10/11</p>
+          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.15.0</span> · x64 · Windows 10/11</p>
         </div>
         <div class="dl-pc-btns">
-          <a class="btn btn-dl" data-dl="win-exe" href="https://github.com/KhaytApp/Khayt/releases/download/v4.14.0/Khayt-Setup-4.14.0.exe"><span data-i18n="dl.exe">安装程序（.exe）</span></a>
+          <a class="btn btn-dl" data-dl="win-exe" href="https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/Khayt-Setup-4.15.0.exe"><span data-i18n="dl.exe">安装程序（.exe）</span></a>
           <a class="btn btn-dl" href="https://apps.microsoft.com/detail/9P4GR79Z84ZG" rel="noopener"><span data-i18n="dl.store">Microsoft Store</span></a>
         </div>
       </div>
@@ -365,11 +373,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">你的电脑</span>
           <h3>Linux</h3>
-          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.14.0</span> · x64 · AppImage / deb</p>
+          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.15.0</span> · x64 · AppImage / deb</p>
         </div>
         <div class="dl-pc-btns">
-          <a class="btn btn-dl" data-dl="linux-appimage" href="https://github.com/KhaytApp/Khayt/releases/download/v4.14.0/Khayt-4.14.0.AppImage"><span>AppImage</span></a>
-          <a class="btn btn-dl" data-dl="linux-deb" href="https://github.com/KhaytApp/Khayt/releases/download/v4.14.0/khayt_4.14.0_amd64.deb"><span data-i18n="dl.deb">Debian / Ubuntu（.deb）</span></a>
+          <a class="btn btn-dl" data-dl="linux-appimage" href="https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/Khayt-4.15.0.AppImage"><span>AppImage</span></a>
+          <a class="btn btn-dl" data-dl="linux-deb" href="https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/khayt_4.15.0_amd64.deb"><span data-i18n="dl.deb">Debian / Ubuntu（.deb）</span></a>
         </div>
       </div>
       <div class="dl-pc" id="iphone" data-os="ios">
@@ -424,6 +432,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
+          <a href="/zh/beta-thanks/" data-i18n="foot.thanks">测试版致谢</a>
           <a href="/zh/#download" data-i18n="nav.download">下载</a>
         </div>
         <div class="foot-col">
@@ -448,10 +457,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/zh/home-text.js?v=48a15aadf8"></script>
+<script src="/zh/home-text.js?v=1ca85e7ebf"></script>
 <script src="/data.js?v=a5eaf3e620"></script>
 <script src="/render.js?v=a3be372463"></script>
-<script src="/app.js?v=8c948290ff"></script>
+<script src="/app.js?v=add61c2e03"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

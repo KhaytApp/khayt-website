@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=8aa17406d4">
+<link rel="stylesheet" href="/styles.css?v=dafa377be4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,7 +89,7 @@
       <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
       <a href="/de/#platforms" data-i18n="nav.platforms">Plattformen</a>
       <a href="/de/services.html" data-i18n="nav.services">Preise</a>
-      <a href="/de/help/" data-i18n="nav.help">Hilfe</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">Hilfe</summary><div class="nav-menu-list"><a href="/de/help/" data-i18n="nav.center">Hilfe-Center</a><a href="/de/beta-thanks/" data-i18n="nav.thanks">Beta-Dankeschön</a></div></details>
       <a href="/de/blog/" class="here" data-i18n="nav.blog">Blog</a>
       <a href="/de/#download" data-i18n="nav.download">Download</a>
     </nav>
@@ -116,14 +116,14 @@
 
       <div class="post-body">
         <p>Khayt 4.15 für Windows und Linux und beta.46 der Mac-App sind heute erschienen. Auch ein neuer Build der iPhone-App ist auf TestFlight, zuerst für interne Tester. Dieser Beitrag behandelt die wichtigsten Änderungen. Die vollständigen Hinweise sind am Ende verlinkt.</p>
+        <p>Mit diesem Release gibt es ein Dankeschön an alle, die die Betas testen. Jede angenommene Meldung zählt, und die fünf Helfer an der Spitze erhalten Khayt Cloud Creator auf Lebenszeit. Ihre erste Meldung fragt einmal nach dem Namen, der auf der Helferliste stehen soll. <a href="/de/beta-thanks/">Die Seite zum Beta-Dankeschön</a> enthält die Bedingungen und die Liste.</p>
 
         <h2>Bevor Sie aktualisieren</h2>
         <p>Die App für Windows und Linux verwendet jetzt die Begriffe des Mac, in allen neun Sprachen: Aus Produktionswarteschlange und Bestellungen werden <strong>Aufträge</strong>, aus Dashboard wird <strong>Heute</strong>, aus Druckdateien wird <strong>Bibliothek</strong>, aus Analysen wird <strong>Berichte</strong> und aus Zu erstatten wird <strong>Kundenguthaben</strong>. Gedruckte Rechnungen und Kontoauszüge behalten Gesamt, Bezahlt und Offener Betrag, und Texte, die ein Kunde liest, sprechen weiterhin von „Bestellung“.</p>
         <p><strong>Zahlung erfassen</strong> fragt jetzt nach <strong>Diese Zahlung</strong>, also dem heute erhaltenen Betrag, statt nach der laufenden Summe. Das Feld öffnet sich leer und zeigt, was bisher gezahlt wurde und was danach noch offen ist. Wird es unverändert gespeichert, wird nichts erfasst. Alle drei Apps.</p>
 
-        <h2>Ein Problem oder eine Idee melden, und das Beta-Dankeschön</h2>
+        <h2>Ein Problem oder eine Idee melden</h2>
         <p><strong>Hilfe ▸ Problem oder Idee melden…</strong> ist neu in allen drei Apps (auf dem iPhone unter Einstellungen, bei Info). Wählen Sie Problem, Idee oder Formulierung, beschreiben Sie, was passiert ist, und senden Sie es ab. Die App und ihre Version werden mitgesendet, aus dem Buch Ihrer Werkstatt nichts. Ein Bild des Fensters kann ebenfalls mitgehen, ist aber zunächst ausgeschaltet, sodass Sie es vorher auf Kundendaten prüfen können. Das Senden aus der App braucht Khayt Cloud; sind Sie nicht angemeldet, wird die Meldung auf unserer Website abgeschlossen, mit Ihrem Text bereits übernommen.</p>
-        <p>Dazu gibt es ein Dankeschön an alle, die die Betas testen. Jede angenommene Meldung zählt, und die fünf Helfer an der Spitze erhalten Khayt Cloud Creator auf Lebenszeit. Ihre erste Meldung fragt einmal nach dem Namen, der auf der Helferliste stehen soll. <a href="/de/beta-thanks/">Die Seite zum Beta-Dankeschön</a> enthält die Bedingungen und die Liste.</p>
 
         <h2>Heute, überall in derselben Reihenfolge</h2>
         <p>Heute hat jetzt denselben Aufbau unter Windows, Linux, auf dem Mac und auf dem iPhone. Zuerst kommt, was Sie braucht, jeweils mit der einen Aktion, die es erledigt: Erinnern bei einer Rechnung, deren Zahlungsdatum überschritten ist, Nachbestellen bei einer knappen Spule, Nachfassen bei einem unbeantworteten Angebot. Dann folgen zwei Karten. Finanzen zeigt, was Ihnen geschuldet wird, wie viele Aufträge ihr Zahlungsdatum überschritten haben, und eine Schaltfläche <strong>Nachfassen</strong>, die genau diese Aufträge auflistet. Maschinen zeigt den Fortschritt jedes laufenden Drucks und wann er endet. Fällig diese Woche kommt zuletzt.</p>
@@ -192,7 +192,8 @@
           <a href="/de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
           <a href="/de/3d-print-pricing/" data-i18n="foot.price">Preise und Angebote</a>
           <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
-          <a href="/de/help/" data-i18n="foot.help">Hilfe</a>
+          <a href="/de/help/" data-i18n="foot.help">Hilfe-Center</a>
+          <a href="/de/beta-thanks/" data-i18n="foot.thanks">Beta-Dankeschön</a>
           <a href="/de/#download" data-i18n="nav.download">Download</a>
         </div>
         <div class="foot-col">
@@ -222,7 +223,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=1e7e8de0ed"></script>
+<script src="/site.js?v=84241c1701"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

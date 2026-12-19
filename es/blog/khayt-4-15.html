@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=8aa17406d4">
+<link rel="stylesheet" href="/styles.css?v=dafa377be4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,7 +89,7 @@
       <a href="/es/#features" data-i18n="nav.features">Funciones</a>
       <a href="/es/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/es/services.html" data-i18n="nav.services">Precios</a>
-      <a href="/es/help/" data-i18n="nav.help">Ayuda</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">Ayuda</summary><div class="nav-menu-list"><a href="/es/help/" data-i18n="nav.center">Centro de ayuda</a><a href="/es/beta-thanks/" data-i18n="nav.thanks">Agradecimiento beta</a></div></details>
       <a href="/es/blog/" class="here" data-i18n="nav.blog">Blog</a>
       <a href="/es/#download" data-i18n="nav.download">Descargar</a>
     </nav>
@@ -116,14 +116,14 @@
 
       <div class="post-body">
         <p>Hoy han salido Khayt 4.15 para Windows y Linux y la beta.46 de la app para Mac. También hay una nueva compilación de la app para iPhone en TestFlight, primero para los testers internos. Esta entrada cubre los cambios principales. Las notas completas están enlazadas al final.</p>
+        <p>Esta versión llega con un agradecimiento a todos los que prueban las betas. Cada informe aceptado cuenta, y los cinco que más ayuden reciben Khayt Cloud Creator de por vida. Tu primer informe te pide una vez el nombre que se mostrará en la lista de colaboradores. <a href="/es/beta-thanks/">La página del agradecimiento de la beta</a> tiene las condiciones y la lista.</p>
 
         <h2>Antes de actualizar</h2>
         <p>La app para Windows y Linux usa ahora las palabras del Mac, en los nueve idiomas: Cola de producción y Pedidos pasan a ser <strong>Trabajos</strong>, Panel pasa a ser <strong>Hoy</strong>, Archivos de impresión pasa a ser <strong>Biblioteca</strong>, Análisis pasa a ser <strong>Informes</strong>, y A devolver pasa a ser <strong>Saldo a favor del cliente</strong>. Las facturas y los estados de cuenta impresos conservan Total, Pagado y Saldo pendiente, y el texto que lee un cliente sigue diciendo “pedido”.</p>
         <p><strong>Registrar pago</strong> pide ahora <strong>Este pago</strong>, el dinero cobrado hoy, en lugar del total acumulado. La casilla se abre vacía y muestra lo pagado hasta ahora y lo que se seguirá debiendo. Guardarla sin tocarla no registra nada. En las tres apps.</p>
 
-        <h2>Informa de un problema o una idea, y el agradecimiento de la beta</h2>
+        <h2>Informa de un problema o una idea</h2>
         <p><strong>Ayuda ▸ Informar de un problema o idea…</strong> es nuevo en las tres apps (en el iPhone está en Ajustes, en Acerca de). Elige Problema, Idea o Redacción, cuenta qué pasó y envíalo. La app y su versión van con él, y nada del libro de tu taller. También puede ir una imagen de la ventana, pero empieza desactivada, para que antes compruebes que no lleva datos de clientes. Enviar desde la app necesita Khayt Cloud; si no has iniciado sesión, el informe se termina en nuestra web con lo que escribiste ya copiado.</p>
-        <p>Llega con un agradecimiento a todos los que prueban las betas. Cada informe aceptado cuenta, y los cinco que más ayuden reciben Khayt Cloud Creator de por vida. Tu primer informe te pide una vez el nombre que se mostrará en la lista de colaboradores. <a href="/es/beta-thanks/">La página del agradecimiento de la beta</a> tiene las condiciones y la lista.</p>
 
         <h2>Hoy, en el mismo orden en todas partes</h2>
         <p>Hoy tiene ahora el mismo diseño en Windows, Linux, el Mac y el iPhone. Empieza por lo que te necesita, cada elemento con la única acción que lo resuelve: Recordar para una factura que ha pasado su fecha de pago, Volver a pedir para una bobina que se acaba, Hacer seguimiento para un presupuesto sin respuesta. Luego vienen dos tarjetas. Dinero muestra lo que te deben, cuántos trabajos han pasado su fecha de pago y un botón <strong>Reclamar</strong> que lista exactamente esos trabajos. Máquinas muestra el progreso de cada impresión en curso y cuándo termina. Para esta semana va al final.</p>
@@ -193,6 +193,7 @@
           <a href="/es/3d-print-pricing/" data-i18n="foot.price">Precios y presupuestos</a>
           <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas con IVA</a>
           <a href="/es/help/" data-i18n="foot.help">Centro de ayuda</a>
+          <a href="/es/beta-thanks/" data-i18n="foot.thanks">Agradecimiento beta</a>
           <a href="/es/#download" data-i18n="nav.download">Descargar</a>
         </div>
         <div class="foot-col">
@@ -222,7 +223,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=1e7e8de0ed"></script>
+<script src="/site.js?v=84241c1701"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

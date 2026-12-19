@@ -28,7 +28,7 @@ const LOCALES = [
 const CHROME = {
   en: {
     brand: 'Khayt', modes: 'Modes', languages: 'Languages', screens: 'Screens', features: 'Features', platforms: 'Platforms', helpNav: 'Help', pricing: 'Pricing', blog: 'Blog', download: 'Download',
-    help: 'Help centre', cloud: 'Cloud', orca: 'OrcaSlicer plugin', menu: 'Menu', language: 'Language',
+    help: 'Help centre', thanks: 'Beta thank-you', cloud: 'Cloud', orca: 'OrcaSlicer plugin', menu: 'Menu', language: 'Language',
     product: 'Product', project: 'Project', releases: 'Releases', community: 'Community', sponsor: 'Sponsor',
     license: 'License', privacy: 'Privacy', terms: 'Terms', referral: '(referral link)', snowpod: 'real metal 3D printing',
     footDesc: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.',

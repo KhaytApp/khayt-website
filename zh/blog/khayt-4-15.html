@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=8aa17406d4">
+<link rel="stylesheet" href="/styles.css?v=dafa377be4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,7 +89,7 @@
       <a href="/zh/#features" data-i18n="nav.features">功能</a>
       <a href="/zh/#platforms" data-i18n="nav.platforms">平台</a>
       <a href="/zh/services.html" data-i18n="nav.services">价格</a>
-      <a href="/zh/help/" data-i18n="nav.help">帮助</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">帮助</summary><div class="nav-menu-list"><a href="/zh/help/" data-i18n="nav.center">帮助中心</a><a href="/zh/beta-thanks/" data-i18n="nav.thanks">测试版致谢</a></div></details>
       <a href="/zh/blog/" class="here" data-i18n="nav.blog">博客</a>
       <a href="/zh/#download" data-i18n="nav.download">下载</a>
     </nav>
@@ -116,14 +116,14 @@
 
       <div class="post-body">
         <p>Windows 和 Linux 版 Khayt 4.15 以及 Mac 应用 beta.46 今天发布。新一版 iPhone 应用也已上 TestFlight，先提供给内部测试人员。本文介绍主要变化，完整说明的链接在文末。</p>
+        <p>本次发布还附带对所有测试版测试者的致谢。每一份被采纳的报告都会计数，前五名帮助者将终身获得 Khayt Cloud Creator。你的第一份报告会询问一次要在帮助者名单上显示的名字。<a href="/zh/beta-thanks/">测试版致谢页面</a>列有条款和名单。</p>
 
         <h2>更新之前</h2>
         <p>Windows 和 Linux 应用现在在全部九种语言中都改用 Mac 的叫法：“生产队列”改为<strong>订单</strong>，“仪表盘”改为<strong>今天</strong>，“打印文件”改为<strong>模型库</strong>，“数据分析”改为<strong>报表</strong>，“应退还”改为<strong>客户余额</strong>。打印的发票和对账单仍保留“合计”“已付”和“应付余额”，客户读到的文字也仍然称为“订单”。</p>
         <p><strong>记录付款</strong>现在填写的是<strong>本次付款</strong>，即今天收到的钱，而不是累计总额。输入框打开时为空，并显示到目前为止已付多少、之后还欠多少。不改动直接保存则不会记录任何内容。三个应用均适用。</p>
 
-        <h2>报告问题或想法，以及测试版致谢</h2>
+        <h2>报告问题或想法</h2>
         <p><strong>帮助 ▸ 报告问题或想法…</strong>是三个应用中的新功能（在 iPhone 上，它位于“设置”的“关于”下）。选择“问题”“想法”或“措辞”，说明发生了什么，然后发送。应用名称及其版本会一并发送，而你工作室账本中的任何内容都不会发送。也可以附上一张窗口截图，但它默认关闭，方便你先检查其中是否有客户信息。从应用内发送需要 Khayt Cloud；如果你没有登录，报告会转到我们的网站上完成，你写的内容会被复制过去。</p>
-        <p>它伴随着对所有测试版测试者的致谢。每一份被采纳的报告都会计数，前五名帮助者将终身获得 Khayt Cloud Creator。你的第一份报告会询问一次要在帮助者名单上显示的名字。<a href="/zh/beta-thanks/">测试版致谢页面</a>列有条款和名单。</p>
 
         <h2>今天，处处同一顺序</h2>
         <p>“今天”现在在 Windows、Linux、Mac 和 iPhone 上使用同一布局。它先列出需要你处理的事项，每一项都配有一个能解决它的操作：发票超过付款日期时“提醒”，线材不足时“补货”，报价未获回复时“跟进”。接着是两张卡片。“资金”显示别人欠你多少、有多少作业已超过付款日期，以及一个<strong>催办</strong>按钮，它会列出的正是这些作业。“机器”显示每个正在进行的打印的进度和结束时间。最后是“本周到期”。</p>
@@ -193,6 +193,7 @@
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
+          <a href="/zh/beta-thanks/" data-i18n="foot.thanks">测试版致谢</a>
           <a href="/zh/#download" data-i18n="nav.download">下载</a>
         </div>
         <div class="foot-col">
@@ -222,7 +223,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=1e7e8de0ed"></script>
+<script src="/site.js?v=84241c1701"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
