@@ -21,7 +21,7 @@
   root.KHAYT_POSTS = [
   {
     slug: 'khayt-4-15',
-    date: '2026-12-18',
+    date: '2026-12-19',
     tag: { en: 'Release', ar: 'إصدار' },
     t: {
       en: 'Khayt 4.15 and Mac beta.46: report from the app',
