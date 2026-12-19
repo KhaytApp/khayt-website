@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=8aa17406d4">
+<link rel="stylesheet" href="/styles.css?v=dafa377be4">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Khaytは無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。アプリは無料で、アカウントも不要です。Khayt Cloudは任意で、プランは料金ページにあります。"}},{"@type":"Question","name":"工房のデータはどこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"あなた自身のコンピュータです。Khayt Cloudをオンにしない限りどこにも送信されず、各サービスが何を保存するかはプライバシーポリシーに記載されています。"}},{"@type":"Question","name":"対応言語は？","acceptedAnswer":{"@type":"Answer","text":"9言語：英語、アラビア語、ドイツ語、スペイン語、フランス語、日本語、ポルトガル語（ブラジル）、トルコ語、中国語。"}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -108,7 +108,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <a href="/ja/#features" data-i18n="nav.features">機能</a>
       <a href="/ja/#platforms" data-i18n="nav.platforms">対応環境</a>
       <a href="/ja/services.html" data-i18n="nav.services">料金</a>
-      <a href="/ja/help/" data-i18n="nav.help">ヘルプ</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">ヘルプ</summary><div class="nav-menu-list"><a href="/ja/help/" data-i18n="nav.center">ヘルプセンター</a><a href="/ja/beta-thanks/" data-i18n="nav.thanks">ベータのお礼</a></div></details>
       <a href="/ja/blog/" data-i18n="nav.blog">ブログ</a>
       <a href="/ja/#download" data-i18n="nav.download">ダウンロード</a>
     </nav>
@@ -122,6 +122,14 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 </header>
 
 <main id="top">
+
+<!-- ============ Beta thank-you strip (Dev Hub for Turki, Dec 19; Figma 161:828) ============
+     Above the referral strip, in the same dark band: one link to the beta thank-you page. -->
+<div class="ty-strip" id="tyStrip">
+  <div class="wrap">
+    <a class="ty-link" href="/ja/beta-thanks/"><span class="ty-tag" data-i18n="ty.tag">ベータのお礼</span><span class="ty-text" data-i18n="ty.text">上位5名の協力者は、Khayt Cloud Creatorを生涯ご利用いただけます。</span><span class="ty-go"><span data-i18n="ty.cta">レポートを送る</span> <span class="ref-arrow" aria-hidden="true" data-i18n="ban.arrow">→</span></span></a>
+  </div>
+</div>
 
 <!-- ============ TEMPORARY referral banner (Turki, Dec 11; Figma 99:828) ============
      ONE SWITCH: add the hidden attribute to the <section> below and the banner is gone
@@ -343,7 +351,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">お使いのコンピュータ</span>
           <h3 data-i18n="plat.macapp">Mac版Khayt</h3>
-          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.45 · macOS 26+ · notarized</p>
+          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.46 · macOS 26+ · notarized</p>
         </div>
         <div class="dl-pc-btns">
           <a class="btn btn-primary" href="https://github.com/KhaytApp/khayt-mac/releases" data-page data-mac-feed><span data-i18n="mn.dl">Appleシリコン版をダウンロード</span></a>
@@ -354,10 +362,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">お使いのコンピュータ</span>
           <h3>Windows</h3>
-          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.14.0</span> · x64 · Windows 10/11</p>
+          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.15.0</span> · x64 · Windows 10/11</p>
         </div>
         <div class="dl-pc-btns">
-          <a class="btn btn-dl" data-dl="win-exe" href="https://github.com/KhaytApp/Khayt/releases/download/v4.14.0/Khayt-Setup-4.14.0.exe"><span data-i18n="dl.exe">インストーラー（.exe）</span></a>
+          <a class="btn btn-dl" data-dl="win-exe" href="https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/Khayt-Setup-4.15.0.exe"><span data-i18n="dl.exe">インストーラー（.exe）</span></a>
           <a class="btn btn-dl" href="https://apps.microsoft.com/detail/9P4GR79Z84ZG" rel="noopener"><span data-i18n="dl.store">Microsoft Store</span></a>
         </div>
       </div>
@@ -365,11 +373,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">お使いのコンピュータ</span>
           <h3>Linux</h3>
-          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.14.0</span> · x64 · AppImage / deb</p>
+          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.15.0</span> · x64 · AppImage / deb</p>
         </div>
         <div class="dl-pc-btns">
-          <a class="btn btn-dl" data-dl="linux-appimage" href="https://github.com/KhaytApp/Khayt/releases/download/v4.14.0/Khayt-4.14.0.AppImage"><span>AppImage</span></a>
-          <a class="btn btn-dl" data-dl="linux-deb" href="https://github.com/KhaytApp/Khayt/releases/download/v4.14.0/khayt_4.14.0_amd64.deb"><span data-i18n="dl.deb">Debian / Ubuntu（.deb）</span></a>
+          <a class="btn btn-dl" data-dl="linux-appimage" href="https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/Khayt-4.15.0.AppImage"><span>AppImage</span></a>
+          <a class="btn btn-dl" data-dl="linux-deb" href="https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/khayt_4.15.0_amd64.deb"><span data-i18n="dl.deb">Debian / Ubuntu（.deb）</span></a>
         </div>
       </div>
       <div class="dl-pc" id="iphone" data-os="ios">
@@ -424,6 +432,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
           <a href="/ja/3d-print-pricing/" data-i18n="foot.price">価格設定と見積</a>
           <a href="/ja/3d-print-vat-invoices/" data-i18n="foot.vat">VAT請求書</a>
           <a href="/ja/help/" data-i18n="foot.help">ヘルプセンター</a>
+          <a href="/ja/beta-thanks/" data-i18n="foot.thanks">ベータのお礼</a>
           <a href="/ja/#download" data-i18n="nav.download">ダウンロード</a>
         </div>
         <div class="foot-col">
@@ -448,10 +457,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/ja/home-text.js?v=2486ba8260"></script>
+<script src="/ja/home-text.js?v=b31220bf4a"></script>
 <script src="/data.js?v=a5eaf3e620"></script>
 <script src="/render.js?v=a3be372463"></script>
-<script src="/app.js?v=8c948290ff"></script>
+<script src="/app.js?v=add61c2e03"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

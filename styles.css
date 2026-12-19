@@ -2167,6 +2167,34 @@ body[dir="rtl"] .ref-tag { font: 700 12.5px/1.4 var(--font-ar); letter-spacing: 
 }
 .foot-col a.foot-ref small { display: block; font-size: 12px; color: var(--muted); }
 
+/* ===== Beta thank-you strip (Dev Hub for Turki, Dec 19; Figma 161:828) =====
+   Top of the home page, stacked above the referral strip in the same dark band,
+   styled like it. One link to beta-thanks/. Not temporary: it stays while the
+   beta does. On a phone the line wraps rather than being cut. */
+.ty-strip { background: #061a33; margin-top: calc(-1 * var(--nav-h, 64px)); padding-top: calc(var(--nav-h, 64px) + 4px); color: var(--on-dark); }
+body.home .ty-strip ~ .ref-banner { margin-top: 0; padding-top: 6px; }
+.ty-strip ~ .hero { margin-top: 0; padding-top: 0; }
+.ty-link { display: flex; align-items: center; gap: 12px; block-size: 44px; padding: 0 16px; border-radius: 12px;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14); color: var(--on-dark); text-decoration: none;
+  transition: background .15s, border-color .15s; }
+.ty-link:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.26); }
+.ty-link:focus-visible { outline: 2px solid var(--thread); outline-offset: -2px; }
+.ty-tag { flex: none; padding: 1px 6px; border: 1px solid rgba(255,255,255,0.32); border-radius: 6px; color: var(--on-dark-soft);
+  font: 500 10.5px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+body[dir="rtl"] .ty-tag { font: 700 12px/1.4 var(--font-ar); letter-spacing: 0; text-transform: none; }
+.ty-text { flex: 1; min-width: 0; font-size: 14px; line-height: 1.35; }
+.ty-go { flex: none; font-size: 13.5px; font-weight: 600; color: var(--thread); white-space: nowrap; }
+.ty-link:hover .ty-go { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .ty-link { block-size: auto; min-block-size: 44px; padding: 6px 12px; }
+}
+@media (max-width: 640px) {
+  .ty-link { min-block-size: 40px; gap: 10px; }
+  .ty-tag { display: none; }
+  .ty-text { font-size: 13px; }
+  .ty-go { font-size: 13px; }
+}
+
 /* ---------- Language menu (pages in all nine languages) ----------
    The en/ar pages flip with one button (.lang-toggle). A page that exists in
    every language the app speaks lists them all instead: a native <details>,
@@ -2408,3 +2436,30 @@ body[dir="rtl"] .gw-table tr.gw-cut td { font-family: inherit; letter-spacing: 0
 .gw-other ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .gw-other li { font-weight: 600; color: var(--ink); }
 .gw-other a { color: var(--brand-2); }
+
+/* ===== Help menu in the nav (Dec 19; Figma 161:828) =====
+   Help opens a small menu: Help centre and Beta thank-you. A native <details>,
+   like the language menu, so it works with the keyboard and without script, and
+   the row keeps its measured width (one summary where one link was). In the
+   burger menu it opens in place. */
+.nav-menu { position: relative; }
+.nav-menu > summary { list-style: none; cursor: pointer; font-size: 14.5px; font-weight: 500; color: var(--ink-soft);
+  padding: 8px 13px; border-radius: 8px; white-space: nowrap; transition: background .15s, color .15s; }
+.nav-menu > summary::-webkit-details-marker { display: none; }
+.nav-menu > summary::after { content: "▾"; font-size: 10px; opacity: .7; margin-inline-start: 4px; }
+.nav-menu > summary:hover { background: var(--paper-3); color: var(--ink); }
+.nav-menu > summary:focus-visible { outline: 2px solid var(--thread); outline-offset: 2px; }
+body:is(.home, .page) .nav-menu > summary { color: var(--on-dark-soft); }
+body:is(.home, .page) .nav-menu > summary:hover { background: rgba(255,255,255,0.08); color: var(--on-dark); }
+body.deep .nav-menu > summary:hover { background: rgba(255,255,255,0.09); }
+@media (min-width: 901px) {
+  .nav-menu-list { position: absolute; inset-inline-start: 0; top: calc(100% + 8px); z-index: 60; min-width: 200px; padding: 8px;
+    display: grid; gap: 2px; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+  body .nav-links .nav-menu-list a { display: block; padding: 9px 14px; border-radius: 8px; color: var(--ink); font-size: 15px; }
+  body .nav-links .nav-menu-list a:hover, body .nav-links .nav-menu-list a:focus-visible { background: var(--paper-2); color: var(--ink); }
+}
+@media (max-width: 1060px) { .nav-menu > summary { padding: 8px 9px; } }
+@media (max-width: 900px) {
+  .nav-menu > summary { padding: 12px 14px; }
+  .nav-menu-list { display: grid; gap: 2px; padding-inline-start: 14px; }
+}

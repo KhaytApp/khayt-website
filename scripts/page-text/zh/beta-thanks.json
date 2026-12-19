@@ -61,5 +61,6 @@
  "To link your GitHub, post this on any issue at github.com/KhaytApp/Khayt:": "要关联你的 GitHub，请在 github.com/KhaytApp/Khayt 的任意 issue 中发布以下内容：",
  "That GitHub username is already linked to another helper, so it wasn’t added.": "该 GitHub 用户名已关联到另一位贡献者，因此未添加。",
  "Your GitHub username is linked.": "你的 GitHub 用户名已关联。",
- "We couldn’t confirm your email just now. Open the link from the email again in a few minutes.": "暂时无法确认你的邮箱。请过几分钟后再次打开邮件中的链接。"
+ "We couldn’t confirm your email just now. Open the link from the email again in a few minutes.": "暂时无法确认你的邮箱。请过几分钟后再次打开邮件中的链接。",
+ "Beta thank-you": "测试版致谢"
 }

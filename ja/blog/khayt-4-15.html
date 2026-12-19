@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=8aa17406d4">
+<link rel="stylesheet" href="/styles.css?v=dafa377be4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,7 +89,7 @@
       <a href="/ja/#features" data-i18n="nav.features">機能</a>
       <a href="/ja/#platforms" data-i18n="nav.platforms">対応環境</a>
       <a href="/ja/services.html" data-i18n="nav.services">料金</a>
-      <a href="/ja/help/" data-i18n="nav.help">ヘルプ</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">ヘルプ</summary><div class="nav-menu-list"><a href="/ja/help/" data-i18n="nav.center">ヘルプセンター</a><a href="/ja/beta-thanks/" data-i18n="nav.thanks">ベータのお礼</a></div></details>
       <a href="/ja/blog/" class="here" data-i18n="nav.blog">ブログ</a>
       <a href="/ja/#download" data-i18n="nav.download">ダウンロード</a>
     </nav>
@@ -116,14 +116,14 @@
 
       <div class="post-body">
         <p>本日、WindowsとLinux向けのKhayt 4.15とMacアプリのbeta.46が公開されました。新しいiPhoneアプリのビルドもTestFlightにあり、まず社内テスターに届きます。この記事では主な変更点を紹介します。詳しいノートへのリンクは最後にあります。</p>
+        <p>今回のリリースでは、ベータをテストしてくださっているすべての方へのお礼を用意しました。受け付けられた報告は1件ずつ数えられ、上位5名の協力者には、Khayt Cloud Creatorが生涯提供されます。最初の報告のときに一度だけ、協力者リストに表示する名前を尋ねます。条件とリストは<a href="/ja/beta-thanks/">ベータのお礼のページ</a>にあります。</p>
 
         <h2>アップデートの前に</h2>
         <p>WindowsとLinuxのアプリは、9つの言語すべてでMacと同じ言葉を使うようになりました。生産キューと注文は<strong>ジョブ</strong>に、ダッシュボードは<strong>今日</strong>に、印刷ファイルは<strong>ライブラリ</strong>に、分析は<strong>レポート</strong>に、返金予定は<strong>顧客の残高</strong>になりました。印刷する請求書と取引明細書では合計、支払済み、残高はそのままで、顧客が読むテキストでは引き続き「注文」と表記します。</p>
         <p><strong>支払いを記録</strong>は、累計額ではなく、今日受け取ったお金である<strong>今回の支払い</strong>を尋ねるようになりました。入力欄は空の状態で開き、これまでに支払われた額と、まだ残る額が表示されます。何も変えずに保存しても、何も記録されません。3つのアプリすべてで。</p>
 
-        <h2>問題やアイデアの報告と、ベータのお礼</h2>
+        <h2>問題やアイデアの報告</h2>
         <p><strong>ヘルプ ▸ 問題やアイデアを報告…</strong>が3つのアプリすべてに加わりました（iPhoneでは、設定の「情報」の下にあります）。「問題」「アイデア」「文言」から選び、何が起きたかを書いて送信します。アプリとそのバージョンは一緒に送られますが、工房の帳簿の内容は何も送られません。ウインドウの画像も添えられますが、最初はオフになっているので、先に顧客の情報が写っていないか確認できます。アプリから送信するにはKhayt Cloudが必要です。サインインしていない場合は、書いた内容がコピーされた状態で、報告は私たちのWebサイトで仕上げられます。</p>
-        <p>あわせて、ベータをテストしてくださっているすべての方へのお礼を用意しました。受け付けられた報告は1件ずつ数えられ、上位5名の協力者には、Khayt Cloud Creatorが生涯提供されます。最初の報告のときに一度だけ、協力者リストに表示する名前を尋ねます。条件とリストは<a href="/ja/beta-thanks/">ベータのお礼のページ</a>にあります。</p>
 
         <h2>「今日」は、どこでも同じ順番に</h2>
         <p>「今日」は、Windows、Linux、Mac、iPhoneで同じレイアウトになりました。最初に、あなたの対応が必要なものが並び、それぞれにそれを片付けるひとつの操作が付きます。支払期日を過ぎた請求書には「リマインド」、残り少ないスプールには「再注文」、返事のない見積には「フォローアップ」です。続いて2枚のカードがあります。お金のカードには、受け取るべき金額、支払期日を過ぎたジョブの数、そしてちょうどそのジョブを一覧表示する<strong>催促</strong>ボタンが表示されます。マシンのカードには、実行中の各印刷の進み具合と終了時刻が表示されます。「今週が期日」は最後です。</p>
@@ -193,6 +193,7 @@
           <a href="/ja/3d-print-pricing/" data-i18n="foot.price">価格設定と見積</a>
           <a href="/ja/3d-print-vat-invoices/" data-i18n="foot.vat">VAT請求書</a>
           <a href="/ja/help/" data-i18n="foot.help">ヘルプセンター</a>
+          <a href="/ja/beta-thanks/" data-i18n="foot.thanks">ベータのお礼</a>
           <a href="/ja/#download" data-i18n="nav.download">ダウンロード</a>
         </div>
         <div class="foot-col">
@@ -222,7 +223,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=1e7e8de0ed"></script>
+<script src="/site.js?v=84241c1701"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
