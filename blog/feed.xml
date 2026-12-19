@@ -10,6 +10,26 @@
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
 
   <entry xml:lang="en">
+    <title>Mac beta.47: cameras that keep up</title>
+    <link href="https://khaytapp.com/blog/mac-beta-47.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-19:/blog/mac-beta-47/en</id>
+    <published>2026-12-19T12:00:00Z</published>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Beta.47 of the Mac app: a printer’s camera fills its card again and refreshes at the printer’s own rate, a paired iPhone keeps it awake on Wi-Fi, and a paired phone can fail a job at QC.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>ماك beta.47: كاميرات تواكب الطابعة</title>
+    <link href="https://khaytapp.com/ar/blog/mac-beta-47.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-19:/blog/mac-beta-47/ar</id>
+    <published>2026-12-19T12:00:00Z</published>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">النسخة beta.47 من تطبيق ماك: كاميرا الطابعة تملأ بطاقتها من جديد وتتحدّث بسرعة الطابعة نفسها، وآيفون المقترن يبقيها مستيقظة عبر Wi-Fi، ويستطيع الهاتف المقترن إفشال طلب في فحص الجودة.</summary>
+  </entry>
+
+  <entry xml:lang="en">
     <title>Khayt 4.15 and Mac beta.46: report from the app</title>
     <link href="https://khaytapp.com/blog/khayt-4-15.html" rel="alternate" type="text/html"/>
     <id>tag:khaytapp.com,2026-12-19:/blog/khayt-4-15/en</id>
