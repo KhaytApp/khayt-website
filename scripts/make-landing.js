@@ -210,10 +210,19 @@ ${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s
           <a href="${home}#download">${esc(c.download)}</a>
         </div>
         <div class="foot-col">
+          <h2>${esc(c.community)}</h2>
+          <a href="https://discord.gg/A8nQYwUMqq" target="_blank" rel="me noopener">Discord</a>
+          <a href="https://youtube.com/@khaytapp" target="_blank" rel="me noopener">YouTube</a>
+          <a href="https://x.com/khaytapp" target="_blank" rel="me noopener">X</a>
+          <a href="https://instagram.com/khaytapp" target="_blank" rel="me noopener">Instagram</a>
+          <a href="https://threads.net/@khaytapp" target="_blank" rel="me noopener">Threads</a>
+          <a href="https://bsky.app/profile/khaytapp.com" target="_blank" rel="me noopener">Bluesky</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="me noopener">Reddit</a>
+        </div>
+        <div class="foot-col">
           <h2>${esc(c.project)}</h2>
           <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
           <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">${esc(c.releases)}</a>
-          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">${esc(c.community)}</a>
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">${esc(c.sponsor)}</a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener">${esc(c.license)}</a>
           <a href="${ar ? up + 'ar/privacy/' : up + 'privacy/'}" data-i18n="foot.privacy">${esc(c.privacy)}</a>
