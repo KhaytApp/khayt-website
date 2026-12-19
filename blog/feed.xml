@@ -5,9 +5,29 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-17T12:00:00Z</updated>
+  <updated>2026-12-19T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.15 and Mac beta.46: report from the app</title>
+    <link href="https://khaytapp.com/blog/khayt-4-15.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-19:/blog/khayt-4-15/en</id>
+    <published>2026-12-19T12:00:00Z</published>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Report a problem or idea from inside all three apps, for the beta thank-you. Today has one layout everywhere, Record payment takes this payment, money has thousands separators, and invoices print your own tax words. In the Windows and Linux app, the Mac beta and the iPhone app.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.15 وماك beta.46: البلاغ من التطبيق</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-15.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-19:/blog/khayt-4-15/ar</id>
+    <published>2026-12-19T12:00:00Z</published>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">أبلغ عن مشكلة أو فكرة من داخل التطبيقات الثلاثة، ضمن شكرًا لمختبري خيط. وصار لشاشة «اليوم» ترتيب واحد في كل مكان، ويأخذ تسجيل الدفعة هذه الدفعة وحدها، وصارت المبالغ بفواصل الآلاف، وتطبع الفواتير اسم ضريبتك أنت. في تطبيق ويندوز ولينكس ونسخة ماك التجريبية وتطبيق آيفون.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Khayt for OrcaSlicer 0.2.2: shop prices in the slicer</title>
