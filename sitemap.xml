@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -189,7 +189,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -205,7 +205,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -509,7 +509,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/connectors/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/connectors/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -525,7 +525,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/connectors/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/connectors/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -797,22 +797,6 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/feedback/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/feedback/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/feedback/"/>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://khaytapp.com/beta-thanks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -6077,7 +6061,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/connectors/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/connectors/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -6093,7 +6077,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/connectors/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/connectors/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -6109,7 +6093,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/connectors/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/connectors/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -6125,7 +6109,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/connectors/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/connectors/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -6141,7 +6125,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/connectors/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/connectors/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -6157,7 +6141,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/connectors/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/connectors/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -6173,7 +6157,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/connectors/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/connectors/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -6301,7 +6285,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6317,7 +6301,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6333,7 +6317,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6349,7 +6333,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6365,7 +6349,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6381,7 +6365,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6397,7 +6381,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8082,6 +8066,166 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/beta-thanks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/ar/beta-thanks/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
@@ -8093,7 +8237,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8109,7 +8253,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8125,7 +8269,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8141,7 +8285,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8157,7 +8301,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8173,7 +8317,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8189,7 +8333,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8205,135 +8349,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://khaytapp.com/ar/beta-thanks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://khaytapp.com/de/beta-thanks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://khaytapp.com/es/beta-thanks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://khaytapp.com/fr/beta-thanks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://khaytapp.com/ja/beta-thanks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://khaytapp.com/pt-br/beta-thanks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://khaytapp.com/tr/beta-thanks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://khaytapp.com/zh/beta-thanks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/beta-thanks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/beta-thanks/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

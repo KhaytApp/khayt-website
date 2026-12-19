@@ -5,11 +5,11 @@
       "id": "com.khaytapp.orca",
       "host": "orca",
       "hostVersion": ">=2.5.1",
-      "version": "0.2.0",
-      "file": "khayt_orca-0.2.0-py3-none-any.whl",
-      "url": "https://khaytapp.com/connectors/com.khaytapp.orca/khayt_orca-0.2.0-py3-none-any.whl",
-      "sha256": "37ed6bacdb747092571df6ad057140ba9e96722f1b226c25825d7bba1ee54d55",
-      "size": 40577,
+      "version": "0.2.2",
+      "file": "khayt_orca-0.2.2-py3-none-any.whl",
+      "url": "https://khaytapp.com/connectors/com.khaytapp.orca/khayt_orca-0.2.2-py3-none-any.whl",
+      "sha256": "2f68974a8820bf6210d6b8d7873077e375bf88a006cd8c95ce55bed9ac21afb8",
+      "size": 43585,
       "requires": {
         "mac": "4.0.0-beta.44",
         "desktop": "4.13.0"
@@ -17,11 +17,11 @@
     }
   ],
   "khaytIndex": 1,
-  "serial": 2,
-  "issuedAt": "2026-12-12T05:26:43.724Z",
-  "expires": "2027-01-26T05:26:43.724Z",
+  "serial": 3,
+  "issuedAt": "2026-12-17T12:48:17.576Z",
+  "expires": "2027-01-31T12:48:17.576Z",
   "signature": {
     "keyId": "khayt-2026-11",
-    "sig": "stKC4PspqFPjMj5/LNXL7KI+v4A20uu33VzBBbfOb7HV9+PFBYa8yvw95Gp47sktmd1atCVYJnX4DvHzY3l5Ag=="
+    "sig": "ed/R7kBW+2O3IKSZS9WfbfrjasAz8Sq5nbKgxI15UIxsf8BS0DiFuV4drrmGR9AzjD97VBBsYsfLC6IoKcKKDQ=="
   }
 }

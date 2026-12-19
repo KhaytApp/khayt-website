@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-+xtxj0262zFDIbbWgzmzFS9fJ2s9Xg0a/UtANBpzE30=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<title>Khayt for OrcaSlicer 0.2.2: shop prices in the slicer — Khayt</title>
+<meta name="description" content="Khayt for OrcaSlicer 0.2.2 shows your shop’s price for the plate you just exported, worked out by Khayt. Off until the owner turns it on.">
+<meta property="og:title" content="Khayt for OrcaSlicer 0.2.2: shop prices in the slicer — Khayt">
+<meta property="og:description" content="The Khayt tab in OrcaSlicer can now show your shop’s price for the plate you just exported, worked out by Khayt on the shop’s own computer. Prices stay off until the owner turns them on and chooses which slicers may see them.">
+<meta property="og:image" content="https://khaytapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt, “One desk runs the whole shop”: the production queue window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.">
+<meta property="og:url" content="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Khayt">
+<meta property="article:published_time" content="2026-12-17">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2a50">
+<link rel="canonical" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="en" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="de" href="https://khaytapp.com/de/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="es" href="https://khaytapp.com/es/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html">
+<link rel="alternate" type="application/atom+xml" title="Khayt blog" href="feed.xml">
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../khayt-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../khayt-favicon-16.png">
+<link rel="apple-touch-icon" href="../khayt-apple-icon.png">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css?v=46abfcad90">
+<link rel="stylesheet" href="../styles.css?v=8aa17406d4">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Khayt for OrcaSlicer 0.2.2: shop prices in the slicer",
+  "description": "The Khayt tab in OrcaSlicer can now show your shop’s price for the plate you just exported, worked out by Khayt on the shop’s own computer. Prices stay off until the owner turns them on and chooses which slicers may see them.",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "image": "https://khaytapp.com/og-image.png",
+  "mainEntityOfPage": "https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html",
+  "author": {
+    "@type": "Organization",
+    "name": "Khayt",
+    "url": "https://github.com/KhaytApp"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Khayt",
+    "url": "https://khaytapp.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://khaytapp.com/khayt-icon.png",
+      "width": 256,
+      "height": 256
+    }
+  }
+}
+</script>
+</head>
+<body class="page">
+
+<a class="skip-link" href="#top" data-i18n="a11y.skip">Skip to content</a>
+
+<span hidden
+  data-page-title-en="Khayt for OrcaSlicer 0.2.2: shop prices in the slicer — Khayt"
+  data-page-title-ar="خيط لـ OrcaSlicer ‏0.2.2: أسعار متجرك في برنامج التقطيع — خيط"
+  data-page-desc-en="Khayt for OrcaSlicer 0.2.2 shows your shop’s price for the plate you just exported, worked out by Khayt. Off until the owner turns it on."
+  data-page-desc-ar="خيط لـ OrcaSlicer ‏0.2.2 يعرض سعر متجرك للّوحة التي صدّرتها للتو، يحسبه خيط. مطفأ حتى يفعّله المالك."></span>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="../" class="brand"><img src="../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../#features" data-i18n="nav.features">Features</a>
+      <a href="../#platforms" data-i18n="nav.platforms">Platforms</a>
+      <a href="../services.html" data-i18n="nav.services">Pricing</a>
+      <a href="../help/" data-i18n="nav.help">Help</a>
+      <a href="./" class="here" data-i18n="nav.blog">Blog</a>
+      <a href="../#download" data-i18n="nav.download">Download</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
+      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only">Language: </span><span lang="en">English</span></summary><ul class="lang-menu-list"><li><a href="/blog/khayt-for-orcaslicer-0-2-2.html" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/ar/blog/khayt-for-orcaslicer-0-2-2.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/de/blog/khayt-for-orcaslicer-0-2-2.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/blog/khayt-for-orcaslicer-0-2-2.html" hreflang="es" lang="es">Español</a></li><li><a href="/fr/blog/khayt-for-orcaslicer-0-2-2.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/ja/blog/khayt-for-orcaslicer-0-2-2.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="/pt-br/blog/khayt-for-orcaslicer-0-2-2.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/tr/blog/khayt-for-orcaslicer-0-2-2.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh/blog/khayt-for-orcaslicer-0-2-2.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details>
+      <a href="../#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm" data-i18n="nav.download">Download</span></a>
+      <button class="nav-burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<article class="post">
+  <div class="wrap">
+    <div class="post-in">
+      <a class="post-back" href="./" data-i18n="back.blog">← All posts</a>
+      <div class="post-meta" style="margin-top:16px">
+        <span class="tag" data-lang="en">Release</span><span class="tag" data-lang="ar" hidden>إصدار</span>
+        <time datetime="2026-12-17">17 December 2026</time>
+      </div>
+      <h1 data-lang="en">Khayt for OrcaSlicer 0.2.2: shop prices in the slicer</h1>
+      <h1 data-lang="ar" hidden>خيط لـ OrcaSlicer ‏0.2.2: أسعار متجرك في برنامج التقطيع</h1>
+
+      <div class="post-body" data-lang="en">
+        <p>The Khayt plugin for OrcaSlicer is at 0.2.2. After you export a plate, the Khayt tab can now show what your shop would charge for it.</p>
+
+        <h2>What’s new</h2>
+        <p><strong>Your shop’s price, inside OrcaSlicer.</strong> Khayt works out the figure on the shop’s own computer, with the same rules a job uses. The plugin only shows the answer, and it never saves a price.</p>
+        <p><strong>A quantity stepper, from 1 to 999.</strong> The total is the one a job would hold. When it doesn’t split evenly by the quantity, the tab says “about … each” instead of a per-piece price that is a coin off.</p>
+        <p><strong>Each currency’s own decimal places:</strong> three for the dinars, none for yen and won, two for the rest.</p>
+        <p><strong>Cost and margin stay separate.</strong> Only a computer that has been given <strong>Price and cost</strong> sees them.</p>
+        <p><strong>Choose the tab’s language.</strong> A menu at the top of the Khayt tab offers Auto, English and العربية; the tab itself is in English and Arabic. Auto follows your computer’s language, and your choice is kept for next time.</p>
+        <p><strong>Changes show at once.</strong> If you change in Khayt what a paired OrcaSlicer may see, the tab updates the price of the plate you exported, with no new export. A file exported twice without changes now says “Same file as …, already in the inbox”: Khayt keeps one copy.</p>
+
+        <h2>You stay in control</h2>
+        <p>Prices are off until you turn them on. In Khayt, open <strong>Connected apps</strong> and turn on <strong>Show prices in OrcaSlicer</strong>. Then choose, for each paired OrcaSlicer, <strong>None</strong> (the default), <strong>Price</strong> or <strong>Price and cost</strong>. By trying many different plates, a computer that sees prices could estimate your material costs, so give it only to computers you trust.</p>
+        <p>Pairing on its own still only sends files to the inbox and reads the queue. The tab never shows customer names, phone numbers or addresses.</p>
+
+        <h2>Before you update</h2>
+        <p>Prices need the latest Khayt for Mac, or for Windows and Linux. With an older Khayt, 0.2.2 works like 0.1.0: it sends files and shows the queue.</p>
+        <p>The price appears when you export or send a plate’s G-code, not when you only slice it: that is the moment OrcaSlicer hands the file to plugins.</p>
+        <p>It needs OrcaSlicer 2.5.1 or later. OrcaSlicer 2.5.3 asks once to “create a thread” when you turn the plugin on: answer Yes.</p>
+        <p>To install, in OrcaSlicer choose File ▸ Plugins ▸ Install local plugin. The download and the steps are on the <a href="../connectors/">Connected apps page</a>.</p>
+      </div>
+      <div class="post-body" data-lang="ar" hidden>
+        <p>وصل ملحق خيط لبرنامج OrcaSlicer إلى الإصدار 0.2.2. بعد أن تصدّر لوحة، صار بإمكان تبويب خيط أن يعرض ما سيطلبه متجرك ثمنًا لها.</p>
+
+        <h2>ما الجديد</h2>
+        <p><strong>سعر متجرك داخل OrcaSlicer.</strong> يحسب خيط الرقم على حاسوب المتجر نفسه، بالقواعد نفسها التي يُسعَّر بها العمل. الملحق يعرض النتيجة فقط، ولا يحفظ سعرًا أبدًا.</p>
+        <p><strong>عدّاد للكمية من 1 إلى 999.</strong> الإجمالي هو نفسه الذي سيحمله العمل. وحين لا ينقسم على الكمية بالتساوي، يقول التبويب «نحو … للقطعة» بدل سعر للقطعة يزيد أو ينقص فلسًا.</p>
+        <p><strong>لكل عملة خاناتها العشرية:</strong> ثلاث للدنانير، ولا شيء للين والوون، واثنتان لغيرها.</p>
+        <p><strong>التكلفة والهامش منفصلان.</strong> لا يراهما إلا حاسوب مُنح <strong>السعر والتكلفة</strong>.</p>
+        <p><strong>اختر لغة التبويب.</strong> قائمة أعلى تبويب خيط تعرض: تلقائي وEnglish والعربية، والتبويب نفسه بالإنجليزية والعربية. «تلقائي» يتبع لغة حاسوبك، ويُحفظ اختيارك للمرة القادمة.</p>
+        <p><strong>التغييرات تظهر فورًا.</strong> إذا غيّرت في خيط ما يحق لـ OrcaSlicer مقترن أن يراه، يحدّث التبويب سعر اللوحة التي صدّرتها دون تصدير جديد. والملف الذي تصدّره مرتين دون تغيير يقول الآن «مطابق لـ …، وهو في الصندوق بالفعل»: فخيط يحتفظ بنسخة واحدة.</p>
+
+        <h2>القرار بيدك</h2>
+        <p>الأسعار مطفأة حتى تفعّلها. في خيط افتح <strong>التطبيقات المتصلة</strong> وفعّل <strong>إظهار الأسعار في OrcaSlicer</strong>. ثم اختر لكل OrcaSlicer مقترن: <strong>لا شيء</strong> (الافتراضي) أو <strong>السعر</strong> أو <strong>السعر والتكلفة</strong>. بتجربة لوحات كثيرة مختلفة قد يقدّر حاسوب يرى الأسعار تكاليف خاماتك، فلا تمنحها إلا لحواسيب تثق بها.</p>
+        <p>الإقران وحده ما زال يقتصر على إرسال الملفات إلى الصندوق وقراءة قائمة الأعمال. ولا يعرض التبويب أسماء العملاء ولا أرقام هواتفهم ولا عناوينهم أبدًا.</p>
+
+        <h2>قبل التحديث</h2>
+        <p>تحتاج الأسعار إلى أحدث إصدار من خيط للماك أو لويندوز ولينكس. ومع خيط أقدم يعمل 0.2.2 كما يعمل 0.1.0: يرسل الملفات ويعرض قائمة الأعمال.</p>
+        <p>يظهر السعر حين تصدّر G-code اللوحة أو ترسله، لا حين تقطّعها فقط: ففي تلك اللحظة يسلّم OrcaSlicer الملف إلى الملحقات.</p>
+        <p>يتطلب OrcaSlicer ‏2.5.1 أو أحدث. يطلب OrcaSlicer ‏2.5.3 مرة واحدة الإذن بإنشاء خيط معالجة (create a thread) حين تشغّل الملحق: اختر Yes.</p>
+        <p>للتثبيت، اختر في OrcaSlicer: ‏File ▸ Plugins ▸ Install local plugin (لا يأتي OrcaSlicer بالعربية، فتبقى قوائمه بالإنجليزية). التنزيل والخطوات في <a href="../connectors/">صفحة التطبيقات المتصلة</a>.</p>
+      </div>
+    </div>
+
+    <div class="post-foot">
+      <a class="post-back" href="./" data-i18n="back.blog">← All posts</a>
+      <a class="btn btn-primary" href="../#download" data-i18n="post.dl">Download Khayt</a>
+    </div>
+  </div>
+</article>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="../" class="brand"><img src="../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
+        <p data-i18n="foot.desc">The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.</p>
+        <p class="ar-sub">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h2 data-i18n="foot.product">Product</h2>
+          <a href="../#features" data-i18n="nav.features">Features</a>
+          <a href="../services.html" data-i18n="nav.services">Pricing</a>
+          <a href="./" data-i18n="nav.blog">Blog</a>
+          <a href="../connectors/" data-i18n="foot.orca">OrcaSlicer plugin</a>
+          <a href="../filament-inventory/" data-i18n="foot.inv">Filament inventory</a>
+          <a href="../3d-print-shop-software/" data-i18n="foot.soft">3D print shop software</a>
+          <a href="../3d-print-pricing/" data-i18n="foot.price">Pricing and quotes</a>
+          <a href="../3d-print-vat-invoices/" data-i18n="foot.vat">VAT invoices</a>
+          <a href="../help/" data-i18n="foot.help">Help centre</a>
+          <a href="../#download" data-i18n="nav.download">Download</a>
+        </div>
+        <div class="foot-col">
+          <h2 data-i18n="foot.project">Project</h2>
+          <a href="https://github.com/KhaytApp/Khayt" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener" data-i18n="foot.releases">Releases</a>
+          <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener" data-i18n="foot.community">Community</a>
+          <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">Sponsor</a>
+          <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">real metal 3D printing</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(referral link)</small></a>
+          <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(referral link)</small></a>
+          <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(referral link)</small></a>
+          <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">License</a>
+          <a href="../privacy/" data-i18n="foot.privacy">Privacy</a>
+          <a href="../terms/" data-i18n="foot.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="foot.made">Made with ♥ for the 3D printing community · Built with the help of AI</span>
+      <span>FSL-1.1-Apache-2.0 · © 2026 Khayt</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.PAGE_STRINGS = {
+  'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
+};
+</script>
+<script src="../site.js?v=1e7e8de0ed"></script>
+<script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
+</body>
+</html>
