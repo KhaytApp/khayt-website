@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=8ddcaadd47">
+<link rel="stylesheet" href="/styles.css?v=dafa377be4">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"pt-BR","mainEntity":[{"@type":"Question","name":"O Khayt é grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim. Os apps são grátis, sem conta. O Khayt Cloud é opcional, e os planos estão na página de Preços."}},{"@type":"Question","name":"Onde ficam os dados da minha oficina?","acceptedAnswer":{"@type":"Answer","text":"No seu próprio computador. Não são enviados a lugar nenhum, a menos que você ative o Khayt Cloud, e a política de privacidade diz o que cada serviço guarda."}},{"@type":"Question","name":"Quais idiomas ele fala?","acceptedAnswer":{"@type":"Answer","text":"Nove: inglês, árabe, alemão, espanhol, francês, japonês, português (Brasil), turco e chinês."}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -184,9 +184,16 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="frame">
           <div class="frame-img-wrap">
             <picture>
-              <source id="heroSrc" type="image/webp" srcset="/screenshots/site/home-hero-en-640w.webp 640w, /screenshots/site/home-hero-en-1080w.webp 1080w, /screenshots/site/home-hero-en.webp 1280w" sizes="(max-width: 1000px) 92vw, 611px">
-              <img class="shot" id="heroShot" src="/screenshots/site/home-hero-en.png" width="1280" height="677" alt="Khayt no Mac: Hoje, na oficina de exemplo" loading="eager" fetchpriority="high">
+              <source id="heroSrc" type="image/webp" srcset="/screenshots/mac/demo-en-640w.webp 640w, /screenshots/mac/demo-en-1080w.webp 1080w, /screenshots/mac/demo-en-1600w.webp 1600w, /screenshots/mac/demo-en.webp 1920w" sizes="(max-width: 1000px) 92vw, 611px">
+              <img class="shot" id="heroShot" src="/screenshots/mac/demo-en.png" width="1920" height="1172" alt="A oficina de exemplo do app Khayt para Mac: Hoje, o quadro de produção, um trabalho, a biblioteca de modelos e os relatórios" loading="eager" fetchpriority="high">
             </picture>
+            <!-- 22 seconds of the Mac app on its sample shop, no sound, the
+                 same first frame as the picture under it. heroVideo() in
+                 app.js starts it, unless the visitor asked for less motion,
+                 and the button pauses it (WCAG 2.2.2). /ar/ plays the
+                 Arabic take. -->
+            <video class="hero-vid" id="heroVid" muted loop playsinline preload="none" width="1920" height="1172" aria-hidden="true" data-src="/video/mac-demo-en.mp4"></video>
+            <button type="button" class="vid-btn" id="heroVidBtn" hidden><span aria-hidden="true" class="vid-ico"></span><span class="sr-only" data-i18n="hero.vid.pause">Pausar o vídeo</span></button>
           </div>
         </div>
       </div>
@@ -220,7 +227,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <p data-i18n="proof.d2">Um orçamento que o cliente aprova vira um trabalho, e o quadro o leva por cada etapa, da espera à impressão até a conclusão.</p>
         <a class="proof-go" href="/pt-br/3d-print-shop-software/"><span data-i18n="proof.go2">Mais sobre gerir a oficina</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
-      <div class="proof-pic frame"><div class="frame-img-wrap"><picture><source type="image/webp" srcset="/screenshots/site/board-en-640w.webp 640w, /screenshots/site/board-en-1080w.webp 1080w, /screenshots/site/board-en.webp 1280w" sizes="(max-width: 900px) 92vw, 640px"><img class="shot" src="/screenshots/site/board-en.png" width="1280" height="677" alt="Khayt no Mac: o quadro de produção" data-shot="screenshots/site/board" data-alt="proof.alt2" loading="lazy" decoding="async"></picture></div></div>
+      <div class="proof-pic frame"><div class="frame-img-wrap"><picture><source type="image/webp" srcset="/screenshots/mac/queue-en-640w.webp 640w, /screenshots/mac/queue-en-1080w.webp 1080w, /screenshots/mac/queue-en-1600w.webp 1600w, /screenshots/mac/queue-en.webp 2160w" sizes="(max-width: 900px) 92vw, 640px"><img class="shot" src="/screenshots/mac/queue-en.png" width="2160" height="1243" alt="Khayt no Mac: o quadro de produção" data-shot="screenshots/mac/queue" data-shot-ar="screenshots/mac/orders" data-alt="proof.alt2" loading="lazy" decoding="async"></picture></div></div>
     </div>
 
     <div class="proof-row">
@@ -459,10 +466,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/pt-br/home-text.js?v=ac0b4f57e5"></script>
+<script src="/pt-br/home-text.js?v=55bcb32c6c"></script>
 <script src="/data.js?v=a5eaf3e620"></script>
 <script src="/render.js?v=a3be372463"></script>
-<script src="/app.js?v=ad4fc27686"></script>
+<script src="/app.js?v=2ae8c5037f"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
