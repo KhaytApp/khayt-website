@@ -995,6 +995,14 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
 .page-head h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.035em;
   line-height: 1.02; font-size: clamp(38px, 5.4vw, 64px); margin: 18px 0 0; text-wrap: balance; }
 .page-head .lede { margin-top: 20px; font-size: clamp(17px, 1.6vw, 19px); color: var(--ink-soft); max-width: calc(62 * var(--ch)); }
+/* Khayt Cloud (/cloud/, Figma 175:828): the app is free, said once, plainly,
+   under the lede, so nobody reads the plans below as the price of the app. */
+.page-head .cloud-free { display: flex; gap: 10px; align-items: flex-start; margin-top: 22px; padding: 14px 18px;
+  max-width: calc(66 * var(--ch)); background: var(--tint); color: var(--ink); border-radius: var(--radius);
+  font-weight: 600; font-size: 16px; line-height: 1.5; }
+.page-head .cloud-free svg { flex: none; margin-top: 2px; }
+#what h2 { margin-top: 14px; }
+#what .feat-grid { margin-top: 32px; }
 .section.tight { padding-block: clamp(28px, 4vw, 48px); }
 .section.alt { background: var(--paper-2); border-block: 1px solid var(--line); }
 .nav-links a.here { color: var(--ink); background: var(--paper-3); }

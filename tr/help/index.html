@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=eab4563b46">
+<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
 </head>
 <body class="page">
 
@@ -58,7 +58,7 @@
     <nav class="nav-links" id="navLinks">
       <a href="/tr/#features" data-i18n="nav.features">Özellikler</a>
       <a href="/tr/#platforms" data-i18n="nav.platforms">Platformlar</a>
-      <a href="/tr/services.html" data-i18n="nav.services">Fiyatlar</a>
+      <a href="/tr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Yardım</summary><div class="nav-menu-list"><a href="/tr/help/" data-i18n="nav.center">Yardım merkezi</a><a href="/tr/beta-thanks/" data-i18n="nav.thanks">Beta teşekkürü</a></div></details>
       <a href="/tr/blog/" data-i18n="nav.blog">Blog</a>
       <a href="/tr/#download" data-i18n="nav.download">İndir</a>
@@ -95,7 +95,7 @@
       <section class="hc-group" aria-labelledby="g5"><span class="n">05</span><h2 id="g5"><span>Stok</span></h2><ul><li><a href="/tr/help/spools/"><span>Filament makaralarını takip edin</span></a></li><li><a href="/tr/help/spoolman/"><span>Makaralarınızı Spoolman’den içe aktarın</span></a></li><li><a href="/tr/help/csv/"><span>Makaraları ve müşterileri CSV dosyasından içe aktarın</span></a></li></ul></section>
       <section class="hc-group" aria-labelledby="g6"><span class="n">06</span><h2 id="g6"><span>iPhone</span></h2><ul><li><a href="/tr/help/iphone/"><span>iPhone’unuzu Mac ile eşleyin</span></a></li><li><a href="/tr/help/iphone-away/"><span>Telefon atölyeden uzaktayken ne yapar</span></a></li><li><a href="/tr/help/notifications/"><span>Bildirimler ve Canlı Etkinlikler</span></a></li></ul></section>
       <section class="hc-group" aria-labelledby="g7"><span class="n">07</span><h2 id="g7"><span>Yedekleme ve taşıma</span></h2><ul><li><a href="/tr/help/backup/"><span>Atölyenizi yedekleyin ve geri yükleyin</span></a></li><li><a href="/tr/help/move-to-mac/"><span>Windows veya Linux uygulamasından Mac uygulamasına geçin</span></a></li><li><a href="/tr/help/updates/"><span>Güncellemeler</span></a></li></ul></section>
-      <section class="hc-group" aria-labelledby="g8"><span class="n">08</span><h2 id="g8"><span>Khayt Cloud (isteğe bağlı)</span></h2><ul><li><a href="/tr/help/sync/"><span>Bilgisayarlar arasında eşitleme</span></a></li><li><a href="/tr/help/team/"><span>Ekip hesapları</span></a></li><li><a href="/tr/help/tracking/"><span>Müşteriler için sipariş takip bağlantıları</span></a></li><li><a href="/tr/help/vault/"><span>Khayt Vault: modellerinizi saklayın ve paylaşın</span></a></li></ul></section>
+      <section class="hc-group" aria-labelledby="g8"><span class="n">08</span><h2 id="g8"><span>Khayt Cloud (isteğe bağlı)</span></h2><ul><li><a href="/tr/help/sync/"><span>Bilgisayarlar arası eşitleme</span></a></li><li><a href="/tr/help/team/"><span>Ekip hesapları</span></a></li><li><a href="/tr/help/tracking/"><span>Müşteriler için sipariş takip bağlantıları</span></a></li><li><a href="/tr/help/vault/"><span>Khayt Vault: modellerinizi saklayın ve paylaşın</span></a></li></ul></section>
       <section class="hc-group" aria-labelledby="g9"><span class="n">09</span><h2 id="g9"><span>Bir şeyler ters gittiğinde</span></h2><ul><li><a href="/tr/help/phone-cant-find-mac/"><span>Telefon Mac’i bulamıyor</span></a></li><li><a href="/tr/help/printer-offline/"><span>Bir yazıcı çevrimdışı görünüyor</span></a></li><li><a href="/tr/help/feedback/"><span>Geri bildirim veya çökme raporu gönderin</span></a></li></ul></section>
     </div>
     <p class="hc-more">İhtiyacınız olan bir sayfa mı eksik? <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>’ta sorun ve hangi uygulamayı kullandığınızı belirtin.</p>
@@ -119,7 +119,7 @@
         <div class="foot-col">
           <h2 data-i18n="foot.product">Ürün</h2>
           <a href="/tr/#features" data-i18n="nav.features">Özellikler</a>
-          <a href="/tr/services.html" data-i18n="nav.services">Fiyatlar</a>
+          <a href="/tr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/tr/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/tr/connectors/" data-i18n="foot.orca">OrcaSlicer eklentisi</a>
           <a href="/tr/filament-inventory/" data-i18n="foot.inv">Filament envanteri</a>
@@ -162,7 +162,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=0001e5b03c"></script>
+<script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

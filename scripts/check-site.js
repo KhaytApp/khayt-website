@@ -105,13 +105,13 @@ check('ar/index.html is generated from index.html and app.js', () => {
   return 'in sync';
 });
 
-check('services.html is rendered from data.js and services.js', () => {
+check('cloud/index.html is rendered from data.js and services.js', () => {
   // The plan cards, the service cards and the "what each one sends" table
   // were empty elements until services.js ran, so a crawler saw a pricing
   // page with no prices. They are prerendered from the same functions the
   // browser calls; stale, the two disagree and the page reflows on load.
   try {
-    execFileSync(process.execPath, ['scripts/prerender.js', '--check', 'services.html'], { stdio: 'pipe' });
+    execFileSync(process.execPath, ['scripts/prerender.js', '--check', 'cloud/index.html'], { stdio: 'pipe' });
   } catch (e) {
     throw new Error('stale. Run `node scripts/prerender.js` and commit the result.');
   }
@@ -553,7 +553,10 @@ check('Every page carries the same nav', () => {
   // fine. A count is the cheap half of that guard; the layout half needs a
   // browser, and the CSS comment above .nav-burger records the measurement.
   const navs = {};
-  for (const p of pages()) {
+  // The old /services.html URLs are redirects to /cloud/ that show nothing
+  // (scripts/make-redirects.js), so they carry no nav to compare.
+  const shown = pages().filter(p => !pages.REDIRECTS.includes(p));
+  for (const p of shown) {
     const html = fs.readFileSync(p, 'utf8');
     const nav = html.split('id="navLinks"')[1];
     if (!nav) throw new Error(p + ' has no nav');
@@ -574,7 +577,7 @@ check('Every page carries the same nav', () => {
   const count = shapes[0].split(' ').length;
   // Nothing outside the nav's own seven destinations may claim to be current:
   // a page not in the nav marking one of them highlights the wrong thing.
-  const wrong = pages().filter(p => {
+  const wrong = shown.filter(p => {
     const nav = fs.readFileSync(p, 'utf8').split('id="navLinks"')[1].split('</nav>')[0];
     const m = nav.match(/<a href="([^"]*)"[^>]*aria-current="page"/);
     if (!m) return false;
