@@ -5,9 +5,29 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-19T12:00:00Z</updated>
+  <updated>2026-12-20T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Khayt for OrcaSlicer 0.2.3: each file stays with its shop</title>
+    <link href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-3.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-20:/blog/khayt-for-orcaslicer-0-2-3/en</id>
+    <published>2026-12-20T12:00:00Z</published>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">When you pair the Khayt tab in OrcaSlicer again, a file still waiting to send no longer goes to the new pairing, and files sent before say they were sent under an earlier pairing.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط لـ OrcaSlicer ‏0.2.3: كل ملف يبقى لمتجره</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-3.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-20:/blog/khayt-for-orcaslicer-0-2-3/ar</id>
+    <published>2026-12-20T12:00:00Z</published>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">حين تقرن تبويب خيط في OrcaSlicer من جديد، لا يذهب الملف الذي ما زال ينتظر الإرسال إلى الإقران الجديد، وتقول الملفات المرسلة قبله إنها أُرسلت في إقران سابق.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Mac beta.47: cameras that keep up</title>

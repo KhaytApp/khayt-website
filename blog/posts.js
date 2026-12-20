@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-for-orcaslicer-0-2-3',
+    date: '2026-12-20',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt for OrcaSlicer 0.2.3: each file stays with its shop',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.3: كل ملف يبقى لمتجره'
+    },
+    d: {
+      en: 'When you pair the Khayt tab in OrcaSlicer again, a file still waiting to send no longer goes to the new pairing, and files sent before say they were sent under an earlier pairing.',
+      ar: 'حين تقرن تبويب خيط في OrcaSlicer من جديد، لا يذهب الملف الذي ما زال ينتظر الإرسال إلى الإقران الجديد، وتقول الملفات المرسلة قبله إنها أُرسلت في إقران سابق.'
+    },
+    m: {
+      en: 'Khayt for OrcaSlicer 0.2.3 sends a file only to the shop it was exported for, and marks files sent under an earlier pairing.',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.3 يرسل الملف إلى المتجر الذي صُدِّر له فقط، ويميّز الملفات المرسلة في إقران سابق.'
+    }
+  },
+  {
     slug: 'mac-beta-47',
     date: '2026-12-19',
     tag: { en: 'Release', ar: 'إصدار' },
