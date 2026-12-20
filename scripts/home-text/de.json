@@ -303,5 +303,21 @@
  "Your computer": "Ihr Computer",
  "Beta thank-you": "Beta-Dankeschön",
  "The top 5 helpers get Khayt Cloud Creator for life.": "Die 5 Top-Helfer erhalten Khayt Cloud Creator auf Lebenszeit.",
- "Send a report": "Einen Bericht senden"
+ "Send a report": "Einen Bericht senden",
+ "Coming soon": "Demnächst",
+ "What’s coming": "Was kommt",
+ "Being built now.": "Gerade in Arbeit.",
+ "Written, and on its way to a release. No dates: each item stays here until it ships, then it moves into the app and off this list.": "Geschrieben und auf dem Weg in eine Version. Ohne Termine: Jeder Punkt bleibt hier, bis er erscheint, dann wandert er in die App und von dieser Liste.",
+ "Watch a printer’s camera from anywhere": "Die Druckerkamera von überall ansehen",
+ "From your iPhone, through Khayt Cloud, not only on the shop’s Wi-Fi.": "Vom iPhone aus, über Khayt Cloud, nicht nur im WLAN der Werkstatt.",
+ "Purchase orders on the iPhone": "Bestellungen beim Lieferanten auf dem iPhone",
+ "Raise purchase orders and receive them from the phone.": "Bestellungen anlegen und den Wareneingang buchen, direkt vom Telefon.",
+ "Invoice numbers for jobs made on a phone": "Rechnungsnummern für Aufträge vom Telefon",
+ "A job started on the phone gets its invoice number like any other. If the computer that numbers it is no longer in use, another computer in your shop can give it the next one.": "Ein auf dem Telefon begonnener Auftrag bekommt seine Rechnungsnummer wie jeder andere. Wird der Computer, der sie vergibt, nicht mehr genutzt, kann ein anderer Computer Ihrer Werkstatt die nächste vergeben.",
+ "Send to printer from the iPhone": "Vom iPhone an den Drucker senden",
+ "Start a sliced job on one of your printers from the phone.": "Einen gesliceten Auftrag vom Telefon aus auf einem Ihrer Drucker starten.",
+ "Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.": "Ihr eigener Onlineshop, verbunden mit Khayt: Ihre Angebote, Bestellungen, die als Aufträge ankommen, bezahlt über Ihren eigenen Zahlungsanbieter, und ein optionaler KI-Assistent, der Ihr eigenes KI-Konto nutzt.",
+ "The iPhone catches up with the Mac": "Das iPhone holt zum Mac auf",
+ "Your team on the phone, the Mac’s own words, Undo, Duplicate job, Cancel and Delivered, Fail QC and Report a problem.": "Ihr Team auf dem Telefon, die Begriffe des Mac, Widerrufen, Auftrag duplizieren, Stornieren und Geliefert, QS nicht bestanden und Problem melden.",
+ "Khayt Store": "Khayt Store"
 }

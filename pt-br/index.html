@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
+<link rel="stylesheet" href="/styles.css?v=9092fb2314">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"pt-BR","mainEntity":[{"@type":"Question","name":"O Khayt é grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim. Os apps são grátis, sem conta. O Khayt Cloud é opcional, e os planos estão na página do Khayt Cloud."}},{"@type":"Question","name":"Onde ficam os dados da minha oficina?","acceptedAnswer":{"@type":"Answer","text":"No seu próprio computador. Não são enviados a lugar nenhum, a menos que você ative o Khayt Cloud, e a política de privacidade diz o que cada serviço guarda."}},{"@type":"Question","name":"Quais idiomas ele fala?","acceptedAnswer":{"@type":"Answer","text":"Nove: inglês, árabe, alemão, espanhol, francês, japonês, português (Brasil), turco e chinês."}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -297,6 +297,27 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </section>
 
+<!-- ============ WHAT'S COMING ============
+     Turki, 20 Dec 2026: work that is merged but not released, or approved and
+     being built, is shown here with the Coming soon badge. Never a date or a
+     version, nothing about prices, money or legal promises. When an item ships,
+     RELEASE-SITE-CHECKLIST.md takes it off this list the same day. -->
+<section class="section soon" id="coming">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="soon.eyebrow">O que vem aí</span>
+    <h2 class="h2" data-i18n="soon.h2">Sendo construído agora.</h2>
+    <p class="soon-lede" data-i18n="soon.lede">Já escrito e a caminho de uma versão. Sem datas: cada item fica aqui até sair, e então passa para o app e sai desta lista.</p>
+    <div class="soon-grid">
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Em breve</span><h3 data-i18n="soon.c1.t">Ver a câmera de uma impressora de qualquer lugar</h3><p data-i18n="soon.c1.d">Pelo iPhone, através do Khayt Cloud, não só no Wi-Fi da oficina.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Em breve</span><h3 data-i18n="soon.c2.t">Pedidos de compra no iPhone</h3><p data-i18n="soon.c2.d">Crie pedidos de compra e registre o recebimento pelo celular.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Em breve</span><h3 data-i18n="soon.c3.t">Números de fatura para trabalhos criados no celular</h3><p data-i18n="soon.c3.d">Um trabalho iniciado no celular recebe o número de fatura como qualquer outro. Se o computador que o numera não estiver mais em uso, outro computador da oficina pode dar o próximo.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Em breve</span><h3 data-i18n="soon.c4.t">Enviar para a impressora pelo iPhone</h3><p data-i18n="soon.c4.d">Inicie um trabalho fatiado em uma das suas impressoras pelo celular.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Em breve</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Sua própria loja online, conectada ao Khayt: seus anúncios, pedidos que chegam como trabalhos, pagos pelo seu próprio provedor de pagamento, e um assistente de IA opcional que usa sua própria conta de IA.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Em breve</span><h3 data-i18n="soon.c6.t">O iPhone alcança o Mac</h3><p data-i18n="soon.c6.d">Sua equipe no celular, as mesmas palavras do Mac, Desfazer, Duplicar trabalho, Cancelar e Entregue, Reprovar no controle de qualidade e Relatar um problema.</p></article>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============
      Three questions, each answered (Dev Hub, 13 Dec). Team use and moving from
      Windows to the Mac wait for Turki's answers. -->
@@ -460,10 +481,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/pt-br/home-text.js?v=969e6b702f"></script>
+<script src="/pt-br/home-text.js?v=95e3bc6d27"></script>
 <script src="/data.js?v=c0f83979e3"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=abe1818485"></script>
+<script src="/app.js?v=ddd7b95ce4"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

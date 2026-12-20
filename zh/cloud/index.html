@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
+<link rel="stylesheet" href="/styles.css?v=9092fb2314">
 </head>
 <body class="page">
 
@@ -96,6 +96,7 @@
       <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 6.2a3 3 0 0 1 0 5.6M18.5 19a5.5 5.5 0 0 0-3-4.9"/></svg></div><h3 data-i18n="sv.c3.t">你的团队</h3><p data-i18n="sv.c3.d">邀请员工担任经理、操作员或查看者。大家在同一个工坊里工作，应用会限定每个角色能做什么。</p><p class="feat-link"><a href="/zh/help/team/"><span data-i18n="sv.c3.go">团队账户</span> <span class="arr" aria-hidden="true">→</span></a></p></article>
       <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z"/><path d="M4 7v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><h3 data-i18n="sv.c4.t">电脑之外的副本</h3><p data-i18n="sv.c4.d">账本的加密副本每晚发送到 Google Drive、某个文件夹或存储桶。有账户即可免费使用。</p><p class="feat-link"><a href="/zh/help/backup/"><span data-i18n="sv.c4.go">备份</span> <span class="arr" aria-hidden="true">→</span></a></p></article>
       <article class="feat"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h16l-1 12H5L4 8z"/><path d="M8 8a4 4 0 0 1 8 0"/></svg></div><h3 data-i18n="sv.c5.t">给客户的页面</h3><p data-i18n="sv.c5.d">一个店铺、每个订单的追踪链接和评价，让客户不用打电话就能看到订单进度。</p><p class="feat-link"><a href="/zh/help/tracking/"><span data-i18n="sv.c5.go">订单追踪</span> <span class="arr" aria-hidden="true">→</span></a></p></article>
+      <article class="feat feat-soon"><div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8a2 2 0 0 1 2-2h2l2-2h6l2 2h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.5"/></svg></div><span class="soon-badge" data-i18n="sv.soon">即将推出</span><h3 data-i18n="sv.c6.t">随时随地查看打印机摄像头</h3><p data-i18n="sv.c6.d">通过 Khayt Cloud 用 iPhone 查看打印机。目前摄像头仍需连接工坊的 Wi-Fi。</p></article>
     </div>
   </div>
 </section>
@@ -194,7 +195,7 @@
         <h2 data-i18n="sv.enc.h2">服务器保存的是它无法读取的密文</h2>
         <div>
           <p>同步采用端到端加密。你工作室的数据在你自己的电脑上加密，所用的同步密码短语从不离开这台电脑，服务器保存的是加密后的结果。整个安排就是这样：服务器上的副本让第二台电脑能够跟上进度，而它不是另一端任何人能打开的副本。</p>
-          <p>在你开启它之前值得了解的后果，正是由这种设计带来的：<strong>丢失的密码短语无法为你重置。</strong>不存在不需要你参与的恢复途径，因为如果有这样的途径，就意味着服务器能读取这些数据。</p>
+          <p>在你开启它之前值得了解的后果，正是由这种设计带来的：<strong>丢失的密码短语无法为你重置。</strong>不存在不需要你参与的恢复途径，因为如果有这样的途径，就意味着服务器能读取这些数据。在 Windows 和 Linux 上，这条途径就是你创建账户时保存的恢复密钥：它能打开你的数据，并让你设置新的密语。</p>
         </div>
         
       </div>
@@ -259,7 +260,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q5">Khayt 能读取我同步的工坊数据吗？</summary>
-        <p data-i18n="sv.faq.a5">不能。数据在你的设备上用一个从不离开设备的密码短语加密。这也意味着丢失的密码短语无法替你重置。</p>
+        <p data-i18n="sv.faq.a5">不能。数据在你的设备上用一个从不离开设备的密语加密，所以 Khayt 无法替你重置它。在 Windows 和 Linux 上，你注册时保存的恢复密钥可以让你设置新的密语。</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q6">我能在外面看打印机的摄像头吗？</summary>
@@ -335,10 +336,10 @@
   </div>
 </footer>
 
-<script src="/zh/services-text.js?v=efac908e9c"></script>
+<script src="/zh/services-text.js?v=2bc5f039d1"></script>
 <script src="/data.js?v=c0f83979e3"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/services.js?v=2e7f00e493"></script>
+<script src="/services.js?v=9ae00448ff"></script>
 <script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>

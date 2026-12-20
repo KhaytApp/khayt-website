@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
+<link rel="stylesheet" href="/styles.css?v=9092fb2314">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"Khayt 免费吗？","acceptedAnswer":{"@type":"Answer","text":"是的。应用免费使用，无需账户。Khayt Cloud 是可选的，套餐见 Khayt Cloud 页面。"}},{"@type":"Question","name":"我工坊的数据存在哪里？","acceptedAnswer":{"@type":"Answer","text":"在你自己的电脑上。除非你开启 Khayt Cloud，否则不会发送到任何地方；隐私政策说明了每项服务保存什么。"}},{"@type":"Question","name":"它支持哪些语言？","acceptedAnswer":{"@type":"Answer","text":"九种：英语、阿拉伯语、德语、西班牙语、法语、日语、葡萄牙语（巴西）、土耳其语和中文。"}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -297,6 +297,27 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </section>
 
+<!-- ============ WHAT'S COMING ============
+     Turki, 20 Dec 2026: work that is merged but not released, or approved and
+     being built, is shown here with the Coming soon badge. Never a date or a
+     version, nothing about prices, money or legal promises. When an item ships,
+     RELEASE-SITE-CHECKLIST.md takes it off this list the same day. -->
+<section class="section soon" id="coming">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="soon.eyebrow">即将到来</span>
+    <h2 class="h2" data-i18n="soon.h2">正在打造中。</h2>
+    <p class="soon-lede" data-i18n="soon.lede">已经写好，正在走向发布。不给日期：每一项在发布前都留在这里，发布后进入应用，并从这份清单中移除。</p>
+    <div class="soon-grid">
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c1.t">随时随地查看打印机摄像头</h3><p data-i18n="soon.c1.d">用 iPhone 通过 Khayt Cloud 查看，不再只限于工坊的 Wi-Fi。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c2.t">在 iPhone 上处理采购单</h3><p data-i18n="soon.c2.d">在手机上创建采购单并办理收货。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c3.t">手机上创建的任务也有发票编号</h3><p data-i18n="soon.c3.d">在手机上开始的任务会像其他任务一样获得发票编号。如果负责编号的电脑已不再使用，工坊里的另一台电脑可以给它下一个编号。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c4.t">从 iPhone 发送到打印机</h3><p data-i18n="soon.c4.d">在手机上把已切片的任务发到你的打印机开始打印。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">你自己的网店，与 Khayt 相连：你的商品、作为任务进来的订单、通过你自己的支付服务商收款，以及使用你自己 AI 账户的可选 AI 助手。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c6.t">iPhone 追上 Mac</h3><p data-i18n="soon.c6.d">手机上的团队、与 Mac 一致的用词、撤销、复制任务、取消与已交付、质检不合格，以及报告问题。</p></article>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============
      Three questions, each answered (Dev Hub, 13 Dec). Team use and moving from
      Windows to the Mac wait for Turki's answers. -->
@@ -460,10 +481,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/zh/home-text.js?v=9848266e16"></script>
+<script src="/zh/home-text.js?v=c56124f75c"></script>
 <script src="/data.js?v=c0f83979e3"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=abe1818485"></script>
+<script src="/app.js?v=ddd7b95ce4"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

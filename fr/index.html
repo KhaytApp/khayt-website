@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
+<link rel="stylesheet" href="/styles.css?v=9092fb2314">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Khayt est-il gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les apps sont gratuites, sans compte. Khayt Cloud est facultatif, et ses formules sont sur la page Khayt Cloud."}},{"@type":"Question","name":"Où sont stockées les données de mon atelier ?","acceptedAnswer":{"@type":"Answer","text":"Sur votre propre ordinateur. Elles ne sont envoyées nulle part, sauf si vous activez Khayt Cloud, et la politique de confidentialité indique ce que conserve chaque service."}},{"@type":"Question","name":"Quelles langues parle-t-il ?","acceptedAnswer":{"@type":"Answer","text":"Neuf : anglais, arabe, allemand, espagnol, français, japonais, portugais (Brésil), turc et chinois."}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -297,6 +297,27 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </section>
 
+<!-- ============ WHAT'S COMING ============
+     Turki, 20 Dec 2026: work that is merged but not released, or approved and
+     being built, is shown here with the Coming soon badge. Never a date or a
+     version, nothing about prices, money or legal promises. When an item ships,
+     RELEASE-SITE-CHECKLIST.md takes it off this list the same day. -->
+<section class="section soon" id="coming">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="soon.eyebrow">À venir</span>
+    <h2 class="h2" data-i18n="soon.h2">En cours de construction.</h2>
+    <p class="soon-lede" data-i18n="soon.lede">Déjà écrit, et en route vers une version. Pas de date : chaque élément reste ici jusqu’à sa sortie, puis il passe dans l’app et quitte cette liste.</p>
+    <div class="soon-grid">
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Bientôt</span><h3 data-i18n="soon.c1.t">Voir la caméra d’une imprimante depuis n’importe où</h3><p data-i18n="soon.c1.d">Depuis l’iPhone, via Khayt Cloud, pas seulement sur le Wi-Fi de l’atelier.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Bientôt</span><h3 data-i18n="soon.c2.t">Bons de commande sur l’iPhone</h3><p data-i18n="soon.c2.d">Créez des bons de commande et réceptionnez-les depuis le téléphone.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Bientôt</span><h3 data-i18n="soon.c3.t">Numéros de facture pour les travaux créés sur le téléphone</h3><p data-i18n="soon.c3.d">Un travail commencé sur le téléphone reçoit son numéro de facture comme les autres. Si l’ordinateur qui le numérote n’est plus utilisé, un autre ordinateur de l’atelier peut lui donner le suivant.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Bientôt</span><h3 data-i18n="soon.c4.t">Envoyer à l’imprimante depuis l’iPhone</h3><p data-i18n="soon.c4.d">Lancez un travail tranché sur l’une de vos imprimantes depuis le téléphone.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Bientôt</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Votre propre boutique en ligne, reliée à Khayt : vos annonces, des commandes qui arrivent comme travaux, payées via votre propre prestataire de paiement, et un assistant IA facultatif qui utilise votre propre compte IA.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Bientôt</span><h3 data-i18n="soon.c6.t">L’iPhone rattrape le Mac</h3><p data-i18n="soon.c6.d">Votre équipe sur le téléphone, les mêmes mots que sur le Mac, Annuler l’action, Dupliquer le travail, Annuler et Livré, Échec du contrôle qualité et Signaler un problème.</p></article>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============
      Three questions, each answered (Dev Hub, 13 Dec). Team use and moving from
      Windows to the Mac wait for Turki's answers. -->
@@ -460,10 +481,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/fr/home-text.js?v=c72da0158c"></script>
+<script src="/fr/home-text.js?v=fd52ba653b"></script>
 <script src="/data.js?v=c0f83979e3"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=abe1818485"></script>
+<script src="/app.js?v=ddd7b95ce4"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
