@@ -2158,6 +2158,16 @@ body[dir="rtl"] .ref-tag { font: 700 12.5px/1.4 var(--font-ar); letter-spacing: 
   .ref-bar { align-items: start; padding-top: 4px; }
 }
 .foot-col a.foot-ref small { display: block; font-size: 12px; color: var(--muted); }
+/* Service logos beside the Community links (simple-icons 16.41.0, CC0; see
+   scripts/vendor/simple-icons). Decorative, aria-hidden: the text names the
+   service. Always the footer's white, hover included: GitHub, X and Threads
+   allow only black or white, so no logo takes a brand colour. */
+.foot-col a.foot-social { display: flex; align-items: center; gap: 10px; }
+.foot-col a.foot-social .foot-ico { width: 18px; height: 18px; flex: none; color: var(--on-dark); }
+/* The same links inline on the help centre: the logo stays black or white
+   (the page's ink), never the link blue. */
+.hc-community a.foot-social { white-space: nowrap; unicode-bidi: isolate; }
+.hc-community a.foot-social .foot-ico { display: inline-block; width: 16px; height: 16px; vertical-align: -0.2em; margin-inline-end: 5px; color: var(--ink); }
 
 /* ===== Beta thank-you strip (Dev Hub for Turki, Dec 19; Figma 161:828) =====
    Top of the home page, stacked above the referral strip in the same dark band,
