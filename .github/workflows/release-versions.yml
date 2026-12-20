@@ -1,0 +1,33 @@
+name: Release versions
+
+# Does every page name the versions that are actually out, and does each have
+# its news post? scripts/check-release-versions.js says how; this runs it on
+# every pull request, once a day, and by hand.
+#
+# Not part of the required "check" job on purpose. In the hour after a
+# release, before sync-release.yml has written the new links, this is red for
+# every pull request, and a required check would block unrelated merges for
+# that hour. It also stays red until the release's news post is merged, which
+# is the point: the daily run is the reminder.
+#
+# The repository is public, so these minutes are free.
+
+on:
+  pull_request:
+  schedule:
+    - cron: '17 6 * * *'   # daily, 06:17 UTC (09:17 in Riyadh)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  versions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # actions/checkout v4.2.2
+      - name: Every page names the newest releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/check-release-versions.js
