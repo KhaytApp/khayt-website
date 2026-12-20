@@ -2473,3 +2473,30 @@ body.deep .nav-menu > summary:hover { background: rgba(255,255,255,0.09); }
   .nav-menu > summary { padding: 12px 14px; }
   .nav-menu-list { display: grid; gap: 2px; padding-inline-start: 14px; }
 }
+
+/* ============ COMING SOON ============
+   Turki, 20 Dec 2026: approved work that has not shipped is shown with one
+   badge, the same everywhere and in every language, never with a date.
+   Amber on the callout tint (10.7:1 light, 12.2:1 dark), not the brand blue,
+   so it never reads as a link or as something you can use today. */
+.soon-badge {
+  display: inline-flex; align-items: center; gap: 6px; width: fit-content;
+  padding: 3px 10px; border-radius: 999px;
+  background: var(--callout); color: var(--callout-ink);
+  border: 1px solid color-mix(in srgb, var(--amber) 35%, transparent);
+  font-family: var(--font-mono, "JetBrains Mono", monospace); font-size: 11.5px; font-weight: 600;
+  letter-spacing: .06em; text-transform: uppercase; line-height: 1.5; white-space: nowrap;
+}
+.soon-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--amber); flex: none; }
+body[dir="rtl"] .soon-badge, .soon-badge:lang(ar) { letter-spacing: 0; font-family: inherit; font-size: 12.5px; }
+.section.soon { background: var(--paper-2); }
+.soon-lede { color: var(--muted); font-size: 17px; line-height: 1.6; margin-top: 14px; max-width: calc(64 * var(--ch, 1ch)); }
+.soon-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 36px; }
+.soon-card { display: grid; align-content: start; gap: 10px; padding: 22px; border-radius: 14px;
+  background: var(--card); border: 1px solid var(--line); text-align: start; }
+.soon-card h3 { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.015em; font-size: 17.5px; line-height: 1.3; color: var(--ink); }
+.soon-card p { color: var(--muted); font-size: 15px; line-height: 1.55; }
+@media (max-width: 900px) { .soon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .soon-grid { grid-template-columns: 1fr; } }
+.feat.feat-soon .soon-badge { margin-bottom: 10px; }
+.hc-main p.hc-soon { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; color: var(--ink-soft); font-size: 15.5px; margin-top: 14px; }

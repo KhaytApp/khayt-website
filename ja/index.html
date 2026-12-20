@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
+<link rel="stylesheet" href="/styles.css?v=9092fb2314">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Khaytは無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。アプリは無料で、アカウントも不要です。Khayt Cloudは任意で、プランはKhayt Cloudのページにあります。"}},{"@type":"Question","name":"工房のデータはどこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"あなた自身のコンピュータです。Khayt Cloudをオンにしない限りどこにも送信されず、各サービスが何を保存するかはプライバシーポリシーに記載されています。"}},{"@type":"Question","name":"対応言語は？","acceptedAnswer":{"@type":"Answer","text":"9言語：英語、アラビア語、ドイツ語、スペイン語、フランス語、日本語、ポルトガル語（ブラジル）、トルコ語、中国語。"}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -297,6 +297,27 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </section>
 
+<!-- ============ WHAT'S COMING ============
+     Turki, 20 Dec 2026: work that is merged but not released, or approved and
+     being built, is shown here with the Coming soon badge. Never a date or a
+     version, nothing about prices, money or legal promises. When an item ships,
+     RELEASE-SITE-CHECKLIST.md takes it off this list the same day. -->
+<section class="section soon" id="coming">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="soon.eyebrow">これから</span>
+    <h2 class="h2" data-i18n="soon.h2">いま作っているもの。</h2>
+    <p class="soon-lede" data-i18n="soon.lede">開発が済み、リリースに向かっているものです。日付はお約束しません。リリースされるまでここに載せ、リリースされたらアプリに入り、この一覧から外れます。</p>
+    <div class="soon-grid">
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c1.t">どこからでもプリンターのカメラを見る</h3><p data-i18n="soon.c1.d">iPhoneから、Khayt Cloud経由で。工房のWi-Fiの中だけでなく。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c2.t">iPhoneで発注書</h3><p data-i18n="soon.c2.d">発注書の作成も入荷の記録も、iPhoneから。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c3.t">iPhoneで作ったジョブにも請求書番号</h3><p data-i18n="soon.c3.d">iPhoneで始めたジョブにも、ほかと同じように請求書番号が付きます。番号を振るコンピューターを使わなくなっても、工房の別のコンピューターが次の番号を付けられます。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c4.t">iPhoneからプリンターへ送信</h3><p data-i18n="soon.c4.d">スライス済みのジョブを、iPhoneからプリンターで開始。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Khaytとつながる自分のオンラインストア。出品、ジョブとして届く注文、自分の決済サービスでの支払い、そして自分のAIアカウントを使う任意のAIアシスタント。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c6.t">iPhoneがMacに追いつく</h3><p data-i18n="soon.c6.d">iPhoneでのチーム、Macと同じ用語、取り消し、ジョブの複製、キャンセルと納品済み、品質検査の不合格、問題の報告。</p></article>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============
      Three questions, each answered (Dev Hub, 13 Dec). Team use and moving from
      Windows to the Mac wait for Turki's answers. -->
@@ -460,10 +481,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/ja/home-text.js?v=d43a2d8596"></script>
+<script src="/ja/home-text.js?v=e2ce2d36e9"></script>
 <script src="/data.js?v=c0f83979e3"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=abe1818485"></script>
+<script src="/app.js?v=ddd7b95ce4"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

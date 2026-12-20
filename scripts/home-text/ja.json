@@ -303,5 +303,21 @@
  "Your computer": "お使いのコンピュータ",
  "Beta thank-you": "ベータのお礼",
  "The top 5 helpers get Khayt Cloud Creator for life.": "上位5名の協力者は、Khayt Cloud Creatorを生涯ご利用いただけます。",
- "Send a report": "レポートを送る"
+ "Send a report": "レポートを送る",
+ "Coming soon": "近日公開",
+ "What’s coming": "これから",
+ "Being built now.": "いま作っているもの。",
+ "Written, and on its way to a release. No dates: each item stays here until it ships, then it moves into the app and off this list.": "開発が済み、リリースに向かっているものです。日付はお約束しません。リリースされるまでここに載せ、リリースされたらアプリに入り、この一覧から外れます。",
+ "Watch a printer’s camera from anywhere": "どこからでもプリンターのカメラを見る",
+ "From your iPhone, through Khayt Cloud, not only on the shop’s Wi-Fi.": "iPhoneから、Khayt Cloud経由で。工房のWi-Fiの中だけでなく。",
+ "Purchase orders on the iPhone": "iPhoneで発注書",
+ "Raise purchase orders and receive them from the phone.": "発注書の作成も入荷の記録も、iPhoneから。",
+ "Invoice numbers for jobs made on a phone": "iPhoneで作ったジョブにも請求書番号",
+ "A job started on the phone gets its invoice number like any other. If the computer that numbers it is no longer in use, another computer in your shop can give it the next one.": "iPhoneで始めたジョブにも、ほかと同じように請求書番号が付きます。番号を振るコンピューターを使わなくなっても、工房の別のコンピューターが次の番号を付けられます。",
+ "Send to printer from the iPhone": "iPhoneからプリンターへ送信",
+ "Start a sliced job on one of your printers from the phone.": "スライス済みのジョブを、iPhoneからプリンターで開始。",
+ "Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.": "Khaytとつながる自分のオンラインストア。出品、ジョブとして届く注文、自分の決済サービスでの支払い、そして自分のAIアカウントを使う任意のAIアシスタント。",
+ "The iPhone catches up with the Mac": "iPhoneがMacに追いつく",
+ "Your team on the phone, the Mac’s own words, Undo, Duplicate job, Cancel and Delivered, Fail QC and Report a problem.": "iPhoneでのチーム、Macと同じ用語、取り消し、ジョブの複製、キャンセルと納品済み、品質検査の不合格、問題の報告。",
+ "Khayt Store": "Khayt Store"
 }

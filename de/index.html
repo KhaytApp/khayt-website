@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
+<link rel="stylesheet" href="/styles.css?v=9092fb2314">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Ist Khayt kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Die Apps sind kostenlos nutzbar, ohne Konto. Khayt Cloud ist optional, ihre Tarife stehen auf der Khayt-Cloud-Seite."}},{"@type":"Question","name":"Wo liegen die Daten meiner Werkstatt?","acceptedAnswer":{"@type":"Answer","text":"Auf Ihrem eigenen Computer. Sie werden nirgendwohin gesendet, außer Sie schalten Khayt Cloud ein, und die Datenschutzerklärung sagt, was jeder Dienst speichert."}},{"@type":"Question","name":"Welche Sprachen spricht es?","acceptedAnswer":{"@type":"Answer","text":"Neun: Englisch, Arabisch, Deutsch, Spanisch, Französisch, Japanisch, Portugiesisch (Brasilien), Türkisch und Chinesisch."}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -297,6 +297,27 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </section>
 
+<!-- ============ WHAT'S COMING ============
+     Turki, 20 Dec 2026: work that is merged but not released, or approved and
+     being built, is shown here with the Coming soon badge. Never a date or a
+     version, nothing about prices, money or legal promises. When an item ships,
+     RELEASE-SITE-CHECKLIST.md takes it off this list the same day. -->
+<section class="section soon" id="coming">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="soon.eyebrow">Was kommt</span>
+    <h2 class="h2" data-i18n="soon.h2">Gerade in Arbeit.</h2>
+    <p class="soon-lede" data-i18n="soon.lede">Geschrieben und auf dem Weg in eine Version. Ohne Termine: Jeder Punkt bleibt hier, bis er erscheint, dann wandert er in die App und von dieser Liste.</p>
+    <div class="soon-grid">
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Demnächst</span><h3 data-i18n="soon.c1.t">Die Druckerkamera von überall ansehen</h3><p data-i18n="soon.c1.d">Vom iPhone aus, über Khayt Cloud, nicht nur im WLAN der Werkstatt.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Demnächst</span><h3 data-i18n="soon.c2.t">Bestellungen beim Lieferanten auf dem iPhone</h3><p data-i18n="soon.c2.d">Bestellungen anlegen und den Wareneingang buchen, direkt vom Telefon.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Demnächst</span><h3 data-i18n="soon.c3.t">Rechnungsnummern für Aufträge vom Telefon</h3><p data-i18n="soon.c3.d">Ein auf dem Telefon begonnener Auftrag bekommt seine Rechnungsnummer wie jeder andere. Wird der Computer, der sie vergibt, nicht mehr genutzt, kann ein anderer Computer Ihrer Werkstatt die nächste vergeben.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Demnächst</span><h3 data-i18n="soon.c4.t">Vom iPhone an den Drucker senden</h3><p data-i18n="soon.c4.d">Einen gesliceten Auftrag vom Telefon aus auf einem Ihrer Drucker starten.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Demnächst</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Ihr eigener Onlineshop, verbunden mit Khayt: Ihre Angebote, Bestellungen, die als Aufträge ankommen, bezahlt über Ihren eigenen Zahlungsanbieter, und ein optionaler KI-Assistent, der Ihr eigenes KI-Konto nutzt.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Demnächst</span><h3 data-i18n="soon.c6.t">Das iPhone holt zum Mac auf</h3><p data-i18n="soon.c6.d">Ihr Team auf dem Telefon, die Begriffe des Mac, Widerrufen, Auftrag duplizieren, Stornieren und Geliefert, QS nicht bestanden und Problem melden.</p></article>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============
      Three questions, each answered (Dev Hub, 13 Dec). Team use and moving from
      Windows to the Mac wait for Turki's answers. -->
@@ -460,10 +481,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/de/home-text.js?v=d162c4c7bc"></script>
+<script src="/de/home-text.js?v=dc1fb6239d"></script>
 <script src="/data.js?v=c0f83979e3"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=abe1818485"></script>
+<script src="/app.js?v=ddd7b95ce4"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
