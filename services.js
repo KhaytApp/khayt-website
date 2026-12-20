@@ -87,8 +87,8 @@
                     ar: 'خيط تطبيق سطح مكتب يعمل بلا حساب ولا خادم ولا إنترنت. وفوق ذلك توجد سحابة اختيارية مشفّرة من طرف إلى طرف. هذه الصفحة تشرح ما هي، وما يُرسله كل جزء منها، وكيف تُطفئ أيّاً منها.' },
 
     'sv.promise.t': { en: 'Off is the default, not a fallback', ar: 'الإيقاف هو الأصل، لا البديل' },
-    'sv.promise.d': { en: 'Every service below ships switched off. A shop that never turns one on gets the whole app — queue, quoting, invoicing, inventory, analytics — running on its own machine, with no account to create and nothing leaving the building. Turning a service off again returns the app to exactly that.',
-                      ar: 'كل خدمة أدناه تأتي معطّلة. والورشة التي لا تشغّل أياً منها تحصل على التطبيق كاملاً — القائمة والتسعير والفوترة والمخزون والتحليلات — يعمل على جهازها، بلا حساب يُنشأ وبلا شيء يغادر المكان. وإطفاء خدمة يعيد التطبيق إلى هذا بالضبط.' },
+    'sv.promise.d': { en: 'Every service below ships switched off. A shop that never turns one on gets the whole app — jobs, quoting, invoicing, inventory, reports — running on its own machine, with no account to create and nothing leaving the building. Turning a service off again returns the app to exactly that.',
+                      ar: 'كل خدمة أدناه تأتي معطّلة. والورشة التي لا تشغّل أياً منها تحصل على التطبيق كاملاً — الطلبات والتسعير والفوترة والمخزون والتقارير — يعمل على جهازها، بلا حساب يُنشأ وبلا شيء يغادر المكان. وإطفاء خدمة يعيد التطبيق إلى هذا بالضبط.' },
 
     'sv.list.eyebrow': { en: 'What’s on offer', ar: 'ما المتاح' },
     'sv.list.h2':  { en: 'Nine services, each on its own switch', ar: 'تسع خدمات، لكل منها مفتاحها' },
