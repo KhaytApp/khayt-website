@@ -81,6 +81,7 @@ const DIRS = [
   { dir: 'zh/', ext: ['.html', '.js'] },
   { dir: 'blog/', ext: ['.html'] },
   { dir: 'help/', ext: ['.html'] },
+  { dir: 'cloud/', ext: ['.html'] },   // Khayt Cloud (Dec 20); services.html is now a redirect to it
   { dir: 'fonts/', ext: ['.woff2', '.css', '.txt'] },   // .txt = the OFL licences
   { dir: 'screenshots/', ext: ['.png', '.webp'] },
   // TEMPORARY referral banner (Dec 11): the makers' product pictures, cropped and self-hosted.

@@ -100,7 +100,7 @@ function page(slug, loc) {
     : 'Khayt, “One desk runs the whole shop”: the Jobs window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.';
   // The same six links, keyed the same way, as every other page's nav
   // (check-site compares them). site.js leaves the words alone on these pages.
-  const svc0 = ar ? up + 'ar/services.html' : up + 'services.html';
+  const svc0 = up + (L === 'en' ? '' : L + '/') + 'cloud/';
   const blog0 = ar ? up + 'ar/blog/' : up + 'blog/';
   const help0 = ar ? up + 'ar/help/' : up + 'help/';
   const thanks0 = up + (L === 'en' ? '' : L + '/') + 'beta-thanks/';
@@ -110,7 +110,7 @@ function page(slug, loc) {
       // Help is a small menu: the help centre and the beta thank-you (Dec 19).
       ? `      <details class="nav-menu"><summary data-i18n="nav.help">${esc(t)}</summary><div class="nav-menu-list"><a href="${h}" data-i18n="nav.center">${esc(c.help)}</a><a href="${thanks0}" data-i18n="nav.thanks">${esc(c.thanks)}</a></div></details>`
       : `      <a href="${h}" data-i18n="nav.${k}">${esc(t)}</a>`).join('\n');
-  const svc = ar ? up + 'ar/services.html' : up + 'services.html';
+  const svc = up + (L === 'en' ? '' : L + '/') + 'cloud/';
   const blog = ar ? up + 'ar/blog/' : up + 'blog/';
 
   return `<!DOCTYPE html>

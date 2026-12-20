@@ -11,7 +11,7 @@
 
 const CHROME = {
   ar: {
-    brand: 'خيط', modes: 'الأوضاع', languages: 'اللغات', screens: 'الشاشات', features: 'المزايا', platforms: 'الأجهزة', helpNav: 'المساعدة', pricing: 'الأسعار', blog: 'المدوّنة', download: 'تحميل',
+    brand: 'خيط', modes: 'الأوضاع', languages: 'اللغات', screens: 'الشاشات', features: 'المزايا', platforms: 'الأجهزة', helpNav: 'المساعدة', pricing: 'سحابة خيط', blog: 'المدوّنة', download: 'تحميل',
     help: 'مركز المساعدة', thanks: 'شكرًا لمختبري خيط', cloud: 'السحابة', orca: 'إضافة OrcaSlicer', menu: 'القائمة', language: 'اللغة',
     product: 'المنتج', project: 'المشروع', releases: 'الإصدارات', community: 'المجتمع', sponsor: 'ادعم المشروع',
     license: 'الرخصة', privacy: 'الخصوصية', terms: 'الشروط', referral: '(رابط إحالة)', snowpod: 'طباعة بالمعدن الحقيقي',
@@ -21,7 +21,7 @@ const CHROME = {
     mac: 'ماك', winLinux: 'ويندوز ولينكس', iphone: 'آيفون', worksOn: 'يعمل على',
   },
   de: {
-    brand: 'Khayt', modes: 'Betriebsarten', languages: 'Sprachen', screens: 'Ansichten', features: 'Funktionen', platforms: 'Plattformen', helpNav: 'Hilfe', pricing: 'Preise', blog: 'Blog', download: 'Download',
+    brand: 'Khayt', modes: 'Betriebsarten', languages: 'Sprachen', screens: 'Ansichten', features: 'Funktionen', platforms: 'Plattformen', helpNav: 'Hilfe', pricing: 'Khayt Cloud', blog: 'Blog', download: 'Download',
     help: 'Hilfe-Center', thanks: 'Beta-Dankeschön', cloud: 'Cloud', orca: 'OrcaSlicer-Plugin', menu: 'Menü', language: 'Sprache',
     product: 'Produkt', project: 'Projekt', releases: 'Versionen', community: 'Community', sponsor: 'Unterstützen',
     license: 'Lizenz', privacy: 'Datenschutz', terms: 'Nutzungsbedingungen', referral: '(Empfehlungslink)', snowpod: '3D-Druck mit echtem Metall',
@@ -31,7 +31,7 @@ const CHROME = {
     mac: 'Mac', winLinux: 'Windows und Linux', iphone: 'iPhone', worksOn: 'Läuft auf',
   },
   es: {
-    brand: 'Khayt', modes: 'Modos', languages: 'Idiomas', screens: 'Pantallas', features: 'Funciones', platforms: 'Plataformas', helpNav: 'Ayuda', pricing: 'Precios', blog: 'Blog', download: 'Descargar',
+    brand: 'Khayt', modes: 'Modos', languages: 'Idiomas', screens: 'Pantallas', features: 'Funciones', platforms: 'Plataformas', helpNav: 'Ayuda', pricing: 'Khayt Cloud', blog: 'Blog', download: 'Descargar',
     help: 'Centro de ayuda', thanks: 'Agradecimiento beta', cloud: 'Nube', orca: 'Plugin para OrcaSlicer', menu: 'Menú', language: 'Idioma',
     product: 'Producto', project: 'Proyecto', releases: 'Versiones', community: 'Comunidad', sponsor: 'Patrocinar',
     license: 'Licencia', privacy: 'Privacidad', terms: 'Términos', referral: '(enlace de referido)', snowpod: 'impresión 3D en metal real',
@@ -41,7 +41,7 @@ const CHROME = {
     mac: 'Mac', winLinux: 'Windows y Linux', iphone: 'iPhone', worksOn: 'Funciona en',
   },
   fr: {
-    brand: 'Khayt', modes: 'Modes', languages: 'Langues', screens: 'Écrans', features: 'Fonctionnalités', platforms: 'Plateformes', helpNav: 'Aide', pricing: 'Tarifs', blog: 'Blog', download: 'Télécharger',
+    brand: 'Khayt', modes: 'Modes', languages: 'Langues', screens: 'Écrans', features: 'Fonctionnalités', platforms: 'Plateformes', helpNav: 'Aide', pricing: 'Khayt Cloud', blog: 'Blog', download: 'Télécharger',
     help: 'Centre d’aide', thanks: 'Merci aux testeurs', cloud: 'Cloud', orca: 'Plugin OrcaSlicer', menu: 'Menu', language: 'Langue',
     product: 'Produit', project: 'Projet', releases: 'Versions', community: 'Communauté', sponsor: 'Soutenir',
     license: 'Licence', privacy: 'Confidentialité', terms: 'Conditions', referral: '(lien de parrainage)', snowpod: 'impression 3D en vrai métal',
@@ -51,7 +51,7 @@ const CHROME = {
     mac: 'Mac', winLinux: 'Windows et Linux', iphone: 'iPhone', worksOn: 'Fonctionne sur',
   },
   ja: {
-    brand: 'Khayt', modes: 'モード', languages: '言語', screens: '画面', features: '機能', platforms: '対応環境', helpNav: 'ヘルプ', pricing: '料金', blog: 'ブログ', download: 'ダウンロード',
+    brand: 'Khayt', modes: 'モード', languages: '言語', screens: '画面', features: '機能', platforms: '対応環境', helpNav: 'ヘルプ', pricing: 'Khayt Cloud', blog: 'ブログ', download: 'ダウンロード',
     help: 'ヘルプセンター', thanks: 'ベータのお礼', cloud: 'クラウド', orca: 'OrcaSlicer プラグイン', menu: 'メニュー', language: '言語',
     product: '製品', project: 'プロジェクト', releases: 'リリース', community: 'コミュニティ', sponsor: 'スポンサー',
     license: 'ライセンス', privacy: 'プライバシー', terms: '利用規約', referral: '（紹介リンク）', snowpod: '本物の金属で3Dプリント',
@@ -61,7 +61,7 @@ const CHROME = {
     mac: 'Mac', winLinux: 'Windows と Linux', iphone: 'iPhone', worksOn: '対応',
   },
   'pt-br': {
-    brand: 'Khayt', modes: 'Modos', languages: 'Idiomas', screens: 'Telas', features: 'Recursos', platforms: 'Plataformas', helpNav: 'Ajuda', pricing: 'Preços', blog: 'Blog', download: 'Baixar',
+    brand: 'Khayt', modes: 'Modos', languages: 'Idiomas', screens: 'Telas', features: 'Recursos', platforms: 'Plataformas', helpNav: 'Ajuda', pricing: 'Khayt Cloud', blog: 'Blog', download: 'Baixar',
     help: 'Central de ajuda', thanks: 'Agradecimento beta', cloud: 'Nuvem', orca: 'Plugin para OrcaSlicer', menu: 'Menu', language: 'Idioma',
     product: 'Produto', project: 'Projeto', releases: 'Versões', community: 'Comunidade', sponsor: 'Patrocinar',
     license: 'Licença', privacy: 'Privacidade', terms: 'Termos', referral: '(link de indicação)', snowpod: 'impressão 3D em metal de verdade',
@@ -71,7 +71,7 @@ const CHROME = {
     mac: 'Mac', winLinux: 'Windows e Linux', iphone: 'iPhone', worksOn: 'Funciona em',
   },
   tr: {
-    brand: 'Khayt', modes: 'Modlar', languages: 'Diller', screens: 'Ekranlar', features: 'Özellikler', platforms: 'Platformlar', helpNav: 'Yardım', pricing: 'Fiyatlar', blog: 'Blog', download: 'İndir',
+    brand: 'Khayt', modes: 'Modlar', languages: 'Diller', screens: 'Ekranlar', features: 'Özellikler', platforms: 'Platformlar', helpNav: 'Yardım', pricing: 'Khayt Cloud', blog: 'Blog', download: 'İndir',
     help: 'Yardım merkezi', thanks: 'Beta teşekkürü', cloud: 'Bulut', orca: 'OrcaSlicer eklentisi', menu: 'Menü', language: 'Dil',
     product: 'Ürün', project: 'Proje', releases: 'Sürümler', community: 'Topluluk', sponsor: 'Destek ol',
     license: 'Lisans', privacy: 'Gizlilik', terms: 'Koşullar', referral: '(yönlendirme bağlantısı)', snowpod: 'gerçek metalle 3D baskı',
@@ -81,7 +81,7 @@ const CHROME = {
     mac: 'Mac', winLinux: 'Windows ve Linux', iphone: 'iPhone', worksOn: 'Çalıştığı yerler',
   },
   zh: {
-    brand: 'Khayt', modes: '模式', languages: '语言', screens: '界面', features: '功能', platforms: '平台', helpNav: '帮助', pricing: '价格', blog: '博客', download: '下载',
+    brand: 'Khayt', modes: '模式', languages: '语言', screens: '界面', features: '功能', platforms: '平台', helpNav: '帮助', pricing: 'Khayt Cloud', blog: '博客', download: '下载',
     help: '帮助中心', thanks: '测试版致谢', cloud: '云服务', orca: 'OrcaSlicer 插件', menu: '菜单', language: '语言',
     product: '产品', project: '项目', releases: '版本发布', community: '社区', sponsor: '赞助',
     license: '许可证', privacy: '隐私', terms: '条款', referral: '（推荐链接）', snowpod: '真正的金属 3D 打印',

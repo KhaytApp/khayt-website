@@ -86,7 +86,7 @@ PAGES['blog/index.html'] = {
 // one sends" table, which were empty elements until services.js ran — so a
 // crawler saw a pricing page with no prices. services.js owns the markup and
 // exposes it as pure functions; this renders the state the page loads in.
-PAGES['services.html'] = {
+PAGES['cloud/index.html'] = {
   planGrid: () => SERVICES.plans(DATA, 'en', SERVICES.INITIAL.cycle, SERVICES.INITIAL.cur),
   svcGrid: () => SERVICES.services(DATA.cloud, 'en', {}),
   sendsBody: () => SERVICES.sends(DATA.cloud, 'en')
@@ -114,7 +114,7 @@ for (const p of only) {
   if (!PAGES[p]) { console.error(`prerender: ${p} is not a prerendered page (${Object.keys(PAGES).join(', ')})`); process.exit(2); }
 }
 
-const SOURCE_OF = { 'index.html': 'app.js\'s FAQ', 'blog/index.html': 'blog/posts.js', 'services.html': 'data.js and services.js' };
+const SOURCE_OF = { 'index.html': 'app.js\'s FAQ', 'blog/index.html': 'blog/posts.js', 'cloud/index.html': 'data.js and services.js' };
 let stale = 0;
 for (const page of only.length ? only : Object.keys(PAGES)) {
   const file = path.join(ROOT, page);
@@ -131,7 +131,7 @@ for (const page of only.length ? only : Object.keys(PAGES)) {
   }
   fs.writeFileSync(file, after);
   console.log(page + ' rendered:', page === 'index.html' ? 'the FAQ\'s structured data'
-    : page === 'services.html'
+    : page === 'cloud/index.html'
     ? `${DATA.plans.length} plans, ${DATA.cloud.length} services, ${DATA.cloud.length} table rows`
     : `${POSTS.length} post cards`);
 }

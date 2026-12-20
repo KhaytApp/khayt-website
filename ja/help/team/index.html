@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=eab4563b46">
+<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
 </head>
 <body class="page">
 
@@ -58,7 +58,7 @@
     <nav class="nav-links" id="navLinks">
       <a href="/ja/#features" data-i18n="nav.features">機能</a>
       <a href="/ja/#platforms" data-i18n="nav.platforms">対応環境</a>
-      <a href="/ja/services.html" data-i18n="nav.services">料金</a>
+      <a href="/ja/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">ヘルプ</summary><div class="nav-menu-list"><a href="/ja/help/" data-i18n="nav.center">ヘルプセンター</a><a href="/ja/beta-thanks/" data-i18n="nav.thanks">ベータのお礼</a></div></details>
       <a href="/ja/blog/" data-i18n="nav.blog">ブログ</a>
       <a href="/ja/#download" data-i18n="nav.download">ダウンロード</a>
@@ -92,7 +92,7 @@
   <div class="hc-layout">
       <div class="hc-main">
         <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#before-en">始める前に</a></li><li><a href="#whole-en">チームの全員が帳簿全体を見られます</a></li><li><a href="#invite-en">招待する</a></li><li><a href="#join-en">チームに参加</a></li><li><a href="#roles-en">役割</a></li><li><a href="#seats-en">人数</a></li><li><a href="#remove-en">メンバーを外す</a></li><li><a href="#pins-en">スタッフのサインインとは別物です</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-en">始める前に</h2><ul><li>工房がKhayt Cloudと同期していること：<a href="/ja/help/sync/">コンピューター間で同期する</a>をご覧ください。</li><li>招待する人数に足りるプランであること。各プランで利用できる人数は<a href="/ja/services.html">料金</a>ページに記載されています。</li></ul></div>
+        <div class="hc-before"><h2 id="before-en">始める前に</h2><ul><li>工房がKhayt Cloudと同期していること：<a href="/ja/help/sync/">コンピューター間で同期する</a>をご覧ください。</li><li>招待する人数に足りるプランであること。各プランで利用できる人数は<a href="/ja/cloud/">料金</a>ページに記載されています。</li></ul></div>
         <div class="hc-callout" role="note"><h2 id="whole-en">チームの全員が帳簿全体を見られます</h2><p>チームはひとつの帳簿と、ひとつの同期パスフレーズを共有します。メンバーの役割で決まるのは変更できることで、見られることではありません。パスフレーズは、招待した人にだけ伝えてください。</p></div>
         <h2 id="invite-en">招待する</h2>
         <ol class="hc-steps">
@@ -140,7 +140,7 @@
         <div class="foot-col">
           <h2 data-i18n="foot.product">製品</h2>
           <a href="/ja/#features" data-i18n="nav.features">機能</a>
-          <a href="/ja/services.html" data-i18n="nav.services">料金</a>
+          <a href="/ja/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/ja/blog/" data-i18n="nav.blog">ブログ</a>
           <a href="/ja/connectors/" data-i18n="foot.orca">OrcaSlicer プラグイン</a>
           <a href="/ja/filament-inventory/" data-i18n="foot.inv">フィラメント在庫</a>
@@ -183,7 +183,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=0001e5b03c"></script>
+<script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

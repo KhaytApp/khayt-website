@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=eab4563b46">
+<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
 </head>
 <body class="page">
 
@@ -58,7 +58,7 @@
     <nav class="nav-links" id="navLinks">
       <a href="/zh/#features" data-i18n="nav.features">功能</a>
       <a href="/zh/#platforms" data-i18n="nav.platforms">平台</a>
-      <a href="/zh/services.html" data-i18n="nav.services">价格</a>
+      <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">帮助</summary><div class="nav-menu-list"><a href="/zh/help/" data-i18n="nav.center">帮助中心</a><a href="/zh/beta-thanks/" data-i18n="nav.thanks">测试版致谢</a></div></details>
       <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
       <a href="/zh/#download" data-i18n="nav.download">下载</a>
@@ -92,7 +92,7 @@
   <div class="hc-layout">
       <div class="hc-main">
         <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#before-en">开始之前</a></li><li><a href="#whole-en">团队中的每个人都能看到整个账本</a></li><li><a href="#invite-en">邀请他人</a></li><li><a href="#join-en">加入团队</a></li><li><a href="#roles-en">角色</a></li><li><a href="#seats-en">可以有多少人</a></li><li><a href="#remove-en">移除他人</a></li><li><a href="#pins-en">与员工登录不同</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-en">开始之前</h2><ul><li>工作室已与 Khayt Cloud 同步：请参阅<a href="/zh/help/sync/">在电脑之间同步</a>。</li><li>一个能容纳你所邀请人员的套餐。每个套餐允许的人数见<a href="/zh/services.html">价格</a>页面。</li></ul></div>
+        <div class="hc-before"><h2 id="before-en">开始之前</h2><ul><li>工作室已与 Khayt Cloud 同步：请参阅<a href="/zh/help/sync/">在电脑之间同步</a>。</li><li>一个能容纳你所邀请人员的套餐。每个套餐允许的人数见<a href="/zh/cloud/">价格</a>页面。</li></ul></div>
         <div class="hc-callout" role="note"><h2 id="whole-en">团队中的每个人都能看到整个账本</h2><p>一个团队共享一个账本和一个同步密码短语。成员的角色决定他们可以更改什么，而不是可以看到什么。只把密码短语交给你邀请的人。</p></div>
         <h2 id="invite-en">邀请他人</h2>
         <ol class="hc-steps">
@@ -140,7 +140,7 @@
         <div class="foot-col">
           <h2 data-i18n="foot.product">产品</h2>
           <a href="/zh/#features" data-i18n="nav.features">功能</a>
-          <a href="/zh/services.html" data-i18n="nav.services">价格</a>
+          <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
@@ -183,7 +183,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=0001e5b03c"></script>
+<script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

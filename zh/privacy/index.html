@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=eab4563b46">
+<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
 </head>
 <body class="page">
 
@@ -58,7 +58,7 @@
     <nav class="nav-links" id="navLinks">
       <a href="/zh/#features" data-i18n="nav.features">功能</a>
       <a href="/zh/#platforms" data-i18n="nav.platforms">平台</a>
-      <a href="/zh/services.html" data-i18n="nav.services">价格</a>
+      <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">帮助</summary><div class="nav-menu-list"><a href="/zh/help/" data-i18n="nav.center">帮助中心</a><a href="/zh/beta-thanks/" data-i18n="nav.thanks">测试版致谢</a></div></details>
       <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
       <a href="/zh/#download" data-i18n="nav.download">下载</a>
@@ -141,7 +141,7 @@
       <p id="account-area-en"><strong>账户区域。</strong>位于 cloud.khaytapp.com/account 的账户区域供店铺所有者使用。在那里的登录仅保存在该浏览器标签页的内存中，且绝不会获得店铺的密钥，因此无法打开您的账本。它在 15 分钟无操作后或标签页关闭时注销，并且在最后一次使用 30 分钟后于服务器端失效，即使浏览器未能注销也是如此。</p>
       <p id="delete-shop-en"><strong>删除您的店铺。</strong>当所有者要求删除整个店铺时（这需要其密码和店铺名称），在 14 天内不会删除任何内容。在此期间，店铺可以读取但不能更改；其团队中的每个人都会收到告知该日期的电子邮件，在最后一周，每位持有仍然有效的下载链接的买家也会收到；如果删除随后被取消，他们也会收到相应通知；文件仍然可以导出和下载；所有者可以在 cloud.khaytapp.com/account 的账户页面上或通过电子邮件中的链接取消删除。在第 14 天——或者如果仍需通知其买家，最多再晚一周——Khayt Cloud 为该店铺持有的所有内容都会被删除，包括其同步的账本和历史记录、其保管库、其发布的记录和产品及其链接，以及其团队的账户，并且所有者会收到删除已完成的电子邮件。保留的内容包括：<a href="#billing-records-en">账单记录</a>中所述的账单分类账，其中不含任何姓名，由于沙特税法要求保存发票，该分类账至少保存六年；不指明任何人的记录，例如用于限制登录尝试次数的哈希计数；客户自己在客户门户中的登录，直到其过期；以及下文所述的<a href="#backups-en">备份</a>，直到其过期。因此，在请求后约 46 天，且绝不超过约 53 天，店铺除上述内容外不再留存任何内容。</p>
       <p id="digest-en"><strong>每周摘要。</strong>一旦 Khayt 开启此功能，Khayt Cloud 会在每周日早上通过我们的电子邮件服务商，以英语和阿拉伯语向每个店铺的所有者发送电子邮件，告知上周的计数：订单请求、已批准和已拒绝的报价、客户消息、付款、评价、店铺页面浏览量和保管库下载量。没有任何内容的一周不会发送邮件。为此，Khayt Cloud 仅为每个店铺保存这些每周总数，绝不保存谁做了什么，并在 8 周后以及随您的店铺一起将其删除。每封摘要都有一个停止链接；该链接无需登录，并会要求您按下一个按钮，因此邮件扫描程序打开该链接不会改变任何内容。所有者也可以在 Windows 和 Linux 应用中将其关闭。Khayt Cloud 会在所有者的账户上记录摘要是否已关闭以及最后一次发送摘要所对应的周。</p>
-      <p>其他在线服务——店铺页面、订单追踪、消息、AI 助手——各自都有独立的开关，并在<a href="/zh/services.html">在线服务页面</a>上逐项说明，包括其确切传输的内容以及传输给谁。</p>
+      <p>其他在线服务——店铺页面、订单追踪、消息、AI 助手——各自都有独立的开关，并在<a href="/zh/cloud/">在线服务页面</a>上逐项说明，包括其确切传输的内容以及传输给谁。</p>
       <p><strong>云端可以读取的内容。</strong>您的客户使用的服务无法进行端到端加密，因为打开页面的客户不持有任何密钥。因此，当您开启其中一项服务时，您通过它发布的内容会由 Khayt Cloud 以可读形式存储：</p>
       <ul>
         <li><strong>店铺页面</strong>——您发布的产品、价格、照片和促销代码，以及客户留下的评分、评论和姓名。</li>
@@ -320,7 +320,7 @@
         <div class="foot-col">
           <h2 data-i18n="foot.product">产品</h2>
           <a href="/zh/#features" data-i18n="nav.features">功能</a>
-          <a href="/zh/services.html" data-i18n="nav.services">价格</a>
+          <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
@@ -363,7 +363,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=0001e5b03c"></script>
+<script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

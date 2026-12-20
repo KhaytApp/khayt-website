@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=eab4563b46">
+<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
 </head>
 <body class="page">
 
@@ -58,7 +58,7 @@
     <nav class="nav-links" id="navLinks">
       <a href="/zh/#features" data-i18n="nav.features">功能</a>
       <a href="/zh/#platforms" data-i18n="nav.platforms">平台</a>
-      <a href="/zh/services.html" data-i18n="nav.services">价格</a>
+      <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">帮助</summary><div class="nav-menu-list"><a href="/zh/help/" data-i18n="nav.center">帮助中心</a><a href="/zh/beta-thanks/" data-i18n="nav.thanks">测试版致谢</a></div></details>
       <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
       <a href="/zh/#download" data-i18n="nav.download">下载</a>
@@ -92,7 +92,7 @@
   <div class="hc-layout">
       <div class="hc-main">
         <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#before-en">开始之前</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#two-en">两种不同的链接</a></li><li><a href="#sees-en">客户能看到什么</a></li><li><a href="#portal-en">客户门户</a></li><li><a href="#changes-en">订单推进时</a></li><li><a href="#unpublish-en">撤下链接</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-en">开始之前</h2><ul><li>工作室已登录 Khayt Cloud：请参阅<a href="/zh/help/sync/">在电脑之间同步</a>。</li><li>测试期间客户链接免费。测试期结束后，免费套餐包含 30 天的客户链接试用，付费套餐则不限时间：请参阅<a href="/zh/services.html">价格</a>。</li></ul></div>
+        <div class="hc-before"><h2 id="before-en">开始之前</h2><ul><li>工作室已登录 Khayt Cloud：请参阅<a href="/zh/help/sync/">在电脑之间同步</a>。</li><li>测试期间客户链接免费。测试期结束后，免费套餐包含 30 天的客户链接试用，付费套餐则不限时间：请参阅<a href="/zh/cloud/">价格</a>。</li></ul></div>
         <h2 id="mac-en">在 Mac 上</h2>
         <ol class="hc-steps">
           <li><span class="t">发布</span><p>打开作业，在其客户链接部分点击<strong>发布客户链接</strong>（如果是报价，则点击<strong>发布报价链接…</strong>）。链接会自动为你拷贝。</p></li>
@@ -139,7 +139,7 @@
         <div class="foot-col">
           <h2 data-i18n="foot.product">产品</h2>
           <a href="/zh/#features" data-i18n="nav.features">功能</a>
-          <a href="/zh/services.html" data-i18n="nav.services">价格</a>
+          <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
@@ -182,7 +182,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=0001e5b03c"></script>
+<script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

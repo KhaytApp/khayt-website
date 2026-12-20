@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=eab4563b46">
+<link rel="stylesheet" href="/styles.css?v=dbd1a5359f">
 </head>
 <body class="page">
 
@@ -58,7 +58,7 @@
     <nav class="nav-links" id="navLinks">
       <a href="/es/#features" data-i18n="nav.features">Funciones</a>
       <a href="/es/#platforms" data-i18n="nav.platforms">Plataformas</a>
-      <a href="/es/services.html" data-i18n="nav.services">Precios</a>
+      <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ayuda</summary><div class="nav-menu-list"><a href="/es/help/" data-i18n="nav.center">Centro de ayuda</a><a href="/es/beta-thanks/" data-i18n="nav.thanks">Agradecimiento beta</a></div></details>
       <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
       <a href="/es/#download" data-i18n="nav.download">Descargar</a>
@@ -141,7 +141,7 @@
       <p id="account-area-en"><strong>El área de cuenta.</strong> El área de cuenta en cloud.khaytapp.com/account es para el propietario del taller. Un inicio de sesión allí se guarda solo en la memoria de esa pestaña del navegador y nunca recibe las claves del taller, así que no puede abrir su libro. Cierra la sesión tras 15 minutos sin uso o cuando se cierra la pestaña, y deja de funcionar en el servidor 30 minutos después de su último uso, aunque el navegador no haya podido cerrar la sesión.</p>
       <p id="delete-shop-en"><strong>Eliminar su taller.</strong> Cuando el propietario pide que se elimine el taller entero, lo cual requiere su contraseña y el nombre del taller, no se elimina nada durante 14 días. Durante ese tiempo el taller puede leerse pero no modificarse; a todos los miembros de su equipo se les envía la fecha por correo electrónico, y en su última semana también a cada comprador con un enlace de descarga que siga funcionando; si después se cancela la eliminación, también se les informa; los archivos todavía pueden exportarse y descargarse; y el propietario puede cancelarla en la página de la cuenta en cloud.khaytapp.com/account o con el enlace del correo electrónico. El día 14 —o hasta una semana después, si todavía hay que avisar a sus compradores— se elimina todo lo que Khayt Cloud guarda del taller —su libro sincronizado y su historial, su bóveda, los registros y productos que publicó y sus enlaces, y las cuentas de su equipo— y se envía un correo electrónico al propietario indicando que se ha hecho. Lo que queda: el registro contable de facturación descrito en <a href="#billing-records-en">registros de facturación</a>, que no contiene ningún nombre y se conserva al menos seis años porque la legislación fiscal saudí exige conservar las facturas; los registros que no identifican a nadie, como los recuentos en hash usados para limitar los intentos de inicio de sesión; el inicio de sesión propio de un cliente en un portal, hasta que caduque; y las <a href="#backups-en">copias de seguridad</a> que se describen más abajo, hasta que caduquen. Así que unos 46 días después de la solicitud, y nunca más de unos 53, no queda nada del taller salvo eso.</p>
       <p id="digest-en"><strong>El resumen semanal.</strong> Una vez que Khayt lo active, Khayt Cloud envía por correo electrónico al propietario de cada taller los domingos por la mañana, a través de nuestro proveedor de correo electrónico, en inglés y en árabe, los recuentos de la semana anterior: solicitudes de pedido, presupuestos aprobados y rechazados, mensajes de clientes, pagos, reseñas, visitas al escaparate y descargas de la bóveda. Una semana sin nada no envía nada. Para ello Khayt Cloud guarda solo esos totales semanales de cada taller, nunca quién hizo qué, y los elimina al cabo de 8 semanas, y junto con su taller. Cada resumen tiene un enlace que lo detiene; no requiere iniciar sesión y le pide que pulse un botón, de modo que un escáner de correo que abra el enlace no cambia nada. El propietario también puede desactivarlo en la aplicación para Windows y Linux. Khayt Cloud registra en la cuenta del propietario si el resumen está desactivado y la última semana para la que se envió.</p>
-      <p>Los demás servicios en línea —el escaparate, el seguimiento de pedidos, la mensajería, el asistente de IA— tienen cada uno su propio interruptor, y cada uno se describe servicio por servicio, incluido exactamente qué transmite y a quién, en la <a href="/es/services.html">página de servicios en línea</a>.</p>
+      <p>Los demás servicios en línea —el escaparate, el seguimiento de pedidos, la mensajería, el asistente de IA— tienen cada uno su propio interruptor, y cada uno se describe servicio por servicio, incluido exactamente qué transmite y a quién, en la <a href="/es/cloud/">página de servicios en línea</a>.</p>
       <p><strong>Lo que la nube puede leer.</strong> Los servicios que usan sus clientes no pueden cifrarse de extremo a extremo, porque el cliente que abre la página no tiene ninguna clave. Así que, cuando usted activa uno, lo que publica a través de él lo guarda Khayt Cloud en forma legible:</p>
       <ul>
         <li><strong>Escaparate</strong>: los productos, precios, fotos y códigos promocionales que publique, y las valoraciones, comentarios y nombres que dejen los clientes.</li>
@@ -320,7 +320,7 @@
         <div class="foot-col">
           <h2 data-i18n="foot.product">Producto</h2>
           <a href="/es/#features" data-i18n="nav.features">Funciones</a>
-          <a href="/es/services.html" data-i18n="nav.services">Precios</a>
+          <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/es/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/es/filament-inventory/" data-i18n="foot.inv">Inventario de filamento</a>
@@ -363,7 +363,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=0001e5b03c"></script>
+<script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

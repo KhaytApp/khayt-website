@@ -27,7 +27,7 @@ const LOCALES = [
 // The nav and footer, which on the en/ar pages come from site.js's dictionary.
 const CHROME = {
   en: {
-    brand: 'Khayt', modes: 'Modes', languages: 'Languages', screens: 'Screens', features: 'Features', platforms: 'Platforms', helpNav: 'Help', pricing: 'Pricing', blog: 'Blog', download: 'Download',
+    brand: 'Khayt', modes: 'Modes', languages: 'Languages', screens: 'Screens', features: 'Features', platforms: 'Platforms', helpNav: 'Help', pricing: 'Khayt Cloud', blog: 'Blog', download: 'Download',
     help: 'Help centre', thanks: 'Beta thank-you', cloud: 'Cloud', orca: 'OrcaSlicer plugin', menu: 'Menu', language: 'Language',
     product: 'Product', project: 'Project', releases: 'Releases', community: 'Community', sponsor: 'Sponsor',
     license: 'License', privacy: 'Privacy', terms: 'Terms', referral: '(referral link)', snowpod: 'real metal 3D printing',
@@ -125,7 +125,7 @@ PAGES['3d-print-shop-software'] = {
         links: [{ text: 'Pair your iPhone with the Mac', href: 'help/iphone/' }] },
       { h2: 'Yours, offline and free',
         p: 'Your shop is kept in a file on your own computer. Khayt works offline and needs no account. Khayt Cloud is optional, for sync between devices, team members and customer pages.',
-        links: [{ text: 'Online services', href: 'services.html' }] },
+        links: [{ text: 'Khayt Cloud', href: 'cloud/' }] },
     ],
     end: { h2: 'Set up shop in two minutes', p: 'Download Khayt for Mac, Windows or Linux, or look around the sample shop first.' },
   },
@@ -156,7 +156,7 @@ PAGES['3d-print-shop-software'] = {
         links: [{ text: 'اقتران الآيفون بالماك', href: 'help/iphone/' }] },
       { h2: 'لك، ودون اتصال، ومجاناً',
         p: 'تُحفظ ورشتك في ملف على جهازك أنت. يعمل خيط دون اتصال ولا يحتاج إلى حساب. وسحابة خيط اختيارية، للمزامنة بين الأجهزة وأعضاء الفريق وصفحات العملاء.',
-        links: [{ text: 'الخدمات السحابية', href: 'services.html' }] },
+        links: [{ text: 'سحابة خيط', href: 'cloud/' }] },
     ],
     end: { h2: 'جهّز ورشتك في دقيقتين', p: 'نزّل خيط لماك أو ويندوز أو لينكس، أو تجوّل في الورشة التجريبية أولاً.' },
   },
