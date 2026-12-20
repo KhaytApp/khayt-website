@@ -12,8 +12,8 @@
        <base>-<en|ar>.png plus the .webp srcset copies;
    in every .css: url(...);
    in sitemap.xml, blog/feed.xml and mac/appcast.xml: khaytapp.com URLs;
-   and the files app.js builds at runtime: the gallery (PLATS), the hero
-   still, releases.json and mac/appcast.xml.
+   and the files app.js builds at runtime: the hero still, releases.json
+   and mac/appcast.xml.
 
      node .github/scripts/check-site-refs.js _site
    ============================================================ */
@@ -165,30 +165,9 @@ for (const lang of LANGS) {
     'screenshots/site/home-hero-' + lang + '.webp');
   for (const w of [640, 1080]) RUNTIME.push('screenshots/site/home-hero-' + lang + '-' + w + 'w.webp');
 }
-const warnings = [];
-if (have.has('app.js')) {
-  // var PLATS = { mac: { dir: '...', w: 2160, ..., keys: [...] }, ... };
-  const js = fs.readFileSync(path.join(SITE, 'app.js'), 'utf8');
-  const block = (js.match(/var PLATS = \{([\s\S]*?)\n\s*\};/) || [])[1];
-  const plats = block ? [...block.matchAll(/dir:\s*'([^']+)',\s*w:\s*(\d+)[\s\S]*?keys:\s*\[([^\]]*)\]/g)] : [];
-  if (!plats.length) {
-    warnings.push('could not read PLATS from app.js — the gallery paths were not checked');
-  }
-  for (const [, dir, w, keyList] of plats) {
-    const keys = [...keyList.matchAll(/'([^']+)'/g)].map(k => k[1]);
-    for (const key of keys) {
-      for (const lang of LANGS) {
-        const b = dir + key + '-' + lang;
-        RUNTIME.push(b + '.png', b + '.webp');
-        for (const sw of [640, 1080, 1600]) if (sw < Number(w)) RUNTIME.push(b + '-' + sw + 'w.webp');
-      }
-    }
-  }
-}
 for (const f of RUNTIME) { checked++; if (!have.has(f)) miss(f, 'app.js / runtime'); }
 
 // ----------------------------------------------------------------------------
-for (const w of warnings) console.log('::warning::' + w);
 if (missing.size) {
   console.error('check-site-refs: ' + missing.size + ' referenced file(s) missing from ' +
     path.basename(SITE) + '/:');

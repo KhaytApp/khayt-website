@@ -59,8 +59,9 @@ const FILES = [
 ];
 
 // Whole folders, limited to these extensions. Every screenshot is served:
-// app.js builds the gallery's paths from PLATS (dir + key + '-' + lang) and
-// a srcset of -640w/-1080w/-1600w .webp copies beside each .png.
+// app.js builds a picture's path from its base and the page's language
+// (base + '-' + lang) and a srcset of -640w/-1080w/-1600w .webp copies
+// beside each .png.
 const DIRS = [
   { dir: 'ar/', ext: ['.html'] },
   // The landing pages (scripts/make-landing.js), in English at the root and in

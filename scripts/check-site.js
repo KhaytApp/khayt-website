@@ -682,12 +682,12 @@ function webpWidth(file) {
 }
 
 check('Every narrower screenshot copy exists, is current and is the width it says', () => {
-  // The hero and gallery offer 640/1080/1600px copies through srcset, and a
+  // The hero and the screenshots offer 640/1080/1600px copies through srcset, and a
   // phone picks one by the number in its name. A missing copy is a broken
   // image on exactly the devices nobody tests on; a stale one is last month's
   // screen; and a copy whose real width is not its descriptor makes the
   // browser pick the wrong one and scale it. make-webp.js writes them, so its
-  // width list and app.js's (which builds the gallery's srcset) must agree.
+  // width list and app.js's (which builds the home page's srcsets) must agree.
   const listOf = (file, re) => {
     const m = fs.readFileSync(file, 'utf8').match(re);
     if (!m) throw new Error('could not find the width list in ' + file);
@@ -698,11 +698,11 @@ check('Every narrower screenshot copy exists, is current and is the width it say
   if (made !== offered) throw new Error(`make-webp.js writes ${made} but app.js offers ${offered}`);
   const widths = made.split(',').map(Number);
 
-  // app.js describes each app's captures by PLATS[p].w/h, because it cannot
-  // measure a file before choosing it. Hold every gallery PNG to them.
+  // app.js describes the Mac app's captures by CAPTURES.mac.w/h, because it
+  // cannot measure a file before naming it. Hold every PNG in that folder to them.
   const plats = [...fs.readFileSync('app.js', 'utf8').matchAll(/(\w+):\s*\{ dir: '([^']+)', w: (\d+), h: (\d+)/g)]
     .map(m => ({ name: m[1], dir: m[2], w: Number(m[3]), h: Number(m[4]) }));
-  if (plats.length < 3) throw new Error('could not read PLATS from app.js');
+  if (!plats.some(p => p.dir === 'screenshots/mac/')) throw new Error('could not read CAPTURES from app.js');
 
   const bad = [];
   let n = 0;
@@ -716,7 +716,7 @@ check('Every narrower screenshot copy exists, is current and is the width it say
       for (const p of plats) {
         if (!rel.startsWith(p.dir) || !/-(en|ar)\.png$/.test(e.name) || /^demo-/.test(e.name)) continue;
         const h = png.readUInt32BE(20);
-        if (w !== p.w || h !== p.h) bad.push(`${rel} is ${w}x${h} but app.js PLATS.${p.name} says ${p.w}x${p.h}`);
+        if (w !== p.w || h !== p.h) bad.push(`${rel} is ${w}x${h} but app.js CAPTURES.${p.name} says ${p.w}x${p.h}`);
       }
       for (const v of widths) {
         if (v >= w) continue;

@@ -66,9 +66,6 @@ const literal = (name, open) => {
   return vm.runInNewContext('(' + src.slice(src.indexOf(open, at), src.indexOf(close, at)) + '\n' + (open === '{' ? '}' : ']') + ')');
 };
 const dict = literal('DICT', '{');
-const screens = literal('SCREENS', '{');
-const platAt = src.indexOf('var PLAT_NAME = ');
-const platName = vm.runInNewContext('(' + src.slice(src.indexOf('{', platAt), src.indexOf(';\n', platAt)) + ')');
 const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const attr = t => esc(t).replace(/"/g, '&quot;');
 
@@ -95,8 +92,7 @@ function englishStrings() {
     if (typeof o.en === 'string' && typeof o.ar === 'string') { out.add(o.en); return; }
     for (const k in o) walk(o[k]);
   };
-  [dict, screens, literal('CHANGELOG', '['), platName, DATA].forEach(walk);
-  ['Works on:', 'Mac', 'Windows', 'Linux'].forEach(s => out.add(s)); // render.js's PLAT
+  [dict, literal('CHANGELOG', '['), DATA].forEach(walk);
   return out;
 }
 
@@ -178,7 +174,6 @@ function build(code) {
   if (isAr) {
     html = html.replace(/(<source\b[^>]*\bsrcset=")screenshots\/iphone\/([a-z]+)-([a-z]+)-en-/g, '$1screenshots/iphone/$2-$3-ar-')
       .replace(/screenshots\/iphone\/([a-z]+)-([a-z]+)-en(-\d+w)?\.(webp|png)/g, 'screenshots/iphone/$1-$2-ar$3.$4');
-    html = html.replace(/(screenshots\/desktop\/analytics-(?:simple|professional))-en(-\d+w)?\.webp/g, '$1-ar$2.webp');
     html = html.replace(/(screenshots\/mac\/calculator)-en(-\d+w)?\.webp/g, '$1-ar$2.webp');
     html = html.replace(/(screenshots\/site\/board)-en(-\d+w)?\.webp/g, '$1-ar$2.webp');
     // Policy links: the Arabic section. An -en anchor opens /privacy in English.
