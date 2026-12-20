@@ -192,8 +192,10 @@
       md.setAttribute('content', descEl.getAttribute('data-page-desc-' + lang) || descEl.getAttribute('data-page-desc-en') || md.content);
     }
 
-    // The nine-language menu names the language on screen and marks it current.
-    if (nine) {
+    // The language menu names the language on screen and marks it current — on
+    // an en/ar page too, so a page switched in place (?lang=ar, an -ar anchor)
+    // never shows Arabic under a menu that says English.
+    if (document.querySelector('.lang-menu a[hreflang]')) {
       var items = document.querySelectorAll('.lang-menu a[hreflang]');
       for (var li = 0; li < items.length; li++) {
         var mine = pickLang(items[li].getAttribute('hreflang')) === lang;
@@ -295,7 +297,14 @@
     if (document.documentElement.hasAttribute('data-lang-auto')) {
       try { if (/^ar\b/i.test(navigator.language || '')) saved = 'ar'; } catch (e) {}
     }
-    try { saved = localStorage.getItem(KEY) || saved; } catch (e) {}
+    // The saved choice only switches a page that has no Arabic copy of its own.
+    // One that has (scripts/make-ar-pages.js) is the English page at this URL:
+    // its menu links to /ar/…, which is where the Arabic reader is sent from
+    // every link on the Arabic pages, so applying the choice here in place
+    // would show Arabic at an English address.
+    var twin = alternatePath('ar');
+    var ownTwin = twin && twin !== window.location.pathname;
+    if (!ownTwin) { try { saved = localStorage.getItem(KEY) || saved; } catch (e) {} }
     // An explicit ?lang= in the link beats the saved preference, so an Arabic
     // link opens in Arabic for someone who reads the site in English.
     try {
