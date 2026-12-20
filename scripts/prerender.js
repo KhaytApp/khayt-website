@@ -16,6 +16,8 @@
    and let app.js write over it on load exactly as before. The browser's copy
    and this one come from render.js, so they are byte-identical and the page
    does not reflow; switching to Arabic replaces them the same as it always did.
+   (Those three sections left the home page with its redesign, #242; what
+   index.html still has rendered here is the FAQ's structured data.)
 
    blog/index.html had the same shape, worse: its post cards were the whole
    page, built from blog/posts.js after load, so its HTML linked to no post at
@@ -112,7 +114,7 @@ for (const p of only) {
   if (!PAGES[p]) { console.error(`prerender: ${p} is not a prerendered page (${Object.keys(PAGES).join(', ')})`); process.exit(2); }
 }
 
-const SOURCE_OF = { 'index.html': 'data.js', 'blog/index.html': 'blog/posts.js', 'services.html': 'data.js and services.js' };
+const SOURCE_OF = { 'index.html': 'app.js\'s FAQ', 'blog/index.html': 'blog/posts.js', 'services.html': 'data.js and services.js' };
 let stale = 0;
 for (const page of only.length ? only : Object.keys(PAGES)) {
   const file = path.join(ROOT, page);
@@ -128,11 +130,8 @@ for (const page of only.length ? only : Object.keys(PAGES)) {
     continue;
   }
   fs.writeFileSync(file, after);
-  console.log(page + ' rendered:', page === 'index.html' ? [
-    `${DATA.features.length} features`,
-    `${DATA.cloud.length} cloud services`,
-    `${DATA.modes.reduce((a, g) => a + g.rows.length, 0)} comparison rows`
-  ].join(', ') : page === 'services.html'
+  console.log(page + ' rendered:', page === 'index.html' ? 'the FAQ\'s structured data'
+    : page === 'services.html'
     ? `${DATA.plans.length} plans, ${DATA.cloud.length} services, ${DATA.cloud.length} table rows`
     : `${POSTS.length} post cards`);
 }
