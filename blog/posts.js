@@ -45,12 +45,12 @@
       ar: 'خيط 4.15 وماك beta.46: البلاغ من التطبيق'
     },
     d: {
-      en: 'Report a problem or idea from inside all three apps, for the beta thank-you. Today has one layout everywhere, Record payment takes this payment, money has thousands separators, and invoices print your own tax words. In the Windows and Linux app, the Mac beta and the iPhone app.',
-      ar: 'أبلغ عن مشكلة أو فكرة من داخل التطبيقات الثلاثة، ضمن شكرًا لمختبري خيط. وصار لشاشة «اليوم» ترتيب واحد في كل مكان، ويأخذ تسجيل الدفعة هذه الدفعة وحدها، وصارت المبالغ بفواصل الآلاف، وتطبع الفواتير اسم ضريبتك أنت. في تطبيق ويندوز ولينكس ونسخة ماك التجريبية وتطبيق آيفون.'
+      en: 'Report a problem or idea from inside the Windows and Linux app and the Mac beta, for the beta thank-you. Today has one layout on every computer, Record payment takes this payment, money has thousands separators, and invoices print your own tax words. The iPhone beta follows.',
+      ar: 'أبلغ عن مشكلة أو فكرة من داخل تطبيق ويندوز ولينكس ونسخة ماك التجريبية، ضمن شكرًا لمختبري خيط. وصار لشاشة «اليوم» ترتيب واحد على كل حاسوب، ويأخذ تسجيل الدفعة هذه الدفعة وحدها، وصارت المبالغ بفواصل الآلاف، وتطبع الفواتير اسم ضريبتك أنت. ويتبعها آيفون التجريبي.'
     },
     m: {
-      en: 'Khayt 4.15, Mac beta.46 and iPhone: report a problem or idea from the app, one Today everywhere, and invoices in your own tax words.',
-      ar: 'خيط 4.15 وماك beta.46 وآيفون: البلاغ عن مشكلة أو فكرة من التطبيق، و«اليوم» واحد في كل مكان، وفواتير باسم ضريبتك.'
+      en: 'Khayt 4.15 and Mac beta.46: report a problem or idea from the app, one Today on every computer, and invoices in your own tax words.',
+      ar: 'خيط 4.15 وماك beta.46: البلاغ عن مشكلة أو فكرة من التطبيق، و«اليوم» واحد على كل حاسوب، وفواتير باسم ضريبتك.'
     }
   },
   {
