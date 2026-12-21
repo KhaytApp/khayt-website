@@ -10,6 +10,26 @@
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
 
   <entry xml:lang="en">
+    <title>Khayt 4.16: invoice numbers for jobs made on a phone</title>
+    <link href="https://khaytapp.com/blog/khayt-4-16.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-21:/blog/khayt-4-16/en</id>
+    <published>2026-12-21T12:00:00Z</published>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Khayt 4.16 for Windows and Linux gives a job made on a paired iPhone its invoice number when it reaches the shop’s computer, works with the iPhone beta’s purchase orders, keeps three-decimal currencies to the fils, and sorts linked folders as the Mac does.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.16: أرقام الفواتير لطلبات الهاتف</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-16.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-21:/blog/khayt-4-16/ar</id>
+    <published>2026-12-21T12:00:00Z</published>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">يمنح خيط 4.16 لويندوز ولينكس الطلبَ الذي يُنشأ على آيفون مقترن رقمَ فاتورته حين يصل إلى حاسوب الورشة، ويعمل مع أوامر الشراء في آيفون التجريبي، ويحفظ العملات ذات المنازل الثلاث حتى الفلس، ويفرز المجلدات المرتبطة كما يفعل ماك.</summary>
+  </entry>
+
+  <entry xml:lang="en">
     <title>iPhone beta: your team, Fail QC and the Mac’s words</title>
     <link href="https://khaytapp.com/blog/iphone-beta-2026-12-21.html" rel="alternate" type="text/html"/>
     <id>tag:khaytapp.com,2026-12-21:/blog/iphone-beta-2026-12-21/en</id>
