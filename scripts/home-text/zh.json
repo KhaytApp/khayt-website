@@ -295,7 +295,7 @@
  "Is Khayt free?": "Khayt 免费吗？",
  "Yes. The apps are free to use, with no account. Khayt Cloud is optional, and its plans are on the Khayt Cloud page.": "是的。应用免费使用，无需账户。Khayt Cloud 是可选的，套餐见 Khayt Cloud 页面。",
  "Where does my shop’s data live?": "我工坊的数据存在哪里？",
- "On your own computer. It is sent nowhere unless you turn on Khayt Cloud, and the privacy policy says what each service keeps.": "在你自己的电脑上。除非你开启 Khayt Cloud，否则不会发送到任何地方；隐私政策说明了每项服务保存什么。",
+ "On your own computer. Your shop’s records go nowhere unless you turn on a service that needs them, such as Khayt Cloud. The app checks for updates and sends one anonymous install count a day; crash reports and usage statistics go only if you allow them. Settings ▸ General ▸ Internet use lists every call, and “Make no internet calls” stops them. The privacy policy says what each service keeps.": "在你自己的电脑上。除非你开启需要它们的服务（如 Khayt Cloud），否则你工坊的记录不会发送到任何地方。应用会检查更新，并每天发送一次匿名安装计数；崩溃报告和使用统计只有在你允许时才会发送。设置 ▸ 通用 ▸ 互联网使用列出每一次联网，“不进行任何联网请求”可将其全部停止。隐私政策说明了每项服务保存什么。",
  "Which languages does it speak?": "它支持哪些语言？",
  "Nine: English, Arabic, German, Spanish, French, Japanese, Portuguese (Brazil), Turkish and Chinese.": "九种：英语、阿拉伯语、德语、西班牙语、法语、日语、葡萄牙语（巴西）、土耳其语和中文。",
  "Which computer?": "哪台电脑？",
