@@ -91,7 +91,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#mac-en">Macの場合</a></li><li><a href="#move-en">移動すると、同期しているすべての場所で元のファイルが削除されます</a></li><li><a href="#linked-en">代わりにフォルダをリンクする（Mac）</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#types-en">対応するファイル</a></li><li><a href="#reads-en">Khaytが各ファイルから読み取るもの</a></li><li><a href="#dupes-en">同じファイルが2回</a></li></ul></details>
+        <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#mac-en">Macの場合</a></li><li><a href="#move-en">移動すると、同期しているすべての場所で元のファイルが削除されます</a></li><li><a href="#linked-en">代わりにフォルダをリンクする</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#types-en">対応するファイル</a></li><li><a href="#reads-en">Khaytが各ファイルから読み取るもの</a></li><li><a href="#dupes-en">同じファイルが2回</a></li></ul></details>
         <h2 id="mac-en">Macの場合</h2>
         <ol class="hc-steps">
           <li><span class="t">取り込みを始める</span><p><strong>帳簿 ▸ モデルを追加…</strong>（⇧⌘I）を選ぶか、ライブラリのツールバーの<strong>モデルを読み込む</strong>を選びます。ファイル、フォルダ、アーカイブをライブラリのどこにドロップしても追加できます。</p></li>
@@ -99,13 +99,14 @@
           <li><span class="t">Khaytに尋ねられたら確認する</span><p>複数のファイルをひとつのモデルにまとめられる場合や、Khaytが判断に迷う場合は、<strong>取り込みの確認</strong>が表示されます。グループごとに<strong>まとめる</strong>、<strong>別々にする</strong>、<strong>バージョンとして残す</strong>のいずれかを選び、必要なら名前を変えてから<strong>読み込む</strong>を押します。それまでは何も追加されません。選んだ内容はそのフォルダについて記憶されます。</p></li>
         </ol>
         <div class="hc-callout" role="note"><h2 id="move-en">移動すると、同期しているすべての場所で元のファイルが削除されます</h2><p>元のファイルがiCloud DriveやDropboxにある場合、Khaytのライブラリに移動すると、そのフォルダを同期しているすべてのデバイスから削除されます。それが意図したことでない限り、元のファイルは残してください。</p></div>
-        <h2 id="linked-en">代わりにフォルダをリンクする（Mac）</h2>
+        <h2 id="linked-en">代わりにフォルダをリンクする</h2>
         <p>NAS、外付けドライブ、共有フォルダには、設定のライブラリの欄にある<strong>フォルダをリンク…</strong>を使います。そのモデルは測定され、画像付きでライブラリに表示されますが、ファイルは元の場所にそのまま残ります。コピー、移動、削除は一切されません。<strong>新しいモデルを探す</strong>で再スキャンし、<strong>リンクを解除</strong>でライブラリから外します。ファイルには手を付けません。</p>
         <p>リンクしたモデルのファイルはそのMacに残ります。ほかのコンピューターからはKhayt Cloudを通じてモデルが見えますが、ファイルは見えません。</p>
+        <p>WindowsとLinuxでは、設定 ▸ <strong>ライブラリとファイル</strong>の<strong>その場所で登録されたフォルダ</strong>にあり、<strong>フォルダをリンク</strong>、<strong>新しいモデルを探す</strong>、<strong>リンクを解除</strong>が使えます。こちらでも、コピー・移動・削除は一切されません。</p>
         <h2 id="windows-en">WindowsとLinuxの場合</h2>
         <ol class="hc-steps">
           <li><span class="t">ライブラリを開く</span><p><strong>ライブラリ</strong>タブを開きます。</p></li>
-          <li><span class="t">ファイルを追加する</span><p><strong>＋ ファイルを追加</strong>をクリックして1つ以上のファイルを選ぶか、タブにファイルをドロップします。ここではフォルダは追加できませんが、.zipは追加できます。</p></li>
+          <li><span class="t">ファイルを追加する</span><p><strong>＋ ファイルを追加</strong>をクリックして1つ以上のファイルを選ぶか、タブにファイルをドロップします。このボタンではフォルダは追加できません（代わりに上記のとおりリンクします）が、.zipは追加できます。</p></li>
           <li><span class="t">複数のファイルを含むzipについて答える</span><p>Khaytが<strong>1 つのプリント？それとも複数？</strong>と尋ねます。複数のパーツでできたひとつのプリントか、別々のプリントかを選びます。</p></li>
         </ol>
         <p>WindowsとLinuxは常にファイルをコピーし、元のファイルを移動したり削除したりすることはありません。ファイルがすでにライブラリにある場合、Khaytは追加したあとで<strong>このファイルはすでにあります</strong>と尋ね、新しいコピーに削除のチェックが入った状態で表示します。</p>
@@ -118,7 +119,7 @@
         <div class="hc-foot"><p>このページに誤りや不足がありますか？<a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>または<a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>でお知らせください。</p><p><a href="/ja/help/">← すべてのヘルプトピック</a></p></div>
       </div>
       <aside class="hc-side" aria-label="このページについて">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">このページの内容</h2><ul><li><a href="#mac-en">Macの場合</a></li><li><a href="#move-en">移動すると、同期しているすべての場所で元のファイルが削除されます</a></li><li><a href="#linked-en">代わりにフォルダをリンクする（Mac）</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#types-en">対応するファイル</a></li><li><a href="#reads-en">Khaytが各ファイルから読み取るもの</a></li><li><a href="#dupes-en">同じファイルが2回</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">このページの内容</h2><ul><li><a href="#mac-en">Macの場合</a></li><li><a href="#move-en">移動すると、同期しているすべての場所で元のファイルが削除されます</a></li><li><a href="#linked-en">代わりにフォルダをリンクする</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#types-en">対応するファイル</a></li><li><a href="#reads-en">Khaytが各ファイルから読み取るもの</a></li><li><a href="#dupes-en">同じファイルが2回</a></li></ul></nav>
         <nav aria-labelledby="topic-en"><h2 id="topic-en">このトピックの記事</h2><ul><li><a href="/ja/help/install/">Mac、Windows、LinuxにKhaytをインストールする</a></li><li><a href="/ja/help/setup/">工房を設定する：通貨、VAT、プリンター、フィラメント</a></li><li><a href="/ja/help/sample/">サンプル工房を試してから、自分の工房を始める</a></li><li><a href="/ja/help/library/" aria-current="page">モデルをライブラリに追加する</a></li></ul></nav>
         <div class="hc-stuck"><h2>まだ解決しませんか？</h2><p><a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>で質問するか、GitHubでissueを作成してください。使っているアプリとバージョンもお書きください。</p></div>
       </aside>
