@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'iphone-beta-2026-12-21',
+    date: '2026-12-21',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'iPhone beta: your team, Fail QC and the Mac’s words',
+      ar: 'آيفون التجريبي: فريقك، وتسجيل فشل الفحص، وكلمات ماك'
+    },
+    d: {
+      en: 'A new iPhone beta for everyone on TestFlight: Team in Settings, Fail QC, Cancel job, Delivered and Duplicate job, a new look and the Mac’s words. Four more parts work once the next Mac update is out.',
+      ar: 'نسخة تجريبية جديدة من تطبيق آيفون لكل المختبرين في TestFlight: «الفريق» في الإعدادات، و«تسجيل فشل الفحص»، وإلغاء الطلب و«تم التسليم» وتكرار الطلب، ومظهر جديد وكلمات ماك. وأربعة أجزاء أخرى تعمل مع تحديث ماك القادم.'
+    },
+    m: {
+      en: 'A new iPhone beta for everyone on TestFlight: Team, Fail QC, Cancel job, Delivered and Duplicate job, a new look and the Mac’s words.',
+      ar: 'نسخة تجريبية جديدة من تطبيق آيفون لكل المختبرين في TestFlight: الفريق، وتسجيل فشل الفحص، وإلغاء الطلب وتكراره، ومظهر جديد وكلمات ماك.'
+    }
+  },
+  {
     slug: 'khayt-for-orcaslicer-0-2-3',
     date: '2026-12-20',
     tag: { en: 'Release', ar: 'إصدار' },
