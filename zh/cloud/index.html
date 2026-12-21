@@ -136,7 +136,7 @@
       </div>
       <div>
         <h2 data-i18n="sv.promise.t">默认就是关闭，而不是退而求其次</h2>
-        <p data-i18n="sv.promise.d">下面的每项服务出厂时都是关闭的。一个从不开启任何服务的工作室，也能得到完整的应用 —— 订单、报价、开票、库存、报表 —— 在它自己的电脑上运行，无需创建账户，也没有任何东西离开你的工作室。再次关闭某项服务，应用就会恢复到完全相同的状态。</p>
+        <p data-i18n="sv.promise.d">下面的每项服务出厂时都是关闭的。一个从不开启任何服务的工作室，也能得到完整的应用 —— 订单、报价、开票、库存、报表 —— 在它自己的电脑上运行，无需创建账户，工作室的记录也不会离开你的工作室。再次关闭某项服务，应用就会恢复到完全相同的状态。应用仍会检查更新，并每天发送一次匿名安装计数；设置 ▸ 通用 ▸ 互联网使用 中的“不进行任何联网请求”也会将其停止。</p>
       </div>
     </div>
   </div>
@@ -336,10 +336,10 @@
   </div>
 </footer>
 
-<script src="/zh/services-text.js?v=2bc5f039d1"></script>
+<script src="/zh/services-text.js?v=4075e991e2"></script>
 <script src="/data.js?v=c0f83979e3"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/services.js?v=9ae00448ff"></script>
+<script src="/services.js?v=c11c6b7de1"></script>
 <script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
