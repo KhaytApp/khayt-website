@@ -99,7 +99,7 @@
           <li><span class="t">待处理</span><p><strong>开始打印</strong>。它会进入“打印中”，并开始作业计时。</p></li>
           <li><span class="t">打印中</span><p><strong>标记为已打印</strong>（在零件从打印机上取下时）。它会进入“后处理”。</p></li>
           <li><span class="t">后处理</span><p><strong>送去质检</strong>（在后处理完成时）。它会进入“质检”。</p></li>
-          <li><span class="t">质检</span><p><strong>标记为就绪</strong>（如果通过）；未通过质检会把它送回“后处理”。Khayt 会询问实际打印时间和耗材用量，然后作业变为“已完成”。</p></li>
+          <li><span class="t">质检</span><p>通过质检时点按<strong>标记为就绪</strong>：Khayt 会询问实际打印时间和耗材用量，然后作业变为“已完成”。未通过时使用<strong>质检不通过</strong>并说明问题；废料会被记录，作业回到“待处理”以便重新打印。如果在设置中开启了质检，未通过的作业会改为保留为报废记录（在 Windows 和 Linux 上，<strong>重印</strong>会随后新建一个关联作业）。</p></li>
           <li><span class="t">已完成</span><p><strong>交付</strong>（在客户取件时），或者发货。然后，如果仍有欠款，点击<strong>记录付款</strong>。</p></li>
         </ol>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-order-flow-stages.webp" alt="一个作业页面，带有下一步按钮（例如“开始打印”）" width="1024" height="674" loading="lazy" decoding="async"><figcaption>作业页面总是以一个按钮显示下一步。</figcaption></figure>

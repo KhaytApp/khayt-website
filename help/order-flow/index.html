@@ -96,7 +96,7 @@
           <li><span class="t">Pending</span><p><strong>Start printing</strong>. It moves to Printing, and the job’s timer starts.</p></li>
           <li><span class="t">Printing</span><p><strong>Mark printed</strong> when the parts are off the printer. It moves to Post-Processing.</p></li>
           <li><span class="t">Post-Processing</span><p><strong>Send to check</strong> when the finishing is done. It moves to QC.</p></li>
-          <li><span class="t">QC</span><p><strong>Mark ready</strong> if it passes; a failed check sends it back to Post-Processing. Khayt asks for the actual print time and filament used, and the job becomes Completed.</p></li>
+          <li><span class="t">QC</span><p><strong>Mark ready</strong> if it passes: Khayt asks for the actual print time and filament used, and the job becomes Completed. If it fails, use <strong>Fail QC</strong> and say what went wrong; the waste is logged and the job goes back to Pending to be printed again. With QC inspection turned on in Settings, the failed job is kept as a scrapped record instead (on Windows and Linux, <strong>Reprint</strong> then makes a new, linked job).</p></li>
           <li><span class="t">Completed</span><p><strong>Hand over</strong> when the customer collects it, or ship it. Then <strong>Record payment</strong> if money is still owed.</p></li>
         </ol>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-order-flow-stages.webp" alt="A job page, with its next-step button (for example “Start printing”)" width="1024" height="674" loading="lazy" decoding="async"><figcaption>The job page always shows the next step as one button.</figcaption></figure>
@@ -126,7 +126,7 @@
           <li><span class="t">بانتظار</span><p><strong>ابدأ الطباعة</strong>. فينتقل إلى «قيد الطباعة»، ويبدأ مؤقّت الطلب.</p></li>
           <li><span class="t">قيد الطباعة</span><p><strong>تمت الطباعة</strong> حين تخرج القطع من الطابعة. فينتقل إلى «ما بعد الطباعة».</p></li>
           <li><span class="t">ما بعد الطباعة</span><p><strong>أرسل للفحص</strong> حين ينتهي التشطيب. فينتقل إلى «مراقبة الجودة».</p></li>
-          <li><span class="t">مراقبة الجودة</span><p><strong>جاهز</strong> إن اجتاز الفحص؛ والفحص الفاشل يعيده إلى «ما بعد الطباعة». ويسألك خيط عن وقت الطباعة الفعلي والخيط المستخدم، فيصبح الطلب «مكتمل».</p></li>
+          <li><span class="t">مراقبة الجودة</span><p><strong>جاهز</strong> إن اجتاز الفحص: يسألك خيط عن وقت الطباعة الفعلي والخيط المستخدم، فيصبح الطلب «مكتمل». وإن لم يجتزه، استخدم <strong>«تسجيل فشل الفحص»</strong> واذكر الخلل؛ فيُسجَّل الهدر ويعود الطلب إلى «بانتظار» ليُطبع من جديد. وإن كان فحص الجودة مفعّلاً في الإعدادات، يُحفظ الطلب الفاشل سجلاً تالفاً بدلاً من ذلك (وعلى ويندوز ولينكس يُنشئ <strong>«إعادة طباعة»</strong> بعدها طلباً جديداً مرتبطاً به).</p></li>
           <li><span class="t">مكتمل</span><p><strong>سلِّم</strong> حين يستلمه العميل، أو اشحنه. ثم <strong>سجّل دفعة</strong> إن بقي مبلغ مستحق.</p></li>
         </ol>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-order-flow-stages-ar.webp" alt="صفحة طلب، فيها زر الخطوة التالية (مثل «ابدأ الطباعة»)" width="1024" height="674" loading="lazy" decoding="async"><figcaption>تعرض صفحة الطلب الخطوة التالية دائماً في زر واحد.</figcaption></figure>

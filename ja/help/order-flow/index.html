@@ -99,7 +99,7 @@
           <li><span class="t">保留中</span><p><strong>印刷を開始</strong>を押します。ジョブは印刷中に移り、ジョブのタイマーが動き始めます。</p></li>
           <li><span class="t">印刷中</span><p><strong>印刷済みにする</strong>は、パーツをプリンターから取り外したら押します。ジョブは後処理に移ります。</p></li>
           <li><span class="t">後処理</span><p><strong>検査に回す</strong>は、仕上げが終わったら押します。ジョブは品質検査に移ります。</p></li>
-          <li><span class="t">品質検査</span><p><strong>準備完了にする</strong>は、検査に合格したら押します。不合格の場合は後処理に戻ります。Khaytは実際の印刷時間と使ったフィラメントを尋ね、ジョブは完了になります。</p></li>
+          <li><span class="t">品質検査</span><p>検査に合格したら<strong>準備完了にする</strong>を押します。Khaytは実際の印刷時間と使ったフィラメントを尋ね、ジョブは完了になります。不合格なら<strong>QC不合格</strong>を使い、何が悪かったかを入力します。廃棄分が記録され、ジョブは印刷し直すために保留中に戻ります。設定で品質検査をオンにしている場合は、代わりに不合格のジョブが廃棄の記録として残ります（WindowsとLinuxでは、<strong>再印刷</strong>でリンクされた新しいジョブを作れます）。</p></li>
           <li><span class="t">完了</span><p><strong>引き渡す</strong>は、顧客が受け取りに来たら押します（または発送します）。その後、まだ支払いが残っていれば<strong>支払いを記録</strong>を押します。</p></li>
         </ol>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-order-flow-stages.webp" alt="次のステップのボタン（例：「印刷を開始」）があるジョブのページ" width="1024" height="674" loading="lazy" decoding="async"><figcaption>ジョブのページには、次のステップが常にひとつのボタンで表示されます。</figcaption></figure>
