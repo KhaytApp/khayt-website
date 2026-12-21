@@ -1,59 +1,67 @@
 {
  "releases": [
   {
+   "tag": "v4.16.0",
+   "name": "Khayt v4.16.0",
+   "date": "2026-12-21",
+   "prerelease": false,
+   "note": "Phone jobs get your next invoice number when they reach the shop's computer.",
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.16.0",
+   "assets": [
+    {
+     "name": "Khayt-4.16.0.AppImage",
+     "size": 175854284,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-4.16.0.AppImage"
+    },
+    {
+     "name": "Khayt-4.16.0.exe",
+     "size": 154391872,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-4.16.0.exe"
+    },
+    {
+     "name": "Khayt-Setup-4.16.0.exe",
+     "size": 154656610,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-Setup-4.16.0.exe"
+    },
+    {
+     "name": "Khayt-Setup-4.16.0.exe.blockmap",
+     "size": 162665,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-Setup-4.16.0.exe.blockmap"
+    },
+    {
+     "name": "khayt_4.16.0_amd64.deb",
+     "size": 141421760,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/khayt_4.16.0_amd64.deb"
+    },
+    {
+     "name": "latest-linux.yml",
+     "size": 518,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/latest-linux.yml"
+    },
+    {
+     "name": "latest-mac.yml",
+     "size": 543,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/latest-mac.yml"
+    },
+    {
+     "name": "latest.yml",
+     "size": 342,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/latest.yml"
+    },
+    {
+     "name": "release-gates.json",
+     "size": 115566,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/release-gates.json"
+    }
+   ]
+  },
+  {
    "tag": "v4.15.0",
    "name": "Khayt v4.15.0",
    "date": "2026-12-19",
    "prerelease": false,
    "note": "Connectors wait on each computer until you confirm their first send.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.15.0",
-   "assets": [
-    {
-     "name": "Khayt-4.15.0.AppImage",
-     "size": 175755287,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/Khayt-4.15.0.AppImage"
-    },
-    {
-     "name": "Khayt-4.15.0.exe",
-     "size": 154312882,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/Khayt-4.15.0.exe"
-    },
-    {
-     "name": "Khayt-Setup-4.15.0.exe",
-     "size": 154577631,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/Khayt-Setup-4.15.0.exe"
-    },
-    {
-     "name": "Khayt-Setup-4.15.0.exe.blockmap",
-     "size": 162369,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/Khayt-Setup-4.15.0.exe.blockmap"
-    },
-    {
-     "name": "khayt_4.15.0_amd64.deb",
-     "size": 141331980,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/khayt_4.15.0_amd64.deb"
-    },
-    {
-     "name": "latest-linux.yml",
-     "size": 518,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/latest-linux.yml"
-    },
-    {
-     "name": "latest-mac.yml",
-     "size": 543,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/latest-mac.yml"
-    },
-    {
-     "name": "latest.yml",
-     "size": 342,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/latest.yml"
-    },
-    {
-     "name": "release-gates.json",
-     "size": 115566,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.15.0/release-gates.json"
-    }
-   ]
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.15.0"
   },
   {
    "tag": "v4.14.0",
@@ -278,14 +286,6 @@
    "prerelease": false,
    "note": "Desktop: a quote-form request's model file is saved with the quote before the request is deleted.",
    "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.32"
-  },
-  {
-   "tag": "v3.11.31",
-   "name": "Khayt v3.11.31",
-   "date": "2026-10-29",
-   "prerelease": false,
-   "note": "Desktop: the colour planner costs a print's time in hours, not minutes. \"Add to calculator\" in the multicolour planner passed the slicer's time in minutes where the calculator expects hours.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.31"
   }
  ]
 }
