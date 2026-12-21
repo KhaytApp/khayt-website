@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-16',
+    date: '2026-12-21',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.16: invoice numbers for jobs made on a phone',
+      ar: 'خيط 4.16: أرقام الفواتير لطلبات الهاتف'
+    },
+    d: {
+      en: 'Khayt 4.16 for Windows and Linux gives a job made on a paired iPhone its invoice number when it reaches the shop’s computer, works with the iPhone beta’s purchase orders, keeps three-decimal currencies to the fils, and sorts linked folders as the Mac does.',
+      ar: 'يمنح خيط 4.16 لويندوز ولينكس الطلبَ الذي يُنشأ على آيفون مقترن رقمَ فاتورته حين يصل إلى حاسوب الورشة، ويعمل مع أوامر الشراء في آيفون التجريبي، ويحفظ العملات ذات المنازل الثلاث حتى الفلس، ويفرز المجلدات المرتبطة كما يفعل ماك.'
+    },
+    m: {
+      en: 'Khayt 4.16 for Windows and Linux: invoice numbers for phone jobs, purchase orders from the iPhone beta, and money kept to the fils.',
+      ar: 'خيط 4.16 لويندوز ولينكس: أرقام الفواتير لطلبات الهاتف، وأوامر الشراء من آيفون التجريبي، والمبالغ حتى الفلس.'
+    }
+  },
+  {
     slug: 'iphone-beta-2026-12-21',
     date: '2026-12-21',
     tag: { en: 'Release', ar: 'إصدار' },
