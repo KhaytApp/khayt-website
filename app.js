@@ -68,8 +68,6 @@
     'soon.c4.d': { en: 'Start a sliced job on one of your printers from the phone.', ar: 'ابدأ طباعة ملف جاهز للطباعة على إحدى طابعاتك من الهاتف.' },
     'soon.c5.t': { en: 'Khayt Store', ar: 'متجر خيط' },
     'soon.c5.d': { en: 'Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.', ar: 'متجرك الإلكتروني الخاص، متصل بخيط: منتجاتك، وطلبات تصل إلى خيط طلباتٍ للورشة، والدفع عبر مزوّد الدفع الخاص بك، ومساعد ذكاء اصطناعي اختياري يستخدم حسابك الخاص.' },
-    'soon.c6.t': { en: 'The iPhone catches up with the Mac', ar: 'الآيفون يلحق بالماك' },
-    'soon.c6.d': { en: 'Your team on the phone, the Mac’s own words, Undo, Duplicate job, Cancel and Delivered, Fail QC and Report a problem.', ar: 'فريقك على الهاتف، ومصطلحات الماك نفسها، والتراجع، وتكرار الطلب، والإلغاء والتسليم، ورفض فحص الجودة، والإبلاغ عن مشكلة.' },
     'fq.q1': { en: 'Is Khayt free?', ar: 'هل خيط مجاني؟' },
     'fq.a1': { en: 'Yes. The apps are free to use, with no account. Khayt Cloud is optional, and its plans are on the Khayt Cloud page.', ar: 'نعم. التطبيقات مجانية، بلا حساب. وسحابة خيط اختيارية، وخططها في صفحة سحابة خيط.' },
     'fq.q2': { en: 'Where does my shop’s data live?', ar: 'أين تُحفظ بيانات ورشتي؟' },

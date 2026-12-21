@@ -5,9 +5,29 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-20T12:00:00Z</updated>
+  <updated>2026-12-21T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>iPhone beta: your team, Fail QC and the Mac’s words</title>
+    <link href="https://khaytapp.com/blog/iphone-beta-2026-12-21.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-21:/blog/iphone-beta-2026-12-21/en</id>
+    <published>2026-12-21T12:00:00Z</published>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">A new iPhone beta for everyone on TestFlight: Team in Settings, Fail QC, Cancel job, Delivered and Duplicate job, a new look and the Mac’s words. Four more parts work once the next Mac update is out.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>آيفون التجريبي: فريقك، وتسجيل فشل الفحص، وكلمات ماك</title>
+    <link href="https://khaytapp.com/ar/blog/iphone-beta-2026-12-21.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-21:/blog/iphone-beta-2026-12-21/ar</id>
+    <published>2026-12-21T12:00:00Z</published>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">نسخة تجريبية جديدة من تطبيق آيفون لكل المختبرين في TestFlight: «الفريق» في الإعدادات، و«تسجيل فشل الفحص»، وإلغاء الطلب و«تم التسليم» وتكرار الطلب، ومظهر جديد وكلمات ماك. وأربعة أجزاء أخرى تعمل مع تحديث ماك القادم.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Khayt for OrcaSlicer 0.2.3: each file stays with its shop</title>
