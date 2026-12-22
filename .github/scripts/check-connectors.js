@@ -12,7 +12,9 @@
      OrcaSlicer) names a file under https://khaytapp.com/connectors/, that
      file is here, and its bytes match the entry's size and sha256. OrcaSlicer
      checks no signature or hash itself, so this row is the only proof of
-     what the download is: a .whl that no entry names is refused;
+     what the download is: a plugin file that no entry names is refused;
+   - a plugin file is a .whl, or a .zip named khayt-orca-<version>.zip whose
+     version is the entry's. Any other .zip is refused;
    - nothing else under connectors/ is left unlisted. The pages
      (index.html, help/index.html) are the only files that are not data.
 
@@ -35,7 +37,9 @@ const FEED = 'https://khaytapp.com/connectors/';
 const PAGES = new Set(['index.html', 'help/index.html']);
 // Files a slicer installs. A new slicer host adds its own extension here and
 // to DIRS in assemble-site.js.
-const PACKAGE_EXT = ['.whl'];
+const PACKAGE_EXT = ['.whl', '.zip'];
+// OrcaSlicer's plugin ships as a .zip with the .whl inside. No other .zip belongs here.
+const ZIP_NAME = /^khayt-orca-(\d+\.\d+\.\d+)\.zip$/;
 const problems = [];
 
 const all = [];
@@ -51,6 +55,7 @@ const parsed = {};
 const packages = [];
 for (const f of all) {
   if (PAGES.has(f)) continue;
+  if (path.extname(f) === '.zip' && !ZIP_NAME.test(path.basename(f))) { problems.push(`connectors/${f}: a .zip here must be named khayt-orca-<version>.zip`); continue; }
   if (PACKAGE_EXT.includes(path.extname(f))) { packages.push(f); continue; }
   if (!f.endsWith('.json')) { problems.push(`connectors/${f}: only the pages, .json and ${PACKAGE_EXT.join('/')} files belong here`); continue; }
   try { parsed[f] = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')); }
@@ -93,10 +98,14 @@ else if (list._placeholder) {
       // One folder down at most, no dot segments, and a package extension:
       // the row cannot point outside connectors/ or at a page.
       if (!rel || rel.split('/').some((s) => !s || s === '.' || s === '..') || !PACKAGE_EXT.includes(path.extname(rel))) {
-        problems.push(`${what}: url must be ${FEED}<folder>/<file>${PACKAGE_EXT[0]}, not ${e.url}`);
+        problems.push(`${what}: url must be ${FEED}<folder>/<file> (${PACKAGE_EXT.join(' or ')}), not ${e.url}`);
         continue;
       }
       namedPackages.add(rel);
+      if (path.extname(rel) === '.zip') {
+        const m = ZIP_NAME.exec(path.basename(rel));
+        if (!m || m[1] !== e.version) problems.push(`${what}: the file must be khayt-orca-${e.version}.zip, not ${path.basename(rel)}`);
+      }
       checkBytes(what, rel, e);
     }
     // Any other kind: devices ignore kinds they do not know, and so does this.
