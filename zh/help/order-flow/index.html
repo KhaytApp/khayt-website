@@ -99,17 +99,17 @@
           <li><span class="t">待处理</span><p><strong>开始打印</strong>。它会进入“打印中”，并开始作业计时。</p></li>
           <li><span class="t">打印中</span><p><strong>标记为已打印</strong>（在零件从打印机上取下时）。它会进入“后处理”。</p></li>
           <li><span class="t">后处理</span><p><strong>送去质检</strong>（在后处理完成时）。它会进入“质检”。</p></li>
-          <li><span class="t">质检</span><p>通过质检时点按<strong>标记为就绪</strong>：Khayt 会询问实际打印时间和耗材用量，然后作业变为“已完成”。未通过时使用<strong>质检不通过</strong>并说明问题；废料会被记录，作业回到“待处理”以便重新打印。如果在设置中开启了质检，未通过的作业会改为保留为报废记录（在 Windows 和 Linux 上，<strong>重印</strong>会随后新建一个关联作业）。 已配对的 iPhone 也可以记录：在处于质检阶段的作业上使用<strong>质检不通过</strong>，会询问严重程度、原因和浪费的耗材。</p></li>
+          <li><span class="t">质检</span><p>通过质检时点按<strong>标记为就绪</strong>：Khayt 会询问实际打印时间和耗材用量，然后作业变为“已完成”。未通过时使用<strong>质检不通过</strong>并说明问题；废料会被记录，作业回到“待处理”以便重新打印。如果在设置中开启了质检，未通过的作业会改为保留为报废记录（<strong>重印</strong>会随后新建一个关联作业）。 已配对的 iPhone 也可以记录：在处于质检阶段的作业上使用<strong>质检不通过</strong>，会询问严重程度、原因和浪费的耗材。</p></li>
           <li><span class="t">已完成</span><p><strong>交付</strong>（在客户取件时），或者发货。然后，如果仍有欠款，点击<strong>记录付款</strong>。</p></li>
         </ol>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-order-flow-stages.webp" alt="一个作业页面，带有下一步按钮（例如“开始打印”）" width="1024" height="674" loading="lazy" decoding="async"><figcaption>作业页面总是以一个按钮显示下一步。</figcaption></figure>
         <h2 id="move-en">推进作业</h2>
-        <ul class="hc-list"><li><strong>在看板上：</strong>把卡片拖到另一列，两个应用中都可以。</li><li><strong>在作业页面上：</strong>点击下一步的按钮。在 Windows 和 Linux 上，从作业的 ⋯ 菜单打开该页面。</li><li><strong>在 Mac 上：</strong>“订单”菜单中按名称列出了每个阶段，还有“推进”（⌘→）和“退回”（⌘←）。</li><li><strong>在 iPhone 上：</strong>向前轻扫作业即可推进到下一步。作业页面还有<strong>取消订单</strong>和<strong>已送达</strong>；经理的手机只有在所有者允许时才能取消。</li><li><strong>暂停订单</strong>可以在任何阶段暂停一个作业；<strong>继续</strong>会把它送回原来的位置，并把截止日期按暂停的天数顺延。</li></ul>
+        <ul class="hc-list"><li><strong>在看板上：</strong>把卡片拖到另一列，两个应用中都可以。</li><li><strong>在作业页面上：</strong>点击下一步的按钮。在 Windows 和 Linux 上，从作业的 ⋯ 菜单打开该页面。</li><li><strong>在 Mac 上：</strong>“订单”菜单中按名称列出了每个阶段，还有“推进”（⌘→）和“退回”（⌘←）。</li><li><strong>在 iPhone 上：</strong>向前轻扫作业即可推进到下一步。作业页面还有<strong>取消订单</strong>和<strong>已送达</strong>；经理的手机只有在所有者允许时才能取消。</li><li><strong>暂停订单</strong>可以在任何阶段暂停一个作业；作业页面上的<strong>继续</strong>会把它送回原来的位置。在 Windows 和 Linux 的看板上，“继续”会把它送到“待处理”。两种情况下，截止日期都会按暂停的天数顺延。</li></ul>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/order-flow-production-board.webp" alt="生产看板，每列中都有作业" width="1440" height="940" loading="lazy" decoding="async"><figcaption>把卡片拖到另一列即可推进作业。</figcaption></figure>
         <h2 id="complete-en">作业完成时</h2>
         <p>Khayt 会固定作业的成本，并从线轴上扣除耗材：请参阅<a href="/zh/help/spools/">管理耗材线轴</a>。如果你已设置，它还可以在作业推进时给客户发送电子邮件、发布到 Telegram 或发送 webhook。</p>
         <h2 id="ship-en">发货</h2>
-        <p>选择<strong>发货</strong>（在已完成的作业上），然后选择承运商、服务和跟踪号码。“已发货”和“已送达”是已完成作业上的日期，而不是你可以拖入的列。如果承运商发送更新，“运输中”会把作业标记为已发货，“已送达”会把它标记为已送达。</p>
+        <p>选择<strong>发货</strong>（在已完成的作业上），然后选择承运商、服务和跟踪号码。“已发货”和“已送达”是已完成作业上的日期。在 Mac 上，你也可以把已完成的作业拖到“已发货”列；在 Windows 和 Linux 上不能拖到这两列。如果承运商发送更新，“运输中”会把作业标记为已发货，“已送达”会把它标记为已送达。</p>
         <div class="hc-callout" role="note"><h2 id="printer-en">发送到打印机不会推进作业</h2><p><strong>发送到打印机…</strong>（Mac）和<strong>切片并打印</strong>（Windows 和 Linux）会记录由哪台机器打印该作业，但不会移动它。打印完成也不会移动它：请使用“开始打印”和“标记为已打印”。</p></div>
         <div class="hc-foot"><p>这个页面有错误或遗漏？欢迎反馈至 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 或 <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>。</p><p><a href="/zh/help/">← 所有帮助主题</a></p></div>
       </div>

@@ -81,7 +81,7 @@
   <div class="wrap">
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">プリントの原価に入るもの</h2>
-        <p>STL、3MF、g-codeをドロップすると、Khaytがジオメトリから直接価格を出すか、OrcaSlicer、Bambu Studio、Snapmaker Orcaでスライスして正確な見積を出します。</p>
+        <p>WindowsとLinuxでは、STL、3MF、g-codeをドロップすると、Khaytが概算するか、OrcaSlicer、Bambu Studio、Snapmaker Orcaでスライスして正確な見積を出します。Macでは、ライブラリからモデルを選ぶと、Khaytがスライス済みの数値を使うか、形状から概算します。</p>
         <ul class="hc-list"><li>フィラメント：パーツが使うグラム数を、スプールの価格で。</li><li>消耗：プリント時間 × プリンターの1時間あたりの消耗単価。</li><li>電気代：プリント時間 × プリンターの消費電力 × あなたのkWh単価。</li><li>作業：明細行ごとに1回の準備と、1個ごとの仕上げ × あなたの作業単価。</li><li>その他：ほかの材料、梱包、消耗品。</li><li>失敗：合計があなたの失敗バッファの分だけ上乗せされます。</li></ul>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-cost-where.webp" alt="計算機の原価単価とプリンタープリセット" width="1024" height="674" loading="lazy" decoding="async"></figure>
         <h2 id="s2">自分の単価</h2>
@@ -92,7 +92,7 @@
         <p>MoonrakerやDuetで動くプリンターは使ったグラム数を報告し、Khaytがそれを入力します。実際の時間とグラム数によって、スプールから差し引かれるフィラメントの量とマシンの稼働時間が変わり、それによって以後の見積の消耗単価も変わります。ジョブ自体の原価は見積もった時のままです。</p>
         <h2 id="s4">見積を送って承認をもらう</h2>
         <p>価格をPDFまたはリンクで顧客に送ります。顧客が承認すると、見積は請求書番号の付いたジョブとしてキューに入ります。</p>
-        <ul class="hc-list"><li>PDFで、好きな方法で送る。</li><li>Wi-Fi内のリンクで、Khayt Cloudなしで。</li><li>どこからでも開けるリンクで、Khayt Cloudを使って。Macでは前払い金を求めたり、支払いリンクを加えたりできます。</li><li>見積の有効期間は、設定で別の期間を決めない限り7日間です。</li><li>自分のウェブサイト用の見積フォームが顧客のファイルの価格を出してリクエストを送り、Macはそれを自動で見積に変えられます。</li></ul>
+        <ul class="hc-list"><li>PDFで、好きな方法で送る。</li><li>Wi-Fi内のリンクで、Khayt Cloudなしで。</li><li>どこからでも開けるリンクで、Khayt Cloudを使って。前払い金を求めたり、支払いリンクを加えたりできます。</li><li>見積の有効期間は、設定で別の期間を決めない限り7日間です。</li><li>自分のウェブサイト用の見積フォームが顧客のファイルの価格を出してリクエストを送り、オンにしておけば、Khaytがそれを自動で見積に変えます。</li></ul>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-quote-ways.webp" alt="見積のページ。「会計」の下に「見積書」と「見積リンクをコピー」" width="1024" height="674" loading="lazy" decoding="async"></figure>
         <p class="hc-more"><a href="../../help/quote/">見積を送って承認をもらう（英語） <span aria-hidden="true">→</span></a></p>
         <h2 id="s5">工房全体の一部として</h2>
