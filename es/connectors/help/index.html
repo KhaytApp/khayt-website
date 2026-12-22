@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Ayuda: emparejar un laminador — Khayt</title>
-<meta name="description" content="Cómo emparejar OrcaSlicer con Khayt para Mac, qué ve y qué no ve un laminador emparejado, la bandeja Desde el laminador, cómo quitarlo y qué hacer si falla.">
+<meta name="description" content="Cómo emparejar OrcaSlicer con Khayt en Mac o PC, qué ve y qué no ve un laminador emparejado, la bandeja Desde el laminador y qué hacer si falla.">
 <meta property="og:title" content="Ayuda: emparejar un laminador — Khayt">
-<meta property="og:description" content="Cómo emparejar OrcaSlicer con Khayt para Mac, qué ve y qué no ve un laminador emparejado, la bandeja Desde el laminador, cómo quitarlo y qué hacer si falla.">
+<meta property="og:description" content="Cómo emparejar OrcaSlicer con Khayt en Mac o PC, qué ve y qué no ve un laminador emparejado, la bandeja Desde el laminador y qué hacer si falla.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -96,7 +96,7 @@
         <li>Khayt para Mac 4.0.0-beta.44 o posterior, o Khayt para Windows o Linux 4.13.0 o posterior.</li>
         <li>Los precios en el laminador necesitan Khayt para Mac 4.0.0-beta.46 o posterior, o Khayt para Windows o Linux 4.15.0 o posterior.</li>
         <li>OrcaSlicer 2.5.1 o posterior, en un ordenador de la misma red que el que ejecuta Khayt.</li>
-        <li>Eres el propietario del taller o un gerente. Los demás no pueden emparejar ni quitar un laminador.</li>
+        <li>Si tu taller usa el inicio de sesión del personal, el propietario activa <strong>Aceptar archivos de laminadores</strong>. En el Mac, solo el propietario puede emparejar o quitar un laminador. En Windows y Linux, un gerente también puede.</li>
       </ul>
 
       <h2>Configúralo paso a paso</h2>
@@ -105,7 +105,7 @@
         <li>Activa <strong>Aceptar archivos de laminadores</strong>. Khayt pone en marcha su servidor de red para que un laminador pueda llegar a él, crea un PIN de LAN de 8 dígitos si tu taller no tiene ninguno y muestra la dirección de este ordenador. Ese PIN nunca lo escribes en el laminador.</li>
         <li>En OrcaSlicer, <a href="/es/connectors/#get-en">instala el plugin y activa el envío</a>.</li>
         <li>En Khayt, haz clic en <strong>Emparejar un laminador</strong>. Durante los dos minutos siguientes, un laminador de tu red puede pedir emparejarse.</li>
-        <li>En OrcaSlicer, abre la pestaña <strong>Khayt</strong>. Escribe exactamente la dirección que muestra Khayt: es la dirección de ese ordenador en tu red, <span dir="ltr">http://&lt;IP&gt;:3219</span> salvo que hayas cambiado el puerto. Haz clic en <strong>Pair</strong>.</li>
+        <li>En OrcaSlicer, abre la pestaña <strong>Khayt</strong>. Escribe exactamente la dirección que muestra Khayt y haz clic en <strong>Pair</strong>. En Windows y Linux es como <span dir="ltr">http://&lt;IP&gt;:3219</span>. En el Mac es el nombre del Mac, como <span dir="ltr">http://Workshop-Mac.local:3219</span>; si no funciona, usa la que está junto a <strong>O, por IP</strong>.</li>
         <li>Khayt indica qué laminador lo pide y desde qué dirección. Comprueba que es tu laminador. Las dos pantallas muestran ahora un número de 6 dígitos.</li>
         <li>Si los dos números son iguales, aprueba en Khayt; en el Mac, el botón dice <strong>Los números coinciden: aprobar</strong>. El laminador aparece entonces en Laminadores emparejados.</li>
       </ol>
@@ -129,7 +129,7 @@
         <li><strong>Añadir a la biblioteca</strong>, <strong>Nuevo trabajo</strong> o <strong>Nuevo presupuesto</strong>, para quedártelo, o</li>
         <li><strong>Descartar</strong>, para tirarlo.</li>
       </ul>
-      <p>En los dos casos el archivo sale de la bandeja. Nada se convierte en un trabajo y no empieza ninguna impresión hasta que eliges: lo que pidió un laminador es solo una sugerencia. El mismo archivo enviado dos veces se guarda una sola vez, y Khayt te lo indica. No hay límite de tiempo: un archivo espera hasta que lo aceptas o lo descartas. Pueden esperar hasta 100 archivos; a partir de ahí, al laminador se le dice que la bandeja está llena hasta que vacíes algunos. Un archivo puede ocupar hasta 1 GB.</p>
+      <p>En los dos casos el archivo sale de la bandeja. Nada se convierte en un trabajo y no empieza ninguna impresión hasta que eliges: lo que pidió un laminador es solo una sugerencia. El mismo archivo enviado dos veces se guarda una sola vez: lo indica la pestaña Khayt de OrcaSlicer, y también Khayt en el Mac. En Windows y Linux, un archivo G-code binario (.bgcode) todavía no se puede aceptar desde la bandeja, solo descartar: envía G-code normal en su lugar. No hay límite de tiempo: un archivo espera hasta que lo aceptas o lo descartas. Pueden esperar hasta 100 archivos; a partir de ahí, al laminador se le dice que la bandeja está llena hasta que vacíes algunos. Un archivo puede ocupar hasta 1 GB.</p>
       <p>La bandeja es una carpeta de este ordenador, fuera de tu libro: junto al libro en el Mac, y en la propia carpeta de datos de Khayt en Windows y Linux. Khayt no la sincroniza ni la envía a ningún sitio.</p>
 
       <h2>Quita un laminador emparejado</h2>
@@ -137,7 +137,7 @@
 
       <h2>Solución de problemas</h2>
       <h3>Emparejar un laminador aparece atenuado</h3>
-      <p>Activa <strong>Aceptar archivos de laminadores</strong> en la parte superior de Apps conectadas. Si ya está activado, puede que tu rol no permita emparejar: pídeselo al propietario o a un gerente.</p>
+      <p>Activa <strong>Aceptar archivos de laminadores</strong> en la parte superior de Apps conectadas. Si ya está activado, puede que tu rol no permita emparejar: pídeselo al propietario.</p>
       <h3>El laminador dice que Khayt está desactivado</h3>
       <p>Aceptar archivos de laminadores está desactivado en el ordenador que ejecuta Khayt, o ese Khayt es anterior a las versiones de arriba. Activa el interruptor o actualiza Khayt.</p>
       <h3>El laminador no llega a Khayt</h3>

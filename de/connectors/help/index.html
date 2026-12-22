@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Hilfe: einen Slicer koppeln — Khayt</title>
-<meta name="description" content="OrcaSlicer mit Khayt für Mac koppeln: was ein Slicer sieht und was nicht, der Eingang „Vom Slicer“, Slicer entfernen und was tun, wenn das Koppeln scheitert.">
+<meta name="description" content="OrcaSlicer mit Khayt auf Mac oder PC koppeln: was ein Slicer sieht und was nicht, der Eingang „Vom Slicer“, und was tun, wenn das Koppeln scheitert.">
 <meta property="og:title" content="Hilfe: einen Slicer koppeln — Khayt">
-<meta property="og:description" content="OrcaSlicer mit Khayt für Mac koppeln: was ein Slicer sieht und was nicht, der Eingang „Vom Slicer“, Slicer entfernen und was tun, wenn das Koppeln scheitert.">
+<meta property="og:description" content="OrcaSlicer mit Khayt auf Mac oder PC koppeln: was ein Slicer sieht und was nicht, der Eingang „Vom Slicer“, und was tun, wenn das Koppeln scheitert.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -96,7 +96,7 @@
         <li>Khayt für Mac 4.0.0-beta.44 oder neuer, oder Khayt für Windows oder Linux 4.13.0 oder neuer.</li>
         <li>Preise im Slicer brauchen Khayt für Mac 4.0.0-beta.46 oder neuer, oder Khayt für Windows oder Linux 4.15.0 oder neuer.</li>
         <li>OrcaSlicer 2.5.1 oder neuer, auf einem Computer im selben Netzwerk wie der, auf dem Khayt läuft.</li>
-        <li>Sie sind Inhaber oder Manager der Werkstatt. Andere können keinen Slicer koppeln oder entfernen.</li>
+        <li>Wenn Ihre Werkstatt die Mitarbeiteranmeldung nutzt, schaltet der Inhaber <strong>Dateien von Slicern annehmen</strong> ein. Auf dem Mac kann nur der Inhaber einen Slicer koppeln oder entfernen. Unter Windows und Linux kann es auch ein Manager.</li>
       </ul>
 
       <h2>Schritt für Schritt einrichten</h2>
@@ -105,7 +105,7 @@
         <li>Schalten Sie <strong>Dateien von Slicern annehmen</strong> ein. Khayt startet seinen Netzwerkserver, damit ein Slicer es erreichen kann, legt eine 8-stellige LAN-PIN an, falls Ihre Werkstatt keine hat, und zeigt die Adresse dieses Computers. Diese PIN geben Sie nie in den Slicer ein.</li>
         <li><a href="/de/connectors/#get-en">Installieren Sie in OrcaSlicer das Plugin und schalten Sie das Senden ein</a>.</li>
         <li>Klicken Sie in Khayt auf <strong>Slicer koppeln</strong>. In den nächsten zwei Minuten darf ein Slicer in Ihrem Netzwerk um Kopplung bitten.</li>
-        <li>Öffnen Sie in OrcaSlicer den Tab <strong>Khayt</strong>. Geben Sie die Adresse genau so ein, wie Khayt sie zeigt: Es ist die Adresse dieses Computers in Ihrem Netzwerk, <span dir="ltr">http://&lt;IP&gt;:3219</span>, sofern Sie den Port nicht geändert haben. Klicken Sie auf <strong>Pair</strong>.</li>
+        <li>Öffnen Sie in OrcaSlicer den Tab <strong>Khayt</strong>. Geben Sie die Adresse genau so ein, wie Khayt sie zeigt, und klicken Sie auf <strong>Pair</strong>. Unter Windows und Linux sieht sie aus wie <span dir="ltr">http://&lt;IP&gt;:3219</span>. Auf dem Mac ist es der Name des Mac, etwa <span dir="ltr">http://Workshop-Mac.local:3219</span>; wenn das nicht klappt, nehmen Sie die neben <strong>Oder per IP</strong>.</li>
         <li>Khayt zeigt, welcher Slicer fragt und von welcher Adresse. Prüfen Sie, dass es Ihr Slicer ist. Beide Bildschirme zeigen jetzt eine 6-stellige Zahl.</li>
         <li>Sind die beiden Zahlen gleich, lassen Sie in Khayt zu; auf dem Mac heißt die Schaltfläche <strong>Zahlen stimmen — zulassen</strong>. Der Slicer erscheint dann unter „Gekoppelte Slicer“.</li>
       </ol>
@@ -129,7 +129,7 @@
         <li><strong>Zur Bibliothek hinzufügen</strong>, <strong>Neuer Auftrag</strong> oder <strong>Neues Angebot</strong>, um sie zu übernehmen, oder</li>
         <li><strong>Verwerfen</strong>, um sie wegzuwerfen.</li>
       </ul>
-      <p>So oder so verlässt die Datei den Eingang. Nichts wird zum Auftrag und kein Druck startet, bis Sie wählen: Worum ein Slicer gebeten hat, ist nur ein Vorschlag. Dieselbe Datei, zweimal gesendet, wird einmal behalten, und Khayt sagt es Ihnen. Es gibt keine Frist: Eine Datei wartet, bis Sie sie übernehmen oder verwerfen. Bis zu 100 Dateien können warten; danach wird dem Slicer mitgeteilt, dass der Eingang voll ist, bis Sie einige wegräumen. Eine Datei kann bis zu 1 GB groß sein.</p>
+      <p>So oder so verlässt die Datei den Eingang. Nichts wird zum Auftrag und kein Druck startet, bis Sie wählen: Worum ein Slicer gebeten hat, ist nur ein Vorschlag. Dieselbe Datei, zweimal gesendet, wird einmal behalten: Der Tab „Khayt“ in OrcaSlicer sagt es, und Khayt auf dem Mac auch. Unter Windows und Linux lässt sich eine binäre G-code-Datei (.bgcode) noch nicht aus dem Eingang übernehmen, nur verwerfen: Senden Sie stattdessen normalen G-code. Es gibt keine Frist: Eine Datei wartet, bis Sie sie übernehmen oder verwerfen. Bis zu 100 Dateien können warten; danach wird dem Slicer mitgeteilt, dass der Eingang voll ist, bis Sie einige wegräumen. Eine Datei kann bis zu 1 GB groß sein.</p>
       <p>Der Eingang ist ein Ordner auf diesem Computer, außerhalb Ihres Geschäftsbuchs: auf dem Mac neben dem Geschäftsbuch, unter Windows und Linux im eigenen Datenordner von Khayt. Khayt synchronisiert ihn nicht und sendet ihn nirgendwohin.</p>
 
       <h2>Einen gekoppelten Slicer entfernen</h2>
@@ -137,7 +137,7 @@
 
       <h2>Fehlerbehebung</h2>
       <h3>„Slicer koppeln“ ist ausgegraut</h3>
-      <p>Schalten Sie <strong>Dateien von Slicern annehmen</strong> oben in „Verbundene Apps“ ein. Ist es eingeschaltet, darf Ihre Rolle möglicherweise nicht koppeln: Fragen Sie den Inhaber oder einen Manager.</p>
+      <p>Schalten Sie <strong>Dateien von Slicern annehmen</strong> oben in „Verbundene Apps“ ein. Ist es eingeschaltet, darf Ihre Rolle möglicherweise nicht koppeln: Fragen Sie den Inhaber.</p>
       <h3>Der Slicer meldet, dass Khayt ausgeschaltet ist</h3>
       <p>„Dateien von Slicern annehmen“ ist auf dem Computer, auf dem Khayt läuft, ausgeschaltet, oder dieses Khayt ist älter als die oben genannten Versionen. Schalten Sie den Schalter ein oder aktualisieren Sie Khayt.</p>
       <h3>Der Slicer erreicht Khayt nicht</h3>

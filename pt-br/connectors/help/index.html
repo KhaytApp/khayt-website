@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Ajuda: parear um fatiador — Khayt</title>
-<meta name="description" content="Como parear o OrcaSlicer com o Khayt para Mac, o que um fatiador pareado vê e não vê, a caixa Do fatiador, como removê-lo e o que fazer se o pareamento falhar.">
+<meta name="description" content="Como parear o OrcaSlicer com o Khayt no Mac ou PC, o que um fatiador pareado vê e não vê, a caixa Do fatiador e o que fazer se o pareamento falhar.">
 <meta property="og:title" content="Ajuda: parear um fatiador — Khayt">
-<meta property="og:description" content="Como parear o OrcaSlicer com o Khayt para Mac, o que um fatiador pareado vê e não vê, a caixa Do fatiador, como removê-lo e o que fazer se o pareamento falhar.">
+<meta property="og:description" content="Como parear o OrcaSlicer com o Khayt no Mac ou PC, o que um fatiador pareado vê e não vê, a caixa Do fatiador e o que fazer se o pareamento falhar.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -96,7 +96,7 @@
         <li>Khayt para Mac 4.0.0-beta.44 ou posterior, ou Khayt para Windows ou Linux 4.13.0 ou posterior.</li>
         <li>Os preços no fatiador precisam do Khayt para Mac 4.0.0-beta.46 ou posterior, ou do Khayt para Windows ou Linux 4.15.0 ou posterior.</li>
         <li>OrcaSlicer 2.5.1 ou posterior, em um computador na mesma rede que o computador que roda o Khayt.</li>
-        <li>Você é o proprietário ou um gerente da oficina. Os outros não podem parear nem remover um fatiador.</li>
+        <li>Se a sua oficina usa o login da equipe, é o proprietário quem ativa <strong>Aceitar arquivos de fatiadores</strong>. No Mac, só o proprietário pode parear ou remover um fatiador. No Windows e Linux, um gerente também pode.</li>
       </ul>
 
       <h2>Configure, passo a passo</h2>
@@ -105,7 +105,7 @@
         <li>Ative <strong>Aceitar arquivos de fatiadores</strong>. O Khayt inicia o servidor de rede para que um fatiador possa alcançá-lo, cria um PIN da LAN de 8 dígitos se a sua oficina não tiver um e mostra o endereço deste computador. Você nunca digita esse PIN no fatiador.</li>
         <li>No OrcaSlicer, <a href="/pt-br/connectors/#get-en">instale o plugin e ative o envio</a>.</li>
         <li>No Khayt, clique em <strong>Parear um fatiador</strong>. Durante os próximos dois minutos, um fatiador na sua rede pode pedir para parear.</li>
-        <li>No OrcaSlicer, abra a aba <strong>Khayt</strong>. Digite exatamente o endereço que o Khayt mostra: é o endereço daquele computador na sua rede, <span dir="ltr">http://&lt;IP&gt;:3219</span>, a menos que você tenha mudado a porta. Clique em <strong>Pair</strong>.</li>
+        <li>No OrcaSlicer, abra a aba <strong>Khayt</strong>. Digite exatamente o endereço que o Khayt mostra e clique em <strong>Pair</strong>. No Windows e Linux ele é parecido com <span dir="ltr">http://&lt;IP&gt;:3219</span>. No Mac é o nome do Mac, como <span dir="ltr">http://Workshop-Mac.local:3219</span>; se não funcionar, use o que está ao lado de <strong>Ou, por IP</strong>.</li>
         <li>O Khayt diz qual fatiador está pedindo e de qual endereço. Confira se é o seu fatiador. As duas telas agora mostram um número de 6 dígitos.</li>
         <li>Se os dois números forem iguais, aprove no Khayt; no Mac, o botão diz <strong>Os números conferem — aprovar</strong>. O fatiador então aparece em Fatiadores pareados.</li>
       </ol>
@@ -129,7 +129,7 @@
         <li><strong>Adicionar à biblioteca</strong>, <strong>Novo trabalho</strong> ou <strong>Novo orçamento</strong>, para aproveitá-lo, ou</li>
         <li><strong>Descartar</strong>, para jogá-lo fora.</li>
       </ul>
-      <p>De qualquer forma, o arquivo sai da caixa de entrada. Nada vira um trabalho e nenhuma impressão começa até você escolher: o que um fatiador pediu é só uma sugestão. O mesmo arquivo enviado duas vezes é guardado uma vez, e o Khayt avisa você disso. Não há limite de tempo: um arquivo espera até você aproveitá-lo ou descartá-lo. Até 100 arquivos podem esperar; depois disso, o fatiador é informado de que a caixa de entrada está cheia até você liberar alguns. Um arquivo pode ter até 1 GB.</p>
+      <p>De qualquer forma, o arquivo sai da caixa de entrada. Nada vira um trabalho e nenhuma impressão começa até você escolher: o que um fatiador pediu é só uma sugestão. O mesmo arquivo enviado duas vezes é guardado uma vez: a aba Khayt no OrcaSlicer avisa, e o Khayt no Mac também. No Windows e Linux, um arquivo G-code binário (.bgcode) ainda não pode ser aproveitado da caixa de entrada, só descartado: envie G-code comum no lugar. Não há limite de tempo: um arquivo espera até você aproveitá-lo ou descartá-lo. Até 100 arquivos podem esperar; depois disso, o fatiador é informado de que a caixa de entrada está cheia até você liberar alguns. Um arquivo pode ter até 1 GB.</p>
       <p>A caixa de entrada é uma pasta neste computador, fora do seu livro: ao lado do livro no Mac, na pasta de dados do próprio Khayt no Windows e no Linux. O Khayt não a sincroniza nem a envia para lugar nenhum.</p>
 
       <h2>Remover um fatiador pareado</h2>
@@ -137,7 +137,7 @@
 
       <h2>Solução de problemas</h2>
       <h3>Parear um fatiador está acinzentado</h3>
-      <p>Ative <strong>Aceitar arquivos de fatiadores</strong> no topo de Apps conectados. Se já estiver ativado, talvez a sua função não tenha permissão para parear: peça ao proprietário ou a um gerente.</p>
+      <p>Ative <strong>Aceitar arquivos de fatiadores</strong> no topo de Apps conectados. Se já estiver ativado, talvez a sua função não tenha permissão para parear: peça ao proprietário.</p>
       <h3>O fatiador diz que o Khayt está desligado</h3>
       <p>Aceitar arquivos de fatiadores está desligado no computador que roda o Khayt, ou esse Khayt é mais antigo que as versões acima. Ligue a chave ou atualize o Khayt.</p>
       <h3>O fatiador não consegue alcançar o Khayt</h3>

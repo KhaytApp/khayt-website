@@ -106,12 +106,12 @@
         <h2 id="windows-en">WindowsとLinuxの場合</h2>
         <ol class="hc-steps">
           <li><span class="t">ライブラリを開く</span><p><strong>ライブラリ</strong>タブを開きます。</p></li>
-          <li><span class="t">ファイルを追加する</span><p><strong>＋ ファイルを追加</strong>をクリックして1つ以上のファイルを選ぶか、タブにファイルをドロップします。このボタンではフォルダは追加できません（代わりに上記のとおりリンクします）が、.zipは追加できます。</p></li>
+          <li><span class="t">ファイルを追加する</span><p><strong>＋ ファイルを追加</strong>をクリックして1つ以上のファイルを選びます。このボタンではフォルダは追加できません（代わりに上記のとおりリンクします）が、.zipは追加できます。</p></li>
           <li><span class="t">複数のファイルを含むzipについて答える</span><p>Khaytが<strong>1 つのプリント？それとも複数？</strong>と尋ねます。複数のパーツでできたひとつのプリントか、別々のプリントかを選びます。</p></li>
         </ol>
         <p>WindowsとLinuxは常にファイルをコピーし、元のファイルを移動したり削除したりすることはありません。ファイルがすでにライブラリにある場合、Khaytは追加したあとで<strong>このファイルはすでにあります</strong>と尋ね、新しいコピーに削除のチェックが入った状態で表示します。</p>
         <h2 id="types-en">対応するファイル</h2>
-        <ul class="hc-list"><li><strong>Mac：</strong> STL、3MF、OBJは測定されます。G-codeとバイナリG-code、STEPなどのCADファイル、レジン用ファイルは、数値なしでライブラリに保管されます。アーカイブ：zip、rar、7z、tgz、gz。</li><li><strong>WindowsとLinux：</strong> STL、3MF、OBJ、G-code、そして.zip。150 MBを超えるファイルは追加されますが読み取られません。印刷時間と重さは自分で入力してください。</li></ul>
+        <ul class="hc-list"><li><strong>Mac：</strong> STL、3MF、OBJは測定されます。G-codeからは印刷時間、グラム数、素材を読み取ります。バイナリG-code、STEPなどのCADファイル、レジン用ファイルは、数値なしでライブラリに保管されます。アーカイブ：zip、rar、7z、tgz、gz。</li><li><strong>WindowsとLinux：</strong> STL、3MF、OBJ、G-code、そして.zip。150 MBを超えるSTLは読み取られますが、プレビュー画像は付きません。1 GBを超える3MF、STL、OBJは追加されますが読み取られません。印刷時間と重さは自分で入力してください。</li></ul>
         <h2 id="reads-en">Khaytが各ファイルから読み取るもの</h2>
         <ul class="hc-list"><li>3MF自体のプレビュー画像とフィラメントの色。STLとOBJでは、Khaytがプレビューを描き、サイズを測定します。</li><li>スライス済みのファイル（スライサー設定を含む3MF、またはG-code）からは、印刷時間、グラム数、素材。</li><li>Macでは、ファイルに記載があればデザイナーとライセンス、そしてモデルの隣に保存された写真も。</li></ul>
         <h2 id="dupes-en">同じファイルが2回</h2>

@@ -105,7 +105,7 @@
           <li><span class="t">添加它们</span><p>点击<strong>添加 … 个料盘</strong>，把它们放上货架。</p></li>
         </ol>
         <h2 id="what-en">会导入哪些内容</h2>
-        <ul class="hc-list"><li><strong>材料：</strong>供应商和材料，例如“Sunlu PETG”。耗材的名称（通常是颜色，例如“Galaxy Black”）及其颜色也会一并导入。</li><li><strong>成本和重量：</strong>线轴的价格（或耗材的价格）、剩余重量和满重（如果 Spoolman 中没有，则为 1000 g）。</li><li><strong>另外：</strong>批号、位置，以及登记日期和首次使用日期。</li><li><strong>不会导入：</strong>RFID 标签、空线轴重量、直径、温度和备注。已归档的线轴和没有材料的线轴会被跳过。</li></ul>
+        <ul class="hc-list"><li><strong>材料：</strong>供应商和材料，例如“Sunlu PETG”。耗材的名称（通常是颜色，例如“Galaxy Black”）及其颜色也会一并导入。</li><li><strong>成本和重量：</strong>线轴的价格（或耗材的价格）、剩余重量和满重（如果 Spoolman 中没有，则为 1000 g）。</li><li><strong>另外：</strong>批号、位置，以及登记日期和首次使用日期。</li><li><strong>不会导入：</strong>RFID 标签、空线轴重量、直径、温度和备注。已归档的线轴会被跳过，材料、厂商和名称都没有的线轴也会被跳过。</li></ul>
         <div class="hc-callout" role="note"><h2 id="once-en">这是导入，不是同步</h2><p>从那以后，Khayt 会在你打印时维护它自己的重量，绝不会写回 Spoolman。再次运行导入只会添加 Spoolman 中新增的线轴；它不会更新已在货架上的线轴的重量。你也在 Khayt 中手动输入过的线轴，最终会在货架上出现两次。</p></div>
         <h2 id="problems-en">如果无法使用</h2>
         <ul class="hc-list"><li><strong>不在此网络上：</strong>Khayt 只从你工作室自己的网络导入 Spoolman，不通过互联网导入。</li><li><strong>有响应，但不是 Spoolman 的线轴列表：</strong>请检查地址和端口。Spoolman 自己的默认端口是 7912。</li><li><strong>你的角色无法添加线轴：</strong>请让工作室的所有者或经理来导入。</li></ul>
