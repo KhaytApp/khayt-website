@@ -106,12 +106,12 @@
         <h2 id="windows-en">在 Windows 和 Linux 上</h2>
         <ol class="hc-steps">
           <li><span class="t">打开模型库</span><p>打开<strong>模型库</strong>标签页。</p></li>
-          <li><span class="t">添加文件</span><p>点击<strong>＋ 添加文件</strong>并选择一个或多个文件，或把文件拖放到该标签页上。这个按钮不能添加文件夹（请改为按上文关联）；可以添加 .zip。</p></li>
+          <li><span class="t">添加文件</span><p>点击<strong>＋ 添加文件</strong>并选择一个或多个文件。这个按钮不能添加文件夹（请改为按上文关联）；可以添加 .zip。</p></li>
           <li><span class="t">回答包含多个文件的 zip 的问题</span><p>Khayt 会询问<strong>是一个打印，还是多个？</strong>：由多个零件组成的一个打印，还是多个独立的打印。</p></li>
         </ol>
         <p>Windows 和 Linux 总是拷贝文件，从不移动或删除原始文件。如果某个文件已在模型库中，Khayt 会先添加它，然后询问：<strong>这个文件你已经有了</strong>，并已勾选移除新副本。</p>
         <h2 id="types-en">哪些文件</h2>
-        <ul class="hc-list"><li><strong>Mac：</strong>STL、3MF 和 OBJ 会被测量。G-code 和二进制 G-code、STEP 及其他 CAD 文件以及光固化文件会保存在模型库中，但不带数据。压缩包：zip、rar、7z、tgz 和 gz。</li><li><strong>Windows 和 Linux：</strong>STL、3MF、OBJ 和 G-code，以及 .zip。超过 150 MB 的文件会被添加但不会被读取：请自己输入它的打印时间和重量。</li></ul>
+        <ul class="hc-list"><li><strong>Mac：</strong>STL、3MF 和 OBJ 会被测量。G-code 会提供打印时间、克数和材料。二进制 G-code、STEP 及其他 CAD 文件以及光固化文件会保存在模型库中，但不带数据。压缩包：zip、rar、7z、tgz 和 gz。</li><li><strong>Windows 和 Linux：</strong>STL、3MF、OBJ 和 G-code，以及 .zip。超过 150 MB 的 STL 会被读取，但没有预览图。超过 1 GB 的 3MF、STL 或 OBJ 会被添加但不会被读取：请自己输入它的打印时间和重量。</li></ul>
         <h2 id="reads-en">Khayt 从每个文件中读取什么</h2>
         <ul class="hc-list"><li>3MF 自带的预览图和耗材颜色；对于 STL 和 OBJ，Khayt 会绘制预览图并测量尺寸。</li><li>从切片文件（带切片设置的 3MF 或 G-code）中读取：打印时间、克数和材料。</li><li>在 Mac 上，还会读取文件中注明的设计师和许可，以及模型旁边保存的照片。</li></ul>
         <h2 id="dupes-en">同一个文件出现两次</h2>

@@ -102,11 +102,11 @@
         <figure class="cx-shot hc-shot hc-shot-phone"><img src="/screenshots/help/mac-spools-add.webp" alt="入力済みの新規スプール" width="493" height="515" loading="lazy" decoding="async"><figcaption>新しいスプール：素材、色、コスト、重さ。</figcaption></figure>
         <h2 id="deduct-en">フィラメントが差し引かれるしくみ</h2>
         <p>ジョブが完了すると、Khaytは各パーツのグラム数（サポートを含む）を、そのパーツに選んだスプールから差し引きます。実際に使ったフィラメントを入力した場合は、その量を差し引きます。スプールがなくなった場合、残りは同じ素材のほかのスプールから差し引かれます。完了したジョブを前の段階に戻すと、グラム数を戻せます。</p>
-        <p>MoonrakerやDuetで動くプリンターは使ったグラム数を報告し、Khaytがそれを入力します。自動の差し引きを止めるには、設定で<strong>注文完了時にフィラメントを自動差し引きする</strong>をオフにします。</p>
+        <p>MoonrakerやDuetで動くプリンターは使ったグラム数を報告し、Khaytがそれを入力します。自動の差し引きを止めるには、設定で<strong>ジョブ完了時にフィラメントを自動差し引きする</strong>をオフにします。</p>
         <h2 id="adjust-en">スプールを手で修正する</h2>
-        <ul class="hc-list"><li><strong>Mac、Windows、Linux：</strong> <strong>調整</strong>で在庫調整が開き、理由を添えてグラム数を足したり引いたりできます。スプールを編集するときに、新しい残りの重さを入力することもできます。</li><li><strong>iPhone：</strong>スプールで−50 gと+50 gを使うか、数字をタップして設定します。</li><li><strong>失敗した印刷：</strong>廃棄として記録すると、そのグラム数をスプールから差し引けます。</li></ul>
+        <ul class="hc-list"><li><strong>Mac、Windows、Linux：</strong> WindowsとLinuxでは<strong>調整</strong>を押します。Macではスプールを右クリックして<strong>在庫調整…</strong>を選びます。理由を添えてグラム数を足したり引いたりできます。スプールを編集するときに、新しい残りの重さを入力することもできます。</li><li><strong>iPhone：</strong>スプールで−50 gと+50 gを使うか、数字をタップして設定します。</li><li><strong>失敗した印刷：</strong>廃棄として記録すると、そのグラム数をスプールから差し引けます。</li></ul>
         <h2 id="low-en">残りが少ないとき</h2>
-        <p>スプールは、発注点を下回るか、設定にある工房の<strong>在庫不足しきい値</strong>（変更しなければ200 g）を下回ると、残り少ないと判断されます。Macは残り少ないスプールに印を付け、印刷できる<strong>買い物リスト</strong>があります。WindowsとLinuxでは<strong>在庫僅少アラート</strong>が表示されます。iPhoneには「在庫僅少」フィルターと、共有できる買い物リストがあります。</p>
+        <p>スプールは、発注点か、設定にある工房の<strong>在庫不足しきい値</strong>（変更しなければ200 g）に達すると、残り少ないと判断されます。Macは残り少ないスプールに印を付け、印刷できる<strong>買い物リスト</strong>があります。WindowsとLinuxでは<strong>在庫僅少アラート</strong>が表示されます。iPhoneには「在庫僅少」フィルターと、共有できる買い物リストがあります。</p>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/spools-low-stock.webp" alt="在庫僅少アラートが表示された在庫" width="1440" height="940" loading="lazy" decoding="async"><figcaption>発注点を下回ったスプールがまとめて一覧表示されます。</figcaption></figure>
         <h2 id="labels-en">ラベル、タグ、プリンターのヘッド</h2>
         <ul class="hc-list"><li><strong>ラベル：</strong>スプールのQRラベルを印刷します（Macでは「棚ラベルを印刷…」、WindowsとLinuxでは「ラベル」または「ラベルを印刷」）。iPhoneでスキャンするとスプールが開きます。</li><li><strong>NFCタグ：</strong> iPhoneでは、スプールのページからスプールをNFCタグに書き込めます。</li><li><strong>プリンターのヘッド：</strong>スプールをマシンのヘッドに紐づけます。1本のスプールが入るのは一度にひとつのヘッドだけです。Snapmaker U1では、KhaytがスプールのRFIDタグを読み取ります。</li></ul>

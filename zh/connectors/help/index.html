@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>帮助：配对切片软件 — Khayt</title>
-<meta name="description" content="如何将 OrcaSlicer 与 Khayt for Mac 配对、已配对的切片软件能看到和不能看到什么、“来自切片软件”收件箱、移除切片软件，以及配对失败时该怎么办。">
+<meta name="description" content="如何将 OrcaSlicer 与 Mac 或 PC 上的 Khayt 配对、已配对的切片软件能看到和不能看到什么、“来自切片软件”收件箱，以及配对失败时该怎么办。">
 <meta property="og:title" content="帮助：配对切片软件 — Khayt">
-<meta property="og:description" content="如何将 OrcaSlicer 与 Khayt for Mac 配对、已配对的切片软件能看到和不能看到什么、“来自切片软件”收件箱、移除切片软件，以及配对失败时该怎么办。">
+<meta property="og:description" content="如何将 OrcaSlicer 与 Mac 或 PC 上的 Khayt 配对、已配对的切片软件能看到和不能看到什么、“来自切片软件”收件箱，以及配对失败时该怎么办。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -96,7 +96,7 @@
         <li>Khayt for Mac 4.0.0-beta.44 或更高版本，或 Khayt for Windows 或 Linux 4.13.0 或更高版本。</li>
         <li>在切片软件中显示价格需要 Khayt for Mac 4.0.0-beta.46 或更高版本，或 Khayt for Windows 或 Linux 4.15.0 或更高版本。</li>
         <li>OrcaSlicer 2.5.1 或更高版本，所在电脑与运行 Khayt 的电脑处于同一网络。</li>
-        <li>你是工作室的所有者或经理。其他人无法配对或移除切片软件。</li>
+        <li>如果你的工作室使用员工登录，由所有者开启<strong>接收来自切片软件的文件</strong>。在 Mac 上，只有所有者可以配对或移除切片软件。在 Windows 和 Linux 上，经理也可以。</li>
       </ul>
 
       <h2>逐步设置</h2>
@@ -105,7 +105,7 @@
         <li>开启<strong>接受来自切片软件的文件</strong>。Khayt 会启动它的网络服务器，以便切片软件能连接到它；在工作室还没有局域网 PIN 时生成一个 8 位数的局域网 PIN，并显示这台电脑的地址。你永远不需要把这个 PIN 输入到切片软件中。</li>
         <li>在 OrcaSlicer 中，<a href="/zh/connectors/#get-en">安装插件并开启发送功能</a>。</li>
         <li>在 Khayt 中，点击<strong>配对切片软件</strong>。在接下来的两分钟内，你网络上的切片软件可以请求配对。</li>
-        <li>在 OrcaSlicer 中，打开 <strong>Khayt</strong> 标签页。准确输入 Khayt 显示的地址：它是那台电脑在你网络中的地址，除非你更改过端口，否则为 <span dir="ltr">http://&lt;IP&gt;:3219</span>。点击 <strong>Pair</strong>。</li>
+        <li>在 OrcaSlicer 中，打开 <strong>Khayt</strong> 标签页。准确输入 Khayt 显示的地址，然后点击 <strong>Pair</strong>。在 Windows 和 Linux 上，它类似 <span dir="ltr">http://&lt;IP&gt;:3219</span>。在 Mac 上，它是 Mac 的名称，例如 <span dir="ltr">http://Workshop-Mac.local:3219</span>；如果不行，请使用<strong>或者用 IP</strong> 旁边的地址。</li>
         <li>Khayt 会显示是哪个切片软件在请求，以及来自哪个地址。请确认这是你的切片软件。现在两个屏幕上都会显示一个 6 位数字。</li>
         <li>如果两个数字相同，就在 Khayt 中批准；在 Mac 上，按钮显示为<strong>数字一致 — 批准</strong>。之后该切片软件会出现在“已配对的切片软件”下。</li>
       </ol>
@@ -129,7 +129,7 @@
         <li><strong>添加到模型库</strong>、<strong>新建订单</strong>或<strong>新建报价</strong>，以接收它，或者</li>
         <li><strong>丢弃</strong>，将它扔掉。</li>
       </ul>
-      <p>无论哪种方式，文件都会离开收件箱。在你做出选择之前，不会有任何内容变成作业，也不会开始任何打印：切片软件请求的内容只是一个建议。同一个文件发送两次只会保留一份，Khayt 会告诉你这一点。没有时间限制：文件会一直等待，直到你接收或丢弃它。最多可以有 100 个文件在等待；超过之后，切片软件会被告知收件箱已满，直到你清理掉一些。单个文件最大可达 1 GB。</p>
+      <p>无论哪种方式，文件都会离开收件箱。在你做出选择之前，不会有任何内容变成作业，也不会开始任何打印：切片软件请求的内容只是一个建议。同一个文件发送两次只会保留一份：OrcaSlicer 中的 Khayt 标签页会提示，Mac 上的 Khayt 也会提示。在 Windows 和 Linux 上，二进制 G-code 文件（.bgcode）目前还不能从收件箱接收，只能丢弃：请改为发送普通 G-code。没有时间限制：文件会一直等待，直到你接收或丢弃它。最多可以有 100 个文件在等待；超过之后，切片软件会被告知收件箱已满，直到你清理掉一些。单个文件最大可达 1 GB。</p>
       <p>收件箱是这台电脑上的一个文件夹，位于你的账本之外：在 Mac 上位于账本旁边，在 Windows 和 Linux 上位于 Khayt 自己的数据文件夹中。Khayt 不会同步它，也不会把它发送到任何地方。</p>
 
       <h2>移除已配对的切片软件</h2>
@@ -137,7 +137,7 @@
 
       <h2>故障排除</h2>
       <h3>“配对切片软件”显示为灰色</h3>
-      <p>在“已连接的应用”顶部开启<strong>接受来自切片软件的文件</strong>。如果它已经开启，可能是你的角色不允许配对：请询问所有者或经理。</p>
+      <p>在“已连接的应用”顶部开启<strong>接受来自切片软件的文件</strong>。如果它已经开启，可能是你的角色不允许配对：请询问所有者。</p>
       <h3>切片软件提示 Khayt 已关闭</h3>
       <p>运行 Khayt 的电脑上，“接受来自切片软件的文件”处于关闭状态，或者那里的 Khayt 版本低于上面列出的版本。请打开这个开关，或更新 Khayt。</p>
       <h3>切片软件无法连接到 Khayt</h3>

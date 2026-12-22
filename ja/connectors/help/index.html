@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>ヘルプ：スライサーのペアリング — Khayt</title>
-<meta name="description" content="OrcaSlicerとMac版Khaytのペアリング方法、ペアリングしたスライサーに見えるもの・見えないもの、「スライサーから」の受信箱、スライサーの削除、ペアリングに失敗したときの対処。">
+<meta name="description" content="OrcaSlicerとKhayt（MacまたはPC）のペアリング方法、ペアリングしたスライサーに見えるもの・見えないもの、「スライサーから」の受信箱、ペアリングに失敗したときの対処。">
 <meta property="og:title" content="ヘルプ：スライサーのペアリング — Khayt">
-<meta property="og:description" content="OrcaSlicerとMac版Khaytのペアリング方法、ペアリングしたスライサーに見えるもの・見えないもの、「スライサーから」の受信箱、スライサーの削除、ペアリングに失敗したときの対処。">
+<meta property="og:description" content="OrcaSlicerとKhayt（MacまたはPC）のペアリング方法、ペアリングしたスライサーに見えるもの・見えないもの、「スライサーから」の受信箱、ペアリングに失敗したときの対処。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -96,7 +96,7 @@
         <li>Mac版Khayt 4.0.0-beta.44以降、またはWindows版・Linux版Khayt 4.13.0以降。</li>
         <li>スライサーで価格を見るには、Mac版Khayt 4.0.0-beta.46以降、またはWindows版・Linux版Khayt 4.15.0以降が必要です。</li>
         <li>OrcaSlicer 2.5.1以降。Khaytを動かしているコンピューターと同じネットワーク上のコンピューターで動いていること。</li>
-        <li>あなたが工房のオーナーまたはマネージャーであること。それ以外の人は、スライサーのペアリングも削除もできません。</li>
+        <li>工房でスタッフのサインインを使っている場合、<strong>スライサーからファイルを受け付ける</strong>をオンにするのはオーナーです。Macでは、スライサーのペアリングと削除ができるのはオーナーだけです。WindowsとLinuxでは、マネージャーもできます。</li>
       </ul>
 
       <h2>手順に沿って設定する</h2>
@@ -105,7 +105,7 @@
         <li><strong>スライサーからのファイルを受け付ける</strong>をオンにします。Khaytは、スライサーが接続できるようにネットワークサーバーを起動し、工房にLAN PINがなければ8桁のLAN PINを作成し、このコンピューターのアドレスを表示します。そのPINをスライサーに入力することはありません。</li>
         <li>OrcaSlicerで、<a href="/ja/connectors/#get-en">プラグインをインストールし、送信をオンにします</a>。</li>
         <li>Khaytで<strong>スライサーをペアリング</strong>をクリックします。これから2分間、ネットワーク上のスライサーがペアリングを求めることができます。</li>
-        <li>OrcaSlicerで<strong>Khayt</strong>タブを開きます。Khaytに表示されたアドレスを、そのまま入力します：ネットワーク上でのそのコンピューターのアドレスで、ポートを変更していなければ<span dir="ltr">http://&lt;IP&gt;:3219</span>です。<strong>Pair</strong>をクリックします。</li>
+        <li>OrcaSlicerで<strong>Khayt</strong>タブを開きます。Khaytに表示されたアドレスを、そのまま入力し、<strong>Pair</strong>をクリックします。WindowsとLinuxでは<span dir="ltr">http://&lt;IP&gt;:3219</span>のような形です。MacではMacの名前で、<span dir="ltr">http://Workshop-Mac.local:3219</span>のような形です。うまくいかない場合は、<strong>または IP で</strong>の横にあるアドレスを使ってください。</li>
         <li>Khaytは、どのスライサーがどのアドレスからペアリングを求めているかを表示します。自分のスライサーであることを確認してください。両方の画面に6桁の数字が表示されます。</li>
         <li>2つの数字が同じなら、Khaytで承認します。Macでは、ボタンに<strong>数字が一致 — 承認</strong>と表示されます。承認すると、スライサーが「ペアリング済みのスライサー」に表示されます。</li>
       </ol>
@@ -129,7 +129,7 @@
         <li><strong>ライブラリに追加</strong>、<strong>新規ジョブ</strong>、<strong>新規見積</strong>のいずれかで取り込む、または</li>
         <li><strong>破棄</strong>で捨てる。</li>
       </ul>
-      <p>どちらでも、ファイルは受信箱から消えます。あなたが選ぶまで、ジョブにはならず、印刷も始まりません：スライサーが求めたことは提案にすぎません。同じファイルが2回送られた場合は1つだけ保管され、Khaytがそのことを知らせます。期限はありません：ファイルは、取り込むか破棄するまで待機します。待機できるのは最大100件で、それを超えると、いくつか片付けるまでスライサーには受信箱がいっぱいだと伝えられます。ファイルのサイズは最大1 GBです。</p>
+      <p>どちらでも、ファイルは受信箱から消えます。あなたが選ぶまで、ジョブにはならず、印刷も始まりません：スライサーが求めたことは提案にすぎません。同じファイルが2回送られた場合は1つだけ保管されます。そのことはOrcaSlicerのKhaytタブに表示され、MacのKhaytでも知らせます。WindowsとLinuxでは、バイナリG-codeファイル（.bgcode）はまだ受信箱から取り込めず、破棄しかできません。代わりに通常のG-codeを送ってください。期限はありません：ファイルは、取り込むか破棄するまで待機します。待機できるのは最大100件で、それを超えると、いくつか片付けるまでスライサーには受信箱がいっぱいだと伝えられます。ファイルのサイズは最大1 GBです。</p>
       <p>受信箱は、このコンピューター上の、帳簿の外にあるフォルダです：Macでは帳簿の隣、WindowsとLinuxではKhayt自身のデータフォルダの中にあります。Khaytはこれを同期せず、どこにも送りません。</p>
 
       <h2>ペアリングしたスライサーを削除する</h2>
@@ -137,7 +137,7 @@
 
       <h2>トラブルシューティング</h2>
       <h3>「スライサーをペアリング」がグレー表示になっている</h3>
-      <p>「接続済みアプリ」の上部で<strong>スライサーからのファイルを受け付ける</strong>をオンにしてください。オンになっている場合は、あなたの役割ではペアリングが許可されていない可能性があります：オーナーかマネージャーに頼んでください。</p>
+      <p>「接続済みアプリ」の上部で<strong>スライサーからのファイルを受け付ける</strong>をオンにしてください。オンになっている場合は、あなたの役割ではペアリングが許可されていない可能性があります：オーナーに頼んでください。</p>
       <h3>スライサーに、Khaytがオフになっていると表示される</h3>
       <p>Khaytを動かしているコンピューターで「スライサーからのファイルを受け付ける」がオフになっているか、そのKhaytが上記のバージョンより古いかです。スイッチをオンにするか、Khaytを更新してください。</p>
       <h3>スライサーがKhaytに接続できない</h3>

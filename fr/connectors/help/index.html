@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Aide : associer un trancheur — Khayt</title>
-<meta name="description" content="Associer OrcaSlicer à Khayt pour Mac, ce qu’un trancheur associé voit ou non, la boîte Depuis le trancheur, son retrait, et que faire si l’association échoue.">
+<meta name="description" content="Associer OrcaSlicer à Khayt sur Mac ou PC, ce qu’un trancheur associé voit ou non, la boîte Depuis le trancheur, et que faire si l’association échoue.">
 <meta property="og:title" content="Aide : associer un trancheur — Khayt">
-<meta property="og:description" content="Associer OrcaSlicer à Khayt pour Mac, ce qu’un trancheur associé voit ou non, la boîte Depuis le trancheur, son retrait, et que faire si l’association échoue.">
+<meta property="og:description" content="Associer OrcaSlicer à Khayt sur Mac ou PC, ce qu’un trancheur associé voit ou non, la boîte Depuis le trancheur, et que faire si l’association échoue.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -96,7 +96,7 @@
         <li>Khayt pour Mac 4.0.0-beta.44 ou ultérieur, ou Khayt pour Windows ou Linux 4.13.0 ou ultérieur.</li>
         <li>Les prix dans le trancheur demandent Khayt pour Mac 4.0.0-beta.46 ou ultérieur, ou Khayt pour Windows ou Linux 4.15.0 ou ultérieur.</li>
         <li>OrcaSlicer 2.5.1 ou ultérieur, sur un ordinateur du même réseau que celui où tourne Khayt.</li>
-        <li>Vous êtes le propriétaire de l’atelier ou un responsable. Les autres ne peuvent ni associer ni retirer un trancheur.</li>
+        <li>Si votre atelier utilise la connexion du personnel, le propriétaire active <strong>Accepter les fichiers des trancheurs</strong>. Sur le Mac, seul le propriétaire peut associer ou retirer un trancheur. Sous Windows et Linux, un responsable le peut aussi.</li>
       </ul>
 
       <h2>La mise en place, étape par étape</h2>
@@ -105,7 +105,7 @@
         <li>Activez <strong>Accepter les fichiers des trancheurs</strong>. Khayt démarre son serveur réseau pour qu’un trancheur puisse le joindre, crée un PIN LAN à 8 chiffres si votre atelier n’en a pas, et affiche l’adresse de cet ordinateur. Vous ne saisissez jamais ce PIN dans le trancheur.</li>
         <li>Dans OrcaSlicer, <a href="/fr/connectors/#get-en">installez le plugin et activez l’envoi</a>.</li>
         <li>Dans Khayt, cliquez sur <strong>Associer un trancheur</strong>. Pendant les deux minutes suivantes, un trancheur de votre réseau peut demander à être associé.</li>
-        <li>Dans OrcaSlicer, ouvrez l’onglet <strong>Khayt</strong>. Saisissez exactement l’adresse affichée par Khayt : c’est l’adresse de cet ordinateur sur votre réseau, <span dir="ltr">http://&lt;IP&gt;:3219</span> sauf si vous avez changé le port. Cliquez sur <strong>Pair</strong>.</li>
+        <li>Dans OrcaSlicer, ouvrez l’onglet <strong>Khayt</strong>. Saisissez exactement l’adresse affichée par Khayt et cliquez sur <strong>Pair</strong>. Sous Windows et Linux, elle ressemble à <span dir="ltr">http://&lt;IP&gt;:3219</span>. Sur le Mac, c’est le nom du Mac, comme <span dir="ltr">http://Workshop-Mac.local:3219</span> ; si elle ne marche pas, utilisez celle à côté de <strong>Ou, par IP</strong>.</li>
         <li>Khayt indique quel trancheur demande et depuis quelle adresse. Vérifiez qu’il s’agit bien de votre trancheur. Les deux écrans affichent maintenant un nombre à 6 chiffres.</li>
         <li>Si les deux nombres sont identiques, approuvez dans Khayt ; sur le Mac, le bouton indique <strong>Les nombres correspondent — approuver</strong>. Le trancheur apparaît ensuite sous Trancheurs associés.</li>
       </ol>
@@ -129,7 +129,7 @@
         <li><strong>Ajouter à la bibliothèque</strong>, <strong>Nouvelle commande</strong> ou <strong>Nouveau devis</strong>, pour le prendre, ou</li>
         <li><strong>Écarter</strong>, pour le jeter.</li>
       </ul>
-      <p>Dans les deux cas, le fichier quitte la boîte. Rien ne devient une tâche et aucune impression ne démarre tant que vous n’avez pas choisi : ce qu’un trancheur a demandé n’est qu’une suggestion. Le même fichier envoyé deux fois n’est conservé qu’une fois, et Khayt vous le signale. Il n’y a pas de limite de temps : un fichier attend jusqu’à ce que vous le preniez ou l’écartiez. Jusqu’à 100 fichiers peuvent attendre ; au-delà, le trancheur est informé que la boîte est pleine jusqu’à ce que vous en libériez. Un fichier peut faire jusqu’à 1 Go.</p>
+      <p>Dans les deux cas, le fichier quitte la boîte. Rien ne devient une tâche et aucune impression ne démarre tant que vous n’avez pas choisi : ce qu’un trancheur a demandé n’est qu’une suggestion. Le même fichier envoyé deux fois n’est conservé qu’une fois : l’onglet Khayt d’OrcaSlicer le signale, et Khayt sur le Mac aussi. Sous Windows et Linux, un fichier G-code binaire (.bgcode) ne peut pas encore être pris depuis la boîte, seulement écarté : envoyez plutôt du G-code normal. Il n’y a pas de limite de temps : un fichier attend jusqu’à ce que vous le preniez ou l’écartiez. Jusqu’à 100 fichiers peuvent attendre ; au-delà, le trancheur est informé que la boîte est pleine jusqu’à ce que vous en libériez. Un fichier peut faire jusqu’à 1 Go.</p>
       <p>La boîte est un dossier sur cet ordinateur, en dehors de votre livre : à côté du livre sur le Mac, dans le dossier de données propre à Khayt sous Windows et Linux. Khayt ne la synchronise pas et ne l’envoie nulle part.</p>
 
       <h2>Retirer un trancheur associé</h2>
@@ -137,7 +137,7 @@
 
       <h2>Dépannage</h2>
       <h3>Associer un trancheur est grisé</h3>
-      <p>Activez <strong>Accepter les fichiers des trancheurs</strong> en haut d’Apps connectées. S’il est activé, votre rôle n’a peut-être pas le droit d’associer : demandez au propriétaire ou à un responsable.</p>
+      <p>Activez <strong>Accepter les fichiers des trancheurs</strong> en haut d’Apps connectées. S’il est activé, votre rôle n’a peut-être pas le droit d’associer : demandez au propriétaire.</p>
       <h3>Le trancheur indique que Khayt est désactivé</h3>
       <p>Accepter les fichiers des trancheurs est désactivé sur l’ordinateur où tourne Khayt, ou ce Khayt est plus ancien que les versions ci-dessus. Activez l’interrupteur, ou mettez Khayt à jour.</p>
       <h3>Le trancheur ne parvient pas à joindre Khayt</h3>
