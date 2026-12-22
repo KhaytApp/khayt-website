@@ -54,6 +54,8 @@ jobs:
             scripts/sign-connector.js
             lib/plugin-manifest.js
             lib/plugin-update.js
+            lib/zip-read.js
+            lib/zip-write.js
           sparse-checkout-cone-mode: false
           persist-credentials: false
 
