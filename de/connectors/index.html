@@ -147,12 +147,13 @@
         </div>
         <p class="cx-p">Erfordert OrcaSlicer 2.5.1 oder neuer und Khayt für Mac, Windows oder Linux im selben Netzwerk. Das Plugin ist Open Source unter der MIT-Lizenz: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
         <ol class="cx-install">
-            <li>Laden Sie die Plugin-Datei (.whl) unten herunter.</li>
-            <li>Öffnen Sie in OrcaSlicer <strong>Datei ▸ Plugins</strong>, installieren Sie es mit <strong>Lokales Plugin installieren</strong> und schalten Sie es mit <strong>Aktivieren</strong> ein. Orca fragt einmal, ob das Plugin Threads (Hintergrundaufgaben) erstellen darf: Wählen Sie <strong>Ja</strong>. Das Plugin sendet Dateien und spricht im Hintergrund mit Khayt; wählen Sie also Nein, bleibt es aus, und Orca fragt erneut, wenn Sie es das nächste Mal einschalten.</li>
+            <li>Laden Sie das Plugin (.zip) unten herunter und öffnen Sie es. Entpacken Sie es unter Windows zuerst. Hat Ihr Browser es schon entpackt, öffnen Sie den Ordner <strong><bdi dir="ltr">khayt-orca-0.2.4</bdi></strong>.</li>
+            <li>Öffnen Sie in OrcaSlicer <strong>Datei ▸ Plugins</strong>, klicken Sie auf <strong>Lokales Plugin installieren</strong> und wählen Sie <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>. Benennen Sie die Datei nicht um. Schalten Sie das Plugin dann mit <strong>Aktivieren</strong> ein. Orca fragt einmal, ob das Plugin Threads (Hintergrundaufgaben) erstellen darf: Wählen Sie <strong>Ja</strong>. Das Plugin sendet Dateien und spricht im Hintergrund mit Khayt; wählen Sie also Nein, bleibt es aus, und Orca fragt erneut, wenn Sie es das nächste Mal einschalten.</li>
             <li>Schalten Sie das Senden ein: Öffnen Sie in <strong>Vorbereiten</strong> die Prozesseinstellungen, schalten Sie <strong>Erweiterte Einstellungen</strong> ein, drücken Sie dann unter <strong>Sonstiges</strong> neben <strong>Slicing-Pipeline-Plugin</strong> auf <strong>Plugin hinzufügen</strong> und wählen Sie <strong>Khayt: send to inbox</strong>. Bis Sie das tun, wird nichts gesendet. Exportieren Sie den G-Code, und der Khayt-Tab zeigt den Preis der Werkstatt.</li>
             <li>Koppeln Sie es mit Khayt: die drei Schritte oben, beginnend mit dem Schalter „Dateien von Slicern annehmen“. Beim ersten Pair fragt Orca einmal, ob es Netzwerkzugriff auf die Adresse Ihres Khayt-Computers erlauben soll. Wählen Sie <strong>Allow</strong>, nicht Vollzugriff: Das Plugin braucht nur diese eine Adresse.</li>
         </ol>
         <p class="cx-p">Der Khayt-Tab ist auf Englisch oder Arabisch, je nach Sprache Ihres Computers. Die Sprachliste von OrcaSlicer selbst enthält kein Arabisch, daher folgt der Tab ihr nicht.</p>
+        <p class="cx-p">Ein Update von 0.2.3 oder älter braucht ein paar Schritte mehr: <a href="/blog/khayt-for-orcaslicer-0-2-4.html">siehe den Beitrag zu 0.2.4</a>.</p>
         <!-- DOWNLOAD:en:START -->
         <div class="cx-get">
           <p class="cx-get-row"><a class="cx-dl" href="/connectors/com.khaytapp.orca/khayt_orca-0.2.3-py3-none-any.whl" download>Plugin herunterladen</a><span class="cx-get-meta">Version <bdi dir="ltr">0.2.3</bdi> · <bdi dir="ltr">43 KB</bdi></span></p>
@@ -162,6 +163,7 @@
           <p class="cx-get-k">OrcaSlicer prüft die Datei eines Plugins nicht selbst. Um Ihre zu prüfen, vergleichen Sie diese Zahl mit dem SHA-256 der heruntergeladenen Datei.</p>
         </div>
         <!-- DOWNLOAD:en:END -->
+        <p class="cx-p">Der SHA-256-Wert oben gilt für die .zip-Datei. Hat Ihr Browser sie entpackt, vergleichen Sie stattdessen <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong> mit <a href="https://github.com/KhaytApp/khayt-orca/releases/tag/v0.2.4"><bdi dir="ltr">SHA256SUMS</bdi></a> auf GitHub.</p>
       </div>
       <div class="cx-never">
         <span class="eyebrow">Was den Slicer nie erreicht</span>
