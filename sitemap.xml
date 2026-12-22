@@ -1010,6 +1010,38 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/help/purchase-orders/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/purchase-orders/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/help/recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/recovery/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/help/tracking/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/tracking/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/tracking/"/>
@@ -9070,6 +9102,262 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/khayt-4-16.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/khayt-4-16.html"/>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/recovery/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/de/help/recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/recovery/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/es/help/recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/recovery/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/fr/help/recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/recovery/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ja/help/recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/recovery/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/pt-br/help/recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/recovery/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/tr/help/recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/recovery/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/zh/help/recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/recovery/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/purchase-orders/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/purchase-orders/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/de/help/purchase-orders/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/purchase-orders/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/es/help/purchase-orders/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/purchase-orders/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/fr/help/purchase-orders/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/purchase-orders/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ja/help/purchase-orders/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/purchase-orders/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/pt-br/help/purchase-orders/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/purchase-orders/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/tr/help/purchase-orders/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/purchase-orders/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/zh/help/purchase-orders/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/purchase-orders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/purchase-orders/"/>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
