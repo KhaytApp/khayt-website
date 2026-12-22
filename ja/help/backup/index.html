@@ -94,7 +94,7 @@
         <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#what-en">バックアップに含まれるもの</a></li><li><a href="#daily-en">毎日のバックアップ</a></li><li><a href="#restore-mac-en">バックアップを復元する</a></li><li><a href="#restore-what-en">復元で起こること</a></li><li><a href="#offsite-en">コンピューターの外にコピーを置く</a></li><li><a href="#exports-en">書き出しはバックアップではありません</a></li></ul></details>
         <div class="hc-callout" role="note"><h2 id="what-en">バックアップに含まれるもの</h2><p>バックアップとは工房の帳簿のことです：ジョブ、見積、請求書、顧客、在庫、価格、設定。ライブラリのモデルファイルと写真はそれぞれ専用のフォルダに保存されていて、バックアップには含まれません。</p></div>
         <h2 id="daily-en">毎日のバックアップ</h2>
-        <ul class="hc-list"><li><strong>Mac：</strong>帳簿を開いたときに自動で1日1回バックアップされ、最新の30件が保持されます。<strong>帳簿 ▸ 今すぐバックアップ</strong>でいつでもバックアップでき、<strong>帳簿 ▸ バックアップを表示</strong>でフォルダが表示されます。</li><li><strong>WindowsとLinux：</strong> <strong>1日1回自動バックアップ</strong>（設定 ▸ <strong>バックアップ</strong>）は、オフにしない限りオンで、最新の30件が保持されます。<strong>バックアップフォルダを表示</strong>でバックアップが表示されます。</li></ul>
+        <ul class="hc-list"><li><strong>Mac：</strong>帳簿を開いたときに自動で1日1回バックアップされ、最新の30件が保持されます。<strong>帳簿 ▸ 今すぐバックアップ</strong>でいつでもバックアップでき、<strong>帳簿 ▸ バックアップを表示</strong>でフォルダが表示されます。</li><li><strong>WindowsとLinux：</strong> <strong>1日1回自動バックアップ</strong>（設定 ▸ Khayt Cloudの<strong>バックアップ</strong>）は、オフにしない限りオンで、最新の30件が保持されます。<strong>バックアップフォルダを表示</strong>でバックアップが表示されます。</li></ul>
         <h2 id="restore-mac-en">バックアップを復元する</h2>
         <h3>Macの場合</h3>
         <ol class="hc-steps">
@@ -103,17 +103,17 @@
         </ol>
         <h3>WindowsとLinuxの場合</h3>
         <ol class="hc-steps">
-          <li><span class="t">バックアップを選ぶ</span><p>設定 ▸ バックアップで<strong>バックアップから復元…</strong>をクリックし、ひとつ選びます。</p></li>
+          <li><span class="t">バックアップを選ぶ</span><p>設定 ▸ Khayt Cloudの「バックアップ」で<strong>バックアップから復元…</strong>をクリックし、ひとつ選びます。</p></li>
           <li><span class="t">確認する</span><p>現在のデータがすべて置き換えられることを確認します。</p></li>
         </ol>
         <p>WindowsとLinuxには<strong>復元ポイント…</strong>もあります。インポートなどの大きな変更の前に自分で作成する名前付きのコピーで、あとで復元できます。最大50件まで保持されます。</p>
         <h2 id="restore-what-en">復元で起こること</h2>
         <ul class="hc-list"><li>帳簿全体が置き換えられます。Khaytの帳簿ではないファイルや壊れたファイルは拒否され、帳簿は元のまま残ります。</li><li>バックアップに含まれないパスワードとキーは、現在の帳簿から引き継がれます。引き継げないものは空のままになり、WindowsとLinuxでは設定でもう一度入力すべきものが一覧表示されます。</li><li>工房のロックがオンの間は、オーナーだけが復元できます。</li></ul>
         <h2 id="offsite-en">コンピューターの外にコピーを置く</h2>
-        <p>オフサイトバックアップは、暗号化した帳簿のコピーを毎晩、Googleドライブ、フォルダ（iCloud Drive、Dropbox、OneDriveなど）、またはストレージバケットに送ります。直近30日分と、その前の1年間については月に1件を保持します。無料のKhayt Cloudアカウントが必要です。コピーはコンピューターから送られる前に、Khayt Cloudのキーで暗号化されます。</p>
+        <p>オフサイトバックアップは、暗号化した帳簿のコピーを毎晩、Googleドライブ、フォルダ（iCloud Drive、Dropbox、OneDriveなど）、またはストレージバケットに送ります。Khaytが開いていて、Khayt Cloudのロックが解除されている間だけ動きます。WindowsとLinuxでは、Khaytを起動するたびに設定 ▸ Khayt Cloudで<strong>ロック解除</strong>を押してください。押さないとコピーは送られません。直近30日分と、その前の1年間については月に1件を保持します。無料のKhayt Cloudアカウントが必要です。コピーはコンピューターから送られる前に、Khayt Cloudのキーで暗号化されます。</p>
         <ol class="hc-steps">
           <li><span class="t">Khayt Cloudにサインインする</span><p>まだなら、このコンピューターでKhayt Cloudにサインインします。</p></li>
-          <li><span class="t">オンにする</span><p>Macでは、設定 ▸ <strong>Khayt Cloud</strong>で<strong>毎晩、帳簿をこのMacの外にバックアップする</strong>をオンにします。WindowsとLinuxでは、設定 ▸ バックアップで<strong>毎晩、帳簿をこのコンピュータの外にバックアップする</strong>をオンにします。</p></li>
+          <li><span class="t">オンにする</span><p>Macでは、設定 ▸ <strong>Khayt Cloud</strong>で<strong>毎晩、帳簿をこのMacの外にバックアップする</strong>をオンにします。WindowsとLinuxでは、設定 ▸ Khayt Cloudの「バックアップ」で<strong>毎晩、帳簿をこのコンピュータの外にバックアップする</strong>をオンにします。</p></li>
           <li><span class="t">保存先を選ぶ</span><p><strong>保存先</strong>で、Googleドライブ、フォルダ、またはバケットを選びます。Googleドライブは、先にオンラインストレージの設定で接続しておく必要があります。</p></li>
         </ol>
         <p>コピーを取り戻すには、同じ場所の<strong>オフサイトから復元…</strong>を使って日付を選びます。新しいコンピューターでは、先にパスフレーズを使ってKhayt Cloudにサインインしてください。WindowsやLinuxに保存したパスワードとキーはそのコンピューターに固定されているため、別のコンピューターで復元したあとはもう一度入力します。</p>
