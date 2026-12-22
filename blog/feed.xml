@@ -5,9 +5,249 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-11-20T12:00:00Z</updated>
+  <updated>2026-12-21T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.16: invoice numbers for jobs made on a phone</title>
+    <link href="https://khaytapp.com/blog/khayt-4-16.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-21:/blog/khayt-4-16/en</id>
+    <published>2026-12-21T12:00:00Z</published>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Khayt 4.16 for Windows and Linux gives a job made on a paired iPhone its invoice number when it reaches the shop’s computer, works with the iPhone beta’s purchase orders, keeps three-decimal currencies to the fils, and sorts linked folders as the Mac does.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.16: أرقام الفواتير لطلبات الهاتف</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-16.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-21:/blog/khayt-4-16/ar</id>
+    <published>2026-12-21T12:00:00Z</published>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">يمنح خيط 4.16 لويندوز ولينكس الطلبَ الذي يُنشأ على آيفون مقترن رقمَ فاتورته حين يصل إلى حاسوب الورشة، ويعمل مع أوامر الشراء في آيفون التجريبي، ويحفظ العملات ذات المنازل الثلاث حتى الفلس، ويفرز المجلدات المرتبطة كما يفعل ماك.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>iPhone beta: your team, Fail QC and the Mac’s words</title>
+    <link href="https://khaytapp.com/blog/iphone-beta-2026-12-21.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-21:/blog/iphone-beta-2026-12-21/en</id>
+    <published>2026-12-21T12:00:00Z</published>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">A new iPhone beta for everyone on TestFlight: Team in Settings, Fail QC, Cancel job, Delivered and Duplicate job, a new look and the Mac’s words. Four more parts work once the next Mac update is out.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>آيفون التجريبي: فريقك، وتسجيل فشل الفحص، وكلمات ماك</title>
+    <link href="https://khaytapp.com/ar/blog/iphone-beta-2026-12-21.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-21:/blog/iphone-beta-2026-12-21/ar</id>
+    <published>2026-12-21T12:00:00Z</published>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">نسخة تجريبية جديدة من تطبيق آيفون لكل المختبرين في TestFlight: «الفريق» في الإعدادات، و«تسجيل فشل الفحص»، وإلغاء الطلب و«تم التسليم» وتكرار الطلب، ومظهر جديد وكلمات ماك. وأربعة أجزاء أخرى تعمل مع تحديث ماك القادم.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt for OrcaSlicer 0.2.3: each file stays with its shop</title>
+    <link href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-3.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-20:/blog/khayt-for-orcaslicer-0-2-3/en</id>
+    <published>2026-12-20T12:00:00Z</published>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">When you pair the Khayt tab in OrcaSlicer again, a file still waiting to send no longer goes to the new pairing, and files sent before say they were sent under an earlier pairing.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط لـ OrcaSlicer ‏0.2.3: كل ملف يبقى لمتجره</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-3.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-20:/blog/khayt-for-orcaslicer-0-2-3/ar</id>
+    <published>2026-12-20T12:00:00Z</published>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">حين تقرن تبويب خيط في OrcaSlicer من جديد، لا يذهب الملف الذي ما زال ينتظر الإرسال إلى الإقران الجديد، وتقول الملفات المرسلة قبله إنها أُرسلت في إقران سابق.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Mac beta.47: cameras that keep up</title>
+    <link href="https://khaytapp.com/blog/mac-beta-47.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-19:/blog/mac-beta-47/en</id>
+    <published>2026-12-19T12:00:00Z</published>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Beta.47 of the Mac app: a printer’s camera fills its card again and refreshes at the printer’s own rate, a paired iPhone keeps it awake on Wi-Fi, and a paired phone can fail a job at QC.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>ماك beta.47: كاميرات تواكب الطابعة</title>
+    <link href="https://khaytapp.com/ar/blog/mac-beta-47.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-19:/blog/mac-beta-47/ar</id>
+    <published>2026-12-19T12:00:00Z</published>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">النسخة beta.47 من تطبيق ماك: كاميرا الطابعة تملأ بطاقتها من جديد وتتحدّث بسرعة الطابعة نفسها، وآيفون المقترن يبقيها مستيقظة عبر Wi-Fi، ويستطيع الهاتف المقترن إفشال طلب في فحص الجودة.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.15 and Mac beta.46: report from the app</title>
+    <link href="https://khaytapp.com/blog/khayt-4-15.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-19:/blog/khayt-4-15/en</id>
+    <published>2026-12-19T12:00:00Z</published>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Report a problem or idea from inside the Windows and Linux app and the Mac beta, for the beta thank-you. Today has one layout on every computer, Record payment takes this payment, money has thousands separators, and invoices print your own tax words. The iPhone beta follows.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.15 وماك beta.46: البلاغ من التطبيق</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-15.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-19:/blog/khayt-4-15/ar</id>
+    <published>2026-12-19T12:00:00Z</published>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">أبلغ عن مشكلة أو فكرة من داخل تطبيق ويندوز ولينكس ونسخة ماك التجريبية، ضمن شكرًا لمختبري خيط. وصار لشاشة «اليوم» ترتيب واحد على كل حاسوب، ويأخذ تسجيل الدفعة هذه الدفعة وحدها، وصارت المبالغ بفواصل الآلاف، وتطبع الفواتير اسم ضريبتك أنت. ويتبعها آيفون التجريبي.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt for OrcaSlicer 0.2.2: shop prices in the slicer</title>
+    <link href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-2.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-17:/blog/khayt-for-orcaslicer-0-2-2/en</id>
+    <published>2026-12-17T12:00:00Z</published>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">The Khayt tab in OrcaSlicer can now show your shop’s price for the plate you just exported, worked out by Khayt on the shop’s own computer. Prices stay off until the owner turns them on and chooses which slicers may see them.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط لـ OrcaSlicer ‏0.2.2: أسعار متجرك في برنامج التقطيع</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-2.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-17:/blog/khayt-for-orcaslicer-0-2-2/ar</id>
+    <published>2026-12-17T12:00:00Z</published>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">صار تبويب خيط في OrcaSlicer يعرض سعر متجرك للّوحة التي صدّرتها للتو، يحسبه خيط على حاسوب المتجر نفسه. تبقى الأسعار مطفأة حتى يفعّلها المالك ويختار برامج التقطيع التي يحق لها رؤيتها.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Axiloop (referral link)</title>
+    <link href="https://khaytapp.com/blog/axiloop-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-11:/blog/axiloop-referral/en</id>
+    <published>2026-12-11T12:00:00Z</published>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="Referral"/>
+    <summary type="text">A link to Axiloop. This is a referral link; we may earn a reward if you use it.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>Axiloop (رابط إحالة)</title>
+    <link href="https://khaytapp.com/ar/blog/axiloop-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-11:/blog/axiloop-referral/ar</id>
+    <published>2026-12-11T12:00:00Z</published>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="إحالة"/>
+    <summary type="text">رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Revopoint (referral link)</title>
+    <link href="https://khaytapp.com/blog/revopoint-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-10:/blog/revopoint-referral/en</id>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="Referral"/>
+    <summary type="text">A link to a Revopoint campaign. This is a referral link; we may earn a reward if you back it.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>Revopoint (رابط إحالة)</title>
+    <link href="https://khaytapp.com/ar/blog/revopoint-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-10:/blog/revopoint-referral/ar</id>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="إحالة"/>
+    <summary type="text">رابط إلى حملة من Revopoint. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Snowpod: real metal 3D printing (referral link)</title>
+    <link href="https://khaytapp.com/blog/snowpod-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-10:/blog/snowpod-referral/en</id>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="Referral"/>
+    <summary type="text">A link to the Snowpod campaign, for real metal 3D printing. This is a referral link; we may earn a reward if you back it.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>Snowpod: طباعة ثلاثية الأبعاد بالمعدن الحقيقي (رابط إحالة)</title>
+    <link href="https://khaytapp.com/ar/blog/snowpod-referral.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-10:/blog/snowpod-referral/ar</id>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="إحالة"/>
+    <summary type="text">رابط إلى حملة Snowpod للطباعة ثلاثية الأبعاد بالمعدن الحقيقي. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.14 and Mac beta.45: pairing by number, money kept</title>
+    <link href="https://khaytapp.com/blog/khayt-4-14.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-09:/blog/khayt-4-14/en</id>
+    <published>2026-12-09T12:00:00Z</published>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Phones now pair by number only, money paid above a bill is kept as owed back to the customer, and an issued invoice keeps the tax and seller it was issued with. Credit notes show the VAT they give back, and several jobs or customers can be handled at once. In the Windows and Linux app and the Mac beta.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.14 وماك beta.45: الإقران بالرقم، والمال محفوظ</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-14.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-09:/blog/khayt-4-14/ar</id>
+    <published>2026-12-09T12:00:00Z</published>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">الهواتف تقترن الآن بالرقم وحده، والمال المدفوع فوق الفاتورة يُحفظ مستحقاً للعميل، والفاتورة الصادرة تحتفظ بالضريبة والبائع اللذين صدرت بهما. ويعرض الإشعار الدائن الضريبة التي يردّها، ويمكن التعامل مع عدة طلبات أو عملاء معاً. في تطبيق ويندوز ولينكس ونسخة ماك التجريبية.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.13 and Mac beta.44: right head, proof on video</title>
+    <link href="https://khaytapp.com/blog/khayt-4-13.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-03:/blog/khayt-4-13/en</id>
+    <published>2026-12-03T12:00:00Z</published>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Slice &amp; print now goes to the right printer and the head that holds the filament, a print’s time-lapse can be kept as proof, each printer shows how often its prints come out right, and a job is never made twice. In the Mac beta, the Windows and Linux app and the iPhone beta.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.13 وماك beta.44: الرأس الصحيح، وإثبات بالفيديو</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-13.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-03:/blog/khayt-4-13/ar</id>
+    <published>2026-12-03T12:00:00Z</published>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">«قطّع واطبع» يذهب الآن إلى الطابعة الصحيحة والرأس الذي يحمل الخيط، ويمكن حفظ الفيديو المتسارع للطباعة كإثبات، وتعرض كل طابعة كم مرة تنجح طباعاتها، ولا يُنشأ الطلب مرتين أبداً. في نسخة ماك التجريبية، وتطبيق ويندوز ولينكس، ونسخة الآيفون التجريبية.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt for OrcaSlicer: export or send, it is in your inbox</title>
+    <link href="https://khaytapp.com/blog/khayt-for-orcaslicer.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-03:/blog/khayt-for-orcaslicer/en</id>
+    <published>2026-12-03T12:00:00Z</published>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">A plugin for OrcaSlicer sends the plate you export or send straight to Khayt, with its print time and grams, and shows your queue in a tab. It pairs on your own network, on Mac, Windows and Linux, and never sees a customer.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط لبرنامج OrcaSlicer: صدّر أو أرسل، فيصل الملف إلى صندوقك</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-03:/blog/khayt-for-orcaslicer/ar</id>
+    <published>2026-12-03T12:00:00Z</published>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">إضافة لبرنامج OrcaSlicer ترسل اللوح الذي تصدّره أو ترسله مباشرة إلى خيط، مع مدة الطباعة والغرامات، وتعرض قائمة طلباتك في تبويب. تقترن عبر شبكتك أنت، على ماك وويندوز ولينكس، ولا ترى أي عميل أبداً.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Khayt 4.11: one job page, costs counted once</title>
@@ -106,7 +346,7 @@
     <published>2026-09-14T12:00:00Z</published>
     <updated>2026-09-14T12:00:00Z</updated>
     <category term="ماك"/>
-    <summary type="text">ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف &quot;ألفا&quot; لدفتر مطبعة، ولماذا لن يختفي تطبيق ويندوز ولينكس.</summary>
+    <summary type="text">ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف &quot;ألفا&quot; لدفتر ورشة، ولماذا لن يختفي تطبيق ويندوز ولينكس.</summary>
   </entry>
 
   <entry xml:lang="en">

@@ -3,10 +3,10 @@
      app's payment links name https://khaytapp.com/success (lib/main/payment-links.js
      in the app repo). Before this page existed that customer, having just
      dealt with money, landed on "page not found". See scripts/pages.js. -->
-<html lang="en" data-lang-auto>
+<html lang="en" data-lang-auto data-langs>
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-xCZ4l7iwcv7pO6z1ROXju2CVCX9lTdBK13AZEOajCDM=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-54mb1TxzEvw2vF3IQJXWtdY30R2KdVUexzcEoSfde5I=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=3100119cd9">
+<link rel="stylesheet" href="/styles.css?v=9092fb2314">
 </head>
 <body class="page">
 
@@ -31,7 +31,21 @@
   data-page-title-en="Payment complete — Khayt"
   data-page-title-ar="اكتمل الدفع — خيط"
   data-page-desc-en="Your payment went through. The shop that sent you the payment link will see it confirmed by the payment provider."
-  data-page-desc-ar="تمّ الدفع. وسترى المطبعة التي أرسلت إليك رابط الدفع تأكيده من مزوّد الدفع."></span>
+  data-page-desc-ar="تمّ الدفع. وسترى الورشة التي أرسلت إليك رابط الدفع تأكيده من مزوّد الدفع."
+  data-page-title-de="Zahlung abgeschlossen — Khayt"
+  data-page-desc-de="Ihre Zahlung ist eingegangen. Die Werkstatt, die Ihnen den Zahlungslink geschickt hat, sieht die Bestätigung des Zahlungsanbieters."
+  data-page-title-es="Pago completado — Khayt"
+  data-page-desc-es="Tu pago se ha realizado. El taller que te envió el enlace de pago verá la confirmación del proveedor de pagos."
+  data-page-title-fr="Paiement effectué — Khayt"
+  data-page-desc-fr="Votre paiement est passé. L’atelier qui vous a envoyé le lien de paiement verra la confirmation du prestataire de paiement."
+  data-page-title-ja="支払い完了 — Khayt"
+  data-page-desc-ja="お支払いが完了しました。支払いリンクを送った工房には、決済事業者からの確認が届きます。"
+  data-page-title-pt-br="Pagamento concluído — Khayt"
+  data-page-desc-pt-br="Seu pagamento foi concluído. A oficina que enviou o link de pagamento verá a confirmação do provedor de pagamento."
+  data-page-title-tr="Ödeme tamamlandı — Khayt"
+  data-page-desc-tr="Ödemeniz gerçekleşti. Size ödeme bağlantısını gönderen atölye, ödeme sağlayıcısının onayını görecek."
+  data-page-title-zh="付款完成 — Khayt"
+  data-page-desc-zh="你的付款已完成。发送付款链接给你的工作室会看到支付服务商的确认。"></span>
 
 <!-- Absolute paths, like 404.html: the payment provider may append its own
      path or query, and a relative href would follow it. -->
@@ -39,17 +53,16 @@
   <div class="nav-in">
     <a href="/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/#screens" data-i18n="nav.screens">Screens</a>
-      <a href="/#modes" data-i18n="nav.modes">Modes</a>
       <a href="/#features" data-i18n="nav.features">Features</a>
-      <a href="/#languages" data-i18n="nav.languages">Languages</a>
-      <a href="/services.html" data-i18n="nav.services">Services</a>
+      <a href="/#platforms" data-i18n="nav.platforms">Platforms</a>
+      <a href="/cloud/" data-i18n="nav.services">Pricing</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">Help</summary><div class="nav-menu-list"><a href="/help/" data-i18n="nav.center">Help centre</a><a href="/beta-thanks/" data-i18n="nav.thanks">Beta thank-you</a></div></details>
       <a href="/blog/" data-i18n="nav.blog">Blog</a>
       <a href="/#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
-      <button class="lang-toggle" id="navLang"><span aria-hidden="true">🌐</span> <span class="sr-only">Switch language to </span><span lang="ar">العربية</span></button>
+      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only"><span data-i18n="a11y.language">Language</span>: </span><span lang="en">English</span></summary><ul class="lang-menu-list"><li><a href="?lang=en" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="?lang=ar" hreflang="ar" lang="ar">العربية</a></li><li><a href="?lang=de" hreflang="de" lang="de">Deutsch</a></li><li><a href="?lang=es" hreflang="es" lang="es">Español</a></li><li><a href="?lang=fr" hreflang="fr" lang="fr">Français</a></li><li><a href="?lang=ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="?lang=pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="?lang=tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="?lang=zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details>
       <a href="/#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm" data-i18n="nav.download">Download</span></a>
       <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
     </div>
@@ -80,19 +93,64 @@
 
 <script>
 window.PAGE_STRINGS = {
-  'pay.about': { en: 'This page belongs to Khayt, the software the shop uses to run its orders. Khayt does not take, hold or see payments — the payment itself is between you, the shop and the payment provider.',
-               ar: 'هذه الصفحة تابعة لخيط، البرنامج الذي تدير به المطبعة طلباتها. وخيط لا يتسلّم المدفوعات ولا يحتفظ بها ولا يطّلع عليها — فالدفع نفسه بينك وبين المطبعة ومزوّد الدفع.' },
-  'pay.close': { en: 'You can close this page.',
-               ar: 'يمكنك إغلاق هذه الصفحة.' },
-  'pay.eyebrow': { en: 'Payment complete',
-                 ar: 'اكتمل الدفع' },
-  'pay.h1': { en: 'Your payment went through',
-            ar: 'تمّ الدفع بنجاح' },
-  'pay.lede': { en: 'Thank you. The shop that sent you the payment link will see it confirmed by the payment provider, and will be in touch about your order.',
-              ar: 'شكراً لك. سترى المطبعة التي أرسلت إليك رابط الدفع تأكيده من مزوّد الدفع، وستتواصل معك بشأن طلبك.' }
+  'pay.about': {
+    'en': 'This page belongs to Khayt, the software the shop uses to run its orders. Khayt does not take, hold or see payments — the payment itself is between you, the shop and the payment provider.',
+    'ar': 'هذه الصفحة تابعة لخيط، البرنامج الذي تدير به الورشة طلباتها. وخيط لا يتسلّم المدفوعات ولا يحتفظ بها ولا يطّلع عليها — فالدفع نفسه بينك وبين الورشة ومزوّد الدفع.',
+    'de': 'Diese Seite gehört zu Khayt, der Software, mit der die Werkstatt ihre Aufträge verwaltet. Khayt nimmt keine Zahlungen entgegen, verwahrt sie nicht und sieht sie nicht — die Zahlung selbst ist eine Sache zwischen Ihnen, der Werkstatt und dem Zahlungsanbieter.',
+    'es': 'Esta página pertenece a Khayt, el software con el que el taller gestiona sus pedidos. Khayt no cobra, no guarda ni ve los pagos: el pago es cosa tuya, del taller y del proveedor de pagos.',
+    'fr': 'Cette page appartient à Khayt, le logiciel avec lequel l’atelier gère ses commandes. Khayt n’encaisse pas, ne détient pas et ne voit pas les paiements — le paiement lui-même se fait entre vous, l’atelier et le prestataire de paiement.',
+    'ja': 'このページは、工房が注文の管理に使っているソフトウェアKhaytのものです。Khaytは支払いを受け取らず、預からず、見ることもありません。支払いそのものは、お客様、工房、決済事業者の間で行われます。',
+    'pt-br': 'Esta página pertence ao Khayt, o software que a oficina usa para gerenciar os pedidos. O Khayt não recebe, não guarda e não vê pagamentos — o pagamento em si é entre você, a oficina e o provedor de pagamento.',
+    'tr': 'Bu sayfa, atölyenin siparişlerini yönettiği yazılım olan Khayt’a aittir. Khayt ödemeleri almaz, tutmaz ve görmez — ödemenin kendisi sizinle atölye ve ödeme sağlayıcısı arasındadır.',
+    'zh': '本页面属于 Khayt，即工作室用来管理订单的软件。Khayt 不收取、不持有、也看不到付款——付款本身是你、工作室和支付服务商之间的事。'
+  },
+  'pay.close': {
+    'en': 'You can close this page.',
+    'ar': 'يمكنك إغلاق هذه الصفحة.',
+    'de': 'Sie können diese Seite schließen.',
+    'es': 'Puedes cerrar esta página.',
+    'fr': 'Vous pouvez fermer cette page.',
+    'ja': 'このページは閉じてかまいません。',
+    'pt-br': 'Você pode fechar esta página.',
+    'tr': 'Bu sayfayı kapatabilirsiniz.',
+    'zh': '你可以关闭此页面。'
+  },
+  'pay.eyebrow': {
+    'en': 'Payment complete',
+    'ar': 'اكتمل الدفع',
+    'de': 'Zahlung abgeschlossen',
+    'es': 'Pago completado',
+    'fr': 'Paiement effectué',
+    'ja': '支払い完了',
+    'pt-br': 'Pagamento concluído',
+    'tr': 'Ödeme tamamlandı',
+    'zh': '付款完成'
+  },
+  'pay.h1': {
+    'en': 'Your payment went through',
+    'ar': 'تمّ الدفع بنجاح',
+    'de': 'Ihre Zahlung ist eingegangen',
+    'es': 'Tu pago se ha realizado',
+    'fr': 'Votre paiement est passé',
+    'ja': 'お支払いが完了しました',
+    'pt-br': 'Seu pagamento foi concluído',
+    'tr': 'Ödemeniz gerçekleşti',
+    'zh': '你的付款已完成'
+  },
+  'pay.lede': {
+    'en': 'Thank you. The shop that sent you the payment link will see it confirmed by the payment provider, and will be in touch about your order.',
+    'ar': 'شكراً لك. سترى الورشة التي أرسلت إليك رابط الدفع تأكيده من مزوّد الدفع، وستتواصل معك بشأن طلبك.',
+    'de': 'Vielen Dank. Die Werkstatt, die Ihnen den Zahlungslink geschickt hat, sieht die Bestätigung des Zahlungsanbieters und meldet sich wegen Ihres Auftrags.',
+    'es': 'Gracias. El taller que te envió el enlace de pago verá la confirmación del proveedor de pagos y se pondrá en contacto contigo sobre tu pedido.',
+    'fr': 'Merci. L’atelier qui vous a envoyé le lien de paiement verra la confirmation du prestataire de paiement et vous recontactera au sujet de votre commande.',
+    'ja': 'ありがとうございます。支払いリンクを送った工房には決済事業者からの確認が届き、ご注文について工房から連絡があります。',
+    'pt-br': 'Obrigado. A oficina que enviou o link de pagamento verá a confirmação do provedor de pagamento e entrará em contato sobre seu pedido.',
+    'tr': 'Teşekkürler. Size ödeme bağlantısını gönderen atölye, ödeme sağlayıcısının onayını görecek ve siparişiniz hakkında sizinle iletişime geçecek.',
+    'zh': '谢谢。发送付款链接给你的工作室会看到支付服务商的确认，并会就你的订单与你联系。'
+  }
 };
 </script>
-<script src="/site.js?v=caf5b6281c"></script>
+<script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

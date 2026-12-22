@@ -2,9 +2,8 @@
 /* ============================================================
    Write a WebP beside every screenshot PNG.
    ------------------------------------------------------------
-   The site ships one set of screenshots per app (screenshots/mac/,
-   desktop/ and iphone/, see PLATS in app.js), each in English and Arabic,
-   all PNG. Every gallery tab is a fresh network fetch of one of them.
+   The site ships its screenshots (screenshots/mac/, site/, help/ and the
+   rest), each in English and Arabic, all PNG.
 
    Quality is 0.92, chosen by looking rather than by reputation: the four
    qualities were rendered side by side at 2x over the densest text in the
@@ -18,7 +17,7 @@
      node scripts/make-webp.js           # only files with no WebP yet
      node scripts/make-webp.js --force   # re-encode everything
 
-   Narrower copies, for srcset. The hero and the gallery are 2160px captures,
+   Narrower copies, for srcset. The hero and the gallery were 2160px captures,
    and a phone drew them at ~350 CSS px: it downloaded six times the pixels
    it could show, and the hero is the page's largest paint. So every
    screenshot also gets a WebP at each of WIDTHS that is
@@ -26,8 +25,8 @@
    pages and app.js offer them with srcset + sizes.
 
    The downscale is the canvas's own, at imageSmoothingQuality 'high'. The
-   widths are listed again in app.js (SHOT_WIDTHS), which builds the gallery's
-   srcset; check-site.js fails if the two lists differ, if a variant is
+   widths are listed again in app.js (SHOT_WIDTHS), which builds the home
+   page's srcsets; check-site.js fails if the two lists differ, if a variant is
    missing, stale, or not the width its name says.
 
    Chrome is the encoder: canvas.toDataURL('image/webp', q). macOS ships no

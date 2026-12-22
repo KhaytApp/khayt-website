@@ -16,10 +16,15 @@ value being synced is the palette, type and spacing.
   from the site's own `styles.css`. **`styles.css` is the source of truth** —
   never hand-edit the generated file. `cfg.buildCmd` runs the extractor, so a
   re-sync picks up token changes automatically.
-- The extractor reads the `:root` and `body.deep` blocks by locating
-  `"<selector> {"` and the next `"\n}"`. If either block is renamed or
-  reformatted in `styles.css`, the extractor throws with the selector name
-  rather than emitting a silently-empty file.
+- The extractor finds the token blocks by what they hold: the `:root` block and the
+  `body.deep` block that declare `--ink`. (It used to take the first `:root {`; dark mode
+  put a three-line `:root { color-scheme … }` first, and the script then wrote a file with
+  almost every token missing, unnoticed.) Each `light-dark(LIGHT, DARK)` is resolved, so the
+  file states a light `:root`, a dark set inside `@media (prefers-color-scheme: dark)`, and
+  `body.deep`.
+- `node --test .design-sync/test-extract-tokens.mjs` checks the output against `styles.css`,
+  token by token, and against its hand-written fallback values. `scripts/check-site.js` runs
+  it, so a stale or broken token file fails CI.
 
 - **The DS package lives under `.design-sync/`, not at the repo root, on purpose.**
   This repo is served by GitHub Pages straight from the root, so a top-level

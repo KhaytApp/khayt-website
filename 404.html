@@ -3,13 +3,14 @@
      link — a renamed post, a typo, an old URL someone bookmarked — landed on
      GitHub's own grey 404, which does not look like this site and offers no
      way back into it. -->
-<html lang="en">
+<html lang="en" data-lang-auto data-langs>
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-4JxEShnWGZ/u7KFDFMD8ExyaAl5Vpc1gtDOJiyn1mvI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-ijDKfkMWkmEhvklDfdYhOV91kxS6bD411bYNn3iQbgI=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
+<script src="/spool-link.js?v=7bb2e325b5"></script>
 <title>Page not found — Khayt</title>
 <meta name="description" content="That page is not here. The download, the screens, the blog and the online services all are.">
 <meta name="robots" content="noindex">
@@ -21,7 +22,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=3100119cd9">
+<link rel="stylesheet" href="/styles.css?v=9092fb2314">
 </head>
 <body class="page">
 
@@ -31,7 +32,21 @@
   data-page-title-en="Page not found — Khayt"
   data-page-title-ar="الصفحة غير موجودة — خيط"
   data-page-desc-en="That page is not here. The download, the screens, the blog and the online services all are."
-  data-page-desc-ar="هذه الصفحة ليست هنا. أمّا التحميل والشاشات والمدوّنة والخدمات السحابية فكلها موجودة."></span>
+  data-page-desc-ar="هذه الصفحة ليست هنا. أمّا التحميل والشاشات والمدوّنة والخدمات السحابية فكلها موجودة."
+  data-page-title-de="Seite nicht gefunden — Khayt"
+  data-page-desc-de="Diese Seite gibt es hier nicht. Download, Ansichten, Blog und Online-Dienste schon."
+  data-page-title-es="Página no encontrada — Khayt"
+  data-page-desc-es="Esta página no está aquí. La descarga, las pantallas, el blog y los servicios en línea, sí."
+  data-page-title-fr="Page introuvable — Khayt"
+  data-page-desc-fr="Cette page n’est pas ici. Le téléchargement, les écrans, le blog et les services en ligne, si."
+  data-page-title-ja="ページが見つかりません — Khayt"
+  data-page-desc-ja="このページはここにありません。ダウンロード、画面、ブログ、オンラインサービスはあります。"
+  data-page-title-pt-br="Página não encontrada — Khayt"
+  data-page-desc-pt-br="Esta página não está aqui. O download, as telas, o blog e os serviços online estão."
+  data-page-title-tr="Sayfa bulunamadı — Khayt"
+  data-page-desc-tr="Bu sayfa burada değil. İndirme, ekranlar, blog ve çevrimiçi hizmetler burada."
+  data-page-title-zh="找不到页面 — Khayt"
+  data-page-desc-zh="这个页面不在这里。下载、界面、博客和在线服务都在。"></span>
 
 <!-- Absolute paths throughout: this page is served for /anything/at/any/depth,
      so a relative href would resolve against a directory that does not exist. -->
@@ -39,17 +54,16 @@
   <div class="nav-in">
     <a href="/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/#screens" data-i18n="nav.screens">Screens</a>
-      <a href="/#modes" data-i18n="nav.modes">Modes</a>
       <a href="/#features" data-i18n="nav.features">Features</a>
-      <a href="/#languages" data-i18n="nav.languages">Languages</a>
-      <a href="/services.html" data-i18n="nav.services">Services</a>
+      <a href="/#platforms" data-i18n="nav.platforms">Platforms</a>
+      <a href="/cloud/" data-i18n="nav.services">Pricing</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">Help</summary><div class="nav-menu-list"><a href="/help/" data-i18n="nav.center">Help centre</a><a href="/beta-thanks/" data-i18n="nav.thanks">Beta thank-you</a></div></details>
       <a href="/blog/" data-i18n="nav.blog">Blog</a>
       <a href="/#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
-      <button class="lang-toggle" id="navLang"><span aria-hidden="true">🌐</span> <span class="sr-only">Switch language to </span><span lang="ar">العربية</span></button>
+      <details class="lang-menu"><summary class="lang-toggle"><span aria-hidden="true">🌐</span> <span class="sr-only"><span data-i18n="a11y.language">Language</span>: </span><span lang="en">English</span></summary><ul class="lang-menu-list"><li><a href="?lang=en" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="?lang=ar" hreflang="ar" lang="ar">العربية</a></li><li><a href="?lang=de" hreflang="de" lang="de">Deutsch</a></li><li><a href="?lang=es" hreflang="es" lang="es">Español</a></li><li><a href="?lang=fr" hreflang="fr" lang="fr">Français</a></li><li><a href="?lang=ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="?lang=pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="?lang=tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="?lang=zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details>
       <a href="/#download" class="btn btn-accent" aria-label="Download" data-i18n-aria="nav.download"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span class="hide-sm" data-i18n="nav.download">Download</span></a>
       <button class="nav-burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
     </div>
@@ -69,7 +83,7 @@
         <span class="nf-t" data-i18n="nf.dl">Download Khayt</span>
         <span class="nf-d" data-i18n="nf.dl.d">macOS, Windows and Linux. Free, no account.</span>
       </a>
-      <a class="nf-card" href="/#screens">
+      <a class="nf-card" href="/#features">
         <span class="nf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
         <span class="nf-t" data-i18n="nf.screens">Every screen</span>
         <span class="nf-d" data-i18n="nf.screens.d">The real app, in any of its eight designs.</span>
@@ -79,7 +93,7 @@
         <span class="nf-t" data-i18n="nf.blog">The blog</span>
         <span class="nf-d" data-i18n="nf.blog.d">What changed in each release, and why.</span>
       </a>
-      <a class="nf-card" href="/services.html">
+      <a class="nf-card" href="/cloud/">
         <span class="nf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1 0-8 5 5 0 0 1 9.6-1.3A3.5 3.5 0 0 1 18 18z"/></svg></span>
         <span class="nf-t" data-i18n="nf.services">Online services</span>
         <span class="nf-d" data-i18n="nf.services.d">The opt-in cloud, and what each part sends.</span>
@@ -102,23 +116,141 @@
 
 <script>
 window.PAGE_STRINGS = {
-  'nf.eyebrow':    { en: '404', ar: '٤٠٤' },
-  'nf.h1':         { en: 'That page is not here', ar: 'هذه الصفحة ليست هنا' },
-  'nf.lede':       { en: 'The link may be old, or the address may have a typo in it. Everything below is where it has always been.',
-                     ar: 'قد يكون الرابط قديماً، أو في العنوان خطأ مطبعي. وكل ما في الأسفل حيث كان دائماً.' },
-  'nf.dl':         { en: 'Download Khayt', ar: 'حمّل خيط' },
-  'nf.dl.d':       { en: 'macOS, Windows and Linux. Free, no account.', ar: 'لماك وويندوز ولينكس. مجاناً، بلا حساب.' },
-  'nf.screens':    { en: 'Every screen', ar: 'كل الشاشات' },
-  'nf.screens.d':  { en: 'The real app, in any of its eight designs.', ar: 'التطبيق الحقيقي، بأيٍّ من تصاميمه الثمانية.' },
-  'nf.blog':       { en: 'The blog', ar: 'المدوّنة' },
-  'nf.blog.d':     { en: 'What changed in each release, and why.', ar: 'ما الذي تغيّر في كل إصدار، ولماذا.' },
-  'nf.services':   { en: 'Online services', ar: 'الخدمات السحابية' },
-  'nf.services.d': { en: 'The opt-in cloud, and what each part sends.', ar: 'السحابة الاختيارية، وما يُرسله كل جزء منها.' },
-  'nf.note':       { en: 'If you followed a link from somewhere on this site, that is a bug worth reporting on GitHub.',
-                     ar: 'إن كنت قد وصلت من رابط داخل هذا الموقع، فذلك خلل يستحق الإبلاغ عنه على GitHub.' }
+  'nf.eyebrow': {
+    'en': '404',
+    'ar': '٤٠٤',
+    'de': '404',
+    'es': '404',
+    'fr': '404',
+    'ja': '404',
+    'pt-br': '404',
+    'tr': '404',
+    'zh': '404'
+  },
+  'nf.h1': {
+    'en': 'That page is not here',
+    'ar': 'هذه الصفحة ليست هنا',
+    'de': 'Diese Seite gibt es hier nicht',
+    'es': 'Esta página no está aquí',
+    'fr': 'Cette page n’est pas ici',
+    'ja': 'このページはここにありません',
+    'pt-br': 'Esta página não está aqui',
+    'tr': 'Bu sayfa burada değil',
+    'zh': '这个页面不在这里'
+  },
+  'nf.lede': {
+    'en': 'The link may be old, or the address may have a typo in it. Everything below is where it has always been.',
+    'ar': 'قد يكون الرابط قديماً، أو في العنوان خطأ مطبعي. وكل ما في الأسفل حيث كان دائماً.',
+    'de': 'Der Link ist vielleicht alt, oder in der Adresse steckt ein Tippfehler. Alles unten ist da, wo es immer war.',
+    'es': 'Puede que el enlace sea antiguo o que la dirección tenga una errata. Todo lo de abajo sigue donde siempre ha estado.',
+    'fr': 'Le lien est peut-être ancien, ou l’adresse contient une faute de frappe. Tout ce qui suit est là où il a toujours été.',
+    'ja': 'リンクが古いか、アドレスに入力ミスがあるのかもしれません。下のものはすべて、いつもの場所にあります。',
+    'pt-br': 'O link pode ser antigo, ou o endereço pode ter um erro de digitação. Tudo abaixo está onde sempre esteve.',
+    'tr': 'Bağlantı eski olabilir ya da adreste bir yazım hatası olabilir. Aşağıdaki her şey her zamanki yerinde.',
+    'zh': '链接可能已过时，或者地址里有拼写错误。下面的内容都还在原来的位置。'
+  },
+  'nf.dl': {
+    'en': 'Download Khayt',
+    'ar': 'حمّل خيط',
+    'de': 'Khayt herunterladen',
+    'es': 'Descargar Khayt',
+    'fr': 'Télécharger Khayt',
+    'ja': 'Khaytをダウンロード',
+    'pt-br': 'Baixar o Khayt',
+    'tr': 'Khayt’ı indirin',
+    'zh': '下载 Khayt'
+  },
+  'nf.dl.d': {
+    'en': 'macOS, Windows and Linux. Free, no account.',
+    'ar': 'لماك وويندوز ولينكس. مجاناً، بلا حساب.',
+    'de': 'macOS, Windows und Linux. Kostenlos, ohne Konto.',
+    'es': 'macOS, Windows y Linux. Gratis, sin cuenta.',
+    'fr': 'macOS, Windows et Linux. Gratuit, sans compte.',
+    'ja': 'macOS、Windows、Linux。無料、アカウント不要。',
+    'pt-br': 'macOS, Windows e Linux. Grátis, sem conta.',
+    'tr': 'macOS, Windows ve Linux. Ücretsiz, hesap gerekmez.',
+    'zh': 'macOS、Windows 和 Linux。免费，无需账户。'
+  },
+  'nf.screens': {
+    'en': 'Every screen',
+    'ar': 'كل الشاشات',
+    'de': 'Alle Ansichten',
+    'es': 'Todas las pantallas',
+    'fr': 'Tous les écrans',
+    'ja': 'すべての画面',
+    'pt-br': 'Todas as telas',
+    'tr': 'Tüm ekranlar',
+    'zh': '所有界面'
+  },
+  'nf.screens.d': {
+    'en': 'The real app, in any of its eight designs.',
+    'ar': 'التطبيق الحقيقي، بأيٍّ من تصاميمه الثمانية.',
+    'de': 'Die echte App, in jedem ihrer acht Designs.',
+    'es': 'La app real, en cualquiera de sus ocho diseños.',
+    'fr': 'La vraie app, dans n’importe lequel de ses huit thèmes.',
+    'ja': '本物のアプリを、8つのデザインのどれでも。',
+    'pt-br': 'O app de verdade, em qualquer um dos seus oito designs.',
+    'tr': 'Gerçek uygulama, sekiz tasarımından herhangi biriyle.',
+    'zh': '真实的应用，八种设计任选。'
+  },
+  'nf.blog': {
+    'en': 'The blog',
+    'ar': 'المدوّنة',
+    'de': 'Der Blog',
+    'es': 'El blog',
+    'fr': 'Le blog',
+    'ja': 'ブログ',
+    'pt-br': 'O blog',
+    'tr': 'Blog',
+    'zh': '博客'
+  },
+  'nf.blog.d': {
+    'en': 'What changed in each release, and why.',
+    'ar': 'ما الذي تغيّر في كل إصدار، ولماذا.',
+    'de': 'Was sich in jeder Version geändert hat, und warum.',
+    'es': 'Qué cambió en cada versión y por qué.',
+    'fr': 'Ce qui a changé dans chaque version, et pourquoi.',
+    'ja': 'リリースごとに何が変わったのか、そしてその理由。',
+    'pt-br': 'O que mudou em cada versão, e por quê.',
+    'tr': 'Her sürümde neyin değiştiği ve nedeni.',
+    'zh': '每个版本改了什么，以及为什么。'
+  },
+  'nf.services': {
+    'en': 'Online services',
+    'ar': 'الخدمات السحابية',
+    'de': 'Online-Dienste',
+    'es': 'Servicios en línea',
+    'fr': 'Services en ligne',
+    'ja': 'オンラインサービス',
+    'pt-br': 'Serviços online',
+    'tr': 'Çevrimiçi hizmetler',
+    'zh': '在线服务'
+  },
+  'nf.services.d': {
+    'en': 'The opt-in cloud, and what each part sends.',
+    'ar': 'السحابة الاختيارية، وما يُرسله كل جزء منها.',
+    'de': 'Die optionale Cloud, und was jeder Teil sendet.',
+    'es': 'La nube opcional, y qué envía cada parte.',
+    'fr': 'Le cloud facultatif, et ce que chaque partie envoie.',
+    'ja': '任意で使うクラウドと、それぞれが送信する内容。',
+    'pt-br': 'A nuvem opcional, e o que cada parte envia.',
+    'tr': 'İsteğe bağlı bulut ve her parçasının ne gönderdiği.',
+    'zh': '可选的云服务，以及每个部分会发送什么。'
+  },
+  'nf.note': {
+    'en': 'If you followed a link from somewhere on this site, that is a bug worth reporting on GitHub.',
+    'ar': 'إن كنت قد وصلت من رابط داخل هذا الموقع، فذلك خلل يستحق الإبلاغ عنه على GitHub.',
+    'de': 'Wenn Sie einem Link von irgendwo auf dieser Website gefolgt sind, ist das ein Fehler, den Sie auf GitHub melden sollten.',
+    'es': 'Si llegaste desde un enlace de este mismo sitio, es un error que vale la pena reportar en GitHub.',
+    'fr': 'Si vous avez suivi un lien depuis ce site, c’est un bug qui mérite d’être signalé sur GitHub.',
+    'ja': 'このサイト内のリンクからたどり着いた場合は、GitHubで報告していただく価値のある不具合です。',
+    'pt-br': 'Se você chegou por um link deste site, é um bug que vale a pena relatar no GitHub.',
+    'tr': 'Bu sitedeki bir bağlantıdan geldiyseniz, bu GitHub’da bildirilmeye değer bir hatadır.',
+    'zh': '如果你是从本站某处的链接过来的，那是一个值得在 GitHub 上报告的错误。'
+  }
 };
 </script>
-<script src="/site.js?v=caf5b6281c"></script>
+<script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

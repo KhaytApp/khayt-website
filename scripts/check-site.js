@@ -45,7 +45,7 @@ check('JavaScript parses', () => {
     'blog/posts.js', 'scripts/prerender.js', 'scripts/check-site.js',
     'scripts/check-links.js', 'scripts/pages.js', 'scripts/stamp-posts.js',
     'scripts/stamp-sitemap.js', 'scripts/make-feed.js', 'scripts/new-post.js',
-    'scripts/make-webp.js', 'scripts/make-fonts.js', 'scripts/make-releases.js', 'scripts/sync-static-text.js', 'scripts/make-ar.js', 'scripts/make-ar-pages.js', 'scripts/csp.js', 'scripts/color-scheme.js', 'scripts/stamp-assets.js', 'scripts/check-freshness.js'];
+    'scripts/make-webp.js', 'scripts/make-fonts.js', 'scripts/make-releases.js', 'scripts/sync-static-text.js', 'scripts/make-ar.js', 'scripts/make-ar-pages.js', 'scripts/make-connectors.js', 'scripts/csp.js', 'scripts/color-scheme.js', 'scripts/stamp-assets.js', 'scripts/check-freshness.js'];
   for (const f of files) execFileSync(process.execPath, ['--check', f]);
   return files.length + ' files';
 });
@@ -105,13 +105,13 @@ check('ar/index.html is generated from index.html and app.js', () => {
   return 'in sync';
 });
 
-check('services.html is rendered from data.js and services.js', () => {
+check('cloud/index.html is rendered from data.js and services.js', () => {
   // The plan cards, the service cards and the "what each one sends" table
   // were empty elements until services.js ran, so a crawler saw a pricing
   // page with no prices. They are prerendered from the same functions the
   // browser calls; stale, the two disagree and the page reflows on load.
   try {
-    execFileSync(process.execPath, ['scripts/prerender.js', '--check', 'services.html'], { stdio: 'pipe' });
+    execFileSync(process.execPath, ['scripts/prerender.js', '--check', 'cloud/index.html'], { stdio: 'pipe' });
   } catch (e) {
     throw new Error('stale. Run `node scripts/prerender.js` and commit the result.');
   }
@@ -129,6 +129,18 @@ check('The Arabic sub-pages under ar/ are generated from the English ones', () =
     throw new Error(String(e.stderr || e.message).trim());
   }
   return pages.AR_SOURCES().length + ' copies in sync';
+});
+
+check('The landing pages are built from their text, in every language', () => {
+  // scripts/make-landing.js writes each landing page once per language, and
+  // their sitemap entries with all nine alternates. Edit landing-text*.js
+  // without re-running it and the pages say something else.
+  try {
+    execFileSync(process.execPath, ['scripts/make-landing.js', '--check'], { stdio: 'pipe' });
+  } catch (e) {
+    throw new Error(String(e.stderr || e.message).trim());
+  }
+  return 'current, sitemap entries included';
 });
 
 check('Every page carries a current Content-Security-Policy', () => {
@@ -389,6 +401,13 @@ check('Sitemap lists every page', () => {
     .map(p => p === 'index.html' ? '' : p.replace(/(^|\/)index\.html$/, '$1'));
   const missing = want.filter(w => !listed.has(w));
   if (missing.length) throw new Error('not listed: ' + missing.join(', '));
+  // Each entry names its English and Arabic URL and the x-default, the same
+  // three every page's <head> declares; the x-default was missing here for
+  // months while the pages had it.
+  const noAlt = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+    .filter(m => ['en', 'ar', 'x-default'].some(l => !m[1].includes(`hreflang="${l}"`)))
+    .map(m => (m[1].match(/<loc>([^<]*)/) || [])[1]);
+  if (noAlt.length) throw new Error('missing an en, ar or x-default alternate: ' + noAlt.join(', '));
   return listed.size + ' URLs';
 });
 
@@ -466,9 +485,9 @@ function navTarget(page, href) {
   t = t.replace(/^\.\//, '');
   if (t === '' || t === '.') t = 'index.html';
   if (t.endsWith('/')) t += 'index.html';
-  // ar/ is the site in Arabic: "/ar/#screens" is the same destination as
-  // the English page's "#screens", and "/ar/blog/" as "../blog/".
-  if (t.startsWith('ar/')) t = t.slice(3);
+  // Each language's copy is the same destination: "/de/#screens" is the
+  // English page's "#screens", and "/ar/blog/" is "../blog/".
+  t = pages.localeOf(t).en;
   return t;
 }
 
@@ -515,6 +534,17 @@ check('Policy sections are numbered and cross-referenced correctly', () => {
   return checked + ' sections, ' + refs + ' checked cross-reference(s)';
 });
 
+check('The plugin download on /connectors/ matches the signed list', () => {
+  // The file name, size and SHA-256 on the page are never typed: they come
+  // from the plugin's row in connectors/index.json. A page that disagrees
+  // with the list would send people to check a file against the wrong hash.
+  try {
+    return execFileSync(process.execPath, ['scripts/make-connectors.js', '--check'], { stdio: 'pipe' }).toString().trim().replace(/^.*\(/, '').replace(/\)$/, '');
+  } catch (e) {
+    throw new Error('stale. Run `node scripts/make-connectors.js`, then `node scripts/make-ar-pages.js`, and commit the result.');
+  }
+});
+
 check('Every page carries the same nav', () => {
   // Two failures at once, both of which happened. index.html drifted to nine
   // links while every other page had seven, so the site had two navigations.
@@ -523,7 +553,10 @@ check('Every page carries the same nav', () => {
   // fine. A count is the cheap half of that guard; the layout half needs a
   // browser, and the CSS comment above .nav-burger records the measurement.
   const navs = {};
-  for (const p of pages()) {
+  // The old /services.html URLs are redirects to /cloud/ that show nothing
+  // (scripts/make-redirects.js), so they carry no nav to compare.
+  const shown = pages().filter(p => !pages.REDIRECTS.includes(p));
+  for (const p of shown) {
     const html = fs.readFileSync(p, 'utf8');
     const nav = html.split('id="navLinks"')[1];
     if (!nav) throw new Error(p + ' has no nav');
@@ -544,7 +577,7 @@ check('Every page carries the same nav', () => {
   const count = shapes[0].split(' ').length;
   // Nothing outside the nav's own seven destinations may claim to be current:
   // a page not in the nav marking one of them highlights the wrong thing.
-  const wrong = pages().filter(p => {
+  const wrong = shown.filter(p => {
     const nav = fs.readFileSync(p, 'utf8').split('id="navLinks"')[1].split('</nav>')[0];
     const m = nav.match(/<a href="([^"]*)"[^>]*aria-current="page"/);
     if (!m) return false;
@@ -554,6 +587,23 @@ check('Every page carries the same nav', () => {
   // Seven is what was measured to fit down to 901px. Eight has not been.
   if (count > 7) throw new Error(count + ' nav links — only seven have been measured to fit; re-measure before adding another');
   return count + ' links, identical everywhere';
+});
+
+// In right-to-left text a menu path reads from the right, so the arrow to the
+// next step is ←. ▸ is not mirrored and points back at the parent there: the
+// help centre's Arabic said «الإعدادات ▸ عام» in 60 places (Dec 2026). The
+// generator refuses it too; this catches a page edited by hand. The help pages,
+// the privacy policy and the terms, where menu paths are named.
+// The rule: Khayt-proposals/arabic-review-dec6/arabic-path-separators.md.
+check('Arabic help and policy text writes menu paths with ←, not ▸', () => {
+  const bad = [];
+  for (const p of pages().filter(f => /^(ar\/)?(help|privacy|terms)\//.test(f))) {
+    for (const run of fs.readFileSync(p, 'utf8').split(/<[^>]+>/)) {
+      if (/[؀-ۿ]/.test(run) && run.includes('▸')) bad.push(p + ': ' + run.trim().slice(0, 70));
+    }
+  }
+  if (bad.length) throw new Error(bad.length + ' Arabic text run(s) with ▸ — use ←:\n' + bad.slice(0, 12).join('\n'));
+  return 'none';
 });
 
 check('Images carry intrinsic dimensions', () => {
@@ -635,12 +685,12 @@ function webpWidth(file) {
 }
 
 check('Every narrower screenshot copy exists, is current and is the width it says', () => {
-  // The hero and gallery offer 640/1080/1600px copies through srcset, and a
+  // The hero and the screenshots offer 640/1080/1600px copies through srcset, and a
   // phone picks one by the number in its name. A missing copy is a broken
   // image on exactly the devices nobody tests on; a stale one is last month's
   // screen; and a copy whose real width is not its descriptor makes the
   // browser pick the wrong one and scale it. make-webp.js writes them, so its
-  // width list and app.js's (which builds the gallery's srcset) must agree.
+  // width list and app.js's (which builds the home page's srcsets) must agree.
   const listOf = (file, re) => {
     const m = fs.readFileSync(file, 'utf8').match(re);
     if (!m) throw new Error('could not find the width list in ' + file);
@@ -651,11 +701,11 @@ check('Every narrower screenshot copy exists, is current and is the width it say
   if (made !== offered) throw new Error(`make-webp.js writes ${made} but app.js offers ${offered}`);
   const widths = made.split(',').map(Number);
 
-  // app.js describes each app's captures by PLATS[p].w/h, because it cannot
-  // measure a file before choosing it. Hold every gallery PNG to them.
+  // app.js describes the Mac app's captures by CAPTURES.mac.w/h, because it
+  // cannot measure a file before naming it. Hold every PNG in that folder to them.
   const plats = [...fs.readFileSync('app.js', 'utf8').matchAll(/(\w+):\s*\{ dir: '([^']+)', w: (\d+), h: (\d+)/g)]
     .map(m => ({ name: m[1], dir: m[2], w: Number(m[3]), h: Number(m[4]) }));
-  if (plats.length < 3) throw new Error('could not read PLATS from app.js');
+  if (!plats.some(p => p.dir === 'screenshots/mac/')) throw new Error('could not read CAPTURES from app.js');
 
   const bad = [];
   let n = 0;
@@ -669,7 +719,7 @@ check('Every narrower screenshot copy exists, is current and is the width it say
       for (const p of plats) {
         if (!rel.startsWith(p.dir) || !/-(en|ar)\.png$/.test(e.name) || /^demo-/.test(e.name)) continue;
         const h = png.readUInt32BE(20);
-        if (w !== p.w || h !== p.h) bad.push(`${rel} is ${w}x${h} but app.js PLATS.${p.name} says ${p.w}x${p.h}`);
+        if (w !== p.w || h !== p.h) bad.push(`${rel} is ${w}x${h} but app.js CAPTURES.${p.name} says ${p.w}x${p.h}`);
       }
       for (const v of widths) {
         if (v >= w) continue;
@@ -779,6 +829,22 @@ check('releases.json is a usable release list', () => {
   return releases.length + ' releases, newest stable ' + stable.tag;
 });
 
+check('The design-token file round-trips styles.css', () => {
+  // .design-sync/package/styles/khayt.css is generated from styles.css for the
+  // design system. Its extractor once wrote a file with most tokens missing
+  // and nothing noticed, so its tests run here: every token, light and dark,
+  // against the stylesheet and against its hand-written fallback values.
+  try {
+    execFileSync(process.execPath, ['--test', '.design-sync/test-extract-tokens.mjs'], { stdio: 'pipe' });
+  } catch (e) {
+    const out = String(e.stdout || '') + String(e.stderr || '');
+    const why = (out.match(/AssertionError[^\n]*\n?[^\n]*/) || [''])[0].replace(/\s+/g, ' ').trim();
+    throw new Error('node --test .design-sync/test-extract-tokens.mjs failed' + (why ? ': ' + why : '') +
+      '\nIf styles.css changed, run `node .design-sync/extract-tokens.mjs` and commit the result.');
+  }
+  return 'light, dark and deep';
+});
+
 check('Focus and reduced-motion rules exist', () => {
   // There were none in 45KB of CSS: keyboard users got the UA default outline
   // on custom dark buttons, and nineteen transitions ran regardless.
@@ -815,26 +881,44 @@ check('robots.txt still lets crawlers in', () => {
   return 'crawlable, sitemap declared';
 });
 
-check('Every page can be linked in Arabic', () => {
+check('Every page is in each language it must be, and names them all', () => {
   // Arabic used to be a localStorage flag with no URL, so it could not be
   // shared or indexed. Then it was ?lang=ar — the same file, whose canonical
   // is the English URL, so search engines folded it into the English page.
   // Every page has a real Arabic copy at /ar/<same path> now, and both halves
   // of each pair name both: en, ar, and x-default = en.
+  //
+  // Since 11 Dec 2026 (Turki) the site is in every language the app speaks:
+  // a page ships in all nine, each copy at /<locale>/<same path>, and every
+  // copy names every other one. Only the pages in pages.EN_AR_BACKLOG (not yet
+  // translated) and pages.EN_AR_LEGAL (privacy and terms, waiting on Turki)
+  // may be English and Arabic alone; any other page missing a language fails.
   const bad = [];
+  const all = new Set(pages());
+  let nine = 0;
   // 404.html is excluded: it is noindex, so it has no canonical to alternate.
   for (const p of pages().filter(f => !pages.NOINDEX.has(f))) {
     const html = fs.readFileSync(p, 'utf8');
-    const en = p.startsWith('ar/') ? p.slice(3) : p;
-    if (!fs.existsSync('ar/' + en)) { bad.push(p + ': no Arabic copy at ar/' + en); continue; }
-    const want = { en: publicUrl(en), ar: publicUrl('ar/' + en), 'x-default': publicUrl(en) };
+    const { en } = pages.localeOf(p);
+    const pair = pages.EN_AR_BACKLOG.has(en) || pages.EN_AR_LEGAL.has(en);
+    const need = pages.LOCALES.filter(l => !pair || l.code === 'en' || l.code === 'ar');
+    if (!pair && p === en) nine++;
+    const fileIn = code => (code === 'en' ? '' : code + '/') + en;
+    for (const l of need) {
+      if (!fs.existsSync(fileIn(l.code)) || !all.has(fileIn(l.code))) { if (p === en) bad.push(`${en}: no ${l.hreflang} copy at ${fileIn(l.code)}`); continue; }
+    }
+    const want = Object.fromEntries(need.map(l => [l.hreflang, publicUrl(fileIn(l.code))]));
+    want['x-default'] = publicUrl(en);
     for (const [l, url] of Object.entries(want)) {
       const got = [...html.matchAll(new RegExp('<link rel="alternate" hreflang="' + l + '" href="([^"]*)">', 'g'))].map(m => m[1]);
       if (got.length !== 1 || got[0] !== url) bad.push(`${p}: hreflang="${l}" is ${got.join(', ') || 'missing'}, should be ${url}`);
     }
+    // And nothing extra: a hreflang for a language this page is not in.
+    const declared = [...html.matchAll(/<link rel="alternate" hreflang="([^"]*)"/g)].map(m => m[1]);
+    for (const d of declared) if (!(d in want)) bad.push(`${p}: declares hreflang="${d}", which this page is not in`);
   }
   if (bad.length) throw new Error(bad.join('\n'));
-  return 'every pair declared both ways';
+  return `${nine} page(s) in all ${pages.LOCALES.length} languages; ${pages.EN_AR_BACKLOG.size} still en + ar (backlog), ${pages.EN_AR_LEGAL.size} en + ar until approved`;
 });
 
 /* ---------- 7. What search engines and share cards read ---------- */
@@ -889,8 +973,9 @@ check('Titles and descriptions fit a search result, and are unique', () => {
   const bad = [];
   const seen = { title: new Map(), desc: new Map() };
   const len = s => [...s].length;
+  const CJK = { title: [8, 40], desc: [30, 100] };
   function take(p, kind, lang, value) {
-    const [lo, hi] = LIMIT[kind];
+    const [lo, hi] = (lang === 'ja' || lang === 'zh' ? CJK : LIMIT)[kind];
     const n = len(value);
     if (n < lo || n > hi) bad.push(`${p}: ${lang} ${kind} is ${n} characters (want ${lo}-${hi}): ${value}`);
     const key = lang + ' ' + kind + ' ' + value;
@@ -910,8 +995,12 @@ check('Titles and descriptions fit a search result, and are unique', () => {
       if (attr('desc-ar') !== decode(desc[1])) bad.push(`${p}: the meta description is not data-page-desc-ar`);
       continue;
     }
-    take(p, 'title', 'en', decode(title[1]));
-    take(p, 'desc', 'en', decode(desc[1]));
+    // A one-language-per-URL page (the landing pages) is held to its own
+    // language's limits: Chinese and Japanese fit about half as many
+    // characters in a result as Latin script.
+    const code = pages.localeOf(p).code;
+    take(p, 'title', code, decode(title[1]));
+    take(p, 'desc', code, decode(desc[1]));
     if (attr('title-en') !== null || attr('desc-en') !== null) {
       if (attr('title-en') !== decode(title[1])) bad.push(`${p}: data-page-title-en differs from <title>`);
       if (attr('desc-en') !== decode(desc[1])) bad.push(`${p}: data-page-desc-en differs from the meta description`);

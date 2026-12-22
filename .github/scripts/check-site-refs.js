@@ -12,8 +12,8 @@
        <base>-<en|ar>.png plus the .webp srcset copies;
    in every .css: url(...);
    in sitemap.xml, blog/feed.xml and mac/appcast.xml: khaytapp.com URLs;
-   and the files app.js builds at runtime: the gallery (PLATS), the hero
-   frame and video, releases.json and mac/appcast.xml.
+   and the files app.js builds at runtime: the hero still, releases.json
+   and mac/appcast.xml.
 
      node .github/scripts/check-site-refs.js _site
    ============================================================ */
@@ -51,6 +51,18 @@ function resolves(p) {
   if (have.has(p)) return true;
   if (!path.posix.extname(p)) return have.has(p + '.html') || have.has(p + '/index.html');
   return false;
+}
+
+// Width of a PNG in the site, from its IHDR chunk; 0 if it is not there.
+function pngWidth(url, baseDir) {
+  const rel = url.startsWith('/') ? url.slice(1) : path.posix.normalize(path.posix.join(baseDir, url));
+  try {
+    const fd = fs.openSync(path.join(SITE, rel), 'r');
+    const buf = Buffer.alloc(24);
+    fs.readSync(fd, buf, 0, 24, 0);
+    fs.closeSync(fd);
+    return buf.readUInt32BE(16);
+  } catch (e) { return 0; }
 }
 
 // url as written on page `from` (a site path), with base directory `baseDir`.
@@ -117,7 +129,9 @@ for (const f of all.filter(f => f.endsWith('.html'))) {
       for (const lang of LANGS) {
         check(b + '-' + lang + '.png', f + ' [' + a + ']', baseDir);
         check(b + '-' + lang + '.webp', f + ' [' + a + ']', baseDir);
-        for (const w of widths) check(b + '-' + lang + '-' + w + 'w.webp', f + ' [' + a + ']', baseDir);
+        // make-webp.js writes no copy at or above the capture's own width.
+        const full = pngWidth(b + '-' + lang + '.png', baseDir);
+        for (const w of widths) if (!full || w < full) check(b + '-' + lang + '-' + w + 'w.webp', f + ' [' + a + ']', baseDir);
       }
     }
   }
@@ -136,42 +150,24 @@ for (const f of all.filter(f => f.endsWith('.css'))) {
 for (const f of ['sitemap.xml', 'blog/feed.xml', 'mac/appcast.xml']) {
   if (!have.has(f)) { miss(f, '(required feed)'); continue; }
   const xml = fs.readFileSync(path.join(SITE, f), 'utf8');
-  for (const m of xml.matchAll(new RegExp('https?://(?:www\\.)?' + HOST.replace('.', '\\.') + '(/[^"\'<\\s]*)?', 'gi'))) {
-    check(m[0], f, '');
+  // A feed's notes are prose: a URL there can sit in `code`, (brackets) or end a
+  // sentence, so stop at a backtick or a closing bracket and drop trailing punctuation.
+  for (const m of xml.matchAll(new RegExp('https?://(?:www\\.)?' + HOST.replace('.', '\\.') + '(/[^"\'<\\s`)\\]]*)?', 'gi'))) {
+    check(m[0].replace(/[.,;:!?]+$/, ''), f, '');
   }
 }
 
 // ---- What app.js builds at runtime -----------------------------------------
 const RUNTIME = ['releases.json', 'mac/appcast.xml', 'CNAME', '404.html', 'robots.txt'];
 for (const lang of LANGS) {
-  RUNTIME.push('video/mac-demo-' + lang + '.mp4', 'screenshots/mac/demo-' + lang + '.png',
-    'screenshots/mac/demo-' + lang + '.webp');
-  for (const w of [640, 1080, 1600]) RUNTIME.push('screenshots/mac/demo-' + lang + '-' + w + 'w.webp');
-}
-const warnings = [];
-if (have.has('app.js')) {
-  // var PLATS = { mac: { dir: '...', w: 2160, ..., keys: [...] }, ... };
-  const js = fs.readFileSync(path.join(SITE, 'app.js'), 'utf8');
-  const block = (js.match(/var PLATS = \{([\s\S]*?)\n\s*\};/) || [])[1];
-  const plats = block ? [...block.matchAll(/dir:\s*'([^']+)',\s*w:\s*(\d+)[\s\S]*?keys:\s*\[([^\]]*)\]/g)] : [];
-  if (!plats.length) {
-    warnings.push('could not read PLATS from app.js — the gallery paths were not checked');
-  }
-  for (const [, dir, w, keyList] of plats) {
-    const keys = [...keyList.matchAll(/'([^']+)'/g)].map(k => k[1]);
-    for (const key of keys) {
-      for (const lang of LANGS) {
-        const b = dir + key + '-' + lang;
-        RUNTIME.push(b + '.png', b + '.webp');
-        for (const sw of [640, 1080, 1600]) if (sw < Number(w)) RUNTIME.push(b + '-' + sw + 'w.webp');
-      }
-    }
-  }
+  // The hero still is a 1280px capture (SITE_SHOTS in app.js), so no 1600w copy.
+  RUNTIME.push('screenshots/site/home-hero-' + lang + '.png',
+    'screenshots/site/home-hero-' + lang + '.webp');
+  for (const w of [640, 1080]) RUNTIME.push('screenshots/site/home-hero-' + lang + '-' + w + 'w.webp');
 }
 for (const f of RUNTIME) { checked++; if (!have.has(f)) miss(f, 'app.js / runtime'); }
 
 // ----------------------------------------------------------------------------
-for (const w of warnings) console.log('::warning::' + w);
 if (missing.size) {
   console.error('check-site-refs: ' + missing.size + ' referenced file(s) missing from ' +
     path.basename(SITE) + '/:');

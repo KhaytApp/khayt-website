@@ -17,11 +17,11 @@
   // hold the account with, or the customer you sent a link to.
   var SENDS = [
     {
-      what: { en: 'Your shop’s data, encrypted on your machine first', ar: 'بيانات مطبعتك، مشفّرة على جهازك أولاً' },
+      what: { en: 'Your shop’s data, encrypted on your machine first', ar: 'بيانات ورشتك، مشفّرة على جهازك أولاً' },
       to:   { en: 'The sync server — which only ever holds ciphertext', ar: 'خادم المزامنة — ولا يحمل إلا نصاً مشفّراً' }
     },
     {
-      what: { en: 'The same encrypted shop data, shared with the staff you invite', ar: 'نفس بيانات المطبعة المشفّرة، مشتركة مع من تدعوهم' },
+      what: { en: 'The same encrypted shop data, shared with the staff you invite', ar: 'نفس بيانات الورشة المشفّرة، مشتركة مع من تدعوهم' },
       to:   { en: 'The sync server, and the people you gave a role to', ar: 'خادم المزامنة، ومن منحتهم دوراً' }
     },
     {
@@ -41,7 +41,7 @@
       to:   { en: 'Twilio, the WhatsApp Cloud API, Unifonic or your own webhook — your account, your choice', ar: 'Twilio أو WhatsApp Cloud API أو Unifonic أو ويب هوك خاص بك — حسابك واختيارك' }
     },
     {
-      what: { en: 'The question you typed and the shop figures needed to answer it', ar: 'السؤال الذي كتبته وأرقام المطبعة اللازمة للإجابة' },
+      what: { en: 'The question you typed and the shop figures needed to answer it', ar: 'السؤال الذي كتبته وأرقام الورشة اللازمة للإجابة' },
       to:   { en: 'The AI provider whose key you entered — the key itself stays on your machine', ar: 'مزوّد الذكاء الاصطناعي الذي أدخلت مفتاحه — والمفتاح نفسه يبقى على جهازك' }
     },
     {
@@ -55,23 +55,62 @@
   ];
 
   window.PAGE_STRINGS = {
+    'sv.free': { en: 'The app is free, and always will be. Nothing is charged today either: every Cloud plan is free while the Cloud is in beta.', ar: 'التطبيق مجاني، وسيبقى كذلك. ولا يُحصَّل شيء اليوم أيضاً: كل خطط السحابة مجانية ما دامت تجريبية.' },
+    'sv.what.eyebrow': { en: 'What it does', ar: 'ما تقدّمه' },
+    'sv.what.h2': { en: 'What you get when you switch it on', ar: 'ما تحصل عليه حين تشغّلها' },
+    'sv.c1.t': { en: 'Sync between computers', ar: 'المزامنة بين الحواسيب' },
+    'sv.c1.d': { en: 'Your shop’s book on more than one computer, end-to-end encrypted. The server only ever holds data it cannot read.', ar: 'دفتر ورشتك على أكثر من حاسوب، مشفّراً من طرف إلى طرف. لا يحمل الخادم إلا بيانات لا يستطيع قراءتها.' },
+    'sv.c1.go': { en: 'How sync works', ar: 'كيف تعمل المزامنة' },
+    'sv.c2.t': { en: 'Your phone, away from the shop', ar: 'هاتفك بعيداً عن الورشة' },
+    'sv.c2.d': { en: 'Changes you make on the road reach the Mac through the cloud. See your printers and pause, resume or stop a print from anywhere, while the Mac is on.', ar: 'تصل تغييراتك وأنت خارج الورشة إلى الماك عبر السحابة. وترى طابعاتك وتوقف الطباعة مؤقتاً أو تستأنفها أو تلغيها من أي مكان، ما دام الماك يعمل.' },
+    'sv.c2.go': { en: 'What works away', ar: 'ما يعمل بعيداً عن الورشة' },
+    'sv.c3.t': { en: 'Your team', ar: 'فريقك' },
+    'sv.c3.d': { en: 'Invite staff as manager, operator or viewer. Everyone works on the same shop, and the app enforces what each role can do.', ar: 'ادعُ موظفيك بدور مدير أو مشغّل أو مشاهد. يعمل الجميع على الورشة نفسها، ويفرض التطبيق ما يستطيعه كل دور.' },
+    'sv.c3.go': { en: 'Team accounts', ar: 'حسابات الفريق' },
+    'sv.c4.t': { en: 'A copy off the computer', ar: 'نسخة خارج الحاسوب' },
+    'sv.c4.d': { en: 'An encrypted copy of your book leaves every night, to Google Drive, a folder or a storage bucket. Free with an account.', ar: 'نسخة مشفّرة من دفترك تغادر الحاسوب كل ليلة، إلى Google Drive أو مجلد أو حاوية تخزين. مجانية مع الحساب.' },
+    'sv.c4.go': { en: 'Backups', ar: 'النسخ الاحتياطي' },
+    'sv.c5.t': { en: 'Pages for your customers', ar: 'صفحات لعملائك' },
+    'sv.c5.d': { en: 'A storefront, a tracking link for each order, and reviews, so customers can see their order without calling you.', ar: 'متجر، ورابط تتبّع لكل طلب، وتقييمات، فيرى العميل طلبه دون أن يتصل بك.' },
+    'sv.c5.go': { en: 'Order tracking', ar: 'تتبّع الطلبات' },
+    'sv.soon': { en: 'Coming soon', ar: 'قريبًا' },
+    'sv.c6.t': { en: 'Your printers’ cameras, from anywhere', ar: 'كاميرات طابعاتك من أي مكان' },
+    'sv.c6.d': { en: 'Watch a printer from your iPhone, through Khayt Cloud. Today the camera needs the shop’s Wi-Fi.', ar: 'شاهد الطابعة من الآيفون عبر سحابة خيط. أما اليوم فالكاميرا تحتاج إلى شبكة الورشة.' },
+    'sv.faq.eyebrow': { en: 'Questions', ar: 'أسئلة' },
+    'sv.faq.h2': { en: 'Common questions', ar: 'أسئلة شائعة' },
+    'sv.faq.q1': { en: 'Is Khayt free?', ar: 'هل خيط مجاني؟' },
+    'sv.faq.a1': { en: 'Yes. The app is free, with every feature, and needs no account. Only the hosted Khayt Cloud has paid plans, and none of them is charged during the beta.', ar: 'نعم. التطبيق مجاني بكل مزاياه ولا يحتاج حساباً. الخطط المدفوعة لسحابة خيط المستضافة وحدها، ولا يُحصَّل أيٌّ منها أثناء التجربة.' },
+    'sv.faq.q2': { en: 'Do I need Khayt Cloud?', ar: 'هل أحتاج سحابة خيط؟' },
+    'sv.faq.a2': { en: 'No. Without it Khayt runs on your computer, offline, with nothing to sign up for. Turn the Cloud on only for the part you want.', ar: 'لا. من دونها يعمل خيط على حاسوبك دون اتصال، ودون أي تسجيل. شغّل من السحابة الجزء الذي تريده فقط.' },
+    'sv.faq.q3': { en: 'Am I being charged now?', ar: 'هل أدفع شيئاً الآن؟' },
+    'sv.faq.a3': { en: 'No. Every plan is free while the Cloud is in beta. The prices are published now so nobody finds one later.', ar: 'لا. كل الخطط مجانية ما دامت السحابة تجريبية. ونُشرت الأسعار الآن كي لا يفاجأ بها أحد لاحقاً.' },
+    'sv.faq.q4': { en: 'What does a free account include?', ar: 'ماذا يشمل الحساب المجاني؟' },
+    'sv.faq.a4': { en: 'Encrypted sync and the nightly off-site backup.', ar: 'المزامنة المشفّرة والنسخة الاحتياطية الليلية خارج الحاسوب.' },
+    'sv.faq.q5': { en: 'Can Khayt read my synced shop?', ar: 'هل يستطيع خيط قراءة ورشتي المتزامنة؟' },
+    'sv.faq.a5': { en: 'No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. On Windows and Linux, the recovery key you saved at sign-up lets you choose a new one.', ar: 'لا. تُشفَّر على جهازك بعبارة مرور لا تغادره أبداً، فلا يستطيع خيط إعادة تعيينها نيابةً عنك. وعلى ويندوز ولينكس، يتيح لك مفتاح الاسترداد الذي حفظته عند التسجيل اختيار عبارة جديدة.' },
+    'sv.faq.q6': { en: 'Can I watch my printer’s camera from away?', ar: 'هل أشاهد كاميرا الطابعة وأنا بعيد عن الورشة؟' },
+    'sv.faq.a6': { en: 'Not yet. The camera needs your phone on the shop’s Wi-Fi with the Mac. Away from the shop you can see your printers and pause, resume or stop a print.', ar: 'ليس بعد. تحتاج الكاميرا أن يكون هاتفك على شبكة الورشة مع الماك. وبعيداً عن الورشة ترى طابعاتك وتوقف الطباعة مؤقتاً أو تستأنفها أو تلغيها.' },
+    'sv.faq.q7': { en: 'What happens if I turn it off?', ar: 'ماذا يحدث إن أوقفتها؟' },
+    'sv.faq.a7': { en: 'Khayt goes back to working offline. Your book stays on your computer.', ar: 'يعود خيط إلى العمل دون اتصال، ويبقى دفترك على حاسوبك.' },
+    'sv.faq.q8': { en: 'Which currency am I charged in?', ar: 'بأي عملة أدفع؟' },
+    'sv.faq.a8': { en: 'Riyals. Dollar prices are the riyal price ÷ 3.75, rounded up, before VAT.', ar: 'بالريال. أسعار الدولار هي سعر الريال مقسوماً على 3.75 ومقرّباً للأعلى، قبل ضريبة القيمة المضافة.' },
     'sv.plans.eyebrow': { en: 'Plans', ar: 'الخطط' },
     'sv.plans.h2': { en: 'The prices are real. Nobody is being charged yet.', ar: 'الأسعار حقيقية. ولا أحد يُحاسَب بعد.' },
     'sv.plans.sub': { en: 'The desktop app is free forever and always will be — it is the hosted service, and only the hosted service, that Khayt charges for. Those prices are published now so nobody discovers one later, having built their shop on the assumption there wasn’t one.',
-                      ar: 'تطبيق سطح المكتب مجاني للأبد وسيبقى كذلك — فالخدمة المستضافة، وهي وحدها، ما يتقاضى خيط مقابلها. وهذه الأسعار تُنشر الآن كي لا يكتشفها أحد لاحقاً بعد أن يكون قد بنى مطبعته على افتراض أنها غير موجودة.' },
+                      ar: 'تطبيق سطح المكتب مجاني للأبد وسيبقى كذلك — فالخدمة المستضافة، وهي وحدها، ما يتقاضى خيط مقابلها. وهذه الأسعار تُنشر الآن كي لا يكتشفها أحد لاحقاً بعد أن يكون قد بنى ورشته على افتراض أنها غير موجودة.' },
     'sv.plans.monthly': { en: 'Monthly', ar: 'شهري' },
     'sv.plans.annual': { en: 'Annual', ar: 'سنوي' },
-    'sv.plans.perMonth': { en: 'per shop / month', ar: 'لكل مطبعة / شهرياً' },
-    'sv.plans.perYear': { en: 'per shop / year', ar: 'لكل مطبعة / سنوياً' },
+    'sv.plans.perMonth': { en: 'per shop / month', ar: 'لكل ورشة / شهرياً' },
+    'sv.plans.perYear': { en: 'per shop / year', ar: 'لكل ورشة / سنوياً' },
     'sv.plans.forever': { en: 'forever', ar: 'للأبد' },
     'sv.plans.freeNow': { en: 'Free forever — no account needed', ar: 'مجاني للأبد — بلا حساب' },
     'sv.plans.betaNow': { en: 'Free during beta — nothing is being charged', ar: 'مجاني أثناء التجربة — لا يُحصَّل شيء' },
-    'sv.plans.featured': { en: 'Most shops', ar: 'أغلب المطابع' },
+    'sv.plans.featured': { en: 'Most shops', ar: 'أغلب الورش' },
     'sv.plans.soon': { en: 'Not built yet', ar: 'لم يُبنَ بعد' },
     'sv.plans.fees': { en: 'Selling files (Creator and Studio): Khayt takes 0% commission. Buyers pay at your own Stripe, Lemon Squeezy or Gumroad checkout and the money goes to you; only that provider’s own fees apply. For comparison, as each site states it, checked on 6 November 2026: Cults3D pays designers 80% of the price before VAT; Printables Store takes a 20% fee; MakerWorld takes 10% of commercial-licence memberships, plus PayPal’s fees, and sells no single paid models. They can change these at any time.',
                        ar: 'بيع الملفات (المبدع والاستوديو): لا يأخذ خيط أي عمولة (0%). يدفع المشتري في صفحة الدفع الخاصة بك لدى Stripe أو Lemon Squeezy أو Gumroad ويصلك المال؛ ولا تنطبق إلا رسوم ذلك المزوّد نفسه. وللمقارنة، كما يذكر كل موقع، بتاريخ 6 نوفمبر 2026: يدفع Cults3D للمصمّمين 80% من السعر قبل الضريبة، ويأخذ متجر Printables رسماً قدره 20%، ويأخذ MakerWorld ‏10% من اشتراكات الترخيص التجاري إضافةً إلى رسوم PayPal، ولا يبيع نماذج مدفوعة منفردة. ويمكنهم تغيير ذلك في أي وقت.' },
-    'sv.plans.peg': { en: 'Prices are before VAT. VAT is added at checkout only where Khayt has to charge it, by your billing country; Khayt is not registered for VAT anywhere today, so none is added. Dollar prices are the riyal price ÷ 3.75, rounded up.',
-                      ar: 'الأسعار قبل ضريبة القيمة المضافة. وتُضاف الضريبة عند الدفع فقط حيث يلزم خيطاً تحصيلها، بحسب دولة الفوترة لديك؛ وخيط غير مسجّل فيها في أي دولة اليوم، فلا يُضاف شيء. وسعر الدولار هو سعر الريال ÷ 3.75، مقرّباً إلى الأعلى.' },
+    'sv.plans.peg': { en: 'Prices are before VAT. VAT is added at checkout only where Khayt has to charge it, by your billing country; Khayt is not registered for VAT anywhere today, so none is added. Monthly dollar prices are the riyal price ÷ 3.75, rounded up, and the annual dollar price is ten times that. You are charged in riyals.',
+                      ar: 'الأسعار قبل ضريبة القيمة المضافة. وتُضاف الضريبة عند الدفع فقط حيث يلزم خيطاً تحصيلها، بحسب دولة الفوترة لديك؛ وخيط غير مسجّل فيها في أي دولة اليوم، فلا يُضاف شيء. وسعر الدولار الشهري هو سعر الريال ÷ 3.75، مقرّباً إلى الأعلى، وسعر الدولار السنوي عشرة أضعافه. والتحصيل بالريال.' },
 
     'sv.list.count': { en: '{n} of 9 on', ar: '{n} من 9 مُشغَّلة' },
     'sv.list.allOn': { en: 'Switch everything on', ar: 'شغّل كل شيء' },
@@ -82,13 +121,12 @@
     'sv.status.r4': { en: 'Cloud billing — off, free during beta', ar: 'فوترة السحابة — متوقفة، مجانية أثناء التجربة' },
 
     'sv.eyebrow': { en: 'Opt-in · Beta', ar: 'اختياري · تجريبي' },
-    'sv.h1':      { en: 'Online services', ar: 'الخدمات السحابية' },
-    'sv.lede':    { en: 'Khayt is a desktop app that works with no account, no server and no internet. On top of that there is an optional, end-to-end-encrypted cloud. This page is what it is, what each part of it sends, and how to switch any of it off.',
-                    ar: 'خيط تطبيق سطح مكتب يعمل بلا حساب ولا خادم ولا إنترنت. وفوق ذلك توجد سحابة اختيارية مشفّرة من طرف إلى طرف. هذه الصفحة تشرح ما هي، وما يُرسله كل جزء منها، وكيف تُطفئ أيّاً منها.' },
+    'sv.h1': { en: 'Khayt Cloud', ar: 'سحابة خيط' },
+    'sv.lede': { en: 'Khayt is free: the whole app, every feature, with no account. Khayt Cloud is the optional part on top. It syncs your shop between computers, keeps your phone working away from the shop, brings in your team, and keeps a copy of your book off the computer.', ar: 'تطبيق خيط مجاني: التطبيق كاملاً، بكل مزاياه، ودون حساب. وسحابة خيط هي الجزء الاختياري فوقه: تزامن ورشتك بين الحواسيب، وتُبقي هاتفك يعمل بعيداً عن الورشة، وتضمّ فريقك، وتحفظ نسخة من دفترك خارج الحاسوب.' },
 
     'sv.promise.t': { en: 'Off is the default, not a fallback', ar: 'الإيقاف هو الأصل، لا البديل' },
-    'sv.promise.d': { en: 'Every service below ships switched off. A shop that never turns one on gets the whole app — queue, quoting, invoicing, inventory, analytics — running on its own machine, with no account to create and nothing leaving the building. Turning a service off again returns the app to exactly that.',
-                      ar: 'كل خدمة أدناه تأتي معطّلة. والمطبعة التي لا تشغّل أياً منها تحصل على التطبيق كاملاً — القائمة والتسعير والفوترة والمخزون والتحليلات — يعمل على جهازها، بلا حساب يُنشأ وبلا شيء يغادر المكان. وإطفاء خدمة يعيد التطبيق إلى هذا بالضبط.' },
+    'sv.promise.d': { en: 'Every service below ships switched off. A shop that never turns one on gets the whole app — jobs, quoting, invoicing, inventory, reports — running on its own machine, with no account to create and none of its records leaving the building. Turning a service off again returns the app to exactly that. The app still checks for updates and sends one anonymous install count a day; “Make no internet calls”, in Settings ▸ General ▸ Internet use, stops those too.',
+                      ar: 'كل خدمة أدناه تأتي معطّلة. والورشة التي لا تشغّل أياً منها تحصل على التطبيق كاملاً — الطلبات والتسعير والفوترة والمخزون والتقارير — يعمل على جهازها، بلا حساب يُنشأ ودون أن يغادر المكانَ أيٌّ من سجلاتها. وإطفاء خدمة يعيد التطبيق إلى هذا بالضبط. ويظل التطبيق يتحقق من التحديثات ويرسل عدًّا مجهول الهوية للتثبيت مرة في اليوم؛ ويوقف «عدم إجراء أي اتصال بالإنترنت»، في الإعدادات ← «عام» ← «استخدام الإنترنت»، هذين أيضًا.' },
 
     'sv.list.eyebrow': { en: 'What’s on offer', ar: 'ما المتاح' },
     'sv.list.h2':  { en: 'Nine services, each on its own switch', ar: 'تسع خدمات، لكل منها مفتاحها' },
@@ -156,7 +194,13 @@
      publishing it is that nobody meets it as a surprise later. */
   V.plans = function (D, L, cycle, cur) {
     var annual = cycle === 'annual';
-    var sym = cur === 'SAR' ? 'SAR ' : '$';
+    // One way to write a riyal price in Arabic, the way the app and the
+    // invoice preview on the home page do: the figure, then «ر.س». English
+    // keeps "SAR 25".
+    var money = function (n) {
+      if (cur !== 'SAR') return esc('$' + n);
+      return L === 'ar' ? esc(n) + '<span class="cur">ر.س</span>' : esc('SAR ' + n);
+    };
     var html = '';
 
     for (var i = 0; i < D.plans.length; i++) {
@@ -184,7 +228,7 @@
       html += '<article class="' + cls + '">' +
         '<div class="plan-top"><h3>' + esc(p.label[L]) + '</h3>' + badge + '</div>' +
         '<p class="plan-tag">' + esc(p.tagline[L]) + '</p>' +
-        '<p class="plan-price"><span class="' + (strike ? 'amt struck' : 'amt') + '">' + esc(sym + amount) + '</span>' +
+        '<p class="plan-price"><span class="' + (strike ? 'amt struck' : 'amt') + '">' + money(amount) + '</span>' +
         '<span class="per">' + esc(period) + '</span></p>' +
         '<p class="plan-now' + (isFree ? ' free' : '') + '">' +
         esc(isFree ? str('sv.plans.freeNow', L) : str('sv.plans.betaNow', L)) + '</p>' +
@@ -243,6 +287,20 @@
   // The Arabic copy (make-ar-pages.js) starts in riyals; see curTouched below.
   V.INITIAL_AR = { cycle: 'monthly', cur: 'SAR' };
 
+  // A third language (/<code>/services.html, written by make-ar-pages.js): the
+  // { en, ar } pairs this file owns, and a way to give them that language from
+  // a map of English -> translation. /<code>/services-text.js puts the map on
+  // window before data.js; render.js does data.js's lists, this does ours.
+  V.pairs = function () { return [SENDS, BETA, window.PAGE_STRINGS]; };
+  V.localise = function (code, T) {
+    (function add(o) {
+      if (!o || typeof o !== 'object') return;
+      if (typeof o.en === 'string' && typeof o.ar === 'string') { o[code] = T[o.en] || o.en; return; }
+      for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) add(o[k]);
+    })(V.pairs());
+  };
+  if (window.KHAYT_T && window.KHAYT_T_LANG) V.localise(window.KHAYT_T_LANG, window.KHAYT_T);
+
   window.KHAYT_SERVICES = V;
 
   // In Node (prerender.js, make-ar-pages.js) the markup is all that is wanted.
@@ -256,7 +314,13 @@
   // are mostly Saudi shops, and the plans are priced in SAR at checkout.
   var curTouched = false;
 
-  function lang() { return document.documentElement.getAttribute('lang') === 'ar' ? 'ar' : 'en'; }
+  // The language copies (de, ja, …) are static: site.js never switches them,
+  // so their language is the one services-text.js named.
+  function lang() {
+    var root = document.documentElement;
+    if (root.getAttribute('lang') === 'ar') return 'ar';
+    return root.hasAttribute('data-static-lang') && window.KHAYT_T_LANG ? window.KHAYT_T_LANG : 'en';
+  }
 
   // Which service cards are showing their "this sends" panel. The switches are
   // a preview of the app's own switchboard and nothing more: this page has no

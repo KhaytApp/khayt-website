@@ -1,54 +1,99 @@
 {
  "releases": [
   {
+   "tag": "v4.16.0",
+   "name": "Khayt v4.16.0",
+   "date": "2026-12-21",
+   "prerelease": false,
+   "note": "Phone jobs get your next invoice number when they reach the shop's computer.",
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.16.0",
+   "assets": [
+    {
+     "name": "Khayt-4.16.0.AppImage",
+     "size": 175854284,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-4.16.0.AppImage"
+    },
+    {
+     "name": "Khayt-4.16.0.exe",
+     "size": 154391872,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-4.16.0.exe"
+    },
+    {
+     "name": "Khayt-Setup-4.16.0.exe",
+     "size": 154656610,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-Setup-4.16.0.exe"
+    },
+    {
+     "name": "Khayt-Setup-4.16.0.exe.blockmap",
+     "size": 162665,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-Setup-4.16.0.exe.blockmap"
+    },
+    {
+     "name": "khayt_4.16.0_amd64.deb",
+     "size": 141421760,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/khayt_4.16.0_amd64.deb"
+    },
+    {
+     "name": "latest-linux.yml",
+     "size": 518,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/latest-linux.yml"
+    },
+    {
+     "name": "latest-mac.yml",
+     "size": 543,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/latest-mac.yml"
+    },
+    {
+     "name": "latest.yml",
+     "size": 342,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/latest.yml"
+    },
+    {
+     "name": "release-gates.json",
+     "size": 115566,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/release-gates.json"
+    }
+   ]
+  },
+  {
+   "tag": "v4.15.0",
+   "name": "Khayt v4.15.0",
+   "date": "2026-12-19",
+   "prerelease": false,
+   "note": "Connectors wait on each computer until you confirm their first send.",
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.15.0"
+  },
+  {
+   "tag": "v4.14.0",
+   "name": "Khayt v4.14.0",
+   "date": "2026-12-09",
+   "prerelease": false,
+   "note": "Phones now pair with this computer by number only. - Phones already paired keep working. - A phone that still sends the owner PIN on every request has 7 days from this computer's first start of the local network after the update.",
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.14.0"
+  },
+  {
+   "tag": "v4.13.0",
+   "name": "Khayt v4.13.0",
+   "date": "2026-12-03",
+   "prerelease": false,
+   "note": "Khayt for OrcaSlicer works with the Windows and Linux app. - Connected apps is now always in the sidebar, under Production. - At the top of that screen is one switch, Accept files from slicers.",
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.13.0"
+  },
+  {
+   "tag": "v4.12.0",
+   "name": "Khayt v4.12.0",
+   "date": "2026-11-26",
+   "prerelease": false,
+   "note": "Windows/Linux: Settings ▸ General ▸ Internet use, the \"Make no internet calls\" switch.",
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.12.0"
+  },
+  {
    "tag": "v4.11.0",
    "name": "Khayt v4.11.0",
    "date": "2026-11-20",
    "prerelease": false,
    "note": "Update Khayt on every computer before you use product rates.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.11.0",
-   "assets": [
-    {
-     "name": "Khayt-4.11.0.AppImage",
-     "size": 174554289,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.11.0/Khayt-4.11.0.AppImage"
-    },
-    {
-     "name": "Khayt-4.11.0.exe",
-     "size": 153335051,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.11.0/Khayt-4.11.0.exe"
-    },
-    {
-     "name": "Khayt-Setup-4.11.0.exe",
-     "size": 153599801,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.11.0/Khayt-Setup-4.11.0.exe"
-    },
-    {
-     "name": "Khayt-Setup-4.11.0.exe.blockmap",
-     "size": 161359,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.11.0/Khayt-Setup-4.11.0.exe.blockmap"
-    },
-    {
-     "name": "khayt_4.11.0_amd64.deb",
-     "size": 140358000,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.11.0/khayt_4.11.0_amd64.deb"
-    },
-    {
-     "name": "latest-linux.yml",
-     "size": 518,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.11.0/latest-linux.yml"
-    },
-    {
-     "name": "latest-mac.yml",
-     "size": 543,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.11.0/latest-mac.yml"
-    },
-    {
-     "name": "latest.yml",
-     "size": 342,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.11.0/latest.yml"
-    }
-   ]
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.11.0"
   },
   {
    "tag": "v4.10.3",
@@ -241,46 +286,6 @@
    "prerelease": false,
    "note": "Desktop: a quote-form request's model file is saved with the quote before the request is deleted.",
    "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.32"
-  },
-  {
-   "tag": "v3.11.31",
-   "name": "Khayt v3.11.31",
-   "date": "2026-10-29",
-   "prerelease": false,
-   "note": "Desktop: the colour planner costs a print's time in hours, not minutes. \"Add to calculator\" in the multicolour planner passed the slicer's time in minutes where the calculator expects hours.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.31"
-  },
-  {
-   "tag": "v3.11.30",
-   "name": "Khayt v3.11.30",
-   "date": "2026-10-26",
-   "prerelease": false,
-   "note": "Desktop: models archived on the Mac leave the desktop library too.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.30"
-  },
-  {
-   "tag": "v3.11.29",
-   "name": "Khayt v3.11.29",
-   "date": "2026-10-25",
-   "prerelease": false,
-   "note": "Desktop: the Khayt Cloud plan picker says what happens to vault files over a smaller plan's limit. - It used to say \"Nothing is deleted\".",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.29"
-  },
-  {
-   "tag": "v3.11.28",
-   "name": "Khayt v3.11.28",
-   "date": "2026-10-24",
-   "prerelease": false,
-   "note": "WhatsApp Business campaigns now send a template Meta has approved, and only to customers who agreed to offers on WhatsApp.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.28"
-  },
-  {
-   "tag": "v3.11.27",
-   "name": "Khayt v3.11.27",
-   "date": "2026-10-23",
-   "prerelease": false,
-   "note": "The catalogue now counts each part's quantity in a product's cost.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.27"
   }
  ]
 }

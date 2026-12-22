@@ -16,6 +16,8 @@
    and let app.js write over it on load exactly as before. The browser's copy
    and this one come from render.js, so they are byte-identical and the page
    does not reflow; switching to Arabic replaces them the same as it always did.
+   (Those three sections left the home page with its redesign, #242; what
+   index.html still has rendered here is the FAQ's structured data.)
 
    blog/index.html had the same shape, worse: its post cards were the whole
    page, built from blog/posts.js after load, so its HTML linked to no post at
@@ -70,18 +72,7 @@ function dictEn(key, file = 'app.js') {
 const PAGES = {};
 
 PAGES['index.html'] = {
-  faqLd: () => RENDER.faqLd([1, 2, 3, 4, 5, 6].map(n => [dictEn('faq.q' + n), dictEn('faq.a' + n)]), 'en'),
-  featGrid: () => RENDER.features(DATA.features, 'en'),
-  flowSteps: () => RENDER.flow(DATA.flow, 'en'),
-  betaGrid: () => RENDER.cloud(DATA.cloud, 'en', dictEn('beta.pill')),
-  modesTable: () => RENDER.modesTable(DATA.modes, 'en', {
-    simple: dictEn('modes.sim.pill'),
-    professional: dictEn('modes.pro.pill'),
-    caption: dictEn('modes.cmp.caption'),
-    featcol: dictEn('modes.cmp.featcol'),
-    yes: dictEn('modes.cmp.yes'),
-    no: dictEn('modes.cmp.no')
-  })
+  faqLd: () => RENDER.faqLd([1, 2, 3].map(n => [dictEn('fq.q' + n), dictEn('fq.a' + n)]), 'en')
 };
 
 PAGES['blog/index.html'] = {
@@ -95,7 +86,7 @@ PAGES['blog/index.html'] = {
 // one sends" table, which were empty elements until services.js ran — so a
 // crawler saw a pricing page with no prices. services.js owns the markup and
 // exposes it as pure functions; this renders the state the page loads in.
-PAGES['services.html'] = {
+PAGES['cloud/index.html'] = {
   planGrid: () => SERVICES.plans(DATA, 'en', SERVICES.INITIAL.cycle, SERVICES.INITIAL.cur),
   svcGrid: () => SERVICES.services(DATA.cloud, 'en', {}),
   sendsBody: () => SERVICES.sends(DATA.cloud, 'en')
@@ -123,7 +114,7 @@ for (const p of only) {
   if (!PAGES[p]) { console.error(`prerender: ${p} is not a prerendered page (${Object.keys(PAGES).join(', ')})`); process.exit(2); }
 }
 
-const SOURCE_OF = { 'index.html': 'data.js', 'blog/index.html': 'blog/posts.js', 'services.html': 'data.js and services.js' };
+const SOURCE_OF = { 'index.html': 'app.js\'s FAQ', 'blog/index.html': 'blog/posts.js', 'cloud/index.html': 'data.js and services.js' };
 let stale = 0;
 for (const page of only.length ? only : Object.keys(PAGES)) {
   const file = path.join(ROOT, page);
@@ -139,11 +130,8 @@ for (const page of only.length ? only : Object.keys(PAGES)) {
     continue;
   }
   fs.writeFileSync(file, after);
-  console.log(page + ' rendered:', page === 'index.html' ? [
-    `${DATA.features.length} features`,
-    `${DATA.cloud.length} cloud services`,
-    `${DATA.modes.reduce((a, g) => a + g.rows.length, 0)} comparison rows`
-  ].join(', ') : page === 'services.html'
+  console.log(page + ' rendered:', page === 'index.html' ? 'the FAQ\'s structured data'
+    : page === 'cloud/index.html'
     ? `${DATA.plans.length} plans, ${DATA.cloud.length} services, ${DATA.cloud.length} table rows`
     : `${POSTS.length} post cards`);
 }

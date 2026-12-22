@@ -20,6 +20,210 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-16',
+    date: '2026-12-21',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.16: invoice numbers for jobs made on a phone',
+      ar: 'خيط 4.16: أرقام الفواتير لطلبات الهاتف'
+    },
+    d: {
+      en: 'Khayt 4.16 for Windows and Linux gives a job made on a paired iPhone its invoice number when it reaches the shop’s computer, works with the iPhone beta’s purchase orders, keeps three-decimal currencies to the fils, and sorts linked folders as the Mac does.',
+      ar: 'يمنح خيط 4.16 لويندوز ولينكس الطلبَ الذي يُنشأ على آيفون مقترن رقمَ فاتورته حين يصل إلى حاسوب الورشة، ويعمل مع أوامر الشراء في آيفون التجريبي، ويحفظ العملات ذات المنازل الثلاث حتى الفلس، ويفرز المجلدات المرتبطة كما يفعل ماك.'
+    },
+    m: {
+      en: 'Khayt 4.16 for Windows and Linux: invoice numbers for phone jobs, purchase orders from the iPhone beta, and money kept to the fils.',
+      ar: 'خيط 4.16 لويندوز ولينكس: أرقام الفواتير لطلبات الهاتف، وأوامر الشراء من آيفون التجريبي، والمبالغ حتى الفلس.'
+    }
+  },
+  {
+    slug: 'iphone-beta-2026-12-21',
+    date: '2026-12-21',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'iPhone beta: your team, Fail QC and the Mac’s words',
+      ar: 'آيفون التجريبي: فريقك، وتسجيل فشل الفحص، وكلمات ماك'
+    },
+    d: {
+      en: 'A new iPhone beta for everyone on TestFlight: Team in Settings, Fail QC, Cancel job, Delivered and Duplicate job, a new look and the Mac’s words. Four more parts work once the next Mac update is out.',
+      ar: 'نسخة تجريبية جديدة من تطبيق آيفون لكل المختبرين في TestFlight: «الفريق» في الإعدادات، و«تسجيل فشل الفحص»، وإلغاء الطلب و«تم التسليم» وتكرار الطلب، ومظهر جديد وكلمات ماك. وأربعة أجزاء أخرى تعمل مع تحديث ماك القادم.'
+    },
+    m: {
+      en: 'A new iPhone beta for everyone on TestFlight: Team, Fail QC, Cancel job, Delivered and Duplicate job, a new look and the Mac’s words.',
+      ar: 'نسخة تجريبية جديدة من تطبيق آيفون لكل المختبرين في TestFlight: الفريق، وتسجيل فشل الفحص، وإلغاء الطلب وتكراره، ومظهر جديد وكلمات ماك.'
+    }
+  },
+  {
+    slug: 'khayt-for-orcaslicer-0-2-3',
+    date: '2026-12-20',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt for OrcaSlicer 0.2.3: each file stays with its shop',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.3: كل ملف يبقى لمتجره'
+    },
+    d: {
+      en: 'When you pair the Khayt tab in OrcaSlicer again, a file still waiting to send no longer goes to the new pairing, and files sent before say they were sent under an earlier pairing.',
+      ar: 'حين تقرن تبويب خيط في OrcaSlicer من جديد، لا يذهب الملف الذي ما زال ينتظر الإرسال إلى الإقران الجديد، وتقول الملفات المرسلة قبله إنها أُرسلت في إقران سابق.'
+    },
+    m: {
+      en: 'Khayt for OrcaSlicer 0.2.3 sends a file only to the shop it was exported for, and marks files sent under an earlier pairing.',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.3 يرسل الملف إلى المتجر الذي صُدِّر له فقط، ويميّز الملفات المرسلة في إقران سابق.'
+    }
+  },
+  {
+    slug: 'mac-beta-47',
+    date: '2026-12-19',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Mac beta.47: cameras that keep up',
+      ar: 'ماك beta.47: كاميرات تواكب الطابعة'
+    },
+    d: {
+      en: 'Beta.47 of the Mac app: a printer’s camera fills its card again and refreshes at the printer’s own rate, a paired iPhone keeps it awake on Wi-Fi, and a paired phone can fail a job at QC.',
+      ar: 'النسخة beta.47 من تطبيق ماك: كاميرا الطابعة تملأ بطاقتها من جديد وتتحدّث بسرعة الطابعة نفسها، وآيفون المقترن يبقيها مستيقظة عبر Wi-Fi، ويستطيع الهاتف المقترن إفشال طلب في فحص الجودة.'
+    },
+    m: {
+      en: 'Mac beta.47: printer cameras fill their card again and refresh at the printer’s rate, and a paired iPhone can fail a job at QC.',
+      ar: 'ماك beta.47: كاميرات الطابعات تملأ بطاقاتها من جديد وتتحدّث بسرعة الطابعة، ويستطيع آيفون المقترن إفشال طلب في فحص الجودة.'
+    }
+  },
+  {
+    slug: 'khayt-4-15',
+    date: '2026-12-19',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.15 and Mac beta.46: report from the app',
+      ar: 'خيط 4.15 وماك beta.46: البلاغ من التطبيق'
+    },
+    d: {
+      en: 'Report a problem or idea from inside the Windows and Linux app and the Mac beta, for the beta thank-you. Today has one layout on every computer, Record payment takes this payment, money has thousands separators, and invoices print your own tax words. The iPhone beta follows.',
+      ar: 'أبلغ عن مشكلة أو فكرة من داخل تطبيق ويندوز ولينكس ونسخة ماك التجريبية، ضمن شكرًا لمختبري خيط. وصار لشاشة «اليوم» ترتيب واحد على كل حاسوب، ويأخذ تسجيل الدفعة هذه الدفعة وحدها، وصارت المبالغ بفواصل الآلاف، وتطبع الفواتير اسم ضريبتك أنت. ويتبعها آيفون التجريبي.'
+    },
+    m: {
+      en: 'Khayt 4.15 and Mac beta.46: report a problem or idea from the app, one Today on every computer, and invoices in your own tax words.',
+      ar: 'خيط 4.15 وماك beta.46: البلاغ عن مشكلة أو فكرة من التطبيق، و«اليوم» واحد على كل حاسوب، وفواتير باسم ضريبتك.'
+    }
+  },
+  {
+    slug: 'khayt-for-orcaslicer-0-2-2',
+    date: '2026-12-17',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt for OrcaSlicer 0.2.2: shop prices in the slicer',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.2: أسعار متجرك في برنامج التقطيع'
+    },
+    d: {
+      en: 'The Khayt tab in OrcaSlicer can now show your shop’s price for the plate you just exported, worked out by Khayt on the shop’s own computer. Prices stay off until the owner turns them on and chooses which slicers may see them.',
+      ar: 'صار تبويب خيط في OrcaSlicer يعرض سعر متجرك للّوحة التي صدّرتها للتو، يحسبه خيط على حاسوب المتجر نفسه. تبقى الأسعار مطفأة حتى يفعّلها المالك ويختار برامج التقطيع التي يحق لها رؤيتها.'
+    },
+    m: {
+      en: 'Khayt for OrcaSlicer 0.2.2 shows your shop’s price for the plate you just exported, worked out by Khayt. Off until the owner turns it on.',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.2 يعرض سعر متجرك للّوحة التي صدّرتها للتو، يحسبه خيط. مطفأ حتى يفعّله المالك.'
+    }
+  },
+  {
+    slug: 'axiloop-referral',
+    date: '2026-12-11',
+    tag: { en: 'Referral', ar: 'إحالة' },
+    t: {
+      en: 'Axiloop (referral link)',
+      ar: 'Axiloop (رابط إحالة)'
+    },
+    d: {
+      en: 'A link to Axiloop. This is a referral link; we may earn a reward if you use it.',
+      ar: 'رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.'
+    },
+    m: {
+      en: 'A link to Axiloop. This is a referral link; we may earn a reward if you use it.',
+      ar: 'رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.'
+    }
+  },
+  {
+    slug: 'revopoint-referral',
+    date: '2026-12-10',
+    tag: { en: 'Referral', ar: 'إحالة' },
+    t: {
+      en: 'Revopoint (referral link)',
+      ar: 'Revopoint (رابط إحالة)'
+    },
+    d: {
+      en: 'A link to a Revopoint campaign. This is a referral link; we may earn a reward if you back it.',
+      ar: 'رابط إلى حملة من Revopoint. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.'
+    },
+    m: {
+      en: 'A link to a Revopoint campaign. This is a referral link; we may earn a reward if you back it.',
+      ar: 'رابط إلى حملة من Revopoint. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.'
+    }
+  },
+  {
+    slug: 'snowpod-referral',
+    date: '2026-12-10',
+    tag: { en: 'Referral', ar: 'إحالة' },
+    t: {
+      en: 'Snowpod: real metal 3D printing (referral link)',
+      ar: 'Snowpod: طباعة ثلاثية الأبعاد بالمعدن الحقيقي (رابط إحالة)'
+    },
+    d: {
+      en: 'A link to the Snowpod campaign, for real metal 3D printing. This is a referral link; we may earn a reward if you back it.',
+      ar: 'رابط إلى حملة Snowpod للطباعة ثلاثية الأبعاد بالمعدن الحقيقي. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.'
+    },
+    m: {
+      en: 'A link to the Snowpod campaign for real metal 3D printing. This is a referral link; we may earn a reward if you back it.',
+      ar: 'رابط إلى حملة Snowpod للطباعة ثلاثية الأبعاد بالمعدن الحقيقي. هذا رابط إحالة؛ قد نحصل على مكافأة إن دعمت الحملة.'
+    }
+  },
+  {
+    slug: 'khayt-4-14',
+    date: '2026-12-09',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.14 and Mac beta.45: pairing by number, money kept',
+      ar: 'خيط 4.14 وماك beta.45: الإقران بالرقم، والمال محفوظ'
+    },
+    d: {
+      en: 'Phones now pair by number only, money paid above a bill is kept as owed back to the customer, and an issued invoice keeps the tax and seller it was issued with. Credit notes show the VAT they give back, and several jobs or customers can be handled at once. In the Windows and Linux app and the Mac beta.',
+      ar: 'الهواتف تقترن الآن بالرقم وحده، والمال المدفوع فوق الفاتورة يُحفظ مستحقاً للعميل، والفاتورة الصادرة تحتفظ بالضريبة والبائع اللذين صدرت بهما. ويعرض الإشعار الدائن الضريبة التي يردّها، ويمكن التعامل مع عدة طلبات أو عملاء معاً. في تطبيق ويندوز ولينكس ونسخة ماك التجريبية.'
+    },
+    m: {
+      en: 'Khayt 4.14 and Mac beta.45: phones pair by number, money paid above a bill is kept as owed back, and invoices keep what they were issued with.',
+      ar: 'خيط 4.14 وماك beta.45: الهواتف تقترن بالرقم، والمال المدفوع فوق الفاتورة يُحفظ مستحقاً للعميل، والفواتير تبقى كما صدرت.'
+    }
+  },
+  {
+    slug: 'khayt-4-13',
+    date: '2026-12-03',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.13 and Mac beta.44: right head, proof on video',
+      ar: 'خيط 4.13 وماك beta.44: الرأس الصحيح، وإثبات بالفيديو'
+    },
+    d: {
+      en: 'Slice & print now goes to the right printer and the head that holds the filament, a print’s time-lapse can be kept as proof, each printer shows how often its prints come out right, and a job is never made twice. In the Mac beta, the Windows and Linux app and the iPhone beta.',
+      ar: '«قطّع واطبع» يذهب الآن إلى الطابعة الصحيحة والرأس الذي يحمل الخيط، ويمكن حفظ الفيديو المتسارع للطباعة كإثبات، وتعرض كل طابعة كم مرة تنجح طباعاتها، ولا يُنشأ الطلب مرتين أبداً. في نسخة ماك التجريبية، وتطبيق ويندوز ولينكس، ونسخة الآيفون التجريبية.'
+    },
+    m: {
+      en: 'Khayt 4.13 and Mac beta.44: Slice & print picks the right printer and head, a time-lapse kept as proof, and a success rate for each printer.',
+      ar: 'خيط 4.13 وماك beta.44: «قطّع واطبع» يختار الطابعة والرأس الصحيحين، وفيديو متسارع يُحفظ كإثبات، ومعدل نجاح لكل طابعة.'
+    }
+  },
+  {
+    slug: 'khayt-for-orcaslicer',
+    date: '2026-12-03',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt for OrcaSlicer: export or send, it is in your inbox',
+      ar: 'خيط لبرنامج OrcaSlicer: صدّر أو أرسل، فيصل الملف إلى صندوقك'
+    },
+    d: {
+      en: 'A plugin for OrcaSlicer sends the plate you export or send straight to Khayt, with its print time and grams, and shows your queue in a tab. It pairs on your own network, on Mac, Windows and Linux, and never sees a customer.',
+      ar: 'إضافة لبرنامج OrcaSlicer ترسل اللوح الذي تصدّره أو ترسله مباشرة إلى خيط، مع مدة الطباعة والغرامات، وتعرض قائمة طلباتك في تبويب. تقترن عبر شبكتك أنت، على ماك وويندوز ولينكس، ولا ترى أي عميل أبداً.'
+    },
+    m: {
+      en: 'Khayt for OrcaSlicer sends the plate you export or send straight to your shop’s inbox and shows your queue in a tab. It pairs on your own network.',
+      ar: 'خيط لبرنامج OrcaSlicer يرسل اللوح الذي تصدّره أو ترسله مباشرة إلى صندوق ورشتك، ويعرض قائمة طلباتك في تبويب. ويقترن عبر شبكتك أنت.'
+    }
+  },
+  {
     slug: 'khayt-4-11',
     date: '2026-11-20',
     tag: { en: 'Update', ar: 'تحديث' },
@@ -97,11 +301,11 @@
     },
     d: {
       en: 'Not Electron in a Mac costume: real Mac windows, the menu bar, Quick Look, Shortcuts. What it already does, what an alpha means for a shop’s book, and why the Windows and Linux app is not going anywhere.',
-      ar: 'ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر مطبعة، ولماذا لن يختفي تطبيق ويندوز ولينكس.'
+      ar: 'ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر ورشة، ولماذا لن يختفي تطبيق ويندوز ولينكس.'
     },
     m: {
       en: 'Not Electron in a Mac costume: real Mac windows, the menu bar, Quick Look, Shortcuts. What it already does, and what an alpha means for a shop’s book.',
-      ar: 'ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر مطبعة.'
+      ar: 'ليس إلكترون بزيّ ماك: نوافذ ماك حقيقية، وشريط القوائم، وQuick Look، والاختصارات. ما يفعله الآن، وماذا يعني وصف "ألفا" لدفتر ورشة.'
     }
   },
   {

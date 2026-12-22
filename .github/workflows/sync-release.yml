@@ -92,9 +92,10 @@ jobs:
             echo "::warning::releases.json not updated — could not fetch the release list"
           fi
 
-      # ar/index.html is generated from index.html (scripts/make-ar.js), so the
-      # versions just written there are carried into the Arabic page too.
-      - name: Regenerate the Arabic page
+      # The home page in the other eight languages is generated from index.html
+      # (scripts/make-ar.js), so the versions just written there are carried
+      # into every copy too.
+      - name: Regenerate the home page in every language
         run: node scripts/make-ar.js
 
       - name: Commit and push if changed
@@ -102,7 +103,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html releases.json ar/index.html
+          git add index.html releases.json sitemap.xml ar/index.html de/index.html es/index.html fr/index.html ja/index.html pt-br/index.html tr/index.html zh/index.html
           if git diff --staged --quiet; then
             echo "index.html and releases.json already up to date — nothing to commit"
           else
