@@ -112,7 +112,7 @@
       <h2 class="cx-h2">3つの手順と、確認する数字が1つ</h2>
     </div>
     <ol class="cx-grid cx-3 cx-steps">
-      <li class="cx-card"><h3>Khaytで</h3><p>サイドバーの<strong>接続済みアプリ</strong>を開きます（Macでは「作業場」の下）。<strong>スライサーからのファイルを受け付ける</strong>をオンにしてから、<strong>スライサーをペアリング</strong>をクリックします。Khaytは2分間待ち受けます。</p></li>
+      <li class="cx-card"><h3>Khaytで</h3><p>サイドバーの<strong>接続済みアプリ</strong>を開きます（Macでは「作業場」の下）。<strong>スライサーからファイルを受け付ける</strong>をオンにしてから、<strong>スライサーをペアリング</strong>をクリックします。Khaytは2分間待ち受けます。</p></li>
       <li class="cx-card"><h3>OrcaSlicerで</h3><p>OrcaのKhaytタブを開き、Khaytに表示されたアドレスを入力して、Pairをクリックします。</p></li>
       <li class="cx-card"><h3>数字を確認する</h3><p>両方の画面に同じ6桁の数字が表示されます。一致すればKhaytで承認します。一致しなければ拒否します。</p></li>
     </ol>
@@ -125,11 +125,11 @@
     </div>
     <div class="cx-grid cx-2 cx-shots">
       <figure class="cx-card cx-shot">
-        <picture><source type="image/webp" srcset="/screenshots/connectors/connected-apps-en-640w.webp 640w, /screenshots/connectors/connected-apps-en-1080w.webp 1080w, /screenshots/connectors/connected-apps-en-1600w.webp 1600w, /screenshots/connectors/connected-apps-en.webp 1920w" sizes="(max-width: 680px) 90vw, 1180px"><img src="/screenshots/connectors/connected-apps-en.png" width="1920" height="924" alt="Khaytの「接続済みアプリ」画面：「スライサーからのファイルを受け付ける」がオン、スライサー用のアドレス、ペアリング済みのスライサー1台（Studio PC上のOrcaSlicer）とその「サインアウト」ボタン、その下に「スライサーをペアリング」" loading="lazy" decoding="async"></picture>
-        <figcaption>「スライサーからのファイルを受け付ける」がオンで、スライサーが1台ペアリングされた「接続済みアプリ」。</figcaption>
+        <picture><source type="image/webp" srcset="/screenshots/connectors/connected-apps-en-640w.webp 640w, /screenshots/connectors/connected-apps-en-1080w.webp 1080w, /screenshots/connectors/connected-apps-en-1600w.webp 1600w, /screenshots/connectors/connected-apps-en.webp 1920w" sizes="(max-width: 680px) 90vw, 1180px"><img src="/screenshots/connectors/connected-apps-en.png" width="1920" height="924" alt="Khaytの「接続済みアプリ」画面：「スライサーからファイルを受け付ける」がオン、スライサー用のアドレス、ペアリング済みのスライサー1台（Studio PC上のOrcaSlicer）とその「サインアウト」ボタン、その下に「スライサーをペアリング」" loading="lazy" decoding="async"></picture>
+        <figcaption>「スライサーからファイルを受け付ける」がオンで、スライサーが1台ペアリングされた「接続済みアプリ」。</figcaption>
       </figure>
       <figure class="cx-card cx-shot">
-        <picture><source type="image/webp" srcset="/screenshots/connectors/approve-en-640w.webp 640w, /screenshots/connectors/approve-en.webp 1040w" sizes="(max-width: 680px) 90vw, 560px"><img src="/screenshots/connectors/approve-en.png" width="1040" height="445" alt="スライサーの承認を求めるKhayt：6桁の数字、「スライサーにこの数字が表示されていますか？表示されていなければ拒否してください。」、そして「拒否」と「数字が一致 — 承認」のボタン" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/webp" srcset="/screenshots/connectors/approve-en-640w.webp 640w, /screenshots/connectors/approve-en.webp 1040w" sizes="(max-width: 680px) 90vw, 560px"><img src="/screenshots/connectors/approve-en.png" width="1040" height="445" alt="スライサーの承認を求めるKhayt：6桁の数字、「スライサーにこの番号が表示されていますか？違う場合は拒否してください。」、そして「拒否」と「番号が一致 — 承認」のボタン" loading="lazy" decoding="async"></picture>
         <figcaption>ペアリング：両方の画面に同じ6桁の数字が出たら、承認します。</figcaption>
       </figure>
       <figure class="cx-card cx-shot">
@@ -150,7 +150,7 @@
             <li>下からプラグインのファイル（.whl）をダウンロードします。</li>
             <li>OrcaSlicerで<strong>ファイル ▸ プラグイン</strong>を開き、<strong>ローカルプラグインをインストール</strong>でインストールして、<strong>アクティブ化</strong>でオンにします。Orcaは、プラグインがスレッド（バックグラウンドのタスク）を作成してよいかを一度だけ尋ねます：<strong>はい</strong>を選んでください。プラグインはバックグラウンドでファイルを送り、Khaytとやり取りするため、いいえを選ぶとオフのままになり、次にオンにするときOrcaが再び尋ねます。</li>
             <li>送信をオンにします：<strong>準備</strong>でプロセス設定を開き、<strong>高度な設定</strong>をオンにしてから、<strong>その他</strong>の<strong>スライスパイプラインプラグイン</strong>の横にある<strong>プラグインを追加</strong>を押し、<strong>Khayt: send to inbox</strong>を選びます。これをするまで、何も送信されません。G-codeを書き出すと、Khaytタブに工房の価格が表示されます。</li>
-            <li>Khaytとペアリングします：上の3つの手順を、「スライサーからのファイルを受け付ける」のスイッチから始めます。最初にPairを押したとき、OrcaはKhaytのコンピューターのアドレスへのネットワークアクセスを許可するかを一度だけ尋ねます。フルアクセスではなく<strong>Allow</strong>を選んでください：プラグインに必要なのはそのアドレス1つだけです。</li>
+            <li>Khaytとペアリングします：上の3つの手順を、「スライサーからファイルを受け付ける」のスイッチから始めます。最初にPairを押したとき、OrcaはKhaytのコンピューターのアドレスへのネットワークアクセスを許可するかを一度だけ尋ねます。フルアクセスではなく<strong>Allow</strong>を選んでください：プラグインに必要なのはそのアドレス1つだけです。</li>
         </ol>
         <p class="cx-p">Khaytタブは、コンピューターの言語に合わせて英語またはアラビア語で表示されます。OrcaSlicer自身の言語リストにはアラビア語がないため、タブはそちらには合わせません。</p>
         <!-- DOWNLOAD:en:START -->
