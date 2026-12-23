@@ -24,8 +24,8 @@
     date: '2026-12-23',
     tag: { en: 'Release', ar: 'إصدار' },
     t: {
-      en: 'Mac beta.48: convert Bambu projects again, and more from your iPhone',
-      ar: 'ماك beta.48: أعد تحويل مشاريع Bambu، والمزيد من الآيفون'
+      en: 'Mac beta.48: convert your Bambu projects again',
+      ar: 'ماك beta.48: أعد تحويل مشاريع Bambu'
     },
     d: {
       en: 'Beta.48 of the Mac app stops files made for another printer before they are sliced or sent. Convert original Bambu projects again before you print them. It also works with the iPhone beta’s remote camera, purchase orders and invoice numbers.',
