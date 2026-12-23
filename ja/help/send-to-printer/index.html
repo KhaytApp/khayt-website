@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>iPhoneからプリンターに送信する — Khayt</title>
-<meta name="description" content="ジョブのスライス済みファイルをiPhoneからプリンターに送り、ベッドが空なら印刷も開始できます。Mac版Khaytが必要です。工房の中でも外でも使えます。">
+<meta name="description" content="ジョブのスライス済みファイルをiPhoneからプリンターに送り、ベッドが空なら印刷も開始できます。工房の中でも外でも使えます。">
 <meta property="og:title" content="iPhoneからプリンターに送信する — Khayt">
-<meta property="og:description" content="ジョブのスライス済みファイルをiPhoneからプリンターに送り、ベッドが空なら印刷も開始できます。Mac版Khaytが必要です。工房の中でも外でも使えます。">
+<meta property="og:description" content="ジョブのスライス済みファイルをiPhoneからプリンターに送り、ベッドが空なら印刷も開始できます。工房の中でも外でも使えます。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -83,7 +83,7 @@
     
     <p class="lede">ジョブのスライス済みファイルをiPhoneからプリンターに送り、ベッドが空なら印刷も開始できます。</p>
     
-    <div class="hc-applies"><span class="k">対象</span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="when">· 2026年12月23日更新</span></div>
+    <div class="hc-applies"><span class="k">対象</span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>WindowsとLinux</span></span><span class="when">· 2026年12月23日更新</span></div>
   </div>
 </section>
 
@@ -92,7 +92,7 @@
   <div class="hc-layout">
       <div class="hc-main">
         <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#before-en">始める前に</a></li><li><a href="#send-en">ファイルを送る</a></li><li><a href="#start-en">印刷も開始する</a></li><li><a href="#away-en">工房の外から</a></li><li><a href="#why-en">送信または開始できないとき</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-en">始める前に</h2><ul><li>MacにKhayt 4.0.0-beta.48以降を入れて開き、プリンターを接続しておきます。Windows版とLinux版のKhaytは、まだiPhoneからファイルを受け取れません。</li><li>TestFlightの最新のKhayt（2026年12月23日以降のもの）。<strong>印刷を送る前に更新してください。</strong>一つ前のビルドでは、まれに印刷が2回始まることがありました。</li><li>MacとペアリングしたiPhone：<a href="/ja/help/iphone/">iPhoneをMacとペアリングする</a>をご覧ください。閲覧者のiPhoneからは送信できません。</li><li>Mac上で、ジョブのモデルと同じ場所にあるスライス済みファイル。iPhoneではスライスできません。</li></ul></div>
+        <div class="hc-before"><h2 id="before-en">始める前に</h2><ul><li>工房のコンピューターでKhaytを開き、プリンターを接続しておきます。Macは4.0.0-beta.48以降、WindowsかLinuxは4.17以降が必要です。WindowsとLinuxでは、Bambuのプリンターの機種もKhaytで設定しておきます。</li><li>TestFlightの最新のKhayt（2026年12月23日以降のもの）。<strong>印刷を送る前に更新してください。</strong>一つ前のビルドでは、まれに印刷が2回始まることがありました。</li><li>そのコンピューターとペアリングしたiPhone：<a href="/ja/help/iphone/">iPhoneをMacとペアリングする</a>をご覧ください。閲覧者のiPhoneからは送信できません。</li><li>そのコンピューターのジョブにあるスライス済みファイル。iPhoneではスライスできません。</li></ul></div>
         <h2 id="send-en">ファイルを送る</h2>
         <ol class="hc-steps">
           <li><span class="t">ジョブを開く</span><p><strong>その他</strong>をタップし、<strong>プリンタに送信</strong>をタップします。見積と、キャンセル済みまたは納品済みのジョブには表示されません。</p></li>
@@ -106,9 +106,9 @@
           <li><span class="t">確認する</span><p><strong>送信して印刷</strong>をタップし、<strong>印刷を開始</strong>をタップします。ファイルが届くとすぐに印刷が始まります。</p></li>
         </ol>
         <h2 id="away-en">工房の外から</h2>
-        <p>iPhoneがKhayt Cloudにサインインしていれば、Khayt Cloud経由でも送信できます。更新したら、一度工房のWi-FiでKhaytを開いて、Macを認識させてください。<strong>ベッドは空</strong>は工房のWi-Fiでだけ使えます。外にいるときは、プリンターのそばにいる人がベッドを見て、空だと伝える必要があります。</p>
+        <p>iPhoneがKhayt Cloudにサインインしていれば、Khayt Cloud経由でも送信できます。更新したら、一度工房のWi-FiでKhaytを開いて、コンピューターを認識させてください。WindowsとLinuxでは、Khayt Cloudのロックも解除しておきます。<strong>ベッドは空</strong>は工房のWi-Fiでだけ使えます。外にいるときは、プリンターのそばにいる人がベッドを見て、空だと伝える必要があります。</p>
         <h2 id="why-en">送信または開始できないとき</h2>
-        <ul class="hc-list"><li>別のプリンター用にスライスしたファイルは送信されません。Macで正しいプリンター用にスライスしてください。</li><li>.bgcodeファイルはiPhoneから送信できますが、iPhoneからは開始できません。</li><li>プリンターが使用中、またはベッドが空でないときも、<strong>届いたら印刷を開始</strong>をオフにすればファイルは送れます。</li><li>送信の結果をKhaytが確認できないときは、もう一度送る前にプリンターを見てください。</li></ul>
+        <ul class="hc-list"><li>別のプリンター用にスライスしたファイルは送信されません。コンピューターで正しいプリンター用にスライスしてください。</li><li>.bgcodeファイルはiPhoneから送信できますが、iPhoneからは開始できません。</li><li>プリンターが使用中、またはベッドが空でないときも、<strong>届いたら印刷を開始</strong>をオフにすればファイルは送れます。</li><li>送信の結果をKhaytが確認できないときは、もう一度送る前にプリンターを見てください。</li></ul>
         <div class="hc-foot"><p>このページに誤りや不足がありますか？<a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>または<a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>でお知らせください。</p><p><a href="/ja/help/">← すべてのヘルプトピック</a></p></div>
       </div>
       <aside class="hc-side" aria-label="このページについて">
