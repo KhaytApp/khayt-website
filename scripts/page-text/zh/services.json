@@ -167,7 +167,7 @@
  "Can Khayt read my synced shop?": "Khayt 能读取我同步的工坊数据吗？",
  "No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. On Windows and Linux, the recovery key you saved at sign-up lets you choose a new one.": "不能。数据在你的设备上用一个从不离开设备的密语加密，所以 Khayt 无法替你重置它。在 Windows 和 Linux 上，你注册时保存的恢复密钥可以让你设置新的密语。",
  "Can I watch my printer’s camera from away?": "我能在外面看打印机的摄像头吗？",
- "Not yet. The camera needs your phone on the shop’s Wi-Fi with the Mac. Away from the shop, while the Mac is on, you can see your printers and pause, resume or stop a print.": "暂时不能。看摄像头需要手机和 Mac 连在工坊的同一个 Wi-Fi 上。在工坊外，只要 Mac 开着，你可以查看打印机，并暂停、继续或停止打印。",
+ "Yes, on the iPhone. The Mac at the shop sends a still every few seconds, only while you watch. It has to be on, with Khayt open and signed in to Khayt Cloud. The picture is sealed with your shop’s key, so Khayt Cloud can’t see it. Cameras that need the printer’s own key, and RTSP cameras, don’t show on the phone.": "可以，在 iPhone 上。只有在你观看时，工坊里的 Mac 才会每隔几秒发送一张静态画面。Mac 需要开着，并打开 Khayt、登录 Khayt Cloud。画面用你工坊的密钥封装，Khayt Cloud 看不到。需要打印机自身密钥的摄像头和 RTSP 摄像头无法在手机上显示。",
  "What happens if I turn it off?": "关闭后会怎样？",
  "Khayt goes back to working offline. Your book stays on your computer.": "Khayt 回到离线工作。你的账本留在你的电脑上。",
  "Which currency am I charged in?": "用哪种货币收费？",
@@ -175,5 +175,5 @@
  "Khayt is free. Khayt Cloud is the optional part: encrypted sync, your phone away from the shop, your team, an off-site backup. Plans and prices.": "Khayt 免费。Khayt Cloud 是可选的部分：加密同步、在工坊外用手机、你的团队和异地备份。套餐与价格。",
  "Coming soon": "即将推出",
  "Your printers’ cameras, from anywhere": "随时随地查看打印机摄像头",
- "Watch a printer from your iPhone, through Khayt Cloud. Today the camera needs the shop’s Wi-Fi.": "通过 Khayt Cloud 用 iPhone 查看打印机。目前摄像头仍需连接工坊的 Wi-Fi。"
+ "Watch a printer from your iPhone, through Khayt Cloud, while the Mac at the shop is on. Khayt Cloud can’t see the picture.": "通过 Khayt Cloud 用 iPhone 查看打印机。工坊里的 Mac 需要开着。Khayt Cloud 看不到画面。"
 }

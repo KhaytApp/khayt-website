@@ -5,9 +5,29 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-21T12:00:00Z</updated>
+  <updated>2026-12-23T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Mac beta.48: convert your Bambu projects again</title>
+    <link href="https://khaytapp.com/blog/mac-beta-48.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-23:/blog/mac-beta-48/en</id>
+    <published>2026-12-23T12:00:00Z</published>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Beta.48 of the Mac app stops files made for another printer before they are sliced or sent. Convert original Bambu projects again before you print them. It also works with the iPhone beta’s remote camera, purchase orders and invoice numbers.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>ماك beta.48: أعد تحويل مشاريع Bambu</title>
+    <link href="https://khaytapp.com/ar/blog/mac-beta-48.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-23:/blog/mac-beta-48/ar</id>
+    <published>2026-12-23T12:00:00Z</published>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">النسخة beta.48 من تطبيق ماك توقف الملفات المجهّزة لطابعة أخرى قبل تقطيعها أو إرسالها. أعد تحويل مشاريع Bambu الأصلية قبل طباعتها. وتعمل أيضاً مع الكاميرا عن بُعد وأوامر الشراء وأرقام الفواتير في آيفون التجريبي.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Khayt 4.16: invoice numbers for jobs made on a phone</title>

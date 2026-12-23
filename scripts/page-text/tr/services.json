@@ -167,7 +167,7 @@
  "Can Khayt read my synced shop?": "Khayt eşitlenen atölyemi okuyabilir mi?",
  "No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. On Windows and Linux, the recovery key you saved at sign-up lets you choose a new one.": "Hayır. Verileriniz, cihazınızdan hiç çıkmayan bir parola cümlesiyle cihazınızda şifrelenir; bu yüzden Khayt onu sizin yerinize sıfırlayamaz. Windows ve Linux’ta, kayıt sırasında kaydettiğiniz kurtarma anahtarıyla yenisini seçebilirsiniz.",
  "Can I watch my printer’s camera from away?": "Yazıcımın kamerasını uzaktan izleyebilir miyim?",
- "Not yet. The camera needs your phone on the shop’s Wi-Fi with the Mac. Away from the shop, while the Mac is on, you can see your printers and pause, resume or stop a print.": "Henüz değil. Kamera, telefonunuzun Mac ile birlikte atölyenin Wi-Fi ağında olmasını gerektirir. Atölye dışında, Mac açıkken, yazıcılarınızı görebilir, bir baskıyı duraklatabilir, sürdürebilir veya durdurabilirsiniz.",
+ "Yes, on the iPhone. The Mac at the shop sends a still every few seconds, only while you watch. It has to be on, with Khayt open and signed in to Khayt Cloud. The picture is sealed with your shop’s key, so Khayt Cloud can’t see it. Cameras that need the printer’s own key, and RTSP cameras, don’t show on the phone.": "Evet, iPhone’da. Atölyedeki Mac, yalnızca siz izlerken birkaç saniyede bir sabit görüntü gönderir. Mac açık olmalı, Khayt açık ve Khayt Cloud’a giriş yapılmış olmalı. Görüntü atölyenizin anahtarıyla mühürlenir, bu yüzden Khayt Cloud onu göremez. Yazıcının kendi anahtarını isteyen kameralar ve RTSP kameralar telefonda görünmez.",
  "What happens if I turn it off?": "Kapatırsam ne olur?",
  "Khayt goes back to working offline. Your book stays on your computer.": "Khayt çevrimdışı çalışmaya geri döner. Defteriniz bilgisayarınızda kalır.",
  "Which currency am I charged in?": "Hangi para biriminde ödeme yaparım?",
@@ -175,5 +175,5 @@
  "Khayt is free. Khayt Cloud is the optional part: encrypted sync, your phone away from the shop, your team, an off-site backup. Plans and prices.": "Khayt ücretsizdir. Khayt Cloud isteğe bağlı kısımdır: şifreli eşitleme, atölye dışında telefonunuz, ekibiniz ve harici yedek. Planlar ve fiyatlar.",
  "Coming soon": "Yakında",
  "Your printers’ cameras, from anywhere": "Yazıcılarınızın kameraları, her yerden",
- "Watch a printer from your iPhone, through Khayt Cloud. Today the camera needs the shop’s Wi-Fi.": "Bir yazıcıyı iPhone’dan, Khayt Cloud üzerinden izleyin. Bugün kamera atölyenin Wi-Fi’sini gerektiriyor."
+ "Watch a printer from your iPhone, through Khayt Cloud, while the Mac at the shop is on. Khayt Cloud can’t see the picture.": "Bir yazıcıyı iPhone’dan, Khayt Cloud üzerinden izleyin. Atölyedeki Mac açık olmalı. Khayt Cloud görüntüyü göremez."
 }
