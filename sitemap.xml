@@ -1026,6 +1026,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/help/send-to-printer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/send-to-printer/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/help/recovery/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/recovery/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/recovery/"/>
@@ -9501,6 +9517,134 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/blog/mac-beta-48.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/blog/mac-beta-48.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/blog/mac-beta-48.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/send-to-printer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/send-to-printer/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/de/help/send-to-printer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/send-to-printer/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/es/help/send-to-printer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/send-to-printer/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/fr/help/send-to-printer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/send-to-printer/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ja/help/send-to-printer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/send-to-printer/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/pt-br/help/send-to-printer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/send-to-printer/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/tr/help/send-to-printer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/send-to-printer/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/zh/help/send-to-printer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/send-to-printer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/send-to-printer/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
