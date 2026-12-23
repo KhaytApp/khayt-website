@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-17',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.17: convert your Bambu projects again',
+      ar: 'خيط 4.17: أعد تحويل مشاريع Bambu'
+    },
+    d: {
+      en: 'Khayt 4.17 for Windows and Linux stops files made for another printer before they are sliced or sent. Convert original Bambu projects again before you print them. A paired iPhone can now send a print, pause or stop one, and watch a printer’s camera.',
+      ar: 'يوقف خيط 4.17 لويندوز ولينكس الملفات المجهّزة لطابعة أخرى قبل تقطيعها أو إرسالها. أعد تحويل مشاريع Bambu الأصلية قبل طباعتها. وصار الآيفون المقترن يرسل طباعة، ويوقفها مؤقتاً أو نهائياً، ويشاهد كاميرا الطابعة.'
+    },
+    m: {
+      en: 'Khayt 4.17 for Windows and Linux: convert original Bambu projects again before printing. Your iPhone can now send, pause and stop prints.',
+      ar: 'خيط 4.17 لويندوز ولينكس: أعد تحويل مشاريع Bambu الأصلية قبل الطباعة. وصار الآيفون يرسل الطباعة ويوقفها.'
+    }
+  },
+  {
     slug: 'mac-beta-48',
     date: '2026-12-23',
     tag: { en: 'Release', ar: 'إصدار' },
