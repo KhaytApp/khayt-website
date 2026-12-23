@@ -5,40 +5,94 @@
     <description>Updates for the native Khayt Mac app.</description>
     <language>en</language>
     <item>
-      <title>4.0.0-beta.47</title>
-      <pubDate>Sat, 19 Dec 2026 10:44:32 GMT</pubDate>
-      <sparkle:version>133</sparkle:version>
-      <sparkle:shortVersionString>4.0.0-beta.47</sparkle:shortVersionString>
+      <title>4.0.0-beta.48</title>
+      <pubDate>Wed, 23 Dec 2026 04:56:20 GMT</pubDate>
+      <sparkle:version>135</sparkle:version>
+      <sparkle:shortVersionString>4.0.0-beta.48</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[*Khayt for macOS only. The Windows and Linux app is on its own version — see
 [VERSIONING.md](https://github.com/KhaytApp/Khayt/blob/main/VERSIONING.md).*
 
-This release makes printer cameras keep up: a camera refreshes at the printer's own pace while you look at it, fills its card again, and stays awake for a paired iPhone. A paired phone can also fail a job at QC against the Mac.
+This release lets a paired phone send a job's sliced file to a printer, gives phone jobs their invoice numbers on the Mac as they arrive, and brings Team roles and camera sharing to Settings › Online. A phone away from the shop can watch a printer's camera through this Mac. A phone starts a print only on a bed you have said is clear since the printer last did anything. It no longer slices, sends or starts a file made for another printer without stopping you or asking first.
+
+### Before you update
+
+- If Khayt converted a Bambu project for another printer, convert it again before you print it. A file that an earlier Khayt converted for another printer, or sliced from such a file, can still hold the old printer's commands. On a Snapmaker U1 they could move the print head far outside the bed. After the update, convert the original project again and slice it again, and don't print the old copies. The same goes for a Prusa project you converted for a different Prusa.
 
 ### Added
 
-- **Mac: a phone paired with the Mac can fail a job at QC.** The phone's Fail QC was greyed out against a Mac, because only the Windows/Linux app served it. The Mac now records the failure, its waste row and the grams used, then ends the job by the shop's QC setting: kept as a scrapped record, or back to Pending. A job in QC is never cancelled. Whoever may move jobs may do it, from a paired phone only.
-- Mac: a paired phone showing a printer's camera can ask the Mac to keep it awake (`POST /api/machines/{id}/camera/awake`). Any role that may see the machines can ask. Each call holds the camera awake for 90 seconds, and the phone renews it every 45 seconds while its camera page is open. A Snapmaker U1 makes a new picture only while it is asked, so a phone on the shop's Wi-Fi no longer shows a plate minutes old. The Mac never sends the printer a stop, and the hold lapses when the phone goes.
+- Mac: a paired phone can send a job's sliced file to a printer, on the shop's Wi-Fi or through Khayt Cloud. The Mac sends its own copy through the same checks as its own Send button. A print is started only on an idle printer whose bed was marked clear since the printer last did anything; otherwise nothing is sent and the phone is told why. Each send happens at most once, however often the phone retries.
+- Mac: a job made on a phone while it was offline gets the next number in your invoice sequence as soon as this Mac receives it, from the phone or through Khayt Cloud, when the phone is paired with this Mac. (The phone starts asking for this in a later update.) A job that already has an invoice number keeps it, even when another device sends an older copy of the job without it.
+- Mac: Settings › Invoices › Invoice numbering lists phone jobs waiting for a number from another computer. A day after this Mac first saw them, "Number them here…" gives them this Mac's next invoice numbers, after an ask that names those numbers. If the numbers would differ when written, nothing is numbered and the list is read again. When this Mac first saw each job is kept in its own file beside the book, never in the book. The rule is the desktop's (#3497), in Swift and held to the same test vectors.
+- **Mac: use this Mac for cameras.** A phone away from the shop's Wi‑Fi can watch a printer's camera. This Mac sends a
+  still about every 2 seconds, sealed with the shop's key, only while someone is watching. The owner chooses which
+  computer sends, in Settings › Khayt Cloud; switched off, this Mac never takes the place by itself.
+- **Mac: the larger live view plays a camera's video stream.** A printer camera with an MJPEG stream (crowsnest on Klipper, for example) now plays live in the live view instead of a still every second. A camera with a stream and no still plays it on its card too. The stream plays only from an address on the shop's network, never with a password or key in it, never from a printer that needs a key, and never after a redirect; otherwise the camera stays on its still. The Snapmaker U1 has no stream and keeps its still.
+- Mac: Settings › Online › Team shows who can watch the printers' cameras. Owner, manager and operator rows say "Can always watch cameras"; a viewer row has a "Can watch cameras" switch that only the shop's owner can move, off until they turn it on. Turning it off ends what that viewer is watching at once. A refusal is said under its row in the shop's language, and the switch stays where Khayt Cloud left it.
+- Mac, Settings › Online › Team: the owner gives anyone but themselves Manager, Operator or Viewer from the role menu on their row. A manager moves operators and viewers between those two, and no longer sees Remove on another manager's row, which Khayt Cloud always refused. Making someone a manager asks first. So does making someone a viewer when it takes away their cameras. A manager's Mac says the owner is emailed about each change.
+- Mac: anyone but the owner can now Leave this shop… from Settings › Online › Team, with their own password. This Mac then signs out of Khayt Cloud and keeps the book. Refusals are said in the Mac's words for their reason, in all nine languages.
+- Mac: forgot your sync passphrase? The cloud sign-in sheet now has "Use your recovery key": the recovery key you saved when the account was made opens your data, and you choose a new sync passphrase. Your data in the cloud is unchanged and the recovery key keeps working, as on Windows and Linux. Nothing changes on the Mac unless Khayt Cloud saves the new passphrase first.
+- Mac: Help ▸ Join the Khayt community… opens the Khayt community on Discord in your browser, next to Report a problem or idea….
+- A paired iPhone can now be sent the shop's purchase orders and write them back, so it can list orders, raise one and Receive one. The Mac takes a phone's order, stock and expense; before, the order was dropped.
 
 ### Changed
 
-- Mac: a printer's camera refreshes at the printer's own rate while it is on screen, every 2 seconds on Machines and every second in the larger live view, instead of every 5. A camera nobody is looking at stays at 5 seconds. A Snapmaker U1 on stock firmware writes a new picture only about every 2 seconds, so that is as smooth as its camera gets. A printer that is slow to answer no longer holds up the other cameras, and a picture that has not changed is not drawn again.
+- **Mac: Khayt no longer converts projects for Bambu printers with two nozzles (H2D, H2D Pro, H2C, X2D).** Bambu Studio threw away the settings of such a file. Open the file in Bambu Studio and choose your printer there. If you still have a file Khayt converted for one of them, don't use it: Khayt won't slice it either. Converting from these printers to others still works.
+- **Mac: AI features use Claude Opus 5.6 if you haven't chosen a model.** A model you chose stays. Claude Opus 5.5 and 5.6 now work when you choose them. Claude Opus 5.6 isn't available to an Anthropic account set to keep no data: Khayt says so and suggests another model.
+- Mac, invoices: a phone job numbered by two computers keeps the first-issued number, as on the desktop. This happens when the Mac it names comes back after another computer numbered it with "Number them here". The other number is recorded on the job as voided and never given again, and the window says so: "Invoice numbers given twice", naming the number that stands and the one that is void. A Mac now numbers only the phone jobs a write actually brings in: a phone's changes over the Wi-Fi, or what a cloud pull applied. It no longer numbers every job it held waiting while away. A phone never gives a number: its copy of a job carries the book's, and a copy that came without it is sent back newer so the phone reads the number. A job numbered late prints the day it was numbered, and its number carries that day's year; its VAT period, profit and loss and due date still follow the job's own day in this release. A credit note names the invoice's printed day.
+- Mac: a phone's Send to printer no longer asks this Mac's staff lock. The phone's own role, checked on the Wi-Fi or by Khayt Cloud, is the authority, as for its Pause and Stop. An owner's phone is no longer refused while the Mac sits at its lock screen. The start checks are unchanged: start must be asked for, the printer idle and the bed cleared.
+- **Mac: the Fail QC sheet starts with no severity picked.** Scrap, Reprint and Fail QC wait until Major or Minor is chosen, so a failure is never filed as major only because the sheet opened on it.
+- Mac cameras: a live stream hands on at most about ten frames a second, the newest of each burst, and ignores fragments too small to be a picture. A camera or device writing frames as fast as it can no longer floods the app.
+- Mac: the customer, order and import screens set their text in Khayt's five type roles: customers and their records, intake, the orders table and board, bulk actions, templates, ratings, imports and converting, scanning and printed pages.
+- Mac: in Arabic, the banner on a Mac set to make no internet calls now says «عدم إجراء أي اتصال بالإنترنت», the same words as its switch and as on Windows, Linux and the iPhone.
 
 ### Fixed
 
-- Mac: a printer's camera on Machines fills its card's width again, at the camera's own shape. Since 4.0.0-beta.46 it could shrink to a small picture in a wide black strip (the Light pill cut to "Li…") when a frame or a Right now block arrived after the cards were measured.
-- Mac: when a job fails QC with QC switched off, its history now says why it went back to Pending ("QC failed"), on the Mac's own sheet and from a paired phone, as the Windows and Linux app already did.
-- Mac: when a job fails QC on the Mac with QC switched off, the `qc_failed` webhook now reports the job's status as `qc`, the stage it failed in. It used to say `pending`, because the job was already back in Pending when it went out. The Windows and Linux app already sent `qc`.
-- Mac: a printer camera that doesn't answer is no longer asked again straight away while it is on screen. It waits the usual 1 or 2 seconds after each failed try, as the other apps do.]]></description>
-      <sparkle:fullReleaseNotesLink>https://github.com/KhaytApp/khayt-mac/releases/tag/v4.0.0-beta.47</sparkle:fullReleaseNotesLink>
-      <enclosure url="https://github.com/KhaytApp/khayt-mac/releases/download/v4.0.0-beta.47/Khayt-4.0.0-beta.47.zip"
-                 length="54777074"
+- **Mac: a project made for another printer is no longer sliced and sent as it is.** Before, a Bambu project picked for a Snapmaker U1 without converting it could be sliced with the Bambu's own movement commands, sent, and started. Now the Mac refuses it and offers to convert it first. If it can't tell which printer a file is for, it shows you what the file says and asks you to confirm. If a printer has no model in Khayt, or one Khayt doesn't recognise, it tells you to set it in the printer's settings.
+- **Mac: a file sliced for another printer can't be sent from a phone.** One that doesn't say which printer it is for can be sent from a phone, but not started. From the Mac, you get a warning for both, and Start is off until you turn it on. If the file changes while the Send window is open, or Khayt can't check it, it is sent but not started, and Khayt tells you. Khayt also stops mixing up the A1 and the A1 mini, or warning about a CORE One's own files.
+- **Mac: a converted file is sliced only when it has its printer's start code.** Khayt has none for some printers, such as the Creality K1 Max and the Sovol SV08. For those it converts the file and tells you to open it in your slicer, choose your printer and slice it there. You can then send the finished file from Khayt.
+- **Mac: a converted project no longer holds the old printer's G-code.** Khayt leaves out the old printer's start code, time-lapse code and preset, and moves the prime tower onto the new bed. If you had added your own G-code, Khayt tells you it was left out. After converting for a printer other than the Snapmaker U1, choose your filament again in the slicer, so its fan and filter settings are right.
+- **Mac: a slice whose prime tower would print beside the bed is not sent.** That could happen with a project converted from a bigger printer. Khayt now tells you to move the tower in your slicer and slice it there. It also no longer slices a Bambu or Orca project with PrusaSlicer's bare defaults, because PrusaSlicer ignores that project's settings.
+- **Mac: a slice with an object missing is not sent.** A slicer can leave out an object that lies beside the bed without saying so. Khayt now counts them and tells you which one is missing. If it can't tell, it sends the file without starting it and asks you to check. Turning on object labels in your slicer lets Khayt check.
+- **Mac: a model isn't sliced and sent with PrusaSlicer's basic defaults.** PrusaSlicer has no settings for your printer when Khayt runs it on a plain model. Slice the file in PrusaSlicer and send the finished G-code from Khayt.
+- **Mac: a .bgcode file sent from a phone is not started.** Khayt can't read which printer a .bgcode is for. A phone can still send it, and you start it at the printer. A .gcode file that names your printer can be started from the phone.
+- **Mac: converting a project that mixes materials keeps each filament's own temperatures and flow limits.** Before, one filament's temperature could land on another.
+- **Mac: a Prusa project converted for a different Prusa no longer keeps the old printer's start code.** Khayt now tells you to choose the printer and filament in PrusaSlicer first.
+- **Mac: a conversion Khayt can't do safely says why in your language.** When a project doesn't say which temperature belongs to which filament, nothing is written, and the reason no longer appears in English only.
+- **Mac: warnings from a conversion now show.** The Mac left them out, such as a nozzle temperature lowered to what the printer can run, or colours that were merged. They now appear under “Check before you print” and stay until you close them. Most of the warnings themselves are still in English.
+- **Mac: a phone can no longer start a print onto a bed that may still hold a part.** If the printer has done anything since you last pressed "Bed is clear", a start from a phone is refused until you press it again. That includes prints started at the printer itself, and any time the Mac was closed, asleep or could not reach the printer.
+- **Mac: a Resume or Stop sent from away through Khayt Cloud is not run late.** A Resume or a start is refused after 40 seconds, or when the printer has changed what it was doing since you pressed it. A Resume is also refused when the printer does not answer first. A Stop is refused only after a minute, or when Khayt saw a new print begin after you pressed it. The phone is then told the printer was not stopped, and to press Stop again.
+- **Mac: a print started from a phone is never started twice, even weeks later.** The Mac now remembers each start for 30 days instead of 24 hours, and refuses a send it could not write down before anything reaches the printer.
+- **Mac: if the list of prints sent from phones is ever damaged, Khayt says so and lets you clear it.** Until then no phone can start a print, because Khayt could not tell a repeated send from a new one.
+- **Mac: a print refused from a phone stays refused.** If the bed was not clear, or the wrong filament was loaded, and your phone lost the answer, it could ask again later and start that print unexpectedly. Now you have to send it again yourself.
+- **Mac: a long list of print files now always reaches a phone away from the shop.** Now and then the Mac made the list just too large to send, and the phone got no answer.
+- **Mac: turning off "Use this Mac for cameras" gives the place back at once.** If a frame from this Mac had just taken a free place, the switch used to leave the Mac holding it for up to five minutes; it now asks Khayt Cloud who holds the place first, and clears it when it is this Mac.
+- **Mac: a remote camera that lost a lease renewal comes back by itself.** When a phone's watch runs out with no stop heard, the Mac asks Khayt Cloud what is watched now, instead of staying dark until the connection drops.
+- **Mac: a long file list reaches a phone away from the shop.** Over Khayt Cloud, a Send-to-printer file list too long for the cloud's 3 KB used to get no answer at all; it now sends the files from the top that fit and says how many it left out (`filesLeftOut`), as the desktop does. The Mac also drops a camera event whose data passes 64 KiB, as the desktop does, so a stream that never ends an event cannot grow without end.
+- **Mac: removing someone from your team now says what it does not do.** Their phone, if it is paired with this Mac, keeps working on the shop’s Wi-Fi until you also sign it out under Paired phones.
+- **Mac: the lock screen sends you to the right place to set a PIN.** It said Settings → Operations; it is Settings → Team & Access. The spool change estimate names Settings › Production too.
+- Mac, security: a shop that took Send away from operators (Roles ▸ Printers) is now obeyed on every spelling of a phone's printer route. A request to `/v1/printer/…/send`, or one with a trailing slash, was read as "control" and then sent the file anyway.
+- Mac: a phone's Send to printer starts a print only on a printer this Mac heard from in the last 90 seconds. A printer that stopped answering, refused the Mac, or was last heard before the Mac slept counts as busy, and nothing is started; the phone is told the printer is not idle.
+- Mac: a phone can no longer send a file to a printer for a completed or cancelled job, as on Windows and Linux. The phone is told the job is not there, since a print sent for it would not be recorded on the job.
+- Mac: a phone failing QC on a job that already failed this round is told "already failed", as the desktop says it, not "no longer waiting for inspection".
+- **Mac: a QC failure always says what happens to the job, and how severe it was.** Both are now required by the shared write, so nothing can record a failure and leave the job in QC, or record "major" for a caller that never asked.
+- **Mac: a dropped "number owed" marker reaches the phone from a cloud pull too.** When Khayt Cloud brings an edit that added the marker to an older job, the Mac drops it and now also saves the job with a new revision, so the cleared copy goes back up and the phone stops refusing Share and Print on it. The Mac's LAN fold already did this.
+- Mac: printer commands relayed through Khayt Cloud are more robust. One event the Mac cannot read no longer hides every other event on the same page, so a pause or stop sent from the phone is not lost behind it.
+- Mac cameras: a stream that dropped is tried again after 20 seconds while the Machines card is still on screen, and at once when the live view is opened. Before, one Wi-Fi blip left it on stills until you left the screen.
+- Mac cameras: an unanswered "who uploads the cameras" question is asked again after a minute, not on every printer check, and no longer holds up the shop's alerts while it waits. The cloud's live connection is let go when "make no internet calls" is turned on or the Mac is signed out.
+- Mac: a printer's camera is now watched only while you can see it. Khayt kept asking a Snapmaker U1 to keep its camera on every minute, and fetched the picture every 2 seconds, while the window was minimised, hidden, behind other windows or the screen was locked. Because Khayt reopens on the screen it was quit on, a Mac left on Machines kept the printer's camera running all day. It now stops when the window can't be seen, and asks again straight away when it can. A phone that asks the Mac to keep a camera awake is unchanged.
+- Mac: smaller fixes from the beta review. A double click on Leave or on "Number them here" no longer gives a wrong message. Settings ▸ Team no longer raises a stray "Not allowed". Away-from-the-shop printer commands are fetched through the session that refuses to carry the sign-in to another host.
+- Mac: on a narrow window, a job page's step buttons ("Start printing", "Put on hold") no longer break one letter per line; the Invoice, Documents and More menus move to a line of their own instead.
+- Camera stills sent through Khayt Cloud are read only when the picture is a real JPEG. An empty picture, text that isn't base64, or another kind of image is refused.]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/KhaytApp/khayt-mac/releases/tag/v4.0.0-beta.48</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/KhaytApp/khayt-mac/releases/download/v4.0.0-beta.48/Khayt-4.0.0-beta.48.zip"
+                 length="56315692"
                  type="application/octet-stream"
-                 sparkle:edSignature="tOK93c6WNwP2Scot6BjhYfT9RGwWWDA00YWB8Bjyv8a97F5uhQOj07jBvhkxNmQpGXBlK5X3SPhHlPFtEwHsBQ==" />
+                 sparkle:edSignature="2NGpHxjTcd363Qf7dkV8GKNhiNCeMaw2ipMJjZCOJKoDian00QsuIM+iR2gvOdS5FW7/JNX5lT+nA4pnLrm3CQ==" />
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: yh8g0dnmyLD+yusiD9B3BlanPA2jY2fqOE8D/yx1gdhFciv+0EslO43rtVNMLpHPOWkS+nwgJJ+DA9GFnj4sDQ==
-length: 3879
+edSignature: clbfZHAD+MgskOqNNutm/VrZEIagoRKn/r0PXPZDZvSPaUDDO5hQvanU4gxYK89fsZVu6lKsLvid+FEIxStFBg==
+length: 19227
 -->
