@@ -5,16 +5,16 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-24T12:00:00Z</updated>
+  <updated>2026-12-23T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
 
   <entry xml:lang="en">
     <title>Khayt 4.17: convert your Bambu projects again</title>
     <link href="https://khaytapp.com/blog/khayt-4-17.html" rel="alternate" type="text/html"/>
-    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17/en</id>
-    <published>2026-12-24T12:00:00Z</published>
-    <updated>2026-12-24T12:00:00Z</updated>
+    <id>tag:khaytapp.com,2026-12-23:/blog/khayt-4-17/en</id>
+    <published>2026-12-23T12:00:00Z</published>
+    <updated>2026-12-23T12:00:00Z</updated>
     <category term="Release"/>
     <summary type="text">Khayt 4.17 for Windows and Linux stops files made for another printer before they are sliced or sent. Convert original Bambu projects again before you print them. A paired iPhone can now send a print, pause or stop one, and watch a printer’s camera.</summary>
   </entry>
@@ -22,9 +22,9 @@
   <entry xml:lang="ar">
     <title>خيط 4.17: أعد تحويل مشاريع Bambu</title>
     <link href="https://khaytapp.com/ar/blog/khayt-4-17.html" rel="alternate" type="text/html"/>
-    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17/ar</id>
-    <published>2026-12-24T12:00:00Z</published>
-    <updated>2026-12-24T12:00:00Z</updated>
+    <id>tag:khaytapp.com,2026-12-23:/blog/khayt-4-17/ar</id>
+    <published>2026-12-23T12:00:00Z</published>
+    <updated>2026-12-23T12:00:00Z</updated>
     <category term="إصدار"/>
     <summary type="text">يوقف خيط 4.17 لويندوز ولينكس الملفات المجهّزة لطابعة أخرى قبل تقطيعها أو إرسالها. أعد تحويل مشاريع Bambu الأصلية قبل طباعتها. وصار الآيفون المقترن يرسل طباعة، ويوقفها مؤقتاً أو نهائياً، ويشاهد كاميرا الطابعة.</summary>
   </entry>

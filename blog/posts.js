@@ -21,7 +21,7 @@
   root.KHAYT_POSTS = [
   {
     slug: 'khayt-4-17',
-    date: '2026-12-24',
+    date: '2026-12-23',
     tag: { en: 'Release', ar: 'إصدار' },
     t: {
       en: 'Khayt 4.17: convert your Bambu projects again',
