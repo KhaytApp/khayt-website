@@ -167,7 +167,7 @@
  "Can Khayt read my synced shop?": "¿Puede Khayt leer mi taller sincronizado?",
  "No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. On Windows and Linux, the recovery key you saved at sign-up lets you choose a new one.": "No. Se cifran en tu equipo con una frase de contraseña que nunca sale de él, así que Khayt no puede restablecerla por ti. En Windows y Linux, la clave de recuperación que guardaste al registrarte te deja elegir una nueva.",
  "Can I watch my printer’s camera from away?": "¿Puedo ver la cámara de mi impresora desde fuera?",
- "Not yet. The camera needs your phone on the shop’s Wi-Fi with the Mac. Away from the shop, while the Mac is on, you can see your printers and pause, resume or stop a print.": "Todavía no. La cámara necesita tu teléfono en el Wi-Fi del taller, con el Mac. Fuera del taller, mientras el Mac esté encendido, ves tus impresoras y puedes pausar, reanudar o detener una impresión.",
+ "Yes, on the iPhone. The Mac at the shop sends a still every few seconds, only while you watch. It has to be on, with Khayt open and signed in to Khayt Cloud. The picture is sealed with your shop’s key, so Khayt Cloud can’t see it. Cameras that need the printer’s own key, and RTSP cameras, don’t show on the phone.": "Sí, en el iPhone. El Mac del taller envía una imagen fija cada pocos segundos, solo mientras miras. Tiene que estar encendido, con Khayt abierto y la sesión iniciada en Khayt Cloud. La imagen va sellada con la clave de tu taller, así que Khayt Cloud no puede verla. Las cámaras que necesitan la clave de la impresora y las cámaras RTSP no se ven en el teléfono.",
  "What happens if I turn it off?": "¿Qué pasa si la desactivo?",
  "Khayt goes back to working offline. Your book stays on your computer.": "Khayt vuelve a funcionar sin conexión. Tu libro se queda en tu ordenador.",
  "Which currency am I charged in?": "¿En qué moneda se cobra?",
@@ -175,5 +175,5 @@
  "Khayt is free. Khayt Cloud is the optional part: encrypted sync, your phone away from the shop, your team, an off-site backup. Plans and prices.": "Khayt es gratis. Khayt Cloud es la parte opcional: sincronización cifrada, tu teléfono fuera del taller, tu equipo y un backup externo. Planes y precios.",
  "Coming soon": "Próximamente",
  "Your printers’ cameras, from anywhere": "Las cámaras de tus impresoras, desde cualquier lugar",
- "Watch a printer from your iPhone, through Khayt Cloud. Today the camera needs the shop’s Wi-Fi.": "Mira una impresora desde el iPhone, a través de Khayt Cloud. Hoy la cámara necesita el wifi del taller."
+ "Watch a printer from your iPhone, through Khayt Cloud, while the Mac at the shop is on. Khayt Cloud can’t see the picture.": "Mira una impresora desde el iPhone, a través de Khayt Cloud. El Mac del taller tiene que estar encendido. Khayt Cloud no puede ver la imagen."
 }

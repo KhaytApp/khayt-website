@@ -167,7 +167,7 @@
  "Can Khayt read my synced shop?": "Kann Khayt meine synchronisierte Werkstatt lesen?",
  "No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. On Windows and Linux, the recovery key you saved at sign-up lets you choose a new one.": "Nein. Sie werden auf Ihrem Gerät mit einer Passphrase verschlüsselt, die es nie verlässt, daher kann Khayt sie nicht für Sie zurücksetzen. Unter Windows und Linux können Sie mit dem bei der Registrierung gesicherten Wiederherstellungsschlüssel eine neue wählen.",
  "Can I watch my printer’s camera from away?": "Kann ich die Kamera meines Druckers von unterwegs sehen?",
- "Not yet. The camera needs your phone on the shop’s Wi-Fi with the Mac. Away from the shop, while the Mac is on, you can see your printers and pause, resume or stop a print.": "Noch nicht. Die Kamera braucht dein Handy im WLAN der Werkstatt, zusammen mit dem Mac. Außerhalb der Werkstatt siehst du, solange der Mac läuft, deine Drucker und kannst einen Druck pausieren, fortsetzen oder stoppen.",
+ "Yes, on the iPhone. The Mac at the shop sends a still every few seconds, only while you watch. It has to be on, with Khayt open and signed in to Khayt Cloud. The picture is sealed with your shop’s key, so Khayt Cloud can’t see it. Cameras that need the printer’s own key, and RTSP cameras, don’t show on the phone.": "Ja, auf dem iPhone. Der Mac in der Werkstatt sendet alle paar Sekunden ein Standbild, nur solange du zusiehst. Er muss laufen, mit geöffnetem Khayt und bei Khayt Cloud angemeldet. Das Bild ist mit dem Schlüssel deiner Werkstatt versiegelt, Khayt Cloud kann es also nicht sehen. Kameras, die den Schlüssel des Druckers brauchen, und RTSP-Kameras erscheinen nicht auf dem Telefon.",
  "What happens if I turn it off?": "Was passiert, wenn ich sie ausschalte?",
  "Khayt goes back to working offline. Your book stays on your computer.": "Khayt arbeitet wieder offline. Dein Buch bleibt auf deinem Computer.",
  "Which currency am I charged in?": "In welcher Währung zahle ich?",
@@ -175,5 +175,5 @@
  "Khayt is free. Khayt Cloud is the optional part: encrypted sync, your phone away from the shop, your team, an off-site backup. Plans and prices.": "Khayt ist kostenlos. Khayt Cloud ist der optionale Teil: verschlüsselter Sync, dein Handy unterwegs, dein Team, ein externes Backup. Tarife und Preise.",
  "Coming soon": "Demnächst",
  "Your printers’ cameras, from anywhere": "Die Kameras Ihrer Drucker, von überall",
- "Watch a printer from your iPhone, through Khayt Cloud. Today the camera needs the shop’s Wi-Fi.": "Einen Drucker vom iPhone aus ansehen, über Khayt Cloud. Heute braucht die Kamera noch das WLAN der Werkstatt."
+ "Watch a printer from your iPhone, through Khayt Cloud, while the Mac at the shop is on. Khayt Cloud can’t see the picture.": "Einen Drucker vom iPhone aus ansehen, über Khayt Cloud. Der Mac in der Werkstatt muss dafür laufen. Khayt Cloud kann das Bild nicht sehen."
 }

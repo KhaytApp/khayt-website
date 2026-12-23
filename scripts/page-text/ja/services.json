@@ -167,7 +167,7 @@
  "Can Khayt read my synced shop?": "Khaytは同期した工房のデータを読めますか？",
  "No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. On Windows and Linux, the recovery key you saved at sign-up lets you choose a new one.": "いいえ。データはお使いの機器上で、機器の外に出ないパスフレーズで暗号化されるため、Khaytが代わりにリセットすることはできません。WindowsとLinuxでは、登録時に保存した復元キーで新しいパスフレーズを選べます。",
  "Can I watch my printer’s camera from away?": "外出先からプリンターのカメラを見られますか？",
- "Not yet. The camera needs your phone on the shop’s Wi-Fi with the Mac. Away from the shop, while the Mac is on, you can see your printers and pause, resume or stop a print.": "まだできません。カメラを見るには、スマホがMacと同じ工房のWi-Fiにつながっている必要があります。工房の外では、Macが動いている間、プリンターの状態を見て、印刷の一時停止・再開・停止ができます。",
+ "Yes, on the iPhone. The Mac at the shop sends a still every few seconds, only while you watch. It has to be on, with Khayt open and signed in to Khayt Cloud. The picture is sealed with your shop’s key, so Khayt Cloud can’t see it. Cameras that need the printer’s own key, and RTSP cameras, don’t show on the phone.": "はい、iPhoneで見られます。見ている間だけ、工房のMacが数秒ごとに静止画を送ります。Macが起動していて、Khaytを開き、Khayt Cloudにサインインしている必要があります。画像は工房の鍵で封をされるため、Khayt Cloudには見えません。プリンター自身のキーが必要なカメラとRTSPカメラは、iPhoneには表示されません。",
  "What happens if I turn it off?": "オフにするとどうなりますか？",
  "Khayt goes back to working offline. Your book stays on your computer.": "Khaytはオフラインでの動作に戻ります。帳簿はあなたのパソコンに残ります。",
  "Which currency am I charged in?": "どの通貨で請求されますか？",
@@ -175,5 +175,5 @@
  "Khayt is free. Khayt Cloud is the optional part: encrypted sync, your phone away from the shop, your team, an off-site backup. Plans and prices.": "Khaytは無料です。Khayt Cloudは任意の部分です。暗号化された同期、工房の外でのスマホ、チーム、外部バックアップ。プランと料金。",
  "Coming soon": "近日公開",
  "Your printers’ cameras, from anywhere": "プリンターのカメラを、どこからでも",
- "Watch a printer from your iPhone, through Khayt Cloud. Today the camera needs the shop’s Wi-Fi.": "Khayt Cloud経由で、iPhoneからプリンターを見られます。現在、カメラには工房のWi-Fiが必要です。"
+ "Watch a printer from your iPhone, through Khayt Cloud, while the Mac at the shop is on. Khayt Cloud can’t see the picture.": "Khayt Cloud経由で、iPhoneからプリンターを見られます。工房のMacが起動している必要があります。Khayt Cloudが映像を見ることはできません。"
 }

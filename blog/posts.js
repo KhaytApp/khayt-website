@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'mac-beta-48',
+    date: '2026-12-23',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Mac beta.48: convert Bambu projects again, and more from your iPhone',
+      ar: 'ماك beta.48: أعد تحويل مشاريع Bambu، والمزيد من الآيفون'
+    },
+    d: {
+      en: 'Beta.48 of the Mac app stops files made for another printer before they are sliced or sent. Convert original Bambu projects again before you print them. It also works with the iPhone beta’s remote camera, purchase orders and invoice numbers.',
+      ar: 'النسخة beta.48 من تطبيق ماك توقف الملفات المجهّزة لطابعة أخرى قبل تقطيعها أو إرسالها. أعد تحويل مشاريع Bambu الأصلية قبل طباعتها. وتعمل أيضاً مع الكاميرا عن بُعد وأوامر الشراء وأرقام الفواتير في آيفون التجريبي.'
+    },
+    m: {
+      en: 'Mac beta.48: convert original Bambu projects again before printing. Files for the wrong printer are stopped, and the iPhone beta can do more with the Mac.',
+      ar: 'ماك beta.48: أعد تحويل مشاريع Bambu الأصلية قبل الطباعة. وتُوقَف ملفات الطابعات الأخرى، ويفعل آيفون التجريبي المزيد مع الماك.'
+    }
+  },
+  {
     slug: 'khayt-4-16',
     date: '2026-12-21',
     tag: { en: 'Release', ar: 'إصدار' },

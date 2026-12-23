@@ -308,9 +308,6 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
     <h2 class="h2" data-i18n="soon.h2">いま作っているもの。</h2>
     <p class="soon-lede" data-i18n="soon.lede">開発が済み、リリースに向かっているものです。日付はお約束しません。リリースされるまでここに載せ、リリースされたらアプリに入り、この一覧から外れます。</p>
     <div class="soon-grid">
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c1.t">どこからでもプリンターのカメラを見る</h3><p data-i18n="soon.c1.d">iPhoneから、Khayt Cloud経由で。工房のWi-Fiの中だけでなく。</p></article>
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.mac">Macにも近日公開</span><h3 data-i18n="soon.c2.t">iPhoneで発注書</h3><p data-i18n="soon.c2.d">工房のWi-Fiで、iPhoneから発注書を作り、入荷を記録できます。最新のKhayt for Windows/Linuxでは、すでに使えます。</p></article>
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.mac">Macにも近日公開</span><h3 data-i18n="soon.c3.t">iPhoneで作ったジョブにも請求書番号</h3><p data-i18n="soon.c3.d">iPhoneで始めたジョブは、工房のコンピューターに届いた時点で請求書番号が付きます。最新のKhayt for Windows/Linuxでは、すでに使えます。</p></article>
       <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c4.t">iPhoneからプリンターへ送信</h3><p data-i18n="soon.c4.d">スライス済みのジョブを、iPhoneからプリンターで開始。</p></article>
       <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Khaytとつながる自分のオンラインストア。出品、ジョブとして届く注文、自分の決済サービスでの支払い、そして自分のAIアカウントを使う任意のAIアシスタント。</p></article>
     </div>
@@ -364,7 +361,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">お使いのコンピュータ</span>
           <h3 data-i18n="plat.macapp">Mac版Khayt</h3>
-          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.47 · macOS 26+ · notarized</p>
+          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.48 · macOS 26+ · notarized</p>
         </div>
         <div class="dl-pc-btns">
           <a class="btn btn-primary" href="https://github.com/KhaytApp/khayt-mac/releases" data-page data-mac-feed><span data-i18n="mn.dl">Appleシリコン版をダウンロード</span></a>
@@ -480,10 +477,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/ja/home-text.js?v=839c53b3db"></script>
+<script src="/ja/home-text.js?v=43b0e3ee12"></script>
 <script src="/data.js?v=cd12897a19"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=165934ba7f"></script>
+<script src="/app.js?v=263089e266"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -308,9 +308,6 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
     <h2 class="h2" data-i18n="soon.h2">En cours de construction.</h2>
     <p class="soon-lede" data-i18n="soon.lede">Déjà écrit, et en route vers une version. Pas de date : chaque élément reste ici jusqu’à sa sortie, puis il passe dans l’app et quitte cette liste.</p>
     <div class="soon-grid">
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Bientôt</span><h3 data-i18n="soon.c1.t">Voir la caméra d’une imprimante depuis n’importe où</h3><p data-i18n="soon.c1.d">Depuis l’iPhone, via Khayt Cloud, pas seulement sur le Wi-Fi de l’atelier.</p></article>
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.mac">Bientôt sur Mac</span><h3 data-i18n="soon.c2.t">Bons de commande sur l’iPhone</h3><p data-i18n="soon.c2.d">Préparez un bon de commande depuis l’iPhone et marquez-le reçu, sur le Wi-Fi de l’atelier. Fonctionne déjà avec la dernière version de Khayt pour Windows et Linux.</p></article>
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.mac">Bientôt sur Mac</span><h3 data-i18n="soon.c3.t">Numéros de facture pour les travaux créés sur le téléphone</h3><p data-i18n="soon.c3.d">Un travail commencé sur l’iPhone reçoit son numéro de facture en arrivant sur l’ordinateur de l’atelier. Fonctionne déjà avec la dernière version de Khayt pour Windows et Linux.</p></article>
       <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Bientôt</span><h3 data-i18n="soon.c4.t">Envoyer à l’imprimante depuis l’iPhone</h3><p data-i18n="soon.c4.d">Lancez un travail tranché sur l’une de vos imprimantes depuis le téléphone.</p></article>
       <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Bientôt</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Votre propre boutique en ligne, reliée à Khayt : vos annonces, des commandes qui arrivent comme travaux, payées via votre propre prestataire de paiement, et un assistant IA facultatif qui utilise votre propre compte IA.</p></article>
     </div>
@@ -364,7 +361,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">Votre ordinateur</span>
           <h3 data-i18n="plat.macapp">Khayt pour Mac</h3>
-          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.47 · macOS 26+ · notarized</p>
+          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.48 · macOS 26+ · notarized</p>
         </div>
         <div class="dl-pc-btns">
           <a class="btn btn-primary" href="https://github.com/KhaytApp/khayt-mac/releases" data-page data-mac-feed><span data-i18n="mn.dl">Télécharger pour Apple silicon</span></a>
@@ -480,10 +477,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/fr/home-text.js?v=b09c5e8444"></script>
+<script src="/fr/home-text.js?v=29089147a4"></script>
 <script src="/data.js?v=cd12897a19"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=165934ba7f"></script>
+<script src="/app.js?v=263089e266"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
