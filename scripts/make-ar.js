@@ -287,7 +287,10 @@ if (check) fs.writeFileSync('index.html', index);
 const stale = [];
 for (const [file, body] of Object.entries(want)) {
   const have = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
-  const same = file.endsWith('.html') ? mask(have) === mask(body) : have === body;
+  // Masked for --check only. Masking the write too meant a release that changed
+  // nothing but versions was never written: on 23 December 2026 the eight copies
+  // still offered v4.16.0 after index.html had moved to v4.17.0.
+  const same = check && file.endsWith('.html') ? mask(have) === mask(body) : have === body;
   if (same) continue;
   if (check) stale.push(file);
   else { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, body); console.log('wrote ' + file); }

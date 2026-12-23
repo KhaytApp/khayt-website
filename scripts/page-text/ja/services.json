@@ -143,7 +143,7 @@
  "Your shop’s book on more than one computer, end-to-end encrypted. The server only ever holds data it cannot read.": "工房の帳簿を複数のパソコンで。エンドツーエンドで暗号化され、サーバーが持つのは読めないデータだけです。",
  "How sync works": "同期のしくみ",
  "Your phone, away from the shop": "工房の外でもスマホで",
- "Changes you make on the road go to the cloud. On the Mac, “Check the cloud…” brings them into the book. See your printers and pause, resume or stop a print from anywhere, while the Mac is on.": "外出先での変更はクラウドに送られ、Macでは「クラウドを確認…」から帳簿に取り込みます。Macが動いている間は、どこからでもプリンターの状態を見て、印刷の一時停止・再開・停止ができます。",
+ "Changes you make on the road go to the cloud. On the Mac, “Check the cloud…” brings them into the book. See your printers and pause, resume or stop a print from anywhere, while the shop’s computer is on.": "外出先での変更はクラウドに送られ、Macでは「クラウドを確認…」から帳簿に取り込みます。工房のコンピューターが動いている間は、どこからでもプリンターの状態を見て、印刷の一時停止・再開・停止ができます。",
  "What works away": "外出先でできること",
  "Your team": "チーム",
  "Invite staff as manager, operator or viewer. Everyone works on the same shop, and the app enforces what each role can do.": "スタッフをマネージャー、オペレーター、閲覧者として招待できます。全員が同じ工房で作業し、各役割にできることはアプリが守らせます。",
@@ -167,7 +167,7 @@
  "Can Khayt read my synced shop?": "Khaytは同期した工房のデータを読めますか？",
  "No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. On Windows and Linux, the recovery key you saved at sign-up lets you choose a new one.": "いいえ。データはお使いの機器上で、機器の外に出ないパスフレーズで暗号化されるため、Khaytが代わりにリセットすることはできません。WindowsとLinuxでは、登録時に保存した復元キーで新しいパスフレーズを選べます。",
  "Can I watch my printer’s camera from away?": "外出先からプリンターのカメラを見られますか？",
- "Yes, on the iPhone. The Mac at the shop sends a still every few seconds, only while you watch. It has to be on, with Khayt open and signed in to Khayt Cloud. The picture is sealed with your shop’s key, so Khayt Cloud can’t see it. Cameras that need the printer’s own key, and RTSP cameras, don’t show on the phone.": "はい、iPhoneで見られます。見ている間だけ、工房のMacが数秒ごとに静止画を送ります。Macが起動していて、Khaytを開き、Khayt Cloudにサインインしている必要があります。画像は工房の鍵で封をされるため、Khayt Cloudには見えません。プリンター自身のキーが必要なカメラとRTSPカメラは、iPhoneには表示されません。",
+ "Yes, on the iPhone. The shop’s computer sends a still every few seconds, only while you watch. It has to be on, with Khayt open and signed in to Khayt Cloud, and unlocked on Windows and Linux. The picture is sealed with your shop’s key, so Khayt Cloud can’t see it. Cameras that need the printer’s own key, and RTSP cameras, don’t show on the phone.": "はい、iPhoneで見られます。見ている間だけ、工房のコンピューターが数秒ごとに静止画を送ります。コンピューターが起動していて、Khaytを開き、Khayt Cloudにサインインしている必要があります。WindowsとLinuxではロックの解除も必要です。画像は工房の鍵で封をされるため、Khayt Cloudには見えません。プリンター自身のキーが必要なカメラとRTSPカメラは、iPhoneには表示されません。",
  "What happens if I turn it off?": "オフにするとどうなりますか？",
  "Khayt goes back to working offline. Your book stays on your computer.": "Khaytはオフラインでの動作に戻ります。帳簿はあなたのパソコンに残ります。",
  "Which currency am I charged in?": "どの通貨で請求されますか？",
@@ -175,5 +175,5 @@
  "Khayt is free. Khayt Cloud is the optional part: encrypted sync, your phone away from the shop, your team, an off-site backup. Plans and prices.": "Khaytは無料です。Khayt Cloudは任意の部分です。暗号化された同期、工房の外でのスマホ、チーム、外部バックアップ。プランと料金。",
  "Coming soon": "近日公開",
  "Your printers’ cameras, from anywhere": "プリンターのカメラを、どこからでも",
- "Watch a printer from your iPhone, through Khayt Cloud, while the Mac at the shop is on. Khayt Cloud can’t see the picture.": "Khayt Cloud経由で、iPhoneからプリンターを見られます。工房のMacが起動している必要があります。Khayt Cloudが映像を見ることはできません。"
+ "Watch a printer from your iPhone, through Khayt Cloud, while the shop’s computer is on. Khayt Cloud can’t see the picture.": "Khayt Cloud経由で、iPhoneからプリンターを見られます。工房のコンピューターが起動している必要があります。Khayt Cloudが映像を見ることはできません。"
 }
