@@ -11,7 +11,10 @@
    plans), plus a plain link for anything that runs neither. noindex and off
    the sitemap (pages.js REDIRECTS); like the 404, no canonical.
 
-     node scripts/make-redirects.js           # write the nine
+     node scripts/make-redirects.js           # write them all
+
+   Also the addresses of removed blog posts (pages.js REMOVED_POSTS), which go
+   to the blog in the same language.
 
    Run it before color-scheme.js, csp.js and stamp-assets.js, which add the
    colour-scheme script, the policy (hashing the inline script) and the font
@@ -24,7 +27,7 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 process.chdir(ROOT);
-const { LOCALES } = require('./pages.js');
+const { LOCALES, REMOVED_POSTS } = require('./pages.js');
 
 const MOVED = {
   en: 'Khayt Cloud has moved here', ar: 'انتقلت سحابة خيط إلى هنا', de: 'Khayt Cloud ist umgezogen',
@@ -44,19 +47,40 @@ const DESC = {
   zh: '价格页面现在是 Khayt Cloud。应用免费，无需账户；Khayt Cloud 是可选的部分，套餐和价格都在这里。',
 };
 
+const GONE = {
+  en: 'This post has been removed', ar: 'أُزيل هذا المقال', de: 'Dieser Beitrag wurde entfernt',
+  es: 'Esta entrada se ha eliminado', fr: 'Cet article a été retiré', ja: 'この記事は削除されました',
+  'pt-br': 'Este post foi removido', tr: 'Bu yazı kaldırıldı', zh: '这篇博客文章已移除',
+};
+
+const GONE_DESC = {
+  en: 'This post is no longer on the Khayt blog. You are being taken to the blog, with every release and the news about the app.',
+  ar: 'لم يعد هذا المقال في مدونة خيط. ننقلك إلى المدونة، وفيها كل الإصدارات وأخبار التطبيق.',
+  de: 'Dieser Beitrag ist nicht mehr im Khayt-Blog. Sie werden zum Blog weitergeleitet, mit allen Versionen und Neuigkeiten zur App.',
+  es: 'Esta entrada ya no está en el blog de Khayt. Le llevamos al blog, con todas las versiones y las novedades de la app.',
+  fr: 'Cet article n’est plus sur le blog de Khayt. Vous allez être redirigé vers le blog, avec toutes les versions et les nouvelles de l’app.',
+  ja: 'この記事はKhaytのブログから削除されました。すべてのリリースとアプリのお知らせを掲載しているブログに移動します。',
+  'pt-br': 'Este post não está mais no blog do Khayt. Você será levado ao blog, com todas as versões e as novidades do app.',
+  tr: 'Bu yazı artık Khayt blogunda değil. Tüm sürümlerin ve uygulama haberlerinin bulunduğu bloga yönlendiriliyorsunuz.',
+  zh: '这篇文章已不在 Khayt 博客上。正在带您前往博客，查看所有版本和应用动态。',
+};
+
+const MOVES = [{ from: 'services.html', to: 'cloud/', title: MOVED, desc: DESC },
+  ...REMOVED_POSTS.map(from => ({ from, to: 'blog/', title: GONE, desc: GONE_DESC }))];
+
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-for (const l of LOCALES) {
-  const file = (l.code === 'en' ? '' : l.code + '/') + 'services.html';
-  const to = '/' + (l.code === 'en' ? '' : l.code + '/') + 'cloud/';
+for (const m of MOVES) for (const l of LOCALES) {
+  const file = (l.code === 'en' ? '' : l.code + '/') + m.from;
+  const to = '/' + (l.code === 'en' ? '' : l.code + '/') + m.to;
   const html = `<!DOCTYPE html>
 <html lang="${l.hreflang}" dir="${l.dir}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>${esc(MOVED[l.code])}</title>
-<meta name="description" content="${esc(DESC[l.code])}">
+<title>${esc(m.title[l.code])}</title>
+<meta name="description" content="${esc(m.desc[l.code])}">
 <link rel="preload" href="/fonts/${l.code === 'ar' ? 'ibm-plex-sans-arabic-arabic-400' : 'archivo-latin'}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="alternate" type="application/atom+xml" title="Khayt blog" href="/blog/feed.xml">
@@ -64,7 +88,7 @@ for (const l of LOCALES) {
 <script>location.replace('${to}' + location.hash)</script>
 </head>
 <body>
-<p><a href="${to}">${esc(MOVED[l.code])}: khaytapp.com${to}</a></p>
+<p><a href="${to}">${esc(m.title[l.code])}: khaytapp.com${to}</a></p>
 </body>
 </html>
 `;
