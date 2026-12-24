@@ -12,7 +12,7 @@ Not served: `.github/scripts/assemble-site.js` publishes only the files it lists
 | What | Who writes it | When |
 |---|---|---|
 | Windows/Linux download links, `releases.json`, the home page in all 9 languages | `.github/workflows/sync-release.yml` (pushes to `main`, then deploys) | on the app repo's `khayt-release` dispatch, and every hour |
-| `mac/appcast.xml` and the home page's `data-mac-version` line | the Mac release job (`khayt-release`) | on each Mac release |
+| `mac/appcast.xml` and the `data-mac-version` line on all nine home pages | the Mac release job (`khayt-release`) | on each Mac release |
 | The guard: every page names the newest versions, and each has a post | `scripts/check-release-versions.js` via `.github/workflows/release-versions.yml` | every PR, daily at 06:17 UTC, by hand |
 
 If the Release versions run goes red after a release, the reason is in its
