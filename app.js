@@ -152,15 +152,13 @@
     'ban.newtab':{ en: '(opens in a new tab)', ar: '(يُفتح في نافذة جديدة)' },
     'ban.disc':{ en: 'We may earn a reward if you use these links.', ar: 'قد نحصل على مكافأة إن استخدمت هذه الروابط.' },
     'ban.choose':{ en: 'Choose a slide', ar: 'اختر شريحة' },
-    'ban.s1':{ en: '1 of 3', ar: '1 من 3' },
-    'ban.s2':{ en: '2 of 3', ar: '2 من 3' },
-    'ban.s3':{ en: '3 of 3', ar: '3 من 3' },
+    'ban.s1':{ en: '1 of 2', ar: '1 من 2' },
+    'ban.s2':{ en: '2 of 2', ar: '2 من 2' },
     'ban.go1':{ en: 'Show slide 1', ar: 'اعرض الشريحة 1' },
     'ban.go2':{ en: 'Show slide 2', ar: 'اعرض الشريحة 2' },
-    'ban.go3':{ en: 'Show slide 3', ar: 'اعرض الشريحة 3' },
     'ban.pause':{ en: 'Pause the slides', ar: 'أوقف تبديل الشرائح' },
     'ban.play':{ en: 'Play the slides', ar: 'شغّل تبديل الشرائح' },
-    'ban.status':{ en: 'Slide {n} of 3', ar: 'الشريحة {n} من 3' },
+    'ban.status':{ en: 'Slide {n} of 2', ar: 'الشريحة {n} من 2' },
     'ban.cta':{ en: 'See it on Kickstarter', ar: 'شاهده على Kickstarter' },
     'ban.arrow':{ en: '→', ar: '←' },
     'ty.tag':   { en: 'Beta thank-you', ar: 'شكرًا لمختبري خيط' },
@@ -168,7 +166,6 @@
     'ty.cta':   { en: 'Send a report', ar: 'أرسل بلاغًا' },
     'ban.d_sp':{ en: 'Metal 3D printing on your desktop — prints real stainless-steel parts.', ar: 'طباعة ثلاثية الأبعاد بالمعدن على مكتبك، تطبع قطعًا حقيقية من الفولاذ المقاوم للصدأ.' },
     'ban.d_rv':{ en: 'Standalone 3D scanner — scan without a computer.', ar: 'ماسح ضوئي ثلاثي الأبعاد مستقل، يمسح دون حاجة إلى حاسوب.' },
-    'ban.d_ax':{ en: 'Multi-colour 3D printer with 8 independent tool heads.', ar: 'طابعة ثلاثية الأبعاد متعددة الألوان بثمانية رؤوس طباعة مستقلة.' },
     'faq.eyebrow':{ en: 'Questions', ar: 'أسئلة' },
     'stat.free': { en: 'Free to use', ar: 'مجاني للاستخدام' },
     'stat.langs':{ en: 'Languages', ar: 'لغات' },
@@ -885,7 +882,7 @@
 
   // TEMPORARY referral banner (Turki, Dec 11; #refBanner in index.html; Figma 99:828). Delete
   // with it. CSS scroll-snap does the moving; this only turns it about every
-  // 6 s, wires the dots and the pause button, and says "Slide n of 3" when the
+  // 6 s, wires the dots and the pause button, and says "Slide n of 2" when the
   // visitor changes slide (never for the automatic turns, which would chatter).
   // It stops while the pointer is over it or focus is in it, and never turns by
   // itself for someone who asked for reduced motion.

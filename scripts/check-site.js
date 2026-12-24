@@ -32,7 +32,8 @@ function check(name, fn) {
 }
 
 function blogPosts() {
-  return fs.readdirSync('blog').filter(f => f.endsWith('.html') && f !== 'index.html');
+  return fs.readdirSync('blog').filter(f => f.endsWith('.html') && f !== 'index.html'
+    && !require('./pages.js').REMOVED_POSTS.includes('blog/' + f));
 }
 
 // Every HTML page the site serves — shared with check-links.js.

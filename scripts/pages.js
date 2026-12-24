@@ -17,7 +17,11 @@ const FLAT = ['index.html', '404.html', 'success.html', 'cancel.html', 'failure.
 // The old pricing page, /services.html, and its eight copies: since 20 Dec 2026
 // each is only a redirect to Khayt Cloud (/cloud/, /<code>/cloud/), kept so old
 // links still land. Written by scripts/make-redirects.js; noindex, no sitemap.
-const REDIRECTS = ['services.html', ...['ar', 'de', 'es', 'fr', 'ja', 'pt-br', 'tr', 'zh'].map(c => c + '/services.html')];
+// Removed blog posts: since 24 Dec 2026 each address sends the visitor to the
+// blog in the same language. Not in posts.js, the index, the feed or the sitemap.
+const REMOVED_POSTS = ['blog/axiloop-referral.html'];
+const REDIRECTS = ['services.html', ...REMOVED_POSTS].flatMap(f =>
+  [f, ...['ar', 'de', 'es', 'fr', 'ja', 'pt-br', 'tr', 'zh'].map(c => c + '/' + f)]);
 // ar/ is the site in Arabic: the home page (scripts/make-ar.js) and a copy of
 // every sub-page in AR_SOURCES below (scripts/make-ar-pages.js), at the same
 // path under /ar/.
@@ -53,6 +57,7 @@ module.exports = function pages() {
 // a customer who had just paid landed on "page not found". All four are
 // noindex, carry no canonical, and stay out of the sitemap.
 module.exports.REDIRECTS = REDIRECTS;
+module.exports.REMOVED_POSTS = REMOVED_POSTS;
 module.exports.NOINDEX = new Set(['404.html', 'success.html', 'cancel.html', 'failure.html', 's/index.html',
   ...REDIRECTS]);
 
@@ -61,7 +66,8 @@ module.exports.NOINDEX = new Set(['404.html', 'success.html', 'cancel.html', 'fa
 // policies. The home page's copy (ar/index.html) is make-ar.js's.
 module.exports.AR_SOURCES = function arSources() {
   const posts = fs.readdirSync(path.join(ROOT, 'blog'))
-    .filter(f => f.endsWith('.html') && f !== 'index.html').sort().map(f => 'blog/' + f);
+    .filter(f => f.endsWith('.html') && f !== 'index.html').sort().map(f => 'blog/' + f)
+    .filter(f => !REMOVED_POSTS.includes(f));
   return ['cloud/index.html', 'connectors/index.html', 'connectors/help/index.html', 'help/index.html', 'help/orcaslicer/index.html', 'help/vault/index.html', 'help/tracking/index.html', 'help/team/index.html', 'help/send-to-printer/index.html', 'help/recovery/index.html', 'help/purchase-orders/index.html', 'help/sync/index.html', 'help/notifications/index.html', 'help/iphone-away/index.html', 'help/spools/index.html', 'help/order-flow/index.html', 'help/cost/index.html', 'help/updates/index.html', 'help/setup/index.html', 'help/sample/index.html', 'help/install/index.html', 'help/phone-cant-find-mac/index.html', 'help/printer-offline/index.html', 'help/feedback/index.html', 'help/vat-return/index.html', 'help/move-to-mac/index.html', 'help/vat/index.html', 'help/invoice/index.html', 'help/credit-note/index.html', 'help/spoolman/index.html', 'help/csv/index.html', 'help/backup/index.html', 'help/printer/index.html', 'help/library/index.html', 'help/iphone/index.html', 'help/quote/index.html', 'help/payment/index.html', 'help/job/index.html', 'beta-thanks/index.html', 'privacy/index.html', 'terms/index.html', 'blog/index.html', ...posts];
 };
 
