@@ -116,8 +116,8 @@
 
       <div class="post-body">
         <h2>Antes de atualizar: confira o que você fatiou</h2>
-        <p>Isto é para você se usa o Khayt com o Bambu Studio ou uma impressora Bambu Lab. Qualquer versão anterior do Khayt 4 podia fatiar um arquivo sem configurações próprias, como um STL, sem os comandos de início e fim da sua impressora. <strong>Não imprima esses arquivos de novo.</strong> Apague-os da impressora e fatie o modelo no Bambu Studio.</p>
-        <p>Confira também os seus orçamentos. Em um orçamento fatiado com o Bambu Studio, o tempo pode estar errado em vários minutos. Desde a versão 4.13.0, o fatiador também podia não informar o peso; o Khayt então mantinha o peso antigo e dizia que a estimativa tinha sido aplicada. Confira o peso, o tempo e o preço desses orçamentos.</p>
+        <p>Isto é para você que usa o Khayt com o Bambu Studio ou uma impressora Bambu Lab. Qualquer versão anterior do Khayt 4 podia fatiar um arquivo sem configurações próprias, como um STL, sem os comandos de início e fim da sua impressora. <strong>Não imprima esses arquivos de novo.</strong> Apague-os da impressora e fatie o modelo no Bambu Studio.</p>
+        <p>Confira também os seus orçamentos. Em um orçamento fatiado com o Bambu Studio, o tempo pode ter um erro de vários minutos. Desde a versão 4.13.0, o fatiador também podia não informar o peso; o Khayt então mantinha o peso antigo e dizia que a estimativa tinha sido aplicada. Confira o peso, o tempo e o preço desses orçamentos.</p>
         <p>Os projetos que você salvou no próprio Bambu Studio não são afetados.</p>
         <p>Outras impressoras também podem ser afetadas, como a Snapmaker U1 e a Prusa MK4S, por configurações de outro material ou uma mesa fria demais. Leia os problemas conhecidos abaixo antes de imprimir um arquivo que o Khayt fatiou.</p>
 
@@ -132,7 +132,7 @@
         <ul>
           <li><strong>Código inicial ou limites de velocidade de outro fabricante.</strong> Um arquivo que o Khayt converteu para uma impressora da lista do seu fatiador pode trazê-los. O código inicial está errado para Voron, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech TX, Orca Arena, MyKlipper e WonderMaker; os limites de velocidade também podem estar errados para outros fabricantes, como RatRig. Antes de imprimir um arquivo assim, escolha de novo o perfil da sua própria impressora no seu fatiador e confira a mesa e o código inicial. O mesmo pode acontecer quando o próprio Khayt fatia para uma dessas impressoras, com <strong>Fatiar e imprimir</strong> ou para um orçamento. Fatie esses modelos no seu fatiador.</li>
           <li><strong>Tamanho errado em duas impressoras.</strong> Para a Kingroon KP3S PRO S1, o arquivo convertido indica uma mesa e uma altura maiores do que as da impressora. Para a WonderMaker ZR, falta o canto dianteiro esquerdo bloqueado.</li>
-          <li><strong>Configurações de outro material e uma mesa fria demais.</strong> Quando o Khayt fatia um modelo sem configurações próprias, como um STL, ele pode usar configurações de PLA mesmo quando o trabalho ou o cabeçote carregado é de outro material; vimos isso na Snapmaker U1. Ele também não indica uma placa de impressão, então a mesa pode ficar fria demais, ou nem ser aquecida com configurações de PETG, ABS ou ASA. Vimos isso com a Snapmaker U1, Kobra S1, Sovol SV08, K1 Max, Voron 2.4 e Prusa MK4S; outras podem ser afetadas. As peças podem se soltar da placa. Com alguns fabricantes, como Voron, FlyingBear e Peopoly, o arquivo também pode conter os comandos de início e de fim de outro fabricante. <strong>Se você tem um arquivo assim, fatie o modelo de novo no seu fatiador antes de imprimi-lo,</strong> e fatie por lá até a próxima versão. Os projetos com configurações próprias não são afetados.</li>
+          <li><strong>Configurações de outro material e uma mesa fria demais.</strong> Quando o Khayt fatia um modelo sem configurações próprias, como um STL, ele pode usar configurações de PLA mesmo quando o material do trabalho ou o carregado no cabeçote é outro; vimos isso na Snapmaker U1. Ele também não indica uma placa de impressão, então a mesa pode ficar fria demais, ou nem ser aquecida com configurações de PETG, ABS ou ASA. Vimos isso com a Snapmaker U1, Kobra S1, Sovol SV08, K1 Max, Voron 2.4 e Prusa MK4S; outras podem ser afetadas. As peças podem se soltar da placa. Com alguns fabricantes, como Voron, FlyingBear e Peopoly, o arquivo também pode conter os comandos de início e de fim de outro fabricante. <strong>Se você tem um arquivo assim, fatie o modelo de novo no seu fatiador antes de imprimi-lo,</strong> e fatie por lá até a próxima versão. Os projetos com configurações próprias não são afetados.</li>
         </ul>
 
         <h2>No Mac</h2>
@@ -142,9 +142,9 @@
           <li>Quando o Khayt fatia um modelo assim para uma Voron, Vzbot, WonderMaker, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech ou Orca Arena, ou para uma das impressoras “Custom” do fatiador (como MyKlipper), pode usar o código inicial ou final de outro fabricante. Para alguns outros fabricantes, como RatRig, configurações isoladas, como os limites de velocidade, podem estar erradas, e também o código de troca de camada, de pausa ou de troca de filamento. Fatie esses modelos no seu fatiador.</li>
           <li>O Khayt também pode usar configurações de PLA para outro material e deixar a mesa fria demais. Fatie esses modelos no seu fatiador.</li>
         </ul>
-        <p>A conversão de arquivos no Mac não é afetada, nem os orçamentos sem o peso.</p>
+        <p>A conversão de arquivos no Mac não é afetada, nem os orçamentos sem peso.</p>
 
-        <h2>Obtenha</h2>
+        <h2>Baixar</h2>
         <p>O Khayt para Windows e Linux se atualiza de dentro do app. A versão da Microsoft Store chega mais tarde e se atualiza pela Store. Os downloads estão na <a href="/pt-br/#download">seção de download</a>. As notas completas: <a href="https://github.com/KhaytApp/Khayt/releases/tag/v4.17.2">Khayt 4.17.2</a>.</p>
       </div>
       

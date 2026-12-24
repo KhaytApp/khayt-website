@@ -29,11 +29,11 @@
     },
     d: {
       en: 'Fixes beta.49 freezing when you press Review in the sync notice. Also: Khayt could slice a file such as an STL with the bed too cold or with the wrong material settings, so check those files before you print them.',
-      ar: 'تصلح تجمّد beta.49 عند الضغط على «مراجعة» في تنبيه المزامنة. وكان يمكن أيضاً أن يقطّع خيط ملفاً مثل STL بسرير أبرد مما ينبغي أو بإعدادات خامة أخرى، فراجع هذه الملفات قبل أن تطبعها.'
+      ar: 'تصلح تجمّد beta.49 عند الضغط على «مراجعة» في تنبيه المزامنة. وكان يمكن أيضاً أن يقطّع خيط ملفاً مثل STL بلوح أبرد مما ينبغي أو بإعدادات خامة أخرى، فراجع هذه الملفات قبل أن تطبعها.'
     },
     m: {
       en: 'Fixes beta.49 freezing when you press Review. Also check files that Khayt sliced, such as an STL, before you print: the bed could be too cold.',
-      ar: 'تصلح تجمّد beta.49 عند الضغط على «مراجعة». وراجع أيضاً الملفات التي قطّعها خيط، مثل STL، قبل طباعتها: قد يكون السرير أبرد مما ينبغي.'
+      ar: 'تصلح تجمّد beta.49 عند الضغط على «مراجعة». وراجع أيضاً الملفات التي قطّعها خيط، مثل STL، قبل طباعتها: قد يكون اللوح أبرد مما ينبغي.'
     }
   },
   {
@@ -46,11 +46,11 @@
     },
     d: {
       en: 'Khayt could slice a file such as an STL without the printer’s own start and end commands, with PLA settings for another material, or with the bed too cold. Check those files before you print them.',
-      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر البداية والنهاية الخاصة بالطابعة، أو بإعدادات PLA لخامة أخرى، أو بسرير أبرد مما ينبغي. راجع هذه الملفات قبل أن تطبعها.'
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر البداية والنهاية الخاصة بالطابعة، أو بإعدادات PLA لخامة أخرى، أو بلوح أبرد مما ينبغي. راجع هذه الملفات قبل أن تطبعها.'
     },
     m: {
       en: 'Khayt could slice a file such as an STL without the printer’s own commands, with the wrong material settings or a cold bed. Check before you print.',
-      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر الطابعة، أو بإعدادات خامة أخرى، أو بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة.'
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر الطابعة، أو بإعدادات خامة أخرى، أو بلوح أبرد مما ينبغي. راجع ملفاتك قبل الطباعة.'
     }
   },
   {
