@@ -132,6 +132,7 @@
         <ul>
           <li><strong>订单 ▸ 清除所有记录会删除所有设备上的订单。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：如果你的店铺开启了同步，这个按钮会删除每台设备上的所有订单，备份也无法把它们恢复到同步的店铺中。<strong>请不要在开启同步的店铺中使用它。</strong>下一个版本会在这类店铺中停用它。</li>
           <li><strong>设置 ▸ 重置全部数据…也可能造成同样的结果。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：在开启同步的店铺中，删除也可能传到所有设备。<strong>在下一个版本之前，请不要在开启同步的店铺中使用它。</strong>如果只想重新设置一台电脑，请先等它同步完成，再使用设置中的<strong>完全清除…</strong>。它只删除那台电脑上的数据，包括其中的照片、发票和备份。</li>
+          <li><strong>如果你已经清除或重置了开启同步的店铺：</strong>如果有设备仍显示这些订单，请不要在上面打开 Khayt，或让它保持离线。请在其他所有电脑上退出 Khayt Cloud，并在恢复任何内容之前写信到 <a href="mailto:support@khaytapp.com">support@khaytapp.com</a> 联系我们。</li>
           <li><strong>其他厂商的起始代码或速度限制。</strong>Khayt 为你切片软件列表中的打印机转换的文件，可能带有这些内容。以下打印机的起始代码是错误的：Voron、Vzbot、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech TX、Orca Arena、MyKlipper、WonderMaker；RatRig 等其他厂商的速度限制也可能有误。打印这类文件之前，请在切片软件中重新选择你自己打印机的配置，并检查热床和起始代码。Khayt 自身为这类打印机切片时（<strong>切片并打印</strong>或报价），也可能出现同样的问题。请在你的切片软件中切片这些模型。</li>
           <li><strong>两款打印机的尺寸错误。</strong>对于 Kingroon KP3S PRO S1，转换后的文件标注的热床和高度大于打印机的实际尺寸。对于 WonderMaker ZR，则缺少左前角的禁打区域。</li>
           <li><strong>使用其他材料的设置，以及热床温度过低。</strong>Khayt 切片没有自带设置的模型（例如 STL）时，即使订单或已装料的打印头是其他材料，也可能使用 PLA 设置；我们在 Snapmaker U1 上见过这种情况。它也没有指定打印板，因此热床温度可能过低；使用 PETG、ABS 或 ASA 设置时，甚至可能完全不加热。我们在 Snapmaker U1、Kobra S1、Sovol SV08、K1 Max、Voron 2.4 和 Prusa MK4S 上见过这种情况，其他打印机也可能受影响。打印件可能会从打印板上脱落。对于部分厂商（例如 Voron、FlyingBear 和 Peopoly），文件还可能包含其他厂商的起始和结束命令。<strong>如果你有这样的文件，请在打印之前用切片软件重新切片该模型，</strong>并在下一个版本之前都在切片软件中切片。自带设置的项目不受影响。</li>
