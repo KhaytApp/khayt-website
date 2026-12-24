@@ -303,9 +303,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   <div class="wrap">
     <span class="eyebrow" data-i18n="soon.eyebrow">Lo que viene</span>
     <h2 class="h2" data-i18n="soon.h2">En construcción ahora.</h2>
-    <p class="soon-lede" data-i18n="soon.lede">Ya escrito y camino de una versión. Sin fechas: cada punto sigue aquí hasta que sale, y entonces pasa a la app y deja esta lista.</p>
+    <p class="soon-lede" data-i18n="soon.lede">Sin fechas: cada punto sigue aquí hasta que sale, y entonces pasa a la app y deja esta lista.</p>
     <div class="soon-grid">
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Próximamente</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Tu propia tienda online, conectada a Khayt: tus productos, pedidos que llegan como trabajos, cobrados con tu propio proveedor de pagos, y un asistente de IA opcional que usa tu propia cuenta de IA.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Próximamente</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Tu propia tienda online, conectada a Khayt: tus productos, pedidos que llegan como trabajos, cobrados con tu propio proveedor de pagos, y un asistente de IA opcional que usa tu propia cuenta de IA. Tú eliges el aspecto de tu tienda.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Próximamente</span><h3 data-i18n="soon.c6.t">Una biblioteca que se ordena sola</h3><p data-i18n="soon.c6.d">Khayt encuentra las piezas sueltas de una misma impresión y las convierte en un solo modelo, después de que las revises. No se mueve ni se borra ningún archivo. Los archivos nuevos de tus carpetas vinculadas aparecen solos, en una lista que puedes corregir.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Próximamente</span><h3 data-i18n="soon.c7.t">La biblioteca en el iPhone, en su propia pestaña</h3><p data-i18n="soon.c7.d">Busca tus modelos, mira las piezas de cada uno y revisa lo que se ha añadido.</p></article>
     </div>
   </div>
 </section>
@@ -357,7 +359,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">Tu ordenador</span>
           <h3 data-i18n="plat.macapp">Khayt para Mac</h3>
-          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.49 · macOS 26+ · notarizada</p>
+          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.50 · macOS 26+ · notarizada</p>
         </div>
         <div class="dl-pc-btns">
           <a class="btn btn-primary" href="https://github.com/KhaytApp/khayt-mac/releases" data-page data-mac-feed><span data-i18n="mn.dl">Descargar para Apple silicon</span></a>
@@ -472,10 +474,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/es/home-text.js?v=2c1c170b8f"></script>
+<script src="/es/home-text.js?v=e960f79575"></script>
 <script src="/data.js?v=b58c8c84b2"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=093a0511de"></script>
+<script src="/app.js?v=52b2cea0f9"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

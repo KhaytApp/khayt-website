@@ -148,7 +148,7 @@
         <p class="cx-p">Necesita OrcaSlicer 2.5.1 o posterior, y Khayt para Mac, Windows o Linux en la misma red. El plugin es de código abierto con la licencia MIT: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
         <ol class="cx-install">
             <li>Descarga el plugin (.zip) de abajo y ábrelo. En Windows, extráelo primero. Si tu navegador ya lo descomprimió, abre la carpeta <strong><bdi dir="ltr">khayt-orca-0.2.4</bdi></strong>.</li>
-            <li>En OrcaSlicer, abre <strong>Archivo ▸ Plugins</strong>, pulsa <strong>Instalar plugin local</strong> y elige <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>. No cambies el nombre del archivo. Este ordenador necesita internet para la instalación: OrcaSlicer descarga una biblioteca que usa el plugin. Después, actívalo con <strong>Activar</strong>. Orca pregunta una vez si el plugin puede crear hilos (tareas en segundo plano): elige <strong>Sí</strong>. El plugin envía archivos y se comunica con Khayt en segundo plano, así que si eliges No se queda desactivado, y Orca vuelve a preguntar la próxima vez que lo actives.</li>
+            <li>En OrcaSlicer, abre <strong>Archivo ▸ Plugins</strong>, pulsa <strong>Instalar plugin local</strong> y elige <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>. No cambies el nombre del archivo. Este ordenador necesita internet para la instalación: OrcaSlicer descarga una biblioteca que usa el plugin. Después, actívalo con <strong>Activar</strong>. Orca pregunta una vez si el plugin puede crear hilos (tareas en segundo plano): elige <strong>Sí</strong>. El plugin envía archivos y se comunica con Khayt en segundo plano, así que si eliges No, se queda desactivado, y Orca vuelve a preguntar la próxima vez que lo actives.</li>
             <li>Activa el envío: en <strong>Preparar</strong>, abre los ajustes del proceso, activa <strong>Avanzado</strong> y, en <strong>Otros</strong>, junto a <strong>Plugin de la canalización de laminado</strong>, pulsa <strong>Añadir plugin</strong> y elige <strong>Khayt: send to inbox</strong>. Hasta que lo hagas, no se envía nada. Exporta el G-code y la pestaña de Khayt muestra el precio del taller.</li>
             <li>Emparéjalo con Khayt: los tres pasos de arriba, empezando por el interruptor Aceptar archivos de laminadores. En el primer Pair, Orca pide una vez permiso para acceder por red a la dirección de tu ordenador con Khayt. Elige <strong>Allow</strong>, no Full access: el plugin solo necesita esa dirección.</li>
         </ol>
@@ -237,7 +237,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

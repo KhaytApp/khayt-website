@@ -93,16 +93,16 @@
       <div class="hc-main">
         <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#parts-en">原価に含まれるもの</a></li><li><a href="#where-en">各レートを設定する場所</a></li><li><a href="#defaults-en">初期値は単なる数字です</a></li><li><a href="#overhead-en">固定費（任意）</a></li><li><a href="#actuals-en">印刷の後</a></li></ul></details>
         <h2 id="parts-en">原価に含まれるもの</h2>
-        <ul class="hc-list"><li><strong>フィラメント：</strong>パーツが使うグラム数 × スプールの価格。</li><li><strong>消耗：</strong>印刷時間 × プリンターの1時間あたりの消耗レート。</li><li><strong>電気代：</strong>印刷時間 × プリンターの消費電力 × 1 kWhあたりの電気料金。</li><li><strong>人件費：</strong>（明細行ごとに1回の準備 + 1個ごとの仕上げ）× 人件費レート。</li><li><strong>その他：</strong>ほかの材料、梱包、消耗品。</li><li><strong>失敗：</strong>合計に失敗見込み率が上乗せされます。変更しなければ10%です。</li></ul>
+        <ul class="hc-list"><li><strong>フィラメント：</strong>パーツが使うグラム数を、スプールの価格で計算します。</li><li><strong>消耗：</strong>印刷時間 × プリンターの1時間あたりの消耗レート。</li><li><strong>電気代：</strong>印刷時間 × プリンターの消費電力 × 1 kWhあたりの電気料金。</li><li><strong>人件費：</strong>（明細行ごとに1回の準備 + 1個ごとの仕上げ）× 人件費レート。</li><li><strong>その他：</strong>ほかの材料、梱包、消耗品。</li><li><strong>失敗：</strong>合計に失敗見込み率が上乗せされます。変更しなければ10%です。</li></ul>
         <h2 id="where-en">各レートを設定する場所</h2>
         <ul class="hc-list"><li><strong>電気料金：</strong>設定 ▸ 価格と税 ▸ ランニングコスト。</li><li><strong>プリンターの消費電力と消耗：</strong>マシンのシートにある減価償却（価格、購入日、想定寿命）。消費電力はスマートプラグの測定値で埋めることもできます。減価償却から計算した消耗レートは、初期値の代わりに使われます。</li><li><strong>人件費、準備、仕上げ、失敗：</strong>計算機で設定します（Macでは「コスト単価」、WindowsとLinuxでは「マシン・電力」と「労務・間接費」）。プリンターのプリセットとして保存すると再利用できます。</li></ul>
         <p>パーツに入力した値はマシンより優先され、マシンはプリセットより、プリセットは初期値より優先されます。</p>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-cost-where.webp" alt="計算機のコスト単価とプリンターのプリセット" width="1024" height="674" loading="lazy" decoding="async"><figcaption>人件費、準備、仕上げ、失敗は計算機で設定します。</figcaption></figure>
         <div class="hc-callout" role="note"><h2 id="defaults-en">初期値は単なる数字です</h2><p>自分の値を設定するまでの初期値：消耗は1時間あたり0.75、150 W、1 kWhあたり0.18、準備15分、仕上げ30分、人件費は1時間あたり90、失敗10%。これらは換算されずにそのまま工房の通貨の値として扱われるので、自分の値を設定してください。</p></div>
         <h2 id="overhead-en">固定費（任意）</h2>
-        <p>家賃などの毎月の費用を印刷に割り振るには、設定 ▸ 価格と税で<strong>固定費を印刷時間あたりで見積もりに加える</strong>をオンにし、1か月の印刷時間を入力します。オンにしない限りオフで、パーツの原価ではなく見積に1行を追加します。また、1か月に少なくとも20時間の印刷時間が必要です。</p>
+        <p>家賃などの毎月の費用を印刷に割り振るには、設定 ▸ 価格と税で<strong>固定費を印刷時間あたりで見積もりに加える</strong>をオンにし、1か月の印刷時間を入力します。オンにしない限りオフで、パーツの原価ではなく見積もりに1行を追加します。また、1か月に少なくとも20時間の印刷時間が必要です。</p>
         <h2 id="actuals-en">印刷の後</h2>
-        <p>ジョブの原価は、完了した時点で見積から確定します。そのとき入力した実際の時間とグラム数によって、スプールから差し引かれるフィラメントの量とマシンの稼働時間が変わり、その結果、後の見積の消耗レートも変わりますが、そのジョブの原価は変わりません。</p>
+        <p>ジョブの原価は、完了した時点で見積もりから確定します。そのとき入力した実際の時間とグラム数によって、スプールから差し引かれるフィラメントの量とマシンの稼働時間が変わり、その結果、後の見積もりの消耗レートも変わりますが、そのジョブの原価は変わりません。</p>
         <div class="hc-foot"><p>このページに誤りや不足がありますか？<a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>または<a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>でお知らせください。</p><p><a href="/ja/help/">← すべてのヘルプトピック</a></p></div>
       </div>
       <aside class="hc-side" aria-label="このページについて">
@@ -171,7 +171,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

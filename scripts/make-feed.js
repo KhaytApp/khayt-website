@@ -57,7 +57,7 @@ let xml = `<?xml version="1.0" encoding="utf-8"?>
   <id>${SITE}/blog/</id>
   <updated>${updated}</updated>
   <author><name>Khayt</name><uri>${SITE}/</uri></author>
-  <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+  <rights>FSL-1.1-Apache-2.0 · © ${updated.slice(0, 4)} Khayt</rights>
 `;
 
 for (const p of POSTS) {

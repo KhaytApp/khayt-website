@@ -10,6 +10,26 @@
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
 
   <entry xml:lang="en">
+    <title>Mac beta.50: check files that Khayt sliced</title>
+    <link href="https://khaytapp.com/blog/mac-beta-50.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-50/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Fixes beta.49 freezing when you press Review in the sync notice. Also: Khayt could slice a file such as an STL with the bed too cold or with the wrong material settings, so check those files before you print them.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>ماك beta.50: راجع الملفات التي قطّعها خيط</title>
+    <link href="https://khaytapp.com/ar/blog/mac-beta-50.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-50/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">تصلح تجمّد beta.49 عند الضغط على «مراجعة» في تنبيه المزامنة. وكان يمكن أيضاً أن يقطّع خيط ملفاً مثل STL بلوح أبرد مما ينبغي أو بإعدادات خامة أخرى، فراجع هذه الملفات قبل أن تطبعها.</summary>
+  </entry>
+
+  <entry xml:lang="en">
     <title>Khayt 4.17.2: check files that Khayt sliced</title>
     <link href="https://khaytapp.com/blog/khayt-4-17-2.html" rel="alternate" type="text/html"/>
     <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-2/en</id>

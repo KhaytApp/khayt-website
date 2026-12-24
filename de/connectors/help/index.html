@@ -107,7 +107,7 @@
         <li>Klicken Sie in Khayt auf <strong>Slicer koppeln</strong>. In den nächsten zwei Minuten darf ein Slicer in Ihrem Netzwerk um Kopplung bitten.</li>
         <li>Öffnen Sie in OrcaSlicer den Tab <strong>Khayt</strong>. Geben Sie die Adresse genau so ein, wie Khayt sie zeigt, und klicken Sie auf <strong>Pair</strong>. Unter Windows und Linux sieht sie aus wie <span dir="ltr">http://&lt;IP&gt;:3219</span>. Auf dem Mac ist es der Name des Mac, etwa <span dir="ltr">http://Workshop-Mac.local:3219</span>; wenn das nicht klappt, nehmen Sie die neben <strong>Oder per IP</strong>.</li>
         <li>Khayt zeigt, welcher Slicer fragt und von welcher Adresse. Prüfen Sie, dass es Ihr Slicer ist. Beide Bildschirme zeigen jetzt eine 6-stellige Zahl.</li>
-        <li>Sind die beiden Zahlen gleich, lassen Sie in Khayt zu; auf dem Mac heißt die Schaltfläche <strong>Zahlen stimmen — zulassen</strong>. Der Slicer erscheint dann unter „Gekoppelte Slicer“.</li>
+        <li>Sind die beiden Zahlen gleich, lassen Sie ihn in Khayt zu; auf dem Mac heißt die Schaltfläche <strong>Zahlen stimmen — zulassen</strong>. Der Slicer erscheint dann unter „Gekoppelte Slicer“.</li>
       </ol>
       <h3>Wenn die Zahlen verschieden sind, ablehnen</h3>
       <p>Klicken Sie auf <strong>Ablehnen</strong>. Verschiedene Zahlen bedeuten, dass die Anfrage nicht direkt von Ihrem Slicer kam; es könnte also etwas anderes im Netzwerk dazwischen sein. Lassen Sie sie nicht zu, um zu sehen, was passiert. Lehnen Sie ab, prüfen Sie, dass der Slicer in Ihrem eigenen Netzwerk ist, und koppeln Sie erneut. Ein Klick auf „Slicer koppeln“ erlaubt drei Versuche; danach klicken Sie erneut darauf.</p>
@@ -124,7 +124,7 @@
       <p>Er darf Slicings in den Eingang „Vom Slicer“ senden und die Auftragswarteschlange sehen: nur Auftragsnummern, Stufen und Maschinen, nie Titel oder Kunden. Neben den Aufträgen sieht er Ihre Maschinen und ob jede aktiv oder in Wartung ist, den Namen der Werkstatt und wie viele Dateien im Eingang warten. Er kann nie Ihr Geschäftsbuch, Ihre Kunden, Auftragspreise oder Einstellungen lesen, und er sieht nie Ihre LAN-PIN. Wenn Sie unter „Verbundene Apps“ die Preise einschalten und diesen Slicer zulassen, erhält er außerdem den Preis, den Khayt für eine von Ihnen exportierte Platte berechnet, und die Kosten und Marge dieser Platte nur, wenn Sie „Preis und Kosten“ wählen. Sein Schlüssel öffnet die eigenen Routen des Slicers und sonst nichts. Khayt bewahrt diesen Schlüssel auf diesem Computer auf, im geschützten Speicher des Systems (auf dem Mac im Schlüsselbund), nicht in Ihrem Geschäftsbuch.</p>
 
       <h2>Der Eingang „Vom Slicer“</h2>
-      <p>Was ein Slicer sendet, wartet im Eingang „Vom Slicer“ in der Ansicht „Verbundene Apps“, mit dem eigenen Gewicht und der Druckzeit des Slicers, welcher Slicer es gesendet hat und worum der Slicer gebeten hat (ein Angebot, einen Auftrag, einen Druck). Für jede Datei wählen Sie:</p>
+      <p>Was ein Slicer sendet, wartet im Eingang „Vom Slicer“ in der Ansicht „Verbundene Apps“, mit dem vom Slicer berechneten Gewicht und der Druckzeit sowie der Angabe, welcher Slicer es gesendet hat und worum er gebeten hat (ein Angebot, einen Auftrag, einen Druck). Für jede Datei wählen Sie:</p>
       <ul>
         <li><strong>Zur Bibliothek hinzufügen</strong>, <strong>Neuer Auftrag</strong> oder <strong>Neues Angebot</strong>, um sie zu übernehmen, oder</li>
         <li><strong>Verwerfen</strong>, um sie wegzuwerfen.</li>
@@ -216,7 +216,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'mac-beta-50',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Mac beta.50: check files that Khayt sliced',
+      ar: 'ماك beta.50: راجع الملفات التي قطّعها خيط'
+    },
+    d: {
+      en: 'Fixes beta.49 freezing when you press Review in the sync notice. Also: Khayt could slice a file such as an STL with the bed too cold or with the wrong material settings, so check those files before you print them.',
+      ar: 'تصلح تجمّد beta.49 عند الضغط على «مراجعة» في تنبيه المزامنة. وكان يمكن أيضاً أن يقطّع خيط ملفاً مثل STL بلوح أبرد مما ينبغي أو بإعدادات خامة أخرى، فراجع هذه الملفات قبل أن تطبعها.'
+    },
+    m: {
+      en: 'Fixes beta.49 freezing when you press Review. Also check files that Khayt sliced, such as an STL, before you print: the bed could be too cold.',
+      ar: 'تصلح تجمّد beta.49 عند الضغط على «مراجعة». وراجع أيضاً الملفات التي قطّعها خيط، مثل STL، قبل طباعتها: قد يكون اللوح أبرد مما ينبغي.'
+    }
+  },
+  {
     slug: 'khayt-4-17-2',
     date: '2026-12-24',
     tag: { en: 'Release', ar: 'إصدار' },
