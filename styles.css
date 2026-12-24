@@ -710,10 +710,20 @@ body[dir="rtl"] .dl-link:hover .arr { transform: translateX(-3px); }
   .frame-title { display: none; }
   .hero-stat { gap: 18px; }
 }
-/* The smallest phones (360 px): the top bar was 4 px too wide. */
+/* Small phones (360 px): the top bar has to fit with the 44px touch buttons below. */
 @media (max-width: 380px) {
-  .nav-in { gap: 6px; }
+  .nav-in { padding-inline: 14px; gap: 6px; }
+  .brand { gap: 8px; }
   .nav-right { gap: 4px; }
+}
+/* 320 px, the narrowest phones: everything stays, a little closer together. */
+@media (max-width: 340px) {
+  .nav-in { padding-inline: 10px; gap: 4px; }
+  .nav-right { gap: 3px; }
+  .nav-right .btn { padding-inline: 12px; }
+  .brand { gap: 5px; font-size: 17px; }
+  .brand img { width: 28px; height: 28px; }
+  .brand .ar { font-size: 15px; }
 }
 
 /* direct-edit overrides */

@@ -358,6 +358,40 @@ check('Every internal link resolves', () => {
   return n + ' references';
 });
 
+check('Links on a translated page stay in its language', () => {
+  // The translated landing pages sent the menu, the body and the footer to the
+  // English pages long after those had copies in every language (Dec 24, 2026).
+  // A link that means to change the language says so with hreflang; any other
+  // link to a page that exists in this page's language must go to that copy.
+  const all = new Set(pages());
+  const codes = require('./landing-text.js').LOCALES.map(l => l.code).filter(c => c !== 'en');
+  const bad = [];
+  let n = 0;
+  for (const p of all) {
+    const lang = p.split('/')[0];
+    if (!codes.includes(lang) || pages.REDIRECTS.includes(p)) continue;
+    const html = fs.readFileSync(p, 'utf8').replace(/<!--[\s\S]*?-->/g, '');
+    for (const [, attrs] of html.matchAll(/<a\b([^>]*)>/g)) {
+      if (/\bhreflang=/.test(attrs)) continue;
+      const href = (attrs.match(/\bhref="([^"]*)"/) || [])[1];
+      if (!href) continue;
+      const u = new URL(href, 'https://khaytapp.com/' + p.replace(/index\.html$/, ''));
+      if (u.host !== 'khaytapp.com') continue;
+      let f = decodeURIComponent(u.pathname).slice(1);
+      if (f === '' || f.endsWith('/')) f += 'index.html';
+      if (!all.has(f)) continue;
+      n++;
+      const first = f.split('/')[0];
+      if (first === lang) continue;
+      const copy = lang + '/' + (codes.includes(first) ? f.slice(first.length + 1) : f);
+      if (all.has(copy)) bad.push(`${p}: ${href} should go to /${copy.replace(/index\.html$/, '')}`);
+    }
+  }
+  if (!n) throw new Error('found no links to check');
+  if (bad.length) throw new Error(`${bad.length} link(s) leave the page's language:\n` + bad.slice(0, 12).join('\n'));
+  return `${n} links`;
+});
+
 check('No link spells out index.html', () => {
   // https://khaytapp.com/index.html#download is the same page as the
   // canonical https://khaytapp.com/, at a second URL — and every page on the
