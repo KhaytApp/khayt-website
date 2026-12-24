@@ -131,7 +131,7 @@
         <ul>
           <li><strong>Another maker’s start code or speed limits.</strong> A file that Khayt converted for a printer from your slicer’s own list can carry them. The start code is wrong for Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech TX, Lulzbot, Orca Arena, MyKlipper and WonderMaker; speed limits can be wrong for other makers too. Before you print such a file, choose your own printer’s profile again in your slicer, and check the bed and the start code. The same can happen when Khayt slices for such a printer itself, with <strong>Slice &amp; print</strong> or for a quote. Slice those models in your slicer.</li>
           <li><strong>Wrong size for two printers.</strong> For the Kingroon KP3S PRO S1, the converted file says a bed and height larger than the printer has. For the WonderMaker ZR, the blocked front-left corner is missing.</li>
-          <li><strong>A bed that is too cold, or settings for the wrong material.</strong> When Khayt slices a model without settings of its own, such as an STL, the bed can be too cold, or not heated at all for PETG, ABS and ASA. Such a model can also be sliced with PLA settings even when the job or the loaded head is another material; we saw it on the Snapmaker U1. Until the next version, slice those models in your slicer.</li>
+          <li><strong>Settings for the wrong material, and a bed that is too cold.</strong> When Khayt slices a model that has no settings of its own, such as an STL, it can use PLA settings even when the job or the loaded head is another material; we saw it on the Snapmaker U1. It also doesn’t name a build plate, so the bed can be too cold, or not heated at all with PETG, ABS or ASA settings. We saw that with the Snapmaker U1, Kobra S1, Sovol SV08, K1 Max, Voron 2.4 and Prusa MK4S; others may be affected. Parts can come loose from the plate. <strong>If you have such a file, slice the model again in your slicer before you print it,</strong> and slice there until the next version. Projects with their own settings aren’t affected.</li>
         </ul>
 
         <h2>On the Mac</h2>
@@ -139,6 +139,7 @@
         <ul>
           <li>When Khayt slices a model without settings of its own, such as an STL, with Bambu Studio, the file can come out without the printer’s own start and end commands. <strong>Don’t print such a file; slice the model in Bambu Studio.</strong> Projects you saved in Bambu Studio keep their own commands.</li>
           <li>When Khayt slices such a model for a Voron, Vzbot, WonderMaker or RatRig, it can use another maker’s start or end code. For some other makers, single settings such as speed limits can be wrong. Slice those models in your slicer.</li>
+          <li>Khayt can also use PLA settings for another material, and leave the bed too cold. Slice those models in your slicer.</li>
         </ul>
         <p>Converting files on the Mac isn’t affected, and neither are quotes with a missing weight.</p>
 
@@ -162,7 +163,7 @@
         <ul>
           <li><strong>كود بداية أو حدود سرعة لشركة أخرى.</strong> قد يحملها ملف حوّله خيط لطابعة من قائمة برنامج التقطيع لديك. وكود البداية خاطئ لهذه الطابعات: <span dir="ltr">Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech TX, Lulzbot, Orca Arena, MyKlipper, WonderMaker</span>. وقد تكون حدود السرعة خاطئة لشركات أخرى أيضاً. قبل أن تطبع ملفاً كهذا، اختر ملف إعدادات طابعتك من جديد في برنامج التقطيع، وراجع السرير وكود البداية. وقد يحدث الأمر نفسه حين يقطّع خيط بنفسه لطابعة كهذه، في <strong>قطّع واطبع</strong> أو لعرض سعر. قطّع هذه النماذج في برنامج التقطيع لديك.</li>
           <li><strong>مقاس خاطئ لطابعتين.</strong> في طابعة Kingroon KP3S PRO S1 يذكر الملف المحوَّل سريراً وارتفاعاً أكبر مما في الطابعة. وفي طابعة WonderMaker ZR تغيب الزاوية الأمامية اليسرى المحجوبة.</li>
-          <li><strong>سرير أبرد مما ينبغي، أو إعدادات لخامة أخرى.</strong> حين يقطّع خيط نموذجاً لا يحمل إعدادات خاصة به، مثل ملف STL، قد يكون السرير أبرد مما ينبغي، أو لا يُسخَّن إطلاقاً مع PETG وABS وASA. وقد يُقطَّع نموذج كهذا أيضاً بإعدادات PLA حتى إن كانت خامة الطلب أو الرأس المحمَّل مختلفة، وقد رأينا ذلك على Snapmaker U1. وحتى الإصدار القادم، قطّع هذه النماذج في برنامج التقطيع لديك.</li>
+          <li><strong>إعدادات لخامة أخرى، وسرير أبرد مما ينبغي.</strong> حين يقطّع خيط نموذجاً لا يحمل إعدادات خاصة به، مثل ملف STL، قد يستخدم إعدادات PLA حتى إن كانت خامة الطلب أو الرأس المحمَّل مختلفة، وقد رأينا ذلك على Snapmaker U1. ولا يحدد كذلك صينية الطباعة، فقد يكون السرير أبرد مما ينبغي، أو لا يُسخَّن إطلاقاً مع إعدادات PETG أو ABS أو ASA. رأينا ذلك مع هذه الطابعات: <span dir="ltr">Snapmaker U1, Kobra S1, Sovol SV08, K1 Max, Voron 2.4, Prusa MK4S</span>، وقد تتأثر طابعات أخرى. وقد تنفصل القطع عن الصينية. <strong>إن كان لديك ملف كهذا، فقطّع النموذج من جديد في برنامج التقطيع لديك قبل أن تطبعه،</strong> وقطّع هناك حتى الإصدار القادم. ولا تتأثر المشاريع التي تحمل إعداداتها الخاصة.</li>
         </ul>
 
         <h2>على ماك</h2>
@@ -170,6 +171,7 @@
         <ul>
           <li>حين يقطّع خيط باستخدام Bambu Studio نموذجاً لا يحمل إعدادات خاصة به، مثل ملف STL، قد يخرج الملف دون أوامر البداية والنهاية الخاصة بالطابعة. <strong>لا تطبع ملفاً كهذا، بل قطّع النموذج في Bambu Studio.</strong> أما المشاريع التي حفظتها في Bambu Studio فتحتفظ بأوامرها.</li>
           <li>حين يقطّع خيط نموذجاً كهذا لطابعة Voron أو Vzbot أو WonderMaker أو RatRig، قد يستخدم كود بداية أو نهاية لشركة أخرى. وقد تكون بعض الإعدادات المنفردة، مثل حدود السرعة، خاطئة لبعض الشركات الأخرى. قطّع هذه النماذج في برنامج التقطيع لديك.</li>
+          <li>وقد يستخدم خيط أيضاً إعدادات PLA لخامة أخرى، ويترك السرير أبرد مما ينبغي. قطّع هذه النماذج في برنامج التقطيع لديك.</li>
         </ul>
         <p>ولا يتأثر تحويل الملفات على ماك، ولا عروض الأسعار التي ينقصها الوزن.</p>
 
