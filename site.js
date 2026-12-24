@@ -18,6 +18,18 @@
 (function () {
   'use strict';
 
+  /* The footer's year follows the calendar. The markup keeps the year it was
+     written in, which is what a visitor without JavaScript sees; this only
+     ever moves it forward, so a clock that is behind changes nothing. */
+  function footerYear() {
+    var now = new Date().getFullYear();
+    document.querySelectorAll('footer span').forEach(function (el) {
+      if (el.children.length) return;
+      var t = el.textContent.replace(/© (\d{4})/, function (all, y) { return now > +y ? '© ' + now : all; });
+      if (t !== el.textContent) el.textContent = t;
+    });
+  }
+
   var KEY = 'khayt-lang';
 
   var CHROME = {
@@ -342,6 +354,7 @@
       }
       applyLang(next);
     });
+    footerYear();
     applyLang(saved);
     if (target) target.scrollIntoView();
   });

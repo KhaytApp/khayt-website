@@ -109,8 +109,8 @@
         <li>O Khayt diz qual fatiador está pedindo e de qual endereço. Confira se é o seu fatiador. As duas telas agora mostram um número de 6 dígitos.</li>
         <li>Se os dois números forem iguais, aprove no Khayt; no Mac, o botão diz <strong>Os números conferem — aprovar</strong>. O fatiador então aparece em Fatiadores pareados.</li>
       </ol>
-      <h3>Se os números forem diferentes, negue</h3>
-      <p>Clique em <strong>Recusar</strong>. Números diferentes significam que o pedido não veio direto do seu fatiador, então outra coisa na rede pode estar no meio. Não aprove para ver o que acontece. Negue, verifique se o fatiador está na sua própria rede e pareie de novo. Um clique em Parear um fatiador permite três tentativas; depois disso, clique nele de novo.</p>
+      <h3>Se os números forem diferentes, recuse</h3>
+      <p>Clique em <strong>Recusar</strong>. Números diferentes significam que o pedido não veio direto do seu fatiador, então outra coisa na rede pode estar no meio. Não aprove para ver o que acontece. Recuse, verifique se o fatiador está na sua própria rede e pareie de novo. Um clique em Parear um fatiador permite três tentativas; depois disso, clique nele de novo.</p>
 
       <h2 id="switch-en">O que a chave faz</h2>
       <p><strong>Aceitar arquivos de fatiadores</strong> é uma única chave para as duas formas de entrada: um fatiador pareado e o <a href="#accept-files-en">envio sem o plugin</a>. Enquanto ela está desligada, Parear um fatiador fica acinzentado e o Khayt não responde a nenhum fatiador. Desligá-la faz todos os fatiadores pararem de enviar, e ligá-la de novo não exige um novo pareamento.</p>
@@ -121,7 +121,7 @@
       <p>O Khayt aceita apenas arquivos fatiados (G-code, G-code binário e uma mesa fatiada .gcode.3mf), de no máximo 1 GB, e nunca inicia uma impressão, mesmo que o fatiador peça para imprimir após o envio.</p>
 
       <h2>O que um fatiador pareado pode e não pode ver</h2>
-      <p>Ele pode enviar fatias para a caixa de entrada Do fatiador e ver a fila de trabalhos: apenas números de trabalho, etapas e máquinas, nunca títulos nem clientes. Junto com os trabalhos, ele vê as suas máquinas e se cada uma está ativa ou em manutenção, o nome da oficina e quantos arquivos esperam na caixa de entrada. Ele nunca pode ler o seu livro, clientes, preços de trabalhos ou configurações, e nunca vê o seu PIN da LAN. Se você ativar os preços em Apps conectados e permitir este fatiador, ele também recebe o preço que o Khayt calcula para uma mesa que você exportar, e o custo e a margem dessa mesa só se você escolher “Preço e custo”. A chave dele abre as rotas do próprio fatiador e nada mais. O Khayt guarda essa chave neste computador, no armazenamento protegido do sistema (as Chaves, no Mac), e não no seu livro.</p>
+      <p>Ele pode enviar arquivos fatiados para a caixa de entrada Do fatiador e ver a fila de trabalhos: apenas números de trabalho, etapas e máquinas, nunca títulos nem clientes. Junto com os trabalhos, ele vê as suas máquinas e se cada uma está ativa ou em manutenção, o nome da oficina e quantos arquivos esperam na caixa de entrada. Ele nunca pode ler o seu livro, clientes, preços de trabalhos ou configurações, e nunca vê o seu PIN da LAN. Se você ativar os preços em Apps conectados e permitir este fatiador, ele também recebe o preço que o Khayt calcula para uma mesa que você exportar, e o custo e a margem dessa mesa só se você escolher “Preço e custo”. A chave dele abre as rotas do próprio fatiador e nada mais. O Khayt guarda essa chave neste computador, no armazenamento protegido do sistema (as Chaves, no Mac), e não no seu livro.</p>
 
       <h2>A caixa de entrada Do fatiador</h2>
       <p>O que um fatiador envia espera na caixa de entrada Do fatiador, na tela Apps conectados, com o peso e o tempo de impressão do próprio fatiador, qual fatiador enviou e o que o fatiador pediu (um orçamento, um trabalho, uma impressão). Para cada arquivo, você escolhe:</p>
@@ -216,7 +216,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
