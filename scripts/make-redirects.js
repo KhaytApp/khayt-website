@@ -57,7 +57,7 @@ const GONE_DESC = {
   en: 'This post is no longer on the Khayt blog. You are being taken to the blog, with every release and the news about the app.',
   ar: 'لم يعد هذا المقال في مدونة خيط. ننقلك إلى المدونة، وفيها كل الإصدارات وأخبار التطبيق.',
   de: 'Dieser Beitrag ist nicht mehr im Khayt-Blog. Sie werden zum Blog weitergeleitet, mit allen Versionen und Neuigkeiten zur App.',
-  es: 'Esta entrada ya no está en el blog de Khayt. Le llevamos al blog, con todas las versiones y las novedades de la app.',
+  es: 'Esta entrada ya no está en el blog de Khayt. Te llevamos al blog, con todas las versiones y las novedades de la app.',
   fr: 'Cet article n’est plus sur le blog de Khayt. Vous allez être redirigé vers le blog, avec toutes les versions et les nouvelles de l’app.',
   ja: 'この記事はKhaytのブログから削除されました。すべてのリリースとアプリのお知らせを掲載しているブログに移動します。',
   'pt-br': 'Este post não está mais no blog do Khayt. Você será levado ao blog, com todas as versões e as novidades do app.',
@@ -88,7 +88,7 @@ for (const m of MOVES) for (const l of LOCALES) {
 <script>location.replace('${to}' + location.hash)</script>
 </head>
 <body>
-<p><a href="${to}">${esc(m.title[l.code])}: khaytapp.com${to}</a></p>
+<p><a href="${to}">${esc(m.title[l.code])}: <span dir="ltr">khaytapp.com${to}</span></a></p>
 </body>
 </html>
 `;

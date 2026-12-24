@@ -195,7 +195,7 @@
         <h2 data-i18n="sv.enc.h2">Der Server hält Chiffretext, den er nicht lesen kann</h2>
         <div>
           <p>Die Synchronisierung ist Ende-zu-Ende-verschlüsselt. Die Daten Ihrer Werkstatt werden auf Ihrem eigenen Gerät verschlüsselt, mit einer Sync-Passphrase, die es nie verlässt, und der Server speichert das Ergebnis. Das ist die ganze Vereinbarung: Die Kopie auf dem Server ist das, womit ein zweites Gerät aufholen kann, und sie ist keine Kopie, die irgendjemand auf der anderen Seite öffnen kann.</p>
-          <p>Die Folge, die Sie kennen sollten, bevor Sie sie einschalten, ist die, die sich aus dem Aufbau ergibt: <strong>Eine verlorene Passphrase kann nicht für Sie zurückgesetzt werden.</strong> Es gibt keinen Wiederherstellungsweg, an dem Sie nicht beteiligt sind, denn ein Wiederherstellungsweg ohne Sie würde bedeuten, dass der Server die Daten lesen könnte. Unter Windows und Linux ist dieser Weg der Wiederherstellungsschlüssel, den Sie beim Anlegen des Kontos sichern: Er öffnet Ihre Daten, und Sie wählen eine neue Passphrase.</p>
+          <p>Die Folge, die Sie kennen sollten, bevor Sie sie einschalten, ist die, die sich aus dem Aufbau ergibt: <strong>Eine verlorene Passphrase kann nicht für Sie zurückgesetzt werden.</strong> Es gibt keinen Wiederherstellungsweg, an dem Sie nicht beteiligt sind, denn ein Wiederherstellungsweg ohne Sie würde bedeuten, dass der Server die Daten lesen könnte. Dieser Weg ist der Wiederherstellungsschlüssel, den Sie beim Anlegen des Kontos sichern: Er öffnet unter Windows, Linux oder auf dem Mac Ihre Daten, und Sie wählen eine neue Passphrase.</p>
         </div>
         
       </div>
@@ -260,7 +260,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q5">Kann Khayt meine synchronisierte Werkstatt lesen?</summary>
-        <p data-i18n="sv.faq.a5">Nein. Ihre Daten werden auf Ihrem Gerät mit einer Passphrase verschlüsselt, die es nie verlässt, daher kann Khayt sie nicht für Sie zurücksetzen. Unter Windows und Linux können Sie mit dem bei der Registrierung gesicherten Wiederherstellungsschlüssel eine neue wählen.</p>
+        <p data-i18n="sv.faq.a5">Nein. Ihre Daten werden auf Ihrem Gerät mit einer Passphrase verschlüsselt, die es nie verlässt, daher kann Khayt sie nicht für Sie zurücksetzen. Mit dem bei der Registrierung gesicherten Wiederherstellungsschlüssel können Sie unter Windows, Linux oder auf dem Mac eine neue wählen.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q6">Kann ich die Kamera meines Druckers von unterwegs sehen?</summary>
@@ -335,10 +335,10 @@
   </div>
 </footer>
 
-<script src="/de/services-text.js?v=27900138ca"></script>
+<script src="/de/services-text.js?v=7cee9ad147"></script>
 <script src="/data.js?v=cd12897a19"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/services.js?v=e1b55c4c88"></script>
+<script src="/services.js?v=b681394449"></script>
 <script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>

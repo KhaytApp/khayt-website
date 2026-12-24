@@ -195,7 +195,7 @@
         <h2 data-i18n="sv.enc.h2">サーバーは、自分では読めない暗号文を保管します</h2>
         <div>
           <p>同期はエンドツーエンドで暗号化されます。工房のデータはあなた自身のマシン上で、そのマシンから出ることのない同期パスフレーズで暗号化され、サーバーはその結果を保管します。仕組みはそれがすべてです。サーバーのコピーは2台目のマシンが追いつくためのもので、向こう側の誰かが開けるコピーではありません。</p>
-          <p>オンにする前に知っておくべき影響は、この設計から当然に生じるものです：<strong>なくしたパスフレーズを代わりにリセットしてもらうことはできません。</strong>あなたが関わらない復旧手段はありません。そうした手段があるとすれば、サーバーがデータを読めることになるからです。WindowsとLinuxでは、その手段がアカウント作成時に保存する復元キーです。データを開き、新しいパスフレーズを選べます。</p>
+          <p>オンにする前に知っておくべき影響は、この設計から当然に生じるものです：<strong>なくしたパスフレーズを代わりにリセットしてもらうことはできません。</strong>あなたが関わらない復旧手段はありません。そうした手段があるとすれば、サーバーがデータを読めることになるからです。その手段は、アカウント作成時に保存する復元キーです。Windows、Linux、Macのいずれでも、データを開き、新しいパスフレーズを選べます。</p>
         </div>
         
       </div>
@@ -260,7 +260,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q5">Khaytは同期した工房のデータを読めますか？</summary>
-        <p data-i18n="sv.faq.a5">いいえ。データはお使いの機器上で、機器の外に出ないパスフレーズで暗号化されるため、Khaytが代わりにリセットすることはできません。WindowsとLinuxでは、登録時に保存した復元キーで新しいパスフレーズを選べます。</p>
+        <p data-i18n="sv.faq.a5">いいえ。データはお使いの機器上で、機器の外に出ないパスフレーズで暗号化されるため、Khaytが代わりにリセットすることはできません。登録時に保存した復元キーがあれば、Windows、Linux、Macのいずれでも新しいパスフレーズを選べます。</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q6">外出先からプリンターのカメラを見られますか？</summary>
@@ -335,10 +335,10 @@
   </div>
 </footer>
 
-<script src="/ja/services-text.js?v=aa0543da35"></script>
+<script src="/ja/services-text.js?v=09a9e52734"></script>
 <script src="/data.js?v=cd12897a19"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/services.js?v=e1b55c4c88"></script>
+<script src="/services.js?v=b681394449"></script>
 <script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
