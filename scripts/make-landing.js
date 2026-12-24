@@ -27,7 +27,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const { LOCALES, CHROME: C1, PAGES: P1 } = require('./landing-text.js');
 const { CHROME: C2, PAGES: P2 } = require('./landing-text-intl.js');
-const { arHref } = require('./pages.js');
+const { hrefIn } = require('./pages.js');
 const { apply: colourScheme } = require('./color-scheme.js');
 
 const CHROME = { ...C1, ...C2 };
@@ -59,13 +59,12 @@ function page(slug, loc) {
   if (!c) throw new Error(`make-landing: no ${L} nav and footer`);
   const up = L === 'en' ? '../' : '../../';
   // An internal link, relative to this page: to the Arabic copy from an
-  // Arabic page, to the same landing page in this language when there is one,
-  // otherwise to the English page.
+  // Arabic page, to this language's copy of the page when there is one
+  // (pages.js's hrefIn), otherwise to the English page.
   const to = target => {
     const s = target.replace(/\/$/, '');
     if (SLUGS.includes(s)) return up + (L === 'en' ? '' : L + '/') + s + '/';
-    if (ar) return up + arHref(target).replace(/^\//, '');
-    return up + target;
+    return up + hrefIn(L, target).replace(/^\//, '');
   };
   const home = L === 'en' ? up : up + L + '/'; // every language has its own home page
   // The sections' text comes from this locale; screenshots and link targets
@@ -101,8 +100,8 @@ function page(slug, loc) {
   // The same six links, keyed the same way, as every other page's nav
   // (check-site compares them). site.js leaves the words alone on these pages.
   const svc0 = up + (L === 'en' ? '' : L + '/') + 'cloud/';
-  const blog0 = ar ? up + 'ar/blog/' : up + 'blog/';
-  const help0 = ar ? up + 'ar/help/' : up + 'help/';
+  const blog0 = to('blog/');
+  const help0 = to('help/');
   const thanks0 = up + (L === 'en' ? '' : L + '/') + 'beta-thanks/';
   const nav = [['features', home + '#features', c.features], ['platforms', home + '#platforms', c.platforms],
     ['services', svc0, c.pricing], ['help', help0, c.helpNav], ['blog', blog0, c.blog], ['download', home + '#download', c.download]]
@@ -111,7 +110,7 @@ function page(slug, loc) {
       ? `      <details class="nav-menu"><summary data-i18n="nav.help">${esc(t)}</summary><div class="nav-menu-list"><a href="${h}" data-i18n="nav.center">${esc(c.help)}</a><a href="${thanks0}" data-i18n="nav.thanks">${esc(c.thanks)}</a></div></details>`
       : `      <a href="${h}" data-i18n="nav.${k}">${esc(t)}</a>`).join('\n');
   const svc = up + (L === 'en' ? '' : L + '/') + 'cloud/';
-  const blog = ar ? up + 'ar/blog/' : up + 'blog/';
+  const blog = to('blog/');
 
   return `<!DOCTYPE html>
 <html lang="${loc.hreflang}" dir="${loc.dir}" data-static-lang>
@@ -203,9 +202,9 @@ ${sections}      </div>
           <a href="${home}#features">${esc(c.features)}</a>
           <a href="${svc}">${esc(c.pricing)}</a>
           <a href="${blog}">${esc(c.blog)}</a>
-          <a href="${ar ? up + 'ar/connectors/' : up + 'connectors/'}" data-i18n="foot.orca">${esc(c.orca)}</a>
+          <a href="${to('connectors/')}" data-i18n="foot.orca">${esc(c.orca)}</a>
 ${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s2].foot}">${esc(PAGES[s2][L].eyebrow)}</a>`).join('\n')}
-          <a href="${ar ? up + 'ar/help/' : up + 'help/'}">${esc(c.help)}</a>
+          <a href="${to('help/')}">${esc(c.help)}</a>
           <a href="${thanks0}" data-i18n="foot.thanks">${esc(c.thanks)}</a>
           <a href="${home}#download">${esc(c.download)}</a>
         </div>
@@ -226,8 +225,8 @@ ${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s
           <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">${esc(c.releases)}</a>
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">${esc(c.sponsor)}</a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener">${esc(c.license)}</a>
-          <a href="${ar ? up + 'ar/privacy/' : up + 'privacy/'}" data-i18n="foot.privacy">${esc(c.privacy)}</a>
-          <a href="${ar ? up + 'ar/terms/' : up + 'terms/'}" data-i18n="foot.terms">${esc(c.terms)}</a>
+          <a href="${to('privacy/')}" data-i18n="foot.privacy">${esc(c.privacy)}</a>
+          <a href="${to('terms/')}" data-i18n="foot.terms">${esc(c.terms)}</a>
         </div>
       </div>
     </div>

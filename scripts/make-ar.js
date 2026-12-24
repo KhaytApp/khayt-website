@@ -146,6 +146,11 @@ function build(code) {
   html = html.replace(/<[^>]*\sdata-i18n-aria="([^"]+)"[^>]*>/g, (tag, key) =>
     dict[key] ? tag.replace(/aria-label="[^"]*"/, 'aria-label="' + attr(tr(key)) + '"') : tag);
 
+  // The Mac version line is written by the release, so it is not in the
+  // dictionary; only its last word needs translating.
+  const NOTARIZED = { ar: 'موثّق', de: 'notarisiert', es: 'notarizada', fr: 'notarisée', ja: '公証済み', 'pt-br': 'notarizado', tr: 'notarize edilmiş', zh: '已通过 Apple 公证' };
+  html = html.replace(/(\sdata-mac-version>[^<]*· )notarized</, (whole, start) => start + NOTARIZED[code] + '<');
+
   // The prerendered blocks, in this language.
   const blocks = {
     faqLd: () => RENDER.faqLd([1, 2, 3].map(n => [tr('fq.q' + n), tr('fq.a' + n)]), loc.hreflang === 'ar' ? 'ar' : loc.hreflang)
