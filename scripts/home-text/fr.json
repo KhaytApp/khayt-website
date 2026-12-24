@@ -304,7 +304,11 @@
  "Coming soon": "Bientôt",
  "What’s coming": "À venir",
  "Being built now.": "En cours de construction.",
- "Written, and on its way to a release. No dates: each item stays here until it ships, then it moves into the app and off this list.": "Déjà écrit, et en route vers une version. Pas de date : chaque élément reste ici jusqu’à sa sortie, puis il passe dans l’app et quitte cette liste.",
- "Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.": "Votre propre boutique en ligne, reliée à Khayt : vos annonces, des commandes qui arrivent comme travaux, payées via votre propre prestataire de paiement, et un assistant IA facultatif qui utilise votre propre compte IA.",
+ "No dates: each item stays here until it ships, then it moves into the app and off this list.": "Pas de date : chaque élément reste ici jusqu’à sa sortie, puis il passe dans l’app et quitte cette liste.",
+ "Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account. You choose the look of your store.": "Votre propre boutique en ligne, reliée à Khayt : vos annonces, des commandes qui arrivent comme travaux, payées via votre propre prestataire de paiement, et un assistant IA facultatif qui utilise votre propre compte IA. Vous choisissez l’apparence de votre boutique.",
+ "A library that tidies itself": "Une bibliothèque qui se range toute seule",
+ "Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.": "Khayt trouve les pièces éparses d’une même impression et en fait un seul modèle, une fois que vous les avez vérifiées. Aucun fichier n’est déplacé ni supprimé. Les nouveaux fichiers de vos dossiers liés apparaissent d’eux-mêmes, dans une liste que vous pouvez corriger.",
+ "The library on the iPhone, in its own tab": "La bibliothèque sur l’iPhone, dans son propre onglet",
+ "Search your models, look at the parts of each one, and check what was added.": "Cherchez vos modèles, regardez les pièces de chacun et vérifiez ce qui a été ajouté.",
  "Khayt Store": "Khayt Store"
 }

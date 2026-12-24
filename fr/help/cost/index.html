@@ -98,11 +98,11 @@
         <ul class="hc-list"><li><strong>Prix de l’électricité :</strong> Réglages ▸ Prix et taxes ▸ Coûts de fonctionnement.</li><li><strong>Puissance et usure d’une imprimante :</strong> son amortissement (prix, date d’achat, durée de vie prévue) sur la fiche de la machine, où la mesure d’une prise connectée peut renseigner la puissance. Un taux d’usure calculé à partir de l’amortissement remplace la valeur par défaut.</li><li><strong>Main-d’œuvre, préparation, finition et échecs :</strong> dans le calculateur (Taux de coût sur le Mac ; Machine et alimentation et Main-d’œuvre et frais généraux sous Windows et Linux). Enregistrez-les comme préréglage d’imprimante pour les réutiliser.</li></ul>
         <p>Une valeur saisie sur une pièce l’emporte sur la machine, qui l’emporte sur un préréglage, qui l’emporte sur les valeurs par défaut.</p>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-cost-where.webp" alt="Les Taux de coût du calculateur, avec un préréglage d’imprimante" width="1024" height="674" loading="lazy" decoding="async"><figcaption>La main-d’œuvre, la préparation, la finition et les échecs se règlent dans le calculateur.</figcaption></figure>
-        <div class="hc-callout" role="note"><h2 id="defaults-en">Les valeurs par défaut sont de simples nombres</h2><p>Tant que vous n’avez pas fixé les vôtres : usure 0,75 de l’heure, 150 W, 0,18 par kWh, 15 minutes de préparation, 30 minutes de finition, main-d’œuvre 90 de l’heure, 10 % d’échecs. Ils sont exprimés tels quels dans la devise de votre atelier, sans conversion : fixez donc les vôtres.</p></div>
+        <div class="hc-callout" role="note"><h2 id="defaults-en">Les valeurs par défaut sont de simples nombres</h2><p>Tant que vous n’avez pas fixé les vôtres : usure 0,75 de l’heure, 150 W, 0,18 par kWh, 15 minutes de préparation, 30 minutes de finition, main-d’œuvre 90 de l’heure, 10 % d’échecs. Elles sont exprimées telles quelles dans la devise de votre atelier, sans conversion : fixez donc les vôtres.</p></div>
         <h2 id="overhead-en">Vos coûts fixes (facultatif)</h2>
         <p>Pour répartir le loyer et les autres coûts mensuels sur vos impressions, activez <strong>Ajouter mes coûts fixes aux devis, par heure d’impression</strong> dans Réglages ▸ Prix et taxes, et indiquez les heures d’impression par mois. C’est désactivé tant que vous ne l’activez pas, cela ajoute une ligne au devis plutôt qu’au coût de la pièce, et il faut au moins 20 heures d’impression par mois.</p>
         <h2 id="actuals-en">Après l’impression</h2>
-        <p>Le coût de la tâche est figé d’après l’estimation quand elle est terminée. Le temps et les grammes réels que vous saisissez alors changent la quantité de filament retirée des bobines et les heures de la machine, et donc le taux d’usure des devis suivants, mais pas le coût de cette tâche.</p>
+        <p>Quand la tâche est terminée, son coût est figé d’après l’estimation. Le temps et les grammes réels que vous saisissez alors changent la quantité de filament retirée des bobines et les heures de la machine, et donc le taux d’usure des devis suivants, mais pas le coût de cette tâche.</p>
         <div class="hc-foot"><p>Une erreur ou un manque sur cette page ? Dites-le-nous sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou sur <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/fr/help/">← Tous les sujets d’aide</a></p></div>
       </div>
       <aside class="hc-side" aria-label="À propos de cette page">
@@ -171,7 +171,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

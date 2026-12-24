@@ -136,7 +136,7 @@
         </ul>
 
         <h2>Mac では</h2>
-        <p>Mac のベータ版にも、beta.44 以降、同じ問題の一部があります。</p>
+        <p>Mac のベータ版にも、beta.44 から beta.49 まで、同じ問題の一部があります。<strong><a href="/ja/blog/mac-beta-50.html">beta.50</a> で修正されました。</strong>まだ残っている問題もその記事に載せています。アップデートするまでは、次の点にご注意ください。</p>
         <ul>
           <li>STL のように設定を持たないモデルを Khayt が Bambu Studio でスライスすると、プリンター専用の開始・終了コマンドがファイルに入らないことがあります。<strong>そのようなファイルは印刷せず、モデルを Bambu Studio でスライスしてください。</strong>Bambu Studio で保存したプロジェクトは、自身のコマンドを保持します。</li>
           <li>そのようなモデルを Khayt が Voron、Vzbot、WonderMaker、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech、Orca Arena 用、またはスライサーの「Custom」プリンター（MyKlipper など）用にスライスすると、別のメーカーの開始コードや終了コードを使うことがあります。RatRig など、ほかの一部のメーカーでも、速度制限などの個別の設定や、レイヤー変更、一時停止、フィラメント交換のコードが誤っていることがあります。それらのモデルはスライサーでスライスしてください。</li>
@@ -217,7 +217,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

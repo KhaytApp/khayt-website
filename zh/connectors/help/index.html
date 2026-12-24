@@ -124,7 +124,7 @@
       <p>它可以把切片发送到“来自切片软件”收件箱，并查看作业队列：只有作业编号、阶段和机器，绝不包括标题或客户。除作业外，它还能看到你的机器以及每台是在运行还是在维护中、工作室名称，以及收件箱中有多少文件在等待。它永远无法读取你的账本、客户、作业价格或设置，也永远看不到你的局域网 PIN。如果你在已连接的应用中开启价格并允许这个切片软件，它还会得到 Khayt 为你导出的打印板算出的价格；只有当你选择“价格和成本”时，它才会得到该打印板的成本和利润率。它的密钥只能访问切片软件自己的接口，别的什么都访问不了。Khayt 把这个密钥保存在这台电脑上，存放在系统的受保护存储中（在 Mac 上是钥匙串），而不是你的账本中。</p>
 
       <h2>“来自切片软件”收件箱</h2>
-      <p>切片软件发送的内容会在“已连接的应用”界面的“来自切片软件”收件箱中等待，附带切片软件自己的重量和打印时间、发送它的是哪个切片软件，以及切片软件请求的是什么（报价、作业还是打印）。对每个文件，你可以选择：</p>
+      <p>切片软件发送的内容会在“已连接的应用”界面的“来自切片软件”收件箱中等待，附带切片软件给出的重量和打印时间、发送它的是哪个切片软件，以及切片软件请求的是什么（报价、作业还是打印）。对每个文件，你可以选择：</p>
       <ul>
         <li><strong>添加到模型库</strong>、<strong>新建订单</strong>或<strong>新建报价</strong>，以接收它，或者</li>
         <li><strong>丢弃</strong>，将它扔掉。</li>
@@ -216,7 +216,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

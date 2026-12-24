@@ -303,9 +303,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   <div class="wrap">
     <span class="eyebrow" data-i18n="soon.eyebrow">即将到来</span>
     <h2 class="h2" data-i18n="soon.h2">正在打造中。</h2>
-    <p class="soon-lede" data-i18n="soon.lede">已经写好，正在走向发布。不给日期：每一项在发布前都留在这里，发布后进入应用，并从这份清单中移除。</p>
+    <p class="soon-lede" data-i18n="soon.lede">不给日期：每一项在发布前都留在这里，发布后进入应用，并从这份清单中移除。</p>
     <div class="soon-grid">
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">你自己的网店，与 Khayt 相连：你的商品、作为任务进来的订单、通过你自己的支付服务商收款，以及使用你自己 AI 账户的可选 AI 助手。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">你自己的网店，与 Khayt 相连：你的商品、作为任务进来的订单、通过你自己的支付服务商收款，以及使用你自己 AI 账户的可选 AI 助手。网店的外观由你选择。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c6.t">会自动整理的模型库</h3><p data-i18n="soon.c6.d">Khayt 会找出同一件打印品的零散部件，在你检查之后把它们合并为一个模型。不会移动或删除任何文件。关联文件夹中的新文件会自动出现在一份清单中，你可以在那里更正。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">即将推出</span><h3 data-i18n="soon.c7.t">iPhone 上的模型库，有自己的标签页</h3><p data-i18n="soon.c7.d">搜索你的模型，查看每个模型的部件，并检查新添加的内容。</p></article>
     </div>
   </div>
 </section>
@@ -357,7 +359,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">你的电脑</span>
           <h3 data-i18n="plat.macapp">Khayt for Mac</h3>
-          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.49 · macOS 26+ · 已通过 Apple 公证</p>
+          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.50 · macOS 26+ · 已通过 Apple 公证</p>
         </div>
         <div class="dl-pc-btns">
           <a class="btn btn-primary" href="https://github.com/KhaytApp/khayt-mac/releases" data-page data-mac-feed><span data-i18n="mn.dl">下载 Apple 芯片版</span></a>
@@ -472,10 +474,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/zh/home-text.js?v=463e9dee39"></script>
+<script src="/zh/home-text.js?v=f86b8805cd"></script>
 <script src="/data.js?v=b58c8c84b2"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=093a0511de"></script>
+<script src="/app.js?v=52b2cea0f9"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

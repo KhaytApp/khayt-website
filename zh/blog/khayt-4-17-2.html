@@ -136,7 +136,7 @@
         </ul>
 
         <h2>在 Mac 上</h2>
-        <p>Mac 测试版从 beta.44 起也有其中一些问题。</p>
+        <p>Mac 测试版从 beta.44 到 beta.49 也有其中一些问题。<strong><a href="/zh/blog/mac-beta-50.html">beta.50</a> 已修复这些问题。</strong>那篇文章也列出了尚未解决的问题。在你更新之前：</p>
         <ul>
           <li>Khayt 用 Bambu Studio 切片没有自带设置的模型（例如 STL）时，生成的文件可能缺少打印机自己的起始和结束命令。<strong>不要打印这样的文件；请在 Bambu Studio 中切片该模型。</strong>你在 Bambu Studio 中保存的项目会保留自己的命令。</li>
           <li>Khayt 为 Voron、Vzbot、WonderMaker、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech 或 Orca Arena，或为切片软件中的“Custom”打印机（如 MyKlipper）切片这类模型时，可能会使用其他厂商的起始或结束代码。对于 RatRig 等另一些厂商，速度限制等个别设置可能有误，换层、暂停或换料的代码也可能有误。请在你的切片软件中切片这些模型。</li>
@@ -217,7 +217,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

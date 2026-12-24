@@ -129,7 +129,7 @@
         <li><strong>Añadir a la biblioteca</strong>, <strong>Nuevo trabajo</strong> o <strong>Nuevo presupuesto</strong>, para quedártelo, o</li>
         <li><strong>Descartar</strong>, para tirarlo.</li>
       </ul>
-      <p>En los dos casos el archivo sale de la bandeja. Nada se convierte en un trabajo y no empieza ninguna impresión hasta que eliges: lo que pidió un laminador es solo una sugerencia. El mismo archivo enviado dos veces se guarda una sola vez: lo indica la pestaña Khayt de OrcaSlicer, y también Khayt en el Mac. En Windows y Linux, un archivo G-code binario (.bgcode) todavía no se puede aceptar desde la bandeja, solo descartar: envía G-code normal en su lugar. No hay límite de tiempo: un archivo espera hasta que lo aceptas o lo descartas. Pueden esperar hasta 100 archivos; a partir de ahí, al laminador se le dice que la bandeja está llena hasta que vacíes algunos. Un archivo puede ocupar hasta 1 GB.</p>
+      <p>En los dos casos el archivo sale de la bandeja. Nada se convierte en un trabajo y no empieza ninguna impresión hasta que eliges: lo que pidió un laminador es solo una sugerencia. El mismo archivo enviado dos veces se guarda una sola vez: lo indica la pestaña Khayt de OrcaSlicer, y también Khayt en el Mac. En Windows y Linux, un archivo G-code binario (.bgcode) todavía no se puede aceptar desde la bandeja, solo descartar: envía G-code normal en su lugar. No hay límite de tiempo: un archivo espera hasta que lo aceptas o lo descartas. Pueden esperar hasta 100 archivos; a partir de ahí, al laminador se le dice que la bandeja está llena hasta que quites algunos. Un archivo puede ocupar hasta 1 GB.</p>
       <p>La bandeja es una carpeta de este ordenador, fuera de tu libro: junto al libro en el Mac, y en la propia carpeta de datos de Khayt en Windows y Linux. Khayt no la sincroniza ni la envía a ningún sitio.</p>
 
       <h2>Quita un laminador emparejado</h2>
@@ -216,7 +216,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

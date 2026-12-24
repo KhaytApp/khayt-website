@@ -5,6 +5,18 @@
 (function () {
   'use strict';
 
+  /* The footer's year follows the calendar. The markup keeps the year it was
+     written in, which is what a visitor without JavaScript sees; this only
+     ever moves it forward, so a clock that is behind changes nothing. */
+  function footerYear() {
+    var now = new Date().getFullYear();
+    document.querySelectorAll('footer span').forEach(function (el) {
+      if (el.children.length) return;
+      var t = el.textContent.replace(/© (\d{4})/, function (all, y) { return now > +y ? '© ' + now : all; });
+      if (t !== el.textContent) el.textContent = t;
+    });
+  }
+
   /* ---------- i18n dictionary ---------- */
   var DICT = {
     'nav.screens':   { en: 'Screens', ar: 'الشاشات' },
@@ -57,9 +69,13 @@
     'soon.badge': { en: 'Coming soon', ar: 'قريبًا' },
     'soon.eyebrow': { en: 'What’s coming', ar: 'ما القادم' },
     'soon.h2': { en: 'Being built now.', ar: 'قيد البناء الآن.' },
-    'soon.lede': { en: 'Written, and on its way to a release. No dates: each item stays here until it ships, then it moves into the app and off this list.', ar: 'مكتوبة وفي طريقها إلى إصدار. بلا مواعيد: يبقى كل بند هنا حتى يصدر، ثم ينتقل إلى التطبيق ويخرج من هذه القائمة.' },
+    'soon.lede': { en: 'No dates: each item stays here until it ships, then it moves into the app and off this list.', ar: 'بلا مواعيد: يبقى كل بند هنا حتى يصدر، ثم ينتقل إلى التطبيق ويخرج من هذه القائمة.' },
     'soon.c5.t': { en: 'Khayt Store', ar: 'متجر خيط' },
-    'soon.c5.d': { en: 'Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.', ar: 'متجرك الإلكتروني الخاص، متصل بخيط: منتجاتك، وطلبات العملاء تدخل قائمة طلبات الورشة في خيط، والدفع عبر مزوّد الدفع الخاص بك، ومساعد ذكاء اصطناعي اختياري يستخدم حسابك الخاص.' },
+    'soon.c5.d': { en: 'Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account. You choose the look of your store.', ar: 'متجرك الإلكتروني الخاص، متصل بخيط: منتجاتك، وطلبات العملاء تدخل قائمة طلبات الورشة في خيط، والدفع عبر مزوّد الدفع الخاص بك، ومساعد ذكاء اصطناعي اختياري يستخدم حسابك الخاص. وتختار مظهر متجرك بنفسك.' },
+    'soon.c6.t': { en: 'A library that tidies itself', ar: 'مكتبة ترتّب نفسها' },
+    'soon.c6.d': { en: 'Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.', ar: 'يجد خيط القطع المتفرقة لطباعة واحدة ويجعلها نموذجاً واحداً بعد أن تراجعها. لا يُنقل أي ملف ولا يُحذف. وتظهر الملفات الجديدة في مجلداتك المرتبطة من تلقاء نفسها، في قائمة يمكنك تصحيحها.' },
+    'soon.c7.t': { en: 'The library on the iPhone, in its own tab', ar: 'المكتبة على الآيفون، في تبويب خاص بها' },
+    'soon.c7.d': { en: 'Search your models, look at the parts of each one, and check what was added.', ar: 'ابحث في نماذجك، وانظر إلى أجزاء كل نموذج، وراجع ما أُضيف.' },
     'fq.q1': { en: 'Is Khayt free?', ar: 'هل خيط مجاني؟' },
     'fq.a1': { en: 'Yes. The apps are free to use, with no account. Khayt Cloud is optional, and its plans are on the Khayt Cloud page.', ar: 'نعم. التطبيقات مجانية، بلا حساب. وسحابة خيط اختيارية، وخططها في صفحة سحابة خيط.' },
     'fq.q2': { en: 'Where does my shop’s data live?', ar: 'أين تُحفظ بيانات ورشتي؟' },
@@ -986,6 +1002,7 @@
     channelToggle();
     heroForOS();
     pickComputer();
+    footerYear();
     applyLang(saved);
     refBanner();
     fetchReleases();
