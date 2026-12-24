@@ -2079,7 +2079,7 @@ body[dir="rtl"] .hc-stuck h2 { font-size: 15.5px; }
 }
 
 /* ===== TEMPORARY referral banner (Turki, Dec 11; Figma 99:828) =====
-   Snowpod, Revopoint, Axiloop, one slide each, under the header and above the
+   Snowpod and Revopoint, one slide each, under the header and above the
    hero. Switched off by the hidden attribute on #refBanner (index.html); delete
    this block with it when the banner ends. Heights are fixed, so the hero never
    moves when the banner loads or turns. */
