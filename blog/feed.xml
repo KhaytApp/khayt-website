@@ -5,9 +5,29 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-23T12:00:00Z</updated>
+  <updated>2026-12-24T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.17.1: a change could be lost in sync</title>
+    <link href="https://khaytapp.com/blog/khayt-4-17-1.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-1/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Khayt 4.17.1 for Windows and Linux fixes sync: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.17.1: تغيير قد يضيع في المزامنة</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-17-1.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-1/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">يصلح خيط 4.17.1 لويندوز ولينكس المزامنة: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون أي رسالة. حدّث خيط على كل حواسيبك.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Khayt 4.17: convert your Bambu projects again</title>
