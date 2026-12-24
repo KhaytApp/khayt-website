@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-17-2',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.17.2: check files that Khayt sliced',
+      ar: 'خيط 4.17.2: راجع الملفات التي قطّعها خيط'
+    },
+    d: {
+      en: 'Khayt could slice a file such as an STL without the printer’s own start and end commands, with PLA settings for another material, or with the bed too cold. Check those files before you print them.',
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر البداية والنهاية الخاصة بالطابعة، أو بإعدادات PLA لخامة أخرى، أو بسرير أبرد مما ينبغي. راجع هذه الملفات قبل أن تطبعها.'
+    },
+    m: {
+      en: 'Khayt could slice a file such as an STL without the printer’s own commands, with the wrong material settings or a cold bed. Check before you print.',
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر الطابعة، أو بإعدادات خامة أخرى، أو بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة.'
+    }
+  },
+  {
     slug: 'mac-beta-49',
     date: '2026-12-24',
     tag: { en: 'Release', ar: 'إصدار' },

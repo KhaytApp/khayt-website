@@ -180,7 +180,7 @@ PAGES['3d-print-pricing'] = {
     shotAlt: 'Khayt’s calculator on the Mac: a part’s weight and print time, and what to charge',
     sections: [
       { h2: 'What goes into a print’s cost',
-        p: 'On Windows and Linux, drop in an STL, 3MF or g-code: Khayt estimates it, or slices it with your own slicer, such as OrcaSlicer, Bambu Studio, Snapmaker Orca or PrusaSlicer, for an exact quote. On the Mac, pick a model from your library: Khayt uses its sliced figures, or estimates from its shape.',
+        p: 'On Windows and Linux, drop in an STL, 3MF or g-code: Khayt estimates it, or slices it with your own slicer, such as OrcaSlicer, Snapmaker Orca or PrusaSlicer, for an exact quote. On the Mac, pick a model from your library: Khayt uses its sliced figures, or estimates from its shape.',
         list: ['Filament: the grams the part uses, at the spool’s price.', 'Wear: print hours × the printer’s wear rate per hour.', 'Electricity: print hours × the printer’s power × your price per kWh.', 'Labour: preparation once per line, plus finishing per piece, × your labour rate.', 'Extras: other materials, packaging and consumables.', 'Failures: the total is raised by your failure allowance.'],
         shot: { file: 'screenshots/help/mac-cost-where', w: 1024, h: 674, alt: 'The calculator’s Cost rates, with a printer preset' } },
       { h2: 'Your own rates',
@@ -210,7 +210,7 @@ PAGES['3d-print-pricing'] = {
     shotAlt: 'حاسبة خيط على ماك: وزن القطعة ووقت طباعتها وما تتقاضاه',
     sections: [
       { h2: 'ما يدخل في تكلفة القطعة',
-        p: 'على ويندوز ولينكس، أفلِت ملف STL أو 3MF أو g-code فيقدّر خيط تكلفته، أو يقطّعه ببرنامج التقطيع لديك، مثل OrcaSlicer أو Bambu Studio أو Snapmaker Orca أو PrusaSlicer، لعرض سعر دقيق. وعلى الماك، اختر نموذجاً من مكتبتك فيستخدم خيط أرقام تقطيعه، أو يقدّرها من شكله.',
+        p: 'على ويندوز ولينكس، أفلِت ملف STL أو 3MF أو g-code فيقدّر خيط تكلفته، أو يقطّعه ببرنامج التقطيع لديك، مثل OrcaSlicer أو Snapmaker Orca أو PrusaSlicer، لعرض سعر دقيق. وعلى الماك، اختر نموذجاً من مكتبتك فيستخدم خيط أرقام تقطيعه، أو يقدّرها من شكله.',
         list: ['الخيط: الغرامات التي تستهلكها القطعة، بسعر البكرة.', 'الاهتلاك: ساعات الطباعة × معدل اهتلاك الطابعة في الساعة.', 'الكهرباء: ساعات الطباعة × قدرة الطابعة × سعرك لكل كيلوواط ساعة.', 'العمل: التجهيز مرة لكل بند، والتشطيب لكل قطعة، × أجر عملك.', 'الإضافات: المواد الأخرى والتغليف والمستهلكات.', 'الفشل: يُرفع الإجمالي بنسبة الفشل التي تحددها.'],
         shot: { alt: 'معدلات التكلفة في الحاسبة، مع إعداد مسبق للطابعة' } },
       { h2: 'معدلاتك أنت',

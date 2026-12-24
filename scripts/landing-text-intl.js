@@ -528,7 +528,7 @@ B.de = {
   shotAlt: 'Der Rechner von Khayt auf dem Mac: Gewicht und Druckzeit eines Teils und was Sie berechnen',
   sections: [
     { h2: 'Was in die Kosten eines Drucks einfließt',
-      p: 'Unter Windows und Linux ziehen Sie eine STL-, 3MF- oder g-code-Datei hinein: Khayt schätzt sie oder slict sie für ein genaues Angebot mit Ihrem eigenen Slicer, etwa OrcaSlicer, Bambu Studio, Snapmaker Orca oder PrusaSlicer. Auf dem Mac wählen Sie ein Modell aus Ihrer Bibliothek: Khayt nutzt seine Slicer-Werte oder schätzt nach seiner Form.',
+      p: 'Unter Windows und Linux ziehen Sie eine STL-, 3MF- oder g-code-Datei hinein: Khayt schätzt sie oder slict sie für ein genaues Angebot mit Ihrem eigenen Slicer, etwa OrcaSlicer, Snapmaker Orca oder PrusaSlicer. Auf dem Mac wählen Sie ein Modell aus Ihrer Bibliothek: Khayt nutzt seine Slicer-Werte oder schätzt nach seiner Form.',
       list: ['Filament: die Gramm, die das Teil verbraucht, zum Preis der Spule.', 'Verschleiß: Druckstunden × Verschleißsatz des Druckers pro Stunde.', 'Strom: Druckstunden × Leistung des Druckers × Ihr Preis pro kWh.', 'Arbeit: Vorbereitung einmal pro Position, dazu Nachbearbeitung pro Stück, × Ihr Stundensatz.', 'Extras: weitere Materialien, Verpackung und Verbrauchsmaterial.', 'Fehldrucke: Die Summe wird um Ihren Fehlerpuffer erhöht.'],
       shotAlt: 'Die Kostensätze des Rechners, mit einem Druckerpreset' },
     { h2: 'Ihre eigenen Sätze',
@@ -597,7 +597,7 @@ B.es = {
   shotAlt: 'La calculadora de Khayt en el Mac: el peso y el tiempo de impresión de una pieza, y cuánto cobrar',
   sections: [
     { h2: 'Qué entra en el coste de una impresión',
-      p: 'En Windows y Linux, suelta un STL, 3MF o g-code: Khayt lo estima, o lo lamina con tu propio laminador, como OrcaSlicer, Bambu Studio, Snapmaker Orca o PrusaSlicer, para un presupuesto exacto. En el Mac, elige un modelo de tu biblioteca: Khayt usa sus cifras de laminado, o estima a partir de su forma.',
+      p: 'En Windows y Linux, suelta un STL, 3MF o g-code: Khayt lo estima, o lo lamina con tu propio laminador, como OrcaSlicer, Snapmaker Orca o PrusaSlicer, para un presupuesto exacto. En el Mac, elige un modelo de tu biblioteca: Khayt usa sus cifras de laminado, o estima a partir de su forma.',
       list: ['Filamento: los gramos que usa la pieza, al precio de la bobina.', 'Desgaste: horas de impresión × la tasa de desgaste por hora de la impresora.', 'Electricidad: horas de impresión × la potencia de la impresora × tu precio por kWh.', 'Mano de obra: preparación una vez por línea, más acabado por pieza, × tu tarifa de mano de obra.', 'Extras: otros materiales, embalaje y consumibles.', 'Fallos: el total se eleva según tu margen por fallos.'],
       shotAlt: 'Las tarifas de coste de la calculadora, con un perfil de impresora' },
     { h2: 'Tus propias tarifas',
@@ -666,7 +666,7 @@ B.fr = {
   shotAlt: 'Le calculateur de Khayt sur Mac : le poids et le temps d’impression d’une pièce, et ce qu’il faut facturer',
   sections: [
     { h2: 'Ce qui entre dans le coût d’une impression',
-      p: 'Sous Windows et Linux, déposez un STL, un 3MF ou un g-code : Khayt l’estime, ou le tranche avec votre propre slicer, comme OrcaSlicer, Bambu Studio, Snapmaker Orca ou PrusaSlicer, pour un devis exact. Sur le Mac, choisissez un modèle de votre bibliothèque : Khayt utilise ses chiffres de tranchage, ou estime d’après sa forme.',
+      p: 'Sous Windows et Linux, déposez un STL, un 3MF ou un g-code : Khayt l’estime, ou le tranche avec votre propre slicer, comme OrcaSlicer, Snapmaker Orca ou PrusaSlicer, pour un devis exact. Sur le Mac, choisissez un modèle de votre bibliothèque : Khayt utilise ses chiffres de tranchage, ou estime d’après sa forme.',
       list: ['Filament : les grammes utilisés par la pièce, au prix de la bobine.', 'Usure : heures d’impression × le taux d’usure horaire de l’imprimante.', 'Électricité : heures d’impression × la puissance de l’imprimante × votre prix du kWh.', 'Main-d’œuvre : la préparation une fois par ligne, plus la finition par pièce, × votre taux de main-d’œuvre.', 'Extras : autres matériaux, emballage et consommables.', 'Échecs : le total est augmenté de votre marge d\'échec.'],
       shotAlt: 'Les taux de coût du calculateur, avec un préréglage imprimante' },
     { h2: 'Vos propres taux',
@@ -735,7 +735,7 @@ B.ja = {
   shotAlt: 'Mac版Khaytの計算機：パーツの重さとプリント時間、請求額',
   sections: [
     { h2: 'プリントの原価に入るもの',
-      p: 'WindowsとLinuxでは、STL、3MF、g-codeをドロップすると、Khaytが概算するか、OrcaSlicer、Bambu Studio、Snapmaker Orca、PrusaSlicerなどお使いのスライサーでスライスして正確な見積を出します。Macでは、ライブラリからモデルを選ぶと、Khaytがスライス済みの数値を使うか、形状から概算します。',
+      p: 'WindowsとLinuxでは、STL、3MF、g-codeをドロップすると、Khaytが概算するか、OrcaSlicer、Snapmaker Orca、PrusaSlicerなどお使いのスライサーでスライスして正確な見積を出します。Macでは、ライブラリからモデルを選ぶと、Khaytがスライス済みの数値を使うか、形状から概算します。',
       list: ['フィラメント：パーツが使うグラム数を、スプールの価格で。', '消耗：プリント時間 × プリンターの1時間あたりの消耗単価。', '電気代：プリント時間 × プリンターの消費電力 × あなたのkWh単価。', '作業：明細行ごとに1回の準備と、1個ごとの仕上げ × あなたの作業単価。', 'その他：ほかの材料、梱包、消耗品。', '失敗：合計があなたの失敗バッファの分だけ上乗せされます。'],
       shotAlt: '計算機の原価単価とプリンタープリセット' },
     { h2: '自分の単価',
@@ -804,7 +804,7 @@ B['pt-br'] = {
   shotAlt: 'A calculadora do Khayt no Mac: o peso e o tempo de impressão de uma peça, e quanto cobrar',
   sections: [
     { h2: 'O que entra no custo de uma impressão',
-      p: 'No Windows e no Linux, solte um STL, 3MF ou g-code: o Khayt faz uma estimativa, ou fatia com o seu próprio fatiador, como OrcaSlicer, Bambu Studio, Snapmaker Orca ou PrusaSlicer, para um orçamento exato. No Mac, escolha um modelo da sua biblioteca: o Khayt usa os números do fatiamento dele, ou estima pela forma.',
+      p: 'No Windows e no Linux, solte um STL, 3MF ou g-code: o Khayt faz uma estimativa, ou fatia com o seu próprio fatiador, como OrcaSlicer, Snapmaker Orca ou PrusaSlicer, para um orçamento exato. No Mac, escolha um modelo da sua biblioteca: o Khayt usa os números do fatiamento dele, ou estima pela forma.',
       list: ['Filamento: os gramas que a peça usa, ao preço do carretel.', 'Desgaste: horas de impressão × a taxa de desgaste por hora da impressora.', 'Eletricidade: horas de impressão × a potência da impressora × o seu preço por kWh.', 'Mão de obra: preparação uma vez por item, mais acabamento por peça, × a sua taxa de mão de obra.', 'Extras: outros materiais, embalagem e consumíveis.', 'Falhas: o total é aumentado pela sua reserva para falhas.'],
       shotAlt: 'As taxas de custo da calculadora, com uma predefinição da impressora' },
     { h2: 'As suas próprias taxas',
@@ -873,7 +873,7 @@ B.tr = {
   shotAlt: 'Mac’te Khayt’ın hesaplayıcısı: bir parçanın ağırlığı, baskı süresi ve ne kadar ücret alınacağı',
   sections: [
     { h2: 'Bir baskının maliyetine neler girer',
-      p: 'Windows ve Linux’ta bir STL, 3MF ya da g-code bırakın; Khayt tahmin eder ya da kesin bir teklif için OrcaSlicer, Bambu Studio, Snapmaker Orca veya PrusaSlicer gibi kendi dilimleyicinizle dilimler. Mac’te kitaplığınızdan bir model seçin; Khayt dilimleme değerlerini kullanır ya da şeklinden tahmin eder.',
+      p: 'Windows ve Linux’ta bir STL, 3MF ya da g-code bırakın; Khayt tahmin eder ya da kesin bir teklif için OrcaSlicer, Snapmaker Orca veya PrusaSlicer gibi kendi dilimleyicinizle dilimler. Mac’te kitaplığınızdan bir model seçin; Khayt dilimleme değerlerini kullanır ya da şeklinden tahmin eder.',
       list: ['Filament: parçanın kullandığı gram, makaranın fiyatından.', 'Aşınma: baskı saati × yazıcının saatlik aşınma oranı.', 'Elektrik: baskı saati × yazıcının gücü × kWh başına fiyatınız.', 'İşçilik: satır başına bir kez hazırlık, artı parça başına son işlem, × işçilik ücretiniz.', 'Ekstralar: diğer malzemeler, ambalaj ve sarf malzemeleri.', 'Hatalar: toplam, hata tamponunuz kadar artırılır.'],
       shotAlt: 'Hesaplayıcının maliyet oranları ve bir yazıcı ön ayarı' },
     { h2: 'Kendi oranlarınız',
@@ -942,7 +942,7 @@ B.zh = {
   shotAlt: 'Mac 上 Khayt 的计算器：零件的重量和打印时间，以及要收取的价格',
   sections: [
     { h2: '打印成本包括什么',
-      p: '在 Windows 和 Linux 上，拖入 STL、3MF 或 g-code，Khayt 会进行估算，或用你自己的切片软件（如 OrcaSlicer、Bambu Studio、Snapmaker Orca 或 PrusaSlicer）切片，得出精确的报价。在 Mac 上，从模型库中选择一个模型，Khayt 会使用它的切片数据，或按形状估算。',
+      p: '在 Windows 和 Linux 上，拖入 STL、3MF 或 g-code，Khayt 会进行估算，或用你自己的切片软件（如 OrcaSlicer、Snapmaker Orca 或 PrusaSlicer）切片，得出精确的报价。在 Mac 上，从模型库中选择一个模型，Khayt 会使用它的切片数据，或按形状估算。',
       list: ['耗材：零件用掉的克数，按线轴的价格计算。', '损耗：打印小时 × 打印机每小时的损耗费率。', '电费：打印小时 × 打印机功率 × 你的每 kWh 电价。', '人工：每个明细行一次准备，加上每件的后处理，× 你的人工费率。', '附加：其他材料、包装和消耗品。', '失败：总价按你的失败缓冲上调。'],
       shotAlt: '计算器的成本费率，以及一个打印机预设' },
     { h2: '你自己的费率',
