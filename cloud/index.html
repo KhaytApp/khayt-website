@@ -192,11 +192,11 @@
         <h2 data-i18n="sv.enc.h2">The server holds ciphertext it cannot read</h2>
         <div data-lang="en">
           <p>Sync is end-to-end encrypted. Your shop's data is encrypted on your own machine, with a sync passphrase that never leaves it, and the server stores the result. That is the whole arrangement: the server's copy is what lets a second machine catch up, and it is not a copy anyone at the other end can open.</p>
-          <p>The consequence worth knowing before you switch it on is the one that follows from the design: <strong>a lost passphrase cannot be reset for you.</strong> There is no recovery path that does not involve you, because a recovery path that did not would mean the server could read the data. On Windows and Linux, that path is the recovery key you save when you create the account: it opens your data and lets you choose a new passphrase.</p>
+          <p>The consequence worth knowing before you switch it on is the one that follows from the design: <strong>a lost passphrase cannot be reset for you.</strong> There is no recovery path that does not involve you, because a recovery path that did not would mean the server could read the data. That path is the recovery key you save when you create the account: on Windows, Linux or the Mac, it opens your data and lets you choose a new passphrase.</p>
         </div>
         <div data-lang="ar" hidden>
           <p>المزامنة مشفّرة من طرف إلى طرف. تُشفَّر بيانات ورشتك على جهازك نفسه بعبارة مرور لا تغادره أبداً، ويخزّن الخادم الناتج. هذا هو الترتيب كاملاً: نسخة الخادم هي ما يسمح لجهاز ثانٍ باللحاق، وليست نسخة يستطيع أحد في الطرف الآخر فتحها.</p>
-          <p>والنتيجة التي يجدر معرفتها قبل التشغيل هي ما يترتب على هذا التصميم مباشرة: <strong>عبارة المرور المفقودة لا يمكن إعادة تعيينها نيابةً عنك.</strong> لا يوجد مسار استرداد لا يمرّ بك، لأن مساراً كهذا يعني أن الخادم قادر على قراءة البيانات. وعلى ويندوز ولينكس، هذا المسار هو مفتاح الاسترداد الذي تحفظه عند إنشاء الحساب: يفتح بياناتك ويتيح لك اختيار عبارة مرور جديدة.</p>
+          <p>والنتيجة التي يجدر معرفتها قبل التشغيل هي ما يترتب على هذا التصميم مباشرة: <strong>عبارة المرور المفقودة لا يمكن إعادة تعيينها نيابةً عنك.</strong> لا يوجد مسار استرداد لا يمرّ بك، لأن مساراً كهذا يعني أن الخادم قادر على قراءة البيانات. وهذا المسار هو مفتاح الاسترداد الذي تحفظه عند إنشاء الحساب: يفتح بياناتك على ويندوز أو لينكس أو ماك ويتيح لك اختيار عبارة مرور جديدة.</p>
         </div>
       </div>
       <ul class="enc-list">
@@ -264,7 +264,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q5">Can Khayt read my synced shop?</summary>
-        <p data-i18n="sv.faq.a5">No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. On Windows and Linux, the recovery key you saved at sign-up lets you choose a new one.</p>
+        <p data-i18n="sv.faq.a5">No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. The recovery key you saved at sign-up lets you choose a new one, on Windows, Linux or the Mac.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q6">Can I watch my printer’s camera from away?</summary>
@@ -341,7 +341,7 @@
 
 <script src="../data.js?v=cd12897a19"></script>
 <script src="../render.js?v=44b68a9040"></script>
-<script src="../services.js?v=e1b55c4c88"></script>
+<script src="../services.js?v=b681394449"></script>
 <script src="../site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>

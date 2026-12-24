@@ -195,7 +195,7 @@
         <h2 data-i18n="sv.enc.h2">Le serveur détient des données chiffrées qu’il ne peut pas lire</h2>
         <div>
           <p>La synchronisation est chiffrée de bout en bout. Les données de votre atelier sont chiffrées sur votre propre machine, avec une phrase de synchronisation qui ne la quitte jamais, et le serveur stocke le résultat. C’est tout le dispositif : la copie du serveur permet à une deuxième machine de se mettre à jour, et ce n’est pas une copie que quiconque à l’autre bout peut ouvrir.</p>
-          <p>La conséquence à connaître avant de l’activer découle de cette conception : <strong>une phrase de synchronisation perdue ne peut pas être réinitialisée pour vous.</strong> Il n’existe aucune voie de récupération qui ne passe pas par vous, car une voie de récupération qui s’en passerait signifierait que le serveur peut lire les données. Sous Windows et Linux, cette voie est la clé de récupération que vous conservez à la création du compte : elle ouvre vos données et vous laisse choisir une nouvelle phrase secrète.</p>
+          <p>La conséquence à connaître avant de l’activer découle de cette conception : <strong>une phrase de synchronisation perdue ne peut pas être réinitialisée pour vous.</strong> Il n’existe aucune voie de récupération qui ne passe pas par vous, car une voie de récupération qui s’en passerait signifierait que le serveur peut lire les données. Cette voie est la clé de récupération que vous conservez à la création du compte : sous Windows, Linux ou sur Mac, elle ouvre vos données et vous laisse choisir une nouvelle phrase secrète.</p>
         </div>
         
       </div>
@@ -260,7 +260,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q5">Khayt peut-il lire mon atelier synchronisé ?</summary>
-        <p data-i18n="sv.faq.a5">Non. Vos données sont chiffrées sur votre machine avec une phrase de synchronisation qui ne la quitte jamais, donc Khayt ne peut pas la réinitialiser pour vous. Sous Windows et Linux, la clé de récupération conservée à l’inscription vous permet d’en choisir une nouvelle.</p>
+        <p data-i18n="sv.faq.a5">Non. Vos données sont chiffrées sur votre machine avec une phrase de synchronisation qui ne la quitte jamais, donc Khayt ne peut pas la réinitialiser pour vous. La clé de récupération conservée à l’inscription vous permet d’en choisir une nouvelle, sous Windows, Linux ou sur Mac.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q6">Puis-je voir la caméra de mon imprimante à distance ?</summary>
@@ -335,10 +335,10 @@
   </div>
 </footer>
 
-<script src="/fr/services-text.js?v=97549f95b6"></script>
+<script src="/fr/services-text.js?v=09824fe389"></script>
 <script src="/data.js?v=cd12897a19"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/services.js?v=e1b55c4c88"></script>
+<script src="/services.js?v=b681394449"></script>
 <script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>

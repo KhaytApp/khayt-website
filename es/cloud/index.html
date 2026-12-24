@@ -195,7 +195,7 @@
         <h2 data-i18n="sv.enc.h2">El servidor guarda texto cifrado que no puede leer</h2>
         <div>
           <p>La sincronización está cifrada de extremo a extremo. Los datos de tu taller se cifran en tu propio equipo, con una frase de contraseña de sincronización que nunca sale de él, y el servidor guarda el resultado. Ese es todo el acuerdo: la copia del servidor es lo que permite a un segundo equipo ponerse al día, y no es una copia que nadie al otro lado pueda abrir.</p>
-          <p>La consecuencia que conviene saber antes de activarla es la que se deriva del propio diseño: <strong>una frase de contraseña perdida nadie puede restablecerla por ti.</strong> No hay ninguna vía de recuperación que no pase por ti, porque una vía de recuperación que no pasara por ti significaría que el servidor podría leer los datos. En Windows y Linux, ese camino es la clave de recuperación que guardas al crear la cuenta: abre tus datos y te deja elegir una frase de contraseña nueva.</p>
+          <p>La consecuencia que conviene saber antes de activarla es la que se deriva del propio diseño: <strong>una frase de contraseña perdida nadie puede restablecerla por ti.</strong> No hay ninguna vía de recuperación que no pase por ti, porque una vía de recuperación que no pasara por ti significaría que el servidor podría leer los datos. Ese camino es la clave de recuperación que guardas al crear la cuenta: en Windows, Linux o el Mac, abre tus datos y te deja elegir una frase de contraseña nueva.</p>
         </div>
         
       </div>
@@ -260,7 +260,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q5">¿Puede Khayt leer mi taller sincronizado?</summary>
-        <p data-i18n="sv.faq.a5">No. Se cifran en tu equipo con una frase de contraseña que nunca sale de él, así que Khayt no puede restablecerla por ti. En Windows y Linux, la clave de recuperación que guardaste al registrarte te deja elegir una nueva.</p>
+        <p data-i18n="sv.faq.a5">No. Se cifran en tu equipo con una frase de contraseña que nunca sale de él, así que Khayt no puede restablecerla por ti. La clave de recuperación que guardaste al registrarte te deja elegir una nueva, en Windows, Linux o el Mac.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q6">¿Puedo ver la cámara de mi impresora desde fuera?</summary>
@@ -335,10 +335,10 @@
   </div>
 </footer>
 
-<script src="/es/services-text.js?v=46eff85a2c"></script>
+<script src="/es/services-text.js?v=1d94e2f73d"></script>
 <script src="/data.js?v=cd12897a19"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/services.js?v=e1b55c4c88"></script>
+<script src="/services.js?v=b681394449"></script>
 <script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
