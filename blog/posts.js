@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-for-orcaslicer-0-2-4',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt for OrcaSlicer 0.2.4: see why a file wasn’t sent',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.4: اعرف لماذا لم يُرسَل الملف'
+    },
+    d: {
+      en: 'The Khayt tab in OrcaSlicer now says when a file won’t be sent, lets you send it again, and can follow Khayt to a new address without pairing again.',
+      ar: 'يخبرك تبويب خيط في OrcaSlicer الآن حين لن يُرسَل الملف، ويتيح لك إرساله مرة أخرى، ويتبع خيط إلى عنوانه الجديد من دون إقران جديد.'
+    },
+    m: {
+      en: 'Khayt for OrcaSlicer 0.2.4 says when a file won’t be sent, lets you send it again, and follows Khayt to a new address without pairing again.',
+      ar: 'خيط لـ OrcaSlicer ‏0.2.4 يخبرك حين لن يُرسَل الملف، ويتيح إرساله مرة أخرى، ويتبع خيط إلى عنوانه الجديد من دون إقران جديد.'
+    }
+  },
+  {
     slug: 'khayt-4-17-2',
     date: '2026-12-24',
     tag: { en: 'Release', ar: 'إصدار' },
