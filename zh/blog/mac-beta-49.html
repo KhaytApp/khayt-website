@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=756dd2b774">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -115,6 +115,17 @@
       
 
       <div class="post-body">
+        <aside class="post-note">
+          <h2>同步通知过长可能导致 beta.49 卡死</h2>
+          <p>同步覆盖了很多更改时，点按相关通知中的<strong>审阅…</strong>可能会使 Khayt 卡死。我们正在测试修复。在修复发布之前：</p>
+          <ul>
+            <li>不要点按<strong>审阅</strong>。请点按通知中的 ✕，如果 Khayt 询问，再点按<strong>关闭通知</strong>。</li>
+            <li>如果通知中提到付款或退款，请先记下订单，之后再检查该订单。</li>
+            <li>如果 Khayt 已停止响应，请强制退出，重新打开后点按 ✕。</li>
+          </ul>
+          <p>副本会保留在你的 Mac 上，位于备份旁的 sync-conflicts 文件夹中。通知不会再出现。</p>
+        </aside>
+
         <h2>更新你的所有电脑</h2>
         <p>两台设备修改同一个订单时，其中一处更改，甚至是一笔付款，可能会在没有任何提示的情况下丢失。Mac 应用 beta.49 修复了这个问题。<strong>请在你的所有电脑上更新 Khayt</strong>：没有这项修复的电脑仍可能在不提示的情况下覆盖另一台电脑上的更改。在 Windows 和 Linux 上，<a href="/zh/blog/khayt-4-17-1.html">Khayt 4.17.1</a> 包含这项修复。</p>
 
