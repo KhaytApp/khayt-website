@@ -171,7 +171,7 @@
  "What happens if I turn it off?": "オフにするとどうなりますか？",
  "Khayt goes back to working offline. Your book stays on your computer.": "Khaytはオフラインでの動作に戻ります。帳簿はあなたのコンピューターに残ります。",
  "Which currency am I charged in?": "どの通貨で請求されますか？",
- "Riyals. Dollar prices are the riyal price ÷ 3.75, rounded up, before VAT.": "リヤルです。ドル価格はリヤル価格を3.75で割って切り上げたもので、税抜きです。",
+ "Riyals. Dollar prices are the riyal price ÷ 3.75, rounded up, before VAT.": "リヤルです。ドル価格はリヤル価格を3.75で割って切り上げたもので、VAT抜きです。",
  "Khayt is free. Khayt Cloud is the optional part: encrypted sync, your phone away from the shop, your team, an off-site backup. Plans and prices.": "Khaytは無料です。Khayt Cloudは任意の部分です。暗号化された同期、工房の外でのスマホ、チーム、外部バックアップ。プランと料金。",
  "Coming soon": "近日公開",
  "Your printers’ cameras, from anywhere": "プリンターのカメラを、どこからでも",
