@@ -106,6 +106,29 @@ check('ar/index.html is generated from index.html and app.js', () => {
   return 'in sync';
 });
 
+check('The nine home pages name the same versions', () => {
+  // make-ar.js --check masks versions, so this passed while the Mac release
+  // changed only the English and Arabic pages: for a while after beta.50 the
+  // other seven languages still offered beta.49 (24 Dec 2026).
+  const homes = pages.LOCALES.map(l => (l.code === 'en' ? '' : l.code + '/') + 'index.html');
+  if (homes.length !== 9) throw new Error(`expected 9 home pages, found ${homes.length}`);
+  const says = homes.map(p => {
+    const html = fs.readFileSync(p, 'utf8');
+    const mac = [...html.matchAll(/<[a-z]+\s[^>]*\bdata-mac-version\b[^>]*>\s*(\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?)/g)].map(m => m[1]);
+    const desk = [...html.matchAll(/github\.com\/KhaytApp\/Khayt\/releases\/download\/v([^/"']+)\//gi)].map(m => m[1]);
+    if (!mac.length) throw new Error(`${p}: no version on the data-mac-version line`);
+    if (!desk.length) throw new Error(`${p}: no Windows or Linux download link`);
+    return { p, mac: [...new Set(mac)].join(' and '), desk: [...new Set(desk)].join(' and ') };
+  });
+  const off = says.filter(x => x.mac !== says[0].mac || x.desk !== says[0].desk || / and /.test(x.mac + x.desk));
+  if (off.length) {
+    throw new Error(`${says[0].p} says Mac ${says[0].mac}, Windows/Linux ${says[0].desk}, but ` +
+      off.map(x => `${x.p}: Mac ${x.mac}, Windows/Linux ${x.desk}`).join('; ') +
+      '. Run `node scripts/make-ar.js` and commit all nine pages.');
+  }
+  return `Mac ${says[0].mac}, Windows/Linux ${says[0].desk}`;
+});
+
 check('cloud/index.html is rendered from data.js and services.js', () => {
   // The plan cards, the service cards and the "what each one sends" table
   // were empty elements until services.js ran, so a crawler saw a pricing
