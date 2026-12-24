@@ -561,11 +561,17 @@ body[dir="rtl"] .feat p.feat-link .arr { display: inline-block; transform: scale
 .flip-face { grid-area: 1 / 1; position: relative; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--card); color: var(--ink); border-radius: 16px; padding: 22px; box-shadow: var(--shadow-lg); }
 .flip-face.back { transform: rotateY(180deg); }
 .flip-face[dir="rtl"] { font-family: var(--font-ar); }
-.receipt-top { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px dashed var(--line); margin-bottom: 6px; }
+/* The Arabic side is the only Arabic on the other languages' home pages, and it
+   faces away until someone turns the card. So those pages fetch the Arabic font
+   (four files, some 130 KB) only when the card is about to be seen: app.js adds
+   .ar-near. The Arabic page needs the font anyway and never waits. */
+body:not([dir="rtl"]) .flip-card:not(.ar-near) .flip-face.back,
+body:not([dir="rtl"]) .flip-card:not(.ar-near) .flip-face.back * { font-family: sans-serif; }
+.receipt-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px dashed var(--line); margin-bottom: 6px; }
 .receipt-top .r-brand { display: flex; align-items: center; gap: 9px; font-family: var(--font-display); font-weight: 800; }
 .receipt-top .r-brand img { width: 26px; height: 26px; border-radius: 7px; }
 .receipt-top .r-brand .ar { font-family: var(--font-ar); }
-.receipt-top .r-tag { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); }
+.receipt-top .r-tag { text-align: end; text-wrap: balance; font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
 .r-row { display: flex; align-items: center; justify-content: space-between; padding: 11px 2px; border-bottom: 1px solid var(--line-soft); }
 .r-row .k { color: var(--muted); font-size: 13.5px; }
 .r-row .v { font-weight: 700; font-size: 14.5px; }
@@ -577,8 +583,8 @@ body[dir="rtl"] .feat p.feat-link .arr { display: inline-block; transform: scale
 .r-qr .qr { width: 52px; height: 52px; border-radius: 8px; flex: none; background:
   conic-gradient(from 0deg, #0a2a50 25%, transparent 0 50%, #0a2a50 0 75%, transparent 0) 0 0/13px 13px,
   conic-gradient(from 90deg, #0a2a50 25%, transparent 0) 6px 6px/13px 13px, #f4f7f7; border: 1px solid var(--line); }
-.r-qr .qt { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); line-height: 1.5; }
-.flip-face[dir="rtl"] .r-qr .qt { font-family: var(--font-ar); }
+.r-qr .qt { font-family: var(--font-mono); font-size: 12px; color: var(--muted); line-height: 1.5; }
+.flip-face[dir="rtl"] :is(.r-tag, .r-qr .qt) { font-family: var(--font-ar); }
 
 /* ===================== OSS / STATS ===================== */
 .oss-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 56px); align-items: center; }
@@ -628,7 +634,7 @@ body[dir="rtl"] .dl-link:hover .arr { transform: translateX(-3px); }
 .cl-ver.beta { color: var(--amber); background: rgba(173,74,11,.10); }
 .cl-body .cd { font-size: 14px; font-weight: 600; }
 .cl-body .cm { font-size: 13px; color: var(--muted); margin-top: 2px; text-wrap: pretty; }
-.cl-date { margin-inline-start: auto; font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); flex: none; }
+.cl-date { margin-inline-start: auto; font-family: var(--font-mono); font-size: 12px; color: var(--muted); flex: none; }
 
 /* ===================== FOOTER ===================== */
 .footer { padding-block: 54px; border-top: 1px solid var(--line); }
@@ -637,15 +643,14 @@ body[dir="rtl"] .dl-link:hover .arr { transform: translateX(-3px); }
 .foot-brand .brand { font-size: 22px; }
 .foot-brand p { color: var(--muted); font-size: 14px; margin-top: 14px; }
 /* Its own small file (scripts/make-fonts.js), so a page in another language
-   does not download the Arabic alphabet for this one line. The home page needs
-   the alphabet anyway, for its Arabic invoice. */
-body:not([dir="rtl"], .home) .foot-brand .ar-sub { font-family: "Khayt Tagline", var(--font-ar); }
+   does not download the Arabic alphabet for this one line. */
+body:not([dir="rtl"]) .foot-brand .ar-sub { font-family: "Khayt Tagline", var(--font-ar); }
 /* The logo's font has no space in it, so the browser fetches the next family
    for one: this small file, not Plex Arabic's bold Latin. */
-body:not([dir="rtl"], .home) { --font-wordmark: "Almarai", "Khayt Tagline", "IBM Plex Sans Arabic", sans-serif; }
+body:not([dir="rtl"]) { --font-wordmark: "Almarai", "Khayt Tagline", "IBM Plex Sans Arabic", sans-serif; }
 .foot-brand .ar-sub { font-family: var(--font-ar); color: var(--ink-soft); margin-top: 4px; font-size: 14px; }
 .foot-links { display: flex; gap: 54px; flex-wrap: wrap; }
-.foot-col h2 { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+.foot-col h2 { font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
 .foot-col a { display: block; font-size: 14px; color: var(--ink-soft); padding: 5px 0; transition: color .15s; }
 .foot-col a:hover { color: var(--brand-2); }
 .foot-bottom { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
@@ -804,7 +809,7 @@ body[dir="rtl"] .cmp-fade { background: linear-gradient(to right, rgba(255,255,2
 
 /* Said in words as well as in gradient, because a fade is not an instruction. */
 .cmp-hint { display: flex; align-items: center; gap: 7px; margin-top: 12px; font-family: var(--font-mono);
-  font-size: 11.5px; letter-spacing: .03em; color: var(--muted); }
+  font-size: 12px; letter-spacing: .03em; color: var(--muted); }
 .cmp-hint svg { width: 14px; height: 14px; flex: none; }
 body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
 
@@ -1062,7 +1067,7 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
 .cmp.sends.vs thead th a:hover { color: var(--brand-2); }
 .cmp.sends { min-width: 760px; }
 .cmp.sends col.s-c1 { width: 24%; } .cmp.sends col.s-c2 { width: 42%; } .cmp.sends col.s-c3 { width: 34%; }
-.cmp.sends thead th { text-align: start; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .06em;
+.cmp.sends thead th { text-align: start; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em;
   text-transform: uppercase; color: var(--muted); font-weight: 600; padding: 16px 16px 13px; }
 .cmp.sends tbody th { position: sticky; inset-inline-start: 0; z-index: 2; background: var(--paper);
   text-align: start; font-weight: 600; color: var(--ink); font-size: 14px; padding: 15px 16px;
@@ -1089,7 +1094,7 @@ body[dir="rtl"] .cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset
 .enc-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
   padding: 14px 18px; border-bottom: 1px solid var(--line-soft); }
 .enc-list li:last-child { border-bottom: 0; }
-.enc-list .k { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); flex: none; }
+.enc-list .k { font-family: var(--font-mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); flex: none; }
 .enc-list .v { font-size: 14px; font-weight: 600; color: var(--ink); text-align: end; }
 
 .status-card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper);
@@ -1279,13 +1284,14 @@ body.deep .section.paper {
 .seg { display: inline-flex; background: rgba(255,255,255,0.06); border: 1px solid var(--line); border-radius: 100px; padding: 3px; gap: 2px; }
 .section.paper .seg, body:not(.deep) .seg { background: var(--paper-3); }
 .seg-btn {
-  font-family: var(--font-mono); font-size: 11.5px; font-weight: 600;
+  font-family: var(--font-mono); font-size: 12px; font-weight: 600;
   padding: 6px 14px; border-radius: 100px; border: 0; cursor: pointer;
   background: transparent; color: var(--muted); transition: background .15s, color .15s;
 }
 .seg-btn:hover { color: var(--ink); }
 .seg-btn.is-on { background: var(--brand); color: #fff; }
 body[dir="rtl"] .seg-btn { font-family: var(--font-ar); font-size: 12.5px; }
+@media (max-width: 360px) { .seg-btn { padding-inline: 11px; } }
 
 .plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; align-items: start; }
 .plan {
@@ -1313,7 +1319,7 @@ body[dir="rtl"] .plan-badge { font-family: var(--font-ar); letter-spacing: 0; te
 .plan-price .per { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
 body[dir="rtl"] .plan-price .per { font-family: var(--font-ar); }
 .plan-now {
-  margin: 12px 0 0; align-self: flex-start; font-family: var(--font-mono); font-size: 11.5px; font-weight: 600;
+  margin: 12px 0 0; align-self: flex-start; font-family: var(--font-mono); font-size: 12px; font-weight: 600;
   color: #f2c28a; background: rgba(223,96,17,0.14); border: 1px solid rgba(223,96,17,0.32);
   border-radius: 8px; padding: 7px 11px;
 }
@@ -1365,10 +1371,10 @@ body[dir="rtl"] .svc-count { font-family: var(--font-ar); font-size: 13px; }
 .sw[aria-checked="true"] .sw-knob { inset-inline-start: 21px; background: #2fd07a; }
 
 .svc-sends { margin-top: 16px; padding-top: 14px; border-top: 1px dashed rgba(233,196,106,0.32); }
-.svc-sends-k { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.09em; text-transform: uppercase; color: #e9c46a; }
-body[dir="rtl"] .svc-sends-k { font-family: var(--font-ar); letter-spacing: 0; text-transform: none; font-size: 11px; }
+.svc-sends-k { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.09em; text-transform: uppercase; color: #e9c46a; }
+body[dir="rtl"] .svc-sends-k { font-family: var(--font-ar); letter-spacing: 0; text-transform: none; font-size: 12px; }
 .svc-sends p { font-size: 13px; color: var(--ink-soft); margin: 6px 0 0; line-height: 1.5; }
-.svc-sends .svc-to { font-family: var(--font-mono); font-size: 11px; color: var(--muted); margin-top: 8px; }
+.svc-sends .svc-to { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-top: 8px; }
 body[dir="rtl"] .svc-sends .svc-to { font-family: var(--font-ar); font-size: 12px; }
 
 /* ---------- Status ---------- */
@@ -2017,7 +2023,7 @@ body.page .page-head .docs-tabs a[aria-current="page"] { background: var(--on-da
 .hc-head { padding-block: clamp(96px, 11vw, 140px) clamp(28px, 3.4vw, 44px); background: var(--paper-2); }
 .hc-crumb { font-size: 14.5px; color: var(--muted); }
 .hc-crumb a { color: var(--brand-2); text-decoration: none; }
-.hc-crumb a:hover { text-decoration: underline; }
+.hc-crumb a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
 .hc-crumb .sep { margin-inline: 8px; color: var(--muted); }
 body[dir="rtl"] .hc-crumb .sep { display: inline-block; transform: scaleX(-1); }
 .hc-head h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.035em; line-height: 1.06;
@@ -2152,7 +2158,7 @@ body[dir="rtl"] .ref-pill { font: 700 13px/1.4 var(--font-ar); letter-spacing: 0
 /* "Kickstarter project": a plain text tag in the site's own colours. Not
    Kickstarter's logo or green; their logo needs their written permission. */
 .ref-tag { padding: 2px 8px; border: 1px solid rgba(255,255,255,0.32); border-radius: 6px; color: var(--on-dark-soft);
-  font: 500 11.5px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+  font: 500 12px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
 body[dir="rtl"] .ref-tag { font: 700 12.5px/1.4 var(--font-ar); letter-spacing: 0; text-transform: none; }
 /* Name and "Referral link", then the maker's own line (Turki's copy), then the call to action. */
 .ref-text { flex: 1; min-width: 0; display: grid; gap: 8px; justify-items: start; }
@@ -2223,7 +2229,7 @@ body.home .ty-strip ~ .ref-banner { margin-top: 0; padding-top: 6px; }
 .ty-link:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.26); }
 .ty-link:focus-visible { outline: 2px solid var(--thread); outline-offset: -2px; }
 .ty-tag { flex: none; padding: 1px 6px; border: 1px solid rgba(255,255,255,0.32); border-radius: 6px; color: var(--on-dark-soft);
-  font: 500 10.5px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+  font: 500 12px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
 body[dir="rtl"] .ty-tag { font: 700 12px/1.4 var(--font-ar); letter-spacing: 0; text-transform: none; }
 .ty-text { flex: 1; min-width: 0; font-size: 14px; line-height: 1.35; }
 .ty-go { flex: none; font-size: 13.5px; font-weight: 600; color: var(--thread); white-space: nowrap; }
@@ -2280,8 +2286,8 @@ body.home .ref-art { display: none; }
 body.home .ref-text { display: flex; align-items: center; gap: 12px; flex-wrap: nowrap; min-width: 0; }
 body.home .ref-head { flex-wrap: nowrap; gap: 10px; flex: none; }
 body.home .ref-name { font: 700 15px/1.2 var(--font-display); letter-spacing: 0; }
-body.home .ref-pill { padding: 2px 8px; font-size: 10.5px; }
-body.home .ref-tag { order: -1; flex: none; padding: 1px 6px; font-size: 10.5px; }
+body.home .ref-pill { padding: 2px 8px; font-size: 12px; }
+body.home .ref-tag { order: -1; flex: none; padding: 1px 6px; font-size: 12px; }
 body[dir="rtl"].home .ref-pill, body[dir="rtl"].home .ref-tag { font-size: 12px; }
 body.home .ref-desc { flex: 1; min-width: 0; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 body.home .ref-go { flex: none; font-size: 13.5px; }
@@ -2301,7 +2307,7 @@ body.home .ref-pause { inline-size: 26px; block-size: 26px; }
   body.home .ref-tag { display: none; }
   body.home .ref-go { font-size: 13px; }
   body.home .ref-bar { align-items: center; padding-top: 0; min-block-size: 28px; }
-  body.home .ref-disc { font-size: 11.5px; }
+  body.home .ref-disc { font-size: 12px; }
 }
 
 /* ---- hero ---- */
@@ -2345,7 +2351,7 @@ body[dir="rtl"] .proof-text h3 { font-family: var(--font-ar); font-weight: 700; 
 .plat-card.is-start { border: 2px solid var(--brand); padding: 27px; }
 .plat-top { display: flex; align-items: center; justify-content: space-between; color: var(--brand-ink); margin-bottom: 6px; }
 .plat-start { padding: 3px 10px; border-radius: 999px; background: var(--callout); color: var(--callout-ink);
-  font: 600 11px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+  font: 600 12px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
 body[dir="rtl"] .plat-start { font: 700 12.5px/1.4 var(--font-ar); letter-spacing: 0; }
 .plat-t { font: 800 22px/1.2 var(--font-display); letter-spacing: -0.01em; }
 body[dir="rtl"] .plat-t { font-family: var(--font-ar); font-weight: 700; letter-spacing: 0; }
@@ -2518,7 +2524,7 @@ body.deep .nav-menu > summary:hover { background: rgba(255,255,255,0.09); }
   padding: 3px 10px; border-radius: 999px;
   background: var(--callout); color: var(--callout-ink);
   border: 1px solid color-mix(in srgb, var(--amber) 35%, transparent);
-  font-family: var(--font-mono, "JetBrains Mono", monospace); font-size: 11.5px; font-weight: 600;
+  font-family: var(--font-mono, "JetBrains Mono", monospace); font-size: 12px; font-weight: 600;
   letter-spacing: .06em; text-transform: uppercase; line-height: 1.5; white-space: nowrap;
 }
 .soon-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--amber); flex: none; }
