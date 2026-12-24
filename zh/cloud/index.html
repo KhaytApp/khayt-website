@@ -195,7 +195,7 @@
         <h2 data-i18n="sv.enc.h2">服务器保存的是它无法读取的密文</h2>
         <div>
           <p>同步采用端到端加密。你工作室的数据在你自己的电脑上加密，所用的同步密码短语从不离开这台电脑，服务器保存的是加密后的结果。整个安排就是这样：服务器上的副本让第二台电脑能够跟上进度，而它不是另一端任何人能打开的副本。</p>
-          <p>在你开启它之前值得了解的后果，正是由这种设计带来的：<strong>丢失的密码短语无法为你重置。</strong>不存在不需要你参与的恢复途径，因为如果有这样的途径，就意味着服务器能读取这些数据。在 Windows 和 Linux 上，这条途径就是你创建账户时保存的恢复密钥：它能打开你的数据，并让你设置新的密码短语。</p>
+          <p>在你开启它之前值得了解的后果，正是由这种设计带来的：<strong>丢失的密码短语无法为你重置。</strong>不存在不需要你参与的恢复途径，因为如果有这样的途径，就意味着服务器能读取这些数据。这条途径就是你创建账户时保存的恢复密钥：在 Windows、Linux 或 Mac 上，它都能打开你的数据，并让你设置新的密码短语。</p>
         </div>
         
       </div>
@@ -260,7 +260,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q5">Khayt 能读取我同步的工作室数据吗？</summary>
-        <p data-i18n="sv.faq.a5">不能。数据在你的设备上用一个从不离开设备的密码短语加密，所以 Khayt 无法替你重置它。在 Windows 和 Linux 上，你注册时保存的恢复密钥可以让你设置新的密码短语。</p>
+        <p data-i18n="sv.faq.a5">不能。数据在你的设备上用一个从不离开设备的密码短语加密，所以 Khayt 无法替你重置它。你注册时保存的恢复密钥可以让你在 Windows、Linux 或 Mac 上设置新的密码短语。</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q6">我能在外面看打印机的摄像头吗？</summary>
@@ -335,10 +335,10 @@
   </div>
 </footer>
 
-<script src="/zh/services-text.js?v=1d81a0358a"></script>
+<script src="/zh/services-text.js?v=4cbfeff18d"></script>
 <script src="/data.js?v=cd12897a19"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/services.js?v=e1b55c4c88"></script>
+<script src="/services.js?v=b681394449"></script>
 <script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>

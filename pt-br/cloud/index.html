@@ -195,7 +195,7 @@
         <h2 data-i18n="sv.enc.h2">O servidor guarda texto cifrado que não consegue ler</h2>
         <div>
           <p>A sincronização é criptografada de ponta a ponta. Os dados da sua oficina são criptografados na sua própria máquina, com uma frase secreta de sincronização que nunca sai dela, e o servidor guarda o resultado. Esse é o arranjo inteiro: a cópia do servidor é o que permite que uma segunda máquina se atualize, e não é uma cópia que alguém do outro lado consiga abrir.</p>
-          <p>A consequência que vale conhecer antes de ligá-la é a que decorre do próprio design: <strong>uma frase secreta perdida não pode ser redefinida para você.</strong> Não existe caminho de recuperação que não envolva você, porque um caminho de recuperação que não envolvesse você significaria que o servidor poderia ler os dados. No Windows e no Linux, esse caminho é a chave de recuperação que você guarda ao criar a conta: ela abre seus dados e permite escolher uma nova frase secreta.</p>
+          <p>A consequência que vale conhecer antes de ligá-la é a que decorre do próprio design: <strong>uma frase secreta perdida não pode ser redefinida para você.</strong> Não existe caminho de recuperação que não envolva você, porque um caminho de recuperação que não envolvesse você significaria que o servidor poderia ler os dados. Esse caminho é a chave de recuperação que você guarda ao criar a conta: no Windows, no Linux ou no Mac, ela abre seus dados e permite escolher uma nova frase secreta.</p>
         </div>
         
       </div>
@@ -260,7 +260,7 @@
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q5">O Khayt consegue ler minha oficina sincronizada?</summary>
-        <p data-i18n="sv.faq.a5">Não. Eles são criptografados na sua máquina com uma frase secreta que nunca sai dela, então o Khayt não pode redefini-la por você. No Windows e no Linux, a chave de recuperação que você guardou no cadastro permite escolher uma nova.</p>
+        <p data-i18n="sv.faq.a5">Não. Eles são criptografados na sua máquina com uma frase secreta que nunca sai dela, então o Khayt não pode redefini-la por você. A chave de recuperação que você guardou no cadastro permite escolher uma nova, no Windows, no Linux ou no Mac.</p>
       </details>
       <details class="faq-item">
         <summary data-i18n="sv.faq.q6">Posso ver a câmera da minha impressora de longe?</summary>
@@ -335,10 +335,10 @@
   </div>
 </footer>
 
-<script src="/pt-br/services-text.js?v=0749601de9"></script>
+<script src="/pt-br/services-text.js?v=98babbce72"></script>
 <script src="/data.js?v=cd12897a19"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/services.js?v=e1b55c4c88"></script>
+<script src="/services.js?v=b681394449"></script>
 <script src="/site.js?v=2cb64a4168"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
