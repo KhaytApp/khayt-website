@@ -132,8 +132,15 @@
         </ul>
         <p>Les projets qui portent leurs propres réglages ne sont pas concernés.</p>
 
-        <h2>Le blocage de la beta.49 est corrigé</h2>
-        <p>Dans la beta.49 pour Mac, une longue liste de modifications remplacées pouvait bloquer Khayt, et Khayt pouvait être lent tant que l’avis était ouvert. La beta.50 corrige cela. La plupart de ces entrées n’étaient que des notes de Khayt sur des fichiers de la bibliothèque, par exemple qu’il avait cherché une image. Les copies sont conservées.</p>
+        <h2>Ce que corrige la beta.50</h2>
+        <ul>
+          <li>Dans la beta.49 pour Mac, une longue liste de modifications remplacées pouvait bloquer Khayt, et Khayt pouvait être lent tant que l’avis était ouvert. La beta.50 corrige cela. La plupart de ces entrées n’étaient que des notes de Khayt sur des fichiers de la bibliothèque, par exemple qu’il avait cherché une image. La liste s’ouvre maintenant rapidement, quelle que soit sa longueur.</li>
+          <li>Dans certains cas, la beta.49 pouvait remplacer une de vos modifications par la copie plus récente d’un autre appareil sans vous prévenir, et perdre la copie gardée. Les paiements et remboursements des commandes n’étaient pas touchés. Si un enregistrement vous semble plus ancien que dans votre souvenir, comparez-le avec votre autre appareil ou avec une sauvegarde antérieure (<strong>Afficher les sauvegardes</strong> dans le menu).</li>
+          <li>Quand Khayt tranche lui-même un modèle, il indique maintenant le plateau standard de l’imprimante, comme le fait le slicer. Si vous utilisez un autre plateau, tranchez le modèle dans votre slicer. Si un matériau a besoin d’un plateau chaud et que ses réglages le laissent froid sur ce plateau, Khayt ne tranche pas et vous le dit.</li>
+          <li>Quand Khayt tranche lui-même un modèle, il utilise maintenant les réglages du matériau de la commande ou de la tête chargée. Avant, il pouvait utiliser les réglages PLA pour du PETG, de l’ABS, de l’ASA ou du TPU. Si votre slicer n’a pas de réglages pour ce matériau, Khayt ne tranche pas et vous le dit.</li>
+          <li>Quand Khayt tranche lui-même un modèle, il prend maintenant les réglages de l’imprimante et ses commandes de début et de fin dans les profils de son propre fabricant. Avant, les imprimantes de certains fabricants, comme Voron, pouvaient recevoir ceux d’un autre.</li>
+          <li>Khayt ne tranche plus un modèle sans réglages pour une imprimante Bambu Lab, ni avec Bambu Studio. Il vous demande de le trancher dans Bambu Studio.</li>
+        </ul>
 
         <h2>Problèmes connus</h2>
         <ul>

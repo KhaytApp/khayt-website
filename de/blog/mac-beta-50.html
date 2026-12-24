@@ -132,8 +132,15 @@
         </ul>
         <p>Projekte mit eigenen Einstellungen sind nicht betroffen.</p>
 
-        <h2>Das Einfrieren in beta.49 ist behoben</h2>
-        <p>In beta.49 für den Mac konnte eine lange Liste ersetzter Änderungen Khayt einfrieren, und Khayt konnte langsam sein, solange der Hinweis dazu offen war. Beta.50 behebt das. Die meisten dieser Einträge waren nur Khayts eigene Notizen zu Bibliotheksdateien, etwa dass es nach einem Bild gesucht hatte. Die Kopien bleiben erhalten.</p>
+        <h2>Was beta.50 behebt</h2>
+        <ul>
+          <li>In beta.49 für den Mac konnte eine lange Liste ersetzter Änderungen Khayt einfrieren, und Khayt konnte langsam sein, solange der Hinweis dazu offen war. Beta.50 behebt das. Die meisten dieser Einträge waren nur Khayts eigene Notizen zu Bibliotheksdateien, etwa dass es nach einem Bild gesucht hatte. Die Liste öffnet sich jetzt schnell, egal wie lang sie ist.</li>
+          <li>Beta.49 konnte in manchen Fällen eine Ihrer Änderungen ohne Meldung durch die neuere Kopie eines anderen Geräts ersetzen und die aufbewahrte Kopie verlieren. Zahlungen und Erstattungen in Aufträgen waren nicht betroffen. Sieht ein Datensatz älter aus, als Sie ihn in Erinnerung haben, vergleichen Sie ihn mit Ihrem anderen Gerät oder mit einer früheren Sicherung (<strong>Sicherungen anzeigen</strong> im Menü).</li>
+          <li>Wenn Khayt ein Modell selbst slict, gibt es jetzt die Standard-Druckplatte des Druckers an, wie es der Slicer tut. Verwenden Sie eine andere Platte, slicen Sie das Modell in Ihrem Slicer. Braucht ein Material ein warmes Druckbett und lassen seine Einstellungen das Bett auf dieser Platte kalt, slict Khayt nicht und sagt es Ihnen.</li>
+          <li>Wenn Khayt ein Modell selbst slict, verwendet es jetzt Einstellungen für das Material des Auftrags oder des geladenen Druckkopfs. Vorher konnte es PLA-Einstellungen für PETG, ABS, ASA oder TPU verwenden. Hat Ihr Slicer keine Einstellungen für dieses Material, slict Khayt nicht und sagt es Ihnen.</li>
+          <li>Wenn Khayt ein Modell selbst slict, nimmt es die Einstellungen des Druckers und seine Start- und Endbefehle jetzt aus den Profilen seines eigenen Herstellers. Vorher konnten Drucker mancher Hersteller, etwa Voron, die eines anderen bekommen.</li>
+          <li>Khayt slict ein Modell ohne Einstellungen nicht mehr für einen Drucker von Bambu Lab oder mit Bambu Studio. Es bittet Sie, das Modell in Bambu Studio zu slicen.</li>
+        </ul>
 
         <h2>Bekannte Probleme</h2>
         <ul>

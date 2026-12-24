@@ -132,8 +132,15 @@
         </ul>
         <p>Projects that carry their own settings aren't affected.</p>
 
-        <h2>The freeze in beta.49 is fixed</h2>
-        <p>In beta.49 for the Mac, a long list of replaced changes could freeze Khayt, and Khayt could be slow while the notice about them was open. Beta.50 fixes that. Most of those entries were only Khayt’s own notes about library files, for example that it had looked for a picture. The copies are kept.</p>
+        <h2>What beta.50 fixes</h2>
+        <ul>
+          <li>In beta.49 for the Mac, a long list of replaced changes could freeze Khayt, and Khayt could be slow while the notice about them was open. Beta.50 fixes that. Most of those entries were only Khayt’s own notes about library files, for example that it had looked for a picture. The list now opens quickly, however long it is.</li>
+          <li>Beta.49 could, in some cases, replace a change of yours with another device’s newer copy without telling you, and lose the kept copy. Payments and refunds on jobs weren’t affected. If a record looks older than you remember, compare it with your other device, or with an earlier backup (<strong>Reveal Backups</strong> in the menu).</li>
+          <li>When Khayt slices a model itself, it now names the printer's standard build plate, as the slicer does. If you use another plate, slice the model in your slicer. If a material needs a warm bed and its settings leave the bed cold on that plate, Khayt doesn't slice and says so.</li>
+          <li>When Khayt slices a model itself, it now uses settings for the job's or the loaded head's material. Before, it could use PLA settings for PETG, ABS, ASA or TPU. If your slicer has no settings for that material, Khayt doesn't slice and says so.</li>
+          <li>When Khayt slices a model itself, it now takes the printer's settings, and its start and end commands, from its own maker's profiles. Before, printers from some makers, such as Voron, could get another maker's.</li>
+          <li>Khayt no longer slices a model without settings for a Bambu Lab printer, or with Bambu Studio. It asks you to slice it in Bambu Studio.</li>
+        </ul>
 
         <h2>Known issues</h2>
         <ul>
@@ -163,8 +170,15 @@
         </ul>
         <p>المشاريع التي تحمل إعداداتها غير متأثرة.</p>
 
-        <h2>أُصلح التجمّد في <span dir="ltr">beta.49</span></h2>
-        <p>في <span dir="ltr">beta.49</span> على ماك كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط، وأن يصبح بطيئاً ما دام التنبيه الخاص بها مفتوحاً. وتصلح <span dir="ltr">beta.50</span> ذلك. ومعظم هذه السجلات كانت مجرد ملاحظات خيط نفسه عن ملفات المكتبة، مثل أنه بحث عن صورة. والنسخ محفوظة.</p>
+        <h2>ما الذي تصلحه <span dir="ltr">beta.50</span></h2>
+        <ul>
+          <li>في <span dir="ltr">beta.49</span> على ماك كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط، وأن يصبح بطيئاً ما دام التنبيه الخاص بها مفتوحاً. وتصلح <span dir="ltr">beta.50</span> ذلك. ومعظم هذه السجلات كانت مجرد ملاحظات خيط نفسه عن ملفات المكتبة، مثل أنه بحث عن صورة. وتُفتح القائمة الآن بسرعة مهما كانت طويلة.</li>
+          <li>كان يمكن لـ <span dir="ltr">beta.49</span> في بعض الحالات أن تستبدل تغييراً أجريته بنسخة أحدث من جهاز آخر دون أن تخبرك، وأن تفقد النسخة المحفوظة. ولم تتأثر الدفعات والاستردادات في الطلبات. إن بدا لك سجل أقدم مما تتذكر، فقارنه بجهازك الآخر أو بنسخة احتياطية أقدم (<strong>إظهار النسخ الاحتياطية</strong> في القائمة).</li>
+          <li>عندما يقطّع خيط نموذجًا بنفسه، يحدّد الآن سطح الطباعة القياسي للطابعة كما يفعل برنامج التقطيع. إذا كنت تستخدم سطحًا آخر، فقطّع النموذج في برنامج التقطيع. وإذا كانت المادة تحتاج إلى سرير دافئ وكانت إعداداتها تترك السرير باردًا على ذلك السطح، فلا يقطّع خيط الملف ويخبرك بذلك.</li>
+          <li>عندما يقطّع خيط نموذجًا بنفسه، يستخدم الآن إعدادات مادة الطلب أو المادة المحمّلة في الرأس. قبل ذلك كان قد يستخدم إعدادات PLA مع PETG أو ABS أو ASA أو TPU. وإذا لم تكن في برنامج التقطيع إعدادات لتلك المادة، فلا يقطّع خيط الملف ويخبرك بذلك.</li>
+          <li>عندما يقطّع خيط نموذجًا بنفسه، يأخذ الآن إعدادات الطابعة وأوامر البداية والنهاية من ملفات الشركة المصنّعة لها. قبل ذلك كانت طابعات بعض الشركات، مثل Voron، قد تأخذ ما يخص شركة أخرى.</li>
+          <li>لم يعد خيط يقطّع نموذجًا بلا إعدادات لطابعة Bambu Lab أو باستخدام Bambu Studio. بل يطلب منك تقطيعه في Bambu Studio.</li>
+        </ul>
 
         <h2>مشكلات معروفة</h2>
         <ul>
