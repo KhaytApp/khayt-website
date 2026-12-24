@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-17-2',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.17.2: check files sliced for Bambu Lab',
+      ar: 'خيط 4.17.2: راجع الملفات المقطّعة لـ Bambu Lab'
+    },
+    d: {
+      en: 'If you use Khayt with Bambu Studio or a Bambu Lab printer, check what you sliced with an earlier Khayt 4: some files could come out without the printer’s own start and end commands.',
+      ar: 'إن كنت تستخدم خيط مع Bambu Studio أو مع طابعة Bambu Lab، فراجع ما قطّعته بإصدار أقدم من خيط 4: فقد تخرج بعض الملفات دون أوامر البداية والنهاية الخاصة بالطابعة.'
+    },
+    m: {
+      en: 'If you use Khayt with Bambu Studio or a Bambu Lab printer, check what you sliced: some files could lack the printer’s own start and end commands.',
+      ar: 'إن كنت تستخدم خيط مع Bambu Studio أو طابعة Bambu Lab، فراجع ما قطّعته: قد تنقص بعض الملفات أوامر البداية والنهاية الخاصة بالطابعة.'
+    }
+  },
+  {
     slug: 'mac-beta-49',
     date: '2026-12-24',
     tag: { en: 'Release', ar: 'إصدار' },

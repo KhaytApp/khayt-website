@@ -10,6 +10,26 @@
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
 
   <entry xml:lang="en">
+    <title>Khayt 4.17.2: check files sliced for Bambu Lab</title>
+    <link href="https://khaytapp.com/blog/khayt-4-17-2.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-2/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">If you use Khayt with Bambu Studio or a Bambu Lab printer, check what you sliced with an earlier Khayt 4: some files could come out without the printer’s own start and end commands.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.17.2: راجع الملفات المقطّعة لـ Bambu Lab</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-17-2.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-2/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">إن كنت تستخدم خيط مع Bambu Studio أو مع طابعة Bambu Lab، فراجع ما قطّعته بإصدار أقدم من خيط 4: فقد تخرج بعض الملفات دون أوامر البداية والنهاية الخاصة بالطابعة.</summary>
+  </entry>
+
+  <entry xml:lang="en">
     <title>Mac beta.49: a change could be lost in sync</title>
     <link href="https://khaytapp.com/blog/mac-beta-49.html" rel="alternate" type="text/html"/>
     <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-49/en</id>
