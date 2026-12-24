@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Mac beta.50 : vérifiez les fichiers tranchés par Khayt — Khayt</title>
-<meta name="description" content="Sur Mac, Khayt pouvait trancher un STL avec un plateau trop froid. Vérifiez avant d’imprimer. L’avis qui bloquait Khayt est corrigé.">
+<meta name="description" content="Corrige le blocage de la beta.49 avec Examiner. Vérifiez aussi les fichiers tranchés par Khayt avant d’imprimer : le plateau pouvait être froid.">
 <meta property="og:title" content="Mac beta.50 : vérifiez les fichiers tranchés par Khayt — Khayt">
-<meta property="og:description" content="Sur Mac, Khayt pouvait trancher un STL avec un plateau trop froid. Vérifiez avant d’imprimer. L’avis qui bloquait Khayt est corrigé.">
+<meta property="og:description" content="Corrige le blocage de la beta.49 avec Examiner. Vérifiez aussi les fichiers tranchés par Khayt avant d’imprimer : le plateau pouvait être froid.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Mac beta.50 : vérifiez les fichiers tranchés par Khayt",
-  "description": "Khayt pouvait trancher un fichier comme un STL avec un plateau trop froid ou les réglages d’un autre matériau : vérifiez ces fichiers avant d’imprimer. La beta.50 corrige aussi un long avis qui pouvait bloquer Khayt.",
+  "description": "Corrige le blocage de la beta.49 quand vous appuyez sur Examiner dans l’avis de synchronisation. Khayt pouvait aussi trancher un fichier comme un STL avec un plateau trop froid ou les réglages d’un autre matériau : vérifiez avant d’imprimer.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "fr",
@@ -115,6 +115,8 @@
       
 
       <div class="post-body">
+        <p>La beta.50 corrige le blocage de la beta.49 quand vous appuyez sur <strong>Examiner…</strong> dans l’avis de modifications remplacées. Elle s’accompagne aussi d’un avertissement sur les fichiers tranchés par Khayt : vérifiez-les avant de les imprimer.</p>
+
         <h2>Avant la mise à jour</h2>
         <ul>
           <li>Si l’avis de modifications remplacées est affiché dans la beta.49, ne cliquez pas sur « Examiner ». Cliquez sur ✕ et confirmez. Les copies restent sur ce Mac. Si Khayt ne répond déjà plus, forcez-le à quitter, rouvrez-le et cliquez sur ✕.</li>
@@ -126,7 +128,7 @@
         <p><strong>Si, depuis la beta.44, Khayt a tranché lui-même un modèle sans réglages propres, par exemple un STL, tranchez-le à nouveau avant de l’imprimer.</strong> Khayt n’indiquait aucun plateau, et le slicer supposait alors un plateau froid : le plateau chauffant pouvait être trop froid ou éteint. Sur une Snapmaker U1, le plateau chauffait à 35 °C avec les réglages PLA, et pas du tout avec les réglages PETG, ABS ou ASA. Khayt a aussi pu utiliser les réglages PLA pour un modèle dans un autre matériau.</p>
         <ul>
           <li>Pour une imprimante Bambu Lab, ou avec Bambu Studio, le fichier pouvait aussi ne pas contenir les commandes de début et de fin de l’imprimante : supprimez-le de l’imprimante et tranchez le modèle dans Bambu Studio.</li>
-          <li>Pour Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker et les imprimantes « Custom » du slicer (comme MyKlipper), le fichier pouvait contenir les commandes de début ou de fin d’un autre fabricant.</li>
+          <li>Pour Voron, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker et les imprimantes « Custom » du slicer (comme MyKlipper), le fichier pouvait contenir les commandes de début ou de fin d’un autre fabricant.</li>
         </ul>
         <p>Les projets qui portent leurs propres réglages ne sont pas concernés.</p>
 

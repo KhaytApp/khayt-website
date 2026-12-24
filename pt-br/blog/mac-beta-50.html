@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Mac beta.50: confira os arquivos que o Khayt fatiou — Khayt</title>
-<meta name="description" content="No Mac, o Khayt podia fatiar um STL com a mesa fria demais. Confira antes de imprimir. O aviso que travava o Khayt foi corrigido.">
+<meta name="description" content="Corrige o travamento da beta.49 ao clicar em Revisar. Confira também os arquivos que o Khayt fatiou antes de imprimir: a mesa podia ficar fria.">
 <meta property="og:title" content="Mac beta.50: confira os arquivos que o Khayt fatiou — Khayt">
-<meta property="og:description" content="No Mac, o Khayt podia fatiar um STL com a mesa fria demais. Confira antes de imprimir. O aviso que travava o Khayt foi corrigido.">
+<meta property="og:description" content="Corrige o travamento da beta.49 ao clicar em Revisar. Confira também os arquivos que o Khayt fatiou antes de imprimir: a mesa podia ficar fria.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Mac beta.50: confira os arquivos que o Khayt fatiou",
-  "description": "O Khayt podia fatiar um arquivo como um STL com a mesa fria demais ou com configurações de outro material: confira esses arquivos antes de imprimir. A beta.50 também corrige um aviso longo que podia travar o Khayt.",
+  "description": "Corrige o travamento da beta.49 ao clicar em Revisar no aviso de sincronização. O Khayt também podia fatiar um arquivo como um STL com a mesa fria demais ou configurações de outro material: confira esses arquivos antes de imprimir.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "pt-BR",
@@ -115,6 +115,8 @@
       
 
       <div class="post-body">
+        <p>A beta.50 corrige o travamento da beta.49 ao clicar em <strong>Revisar…</strong> no aviso de alterações substituídas. Ela também traz um alerta sobre os arquivos que o Khayt fatiou: confira-os antes de imprimir.</p>
+
         <h2>Antes de atualizar</h2>
         <ul>
           <li>Se o aviso de alterações substituídas estiver aberto na beta.49, não clique em “Revisar”. Clique em ✕ e confirme. As cópias ficam neste Mac. Se o Khayt já não responde, force o encerramento, abra-o de novo e clique em ✕.</li>
@@ -126,7 +128,7 @@
         <p><strong>Se, desde a beta.44, o próprio Khayt fatiou um modelo sem configurações próprias, como um STL, fatie-o de novo antes de imprimir.</strong> O Khayt não informava a placa de impressão, e o fatiador então supunha uma placa fria, por isso a mesa podia ficar fria demais ou desligada. Em uma Snapmaker U1, a mesa recebeu 35 °C com as configurações de PLA e não foi aquecida com as de PETG, ABS ou ASA. O Khayt também pode ter usado as configurações de PLA para um modelo em outro material.</p>
         <ul>
           <li>Para uma impressora Bambu Lab, ou com o Bambu Studio, também podiam faltar no arquivo os comandos de início e de fim da impressora: apague-o da impressora e fatie o modelo no Bambu Studio.</li>
-          <li>Para Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker e as impressoras “Custom” do fatiador (como MyKlipper), o arquivo podia conter comandos de início ou fim de outro fabricante.</li>
+          <li>Para Voron, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker e as impressoras “Custom” do fatiador (como MyKlipper), o arquivo podia conter comandos de início ou fim de outro fabricante.</li>
         </ul>
         <p>Os projetos que trazem as próprias configurações não são afetados.</p>
 

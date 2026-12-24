@@ -16,7 +16,7 @@
     <published>2026-12-24T12:00:00Z</published>
     <updated>2026-12-24T12:00:00Z</updated>
     <category term="Release"/>
-    <summary type="text">Khayt could slice a file such as an STL with the bed too cold or with the wrong material settings: check those files before you print them. Beta.50 also fixes a long sync notice that could freeze Khayt.</summary>
+    <summary type="text">Fixes beta.49 freezing when you press Review in the sync notice. Also: Khayt could slice a file such as an STL with the bed too cold or with the wrong material settings, so check those files before you print them.</summary>
   </entry>
 
   <entry xml:lang="ar">
@@ -26,7 +26,7 @@
     <published>2026-12-24T12:00:00Z</published>
     <updated>2026-12-24T12:00:00Z</updated>
     <category term="إصدار"/>
-    <summary type="text">كان يمكن أن يقطّع خيط ملفاً مثل STL بسرير أبرد مما ينبغي أو بإعدادات خامة أخرى: راجع هذه الملفات قبل أن تطبعها. وتصلح beta.50 أيضاً تنبيه مزامنة طويلاً كان يمكن أن يجمّد خيط.</summary>
+    <summary type="text">تصلح تجمّد beta.49 عند الضغط على «مراجعة» في تنبيه المزامنة. وكان يمكن أيضاً أن يقطّع خيط ملفاً مثل STL بسرير أبرد مما ينبغي أو بإعدادات خامة أخرى، فراجع هذه الملفات قبل أن تطبعها.</summary>
   </entry>
 
   <entry xml:lang="en">

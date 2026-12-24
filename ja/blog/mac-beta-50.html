@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Mac beta.50：スライス済みファイルの確認を — Khayt</title>
-<meta name="description" content="Mac の Khayt が STL などをスライスすると、ベッドの温度が低すぎることがありました。印刷前に確認してください。同期通知で固まる問題も修正しました。">
+<meta name="description" content="「確認」を押すと beta.49 が固まる問題を修正します。Khayt がスライスしたファイルも、印刷前に確認してください。ベッドの温度が低すぎることがありました。">
 <meta property="og:title" content="Mac beta.50：スライス済みファイルの確認を — Khayt">
-<meta property="og:description" content="Mac の Khayt が STL などをスライスすると、ベッドの温度が低すぎることがありました。印刷前に確認してください。同期通知で固まる問題も修正しました。">
+<meta property="og:description" content="「確認」を押すと beta.49 が固まる問題を修正します。Khayt がスライスしたファイルも、印刷前に確認してください。ベッドの温度が低すぎることがありました。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Mac beta.50：スライス済みファイルの確認を",
-  "description": "STL のようなファイルを Khayt がスライスすると、ベッドの温度が低すぎたり、別の素材の設定が使われたりすることがありました。印刷する前に確認してください。長い同期通知で Khayt が固まる問題も beta.50 で修正しました。",
+  "description": "同期の通知で「確認」を押すと beta.49 が固まる問題を修正します。また、STL のようなファイルを Khayt がスライスすると、ベッドの温度が低すぎたり、別の素材の設定が使われたりすることがありました。印刷する前に確認してください。",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "ja",
@@ -115,6 +115,8 @@
       
 
       <div class="post-body">
+        <p>beta.50 は、置き換えられた変更についての通知で<strong>確認…</strong>を押すと beta.49 が固まる問題を修正します。また、Khayt がスライスしたファイルについての注意があります。印刷する前に確認してください。</p>
+
         <h2>アップデートの前に</h2>
         <ul>
           <li>beta.49 で、置き換えられた変更についてのお知らせが表示されている場合は、「確認」を押さないでください。✕ を押して確定してください。コピーはこの Mac に残ります。Khayt がすでに応答しない場合は、強制終了してからもう一度開き、✕ を押してください。</li>
@@ -126,7 +128,7 @@
         <p><strong>beta.44 以降に、STL のように独自の設定を持たないモデルを Khayt 自身がスライスした場合は、印刷する前にもう一度スライスしてください。</strong>Khayt がビルドプレートを指定していなかったため、スライサーは低温用のプレートとみなし、ベッドの温度が低すぎるか、オフになることがありました。Snapmaker U1 では、ベッドは PLA の設定で 35 °C になり、PETG、ABS、ASA の設定では加熱されませんでした。また、別の材料のモデルに PLA の設定が使われていることもあります。</p>
         <ul>
           <li>Bambu Lab のプリンター用、または Bambu Studio でスライスした場合は、プリンター専用の開始コマンドと終了コマンドもファイルに入っていないことがあります。プリンターからファイルを削除し、モデルを Bambu Studio でスライスしてください。</li>
-          <li>Voron、RatRig、Vzbot、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech、Orca Arena、WonderMaker、およびスライサーの「Custom」プリンター（MyKlipper など）では、ファイルに別のメーカーの開始コマンドや終了コマンドが入っていることがありました。</li>
+          <li>Voron、Vzbot、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech、Orca Arena、WonderMaker、およびスライサーの「Custom」プリンター（MyKlipper など）では、ファイルに別のメーカーの開始コマンドや終了コマンドが入っていることがありました。</li>
         </ul>
         <p>独自の設定を持つプロジェクトには影響ありません。</p>
 

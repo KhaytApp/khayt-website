@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Mac beta.50：请检查由 Khayt 切片的文件 — Khayt</title>
-<meta name="description" content="Mac 上的 Khayt 切片 STL 之类的文件时，热床温度可能过低。请在打印之前检查。同步通知导致卡死的问题已修复。">
+<meta name="description" content="修复了点按“审阅”时 beta.49 卡死的问题。另外，请在打印之前检查由 Khayt 切片的文件：热床温度可能过低。">
 <meta property="og:title" content="Mac beta.50：请检查由 Khayt 切片的文件 — Khayt">
-<meta property="og:description" content="Mac 上的 Khayt 切片 STL 之类的文件时，热床温度可能过低。请在打印之前检查。同步通知导致卡死的问题已修复。">
+<meta property="og:description" content="修复了点按“审阅”时 beta.49 卡死的问题。另外，请在打印之前检查由 Khayt 切片的文件：热床温度可能过低。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Mac beta.50：请检查由 Khayt 切片的文件",
-  "description": "Khayt 切片 STL 之类的文件时，热床温度可能过低，或使用了其他材料的设置：请在打印之前检查这些文件。beta.50 还修复了同步通知过长可能导致 Khayt 卡死的问题。",
+  "description": "修复了在同步通知中点按“审阅”时 beta.49 卡死的问题。此外，Khayt 切片 STL 之类的文件时，热床温度可能过低，或使用了其他材料的设置：请在打印之前检查这些文件。",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "zh-Hans",
@@ -115,6 +115,8 @@
       
 
       <div class="post-body">
+        <p>beta.50 修复了在更改被覆盖的通知中点按<strong>审阅…</strong>时 beta.49 卡死的问题。同时提醒你注意由 Khayt 切片的文件：请在打印之前检查。</p>
+
         <h2>更新之前</h2>
         <ul>
           <li>如果 beta.49 中显示了更改被替换的通知，请不要点按“审阅”。请点按 ✕ 并确认。副本会保留在这台 Mac 上。如果 Khayt 已经没有响应，请强制退出，重新打开，然后点按 ✕。</li>
@@ -126,7 +128,7 @@
         <p><strong>如果从 beta.44 起，Khayt 自己切片过没有自带设置的模型（例如 STL），请在打印前重新切片。</strong>Khayt 没有指明打印板，切片软件于是当作低温打印板处理，因此热床可能温度过低或没有加热。在 Snapmaker U1 上，使用 PLA 设置时热床温度是 35 °C，使用 PETG、ABS 或 ASA 设置时热床没有加热。对于其他材料的模型，Khayt 也可能使用了 PLA 设置。</p>
         <ul>
           <li>对于 Bambu Lab 打印机，或使用 Bambu Studio 时，文件还可能缺少打印机专用的起始和结束命令：请把它从打印机中删除，并在 Bambu Studio 中切片该模型。</li>
-          <li>对于 Voron、RatRig、Vzbot、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech、Orca Arena、WonderMaker，以及切片软件中的“Custom”打印机（如 MyKlipper），文件中可能含有其他厂商的起始或结束命令。</li>
+          <li>对于 Voron、Vzbot、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech、Orca Arena、WonderMaker，以及切片软件中的“Custom”打印机（如 MyKlipper），文件中可能含有其他厂商的起始或结束命令。</li>
         </ul>
         <p>自带设置的项目不受影响。</p>
 

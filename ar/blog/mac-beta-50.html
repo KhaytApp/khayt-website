@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>ماك beta.50: راجع الملفات التي قطّعها خيط — خيط</title>
-<meta name="description" content="كان يمكن أن يقطّع خيط على ماك ملفاً مثل STL بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة. وأُصلح تنبيه المزامنة الذي كان يجمّد خيط.">
+<meta name="description" content="تصلح تجمّد beta.49 عند الضغط على «مراجعة». وراجع أيضاً الملفات التي قطّعها خيط، مثل STL، قبل طباعتها: قد يكون السرير أبرد مما ينبغي.">
 <meta property="og:title" content="ماك beta.50: راجع الملفات التي قطّعها خيط — خيط">
-<meta property="og:description" content="كان يمكن أن يقطّع خيط على ماك ملفاً مثل STL بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة. وأُصلح تنبيه المزامنة الذي كان يجمّد خيط.">
+<meta property="og:description" content="تصلح تجمّد beta.49 عند الضغط على «مراجعة». وراجع أيضاً الملفات التي قطّعها خيط، مثل STL، قبل طباعتها: قد يكون السرير أبرد مما ينبغي.">
 <meta property="og:image" content="https://khaytapp.com/og-image-ar.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "ماك beta.50: راجع الملفات التي قطّعها خيط",
-  "description": "كان يمكن أن يقطّع خيط ملفاً مثل STL بسرير أبرد مما ينبغي أو بإعدادات خامة أخرى: راجع هذه الملفات قبل أن تطبعها. وتصلح beta.50 أيضاً تنبيه مزامنة طويلاً كان يمكن أن يجمّد خيط.",
+  "description": "تصلح تجمّد beta.49 عند الضغط على «مراجعة» في تنبيه المزامنة. وكان يمكن أيضاً أن يقطّع خيط ملفاً مثل STL بسرير أبرد مما ينبغي أو بإعدادات خامة أخرى، فراجع هذه الملفات قبل أن تطبعها.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "ar",
@@ -79,8 +79,8 @@
 <span hidden
   data-page-title-en="Mac beta.50: check files that Khayt sliced — Khayt"
   data-page-title-ar="ماك beta.50: راجع الملفات التي قطّعها خيط — خيط"
-  data-page-desc-en="Khayt on the Mac could slice a file such as an STL with the bed too cold. Check before you print. A sync notice that froze Khayt is fixed."
-  data-page-desc-ar="كان يمكن أن يقطّع خيط على ماك ملفاً مثل STL بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة. وأُصلح تنبيه المزامنة الذي كان يجمّد خيط."></span>
+  data-page-desc-en="Fixes beta.49 freezing when you press Review. Also check files that Khayt sliced, such as an STL, before you print: the bed could be too cold."
+  data-page-desc-ar="تصلح تجمّد beta.49 عند الضغط على «مراجعة». وراجع أيضاً الملفات التي قطّعها خيط، مثل STL، قبل طباعتها: قد يكون السرير أبرد مما ينبغي."></span>
 
 <header class="nav" id="nav">
   <div class="nav-in">
@@ -115,6 +115,8 @@
       <h1 data-lang="ar">ماك beta.50: راجع الملفات التي قطّعها خيط</h1>
 
       <div class="post-body" data-lang="en" hidden>
+        <p>Beta.50 fixes beta.49 freezing when you press <strong>Review…</strong> in the notice about replaced changes. It also comes with a warning about files that Khayt sliced: check them before you print them.</p>
+
         <h2>Before you update</h2>
         <ul>
           <li>If the notice about replaced changes is open in beta.49, don't press Review. Press ✕ and confirm. The copies stay on this Mac. If Khayt has already stopped responding, force it to quit, open it again and press ✕.</li>
@@ -126,7 +128,7 @@
         <p><strong>If Khayt itself sliced a model without settings, such as an STL, since beta.44, slice it again before you print it.</strong> Khayt didn't name a build plate, and the slicer then assumed a cool plate, so the bed could be too cool or off. On a Snapmaker U1 the bed got 35 °C with PLA settings, and no heat with PETG, ABS or ASA settings. Khayt can also have used PLA settings for a model in another material.</p>
         <ul>
           <li>For a Bambu Lab printer, or with Bambu Studio, the file could also lack the printer's own start and end commands: delete it from the printer and slice the model in Bambu Studio.</li>
-          <li>For Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker and the slicer's Custom printers (such as MyKlipper), the file could hold another maker's start or end commands.</li>
+          <li>For Voron, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker and the slicer's Custom printers (such as MyKlipper), the file could hold another maker's start or end commands.</li>
         </ul>
         <p>Projects that carry their own settings aren't affected.</p>
 
@@ -144,6 +146,8 @@
         <p>The Mac beta updates itself. Downloads are in the <a href="/ar/#download">download section</a>. The full notes: <a href="https://github.com/KhaytApp/khayt-mac/releases/tag/v4.0.0-beta.50">Khayt for Mac 4.0.0-beta.50</a>.</p>
       </div>
       <div class="post-body" data-lang="ar">
+        <p>تصلح <span dir="ltr">beta.50</span> تجمّد <span dir="ltr">beta.49</span> عند الضغط على <strong>مراجعة…</strong> في تنبيه التغييرات المستبدلة. ومعها تحذير بشأن الملفات التي قطّعها خيط: راجعها قبل أن تطبعها.</p>
+
         <h2>قبل التحديث</h2>
         <ul>
           <li>إذا كان تنبيه التغييرات المستبدلة ظاهرًا في <span dir="ltr">beta.49</span>، فلا تضغط زر «مراجعة». اضغط ✕ ثم أكّد. تبقى النسخ على هذا الماك. وإذا توقف خيط عن الاستجابة، فأنهِه إجباريًا وافتحه من جديد ثم اضغط ✕.</li>
@@ -155,7 +159,7 @@
         <p><strong>إذا قطّع خيط بنفسه منذ <span dir="ltr">beta.44</span> نموذجًا ليست له إعدادات خاصة به، مثل ملف STL، فقطّعه من جديد قبل أن تطبعه.</strong> لم يكن خيط يحدد لوح الطباعة، فكان برنامج التقطيع يفترض لوحًا باردًا، لذلك قد يكون السرير أبرد مما يلزم أو مطفأً. على Snapmaker U1 كانت حرارة السرير 35 °م مع إعدادات PLA، وبقي بلا تسخين مع إعدادات PETG أو ABS أو ASA. وقد يكون خيط استخدم أيضًا إعدادات PLA لنموذج من مادة أخرى.</p>
         <ul>
           <li>ومع طابعة Bambu Lab أو مع Bambu Studio قد يخلو الملف أيضًا من أوامر البداية والنهاية الخاصة بالطابعة: احذفه من الطابعة وقطّع النموذج في Bambu Studio.</li>
-          <li>ومع طابعات Voron وRatRig وVzbot وBlocks وDeltaMaker وPeopoly وCoLiDo وSecKit وVivedino وFlyingBear وInfiMech وOrca Arena وWonderMaker والطابعات المخصصة في برنامج التقطيع (مثل MyKlipper)، قد يحتوي الملف على أوامر بداية أو نهاية تخص شركة أخرى.</li>
+          <li>ومع طابعات Voron وVzbot وBlocks وDeltaMaker وPeopoly وCoLiDo وSecKit وVivedino وFlyingBear وInfiMech وOrca Arena وWonderMaker والطابعات المخصصة في برنامج التقطيع (مثل MyKlipper)، قد يحتوي الملف على أوامر بداية أو نهاية تخص شركة أخرى.</li>
         </ul>
         <p>المشاريع التي تحمل إعداداتها غير متأثرة.</p>
 

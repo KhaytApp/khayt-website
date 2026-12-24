@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Mac beta.50: revisa los archivos que laminó Khayt — Khayt</title>
-<meta name="description" content="En el Mac, Khayt podía laminar un STL con la cama demasiado fría. Revisa antes de imprimir. Corregido el aviso que bloqueaba Khayt.">
+<meta name="description" content="Corrige el bloqueo de la beta.49 al pulsar Revisar. Revisa también los archivos que laminó Khayt antes de imprimir: la cama podía estar fría.">
 <meta property="og:title" content="Mac beta.50: revisa los archivos que laminó Khayt — Khayt">
-<meta property="og:description" content="En el Mac, Khayt podía laminar un STL con la cama demasiado fría. Revisa antes de imprimir. Corregido el aviso que bloqueaba Khayt.">
+<meta property="og:description" content="Corrige el bloqueo de la beta.49 al pulsar Revisar. Revisa también los archivos que laminó Khayt antes de imprimir: la cama podía estar fría.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Mac beta.50: revisa los archivos que laminó Khayt",
-  "description": "Khayt podía laminar un archivo como un STL con la cama demasiado fría o con ajustes de otro material: revisa esos archivos antes de imprimirlos. La beta.50 corrige también un aviso largo que podía bloquear Khayt.",
+  "description": "Corrige el bloqueo de la beta.49 al pulsar Revisar en el aviso de sincronización. Además, Khayt podía laminar un archivo como un STL con la cama demasiado fría o ajustes de otro material: revisa esos archivos antes de imprimirlos.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "es",
@@ -115,6 +115,8 @@
       
 
       <div class="post-body">
+        <p>La beta.50 corrige el bloqueo de la beta.49 al pulsar <strong>Revisar…</strong> en el aviso de cambios reemplazados. También trae una advertencia sobre los archivos que laminó Khayt: revísalos antes de imprimirlos.</p>
+
         <h2>Antes de actualizar</h2>
         <ul>
           <li>Si en la beta.49 ves el aviso de cambios reemplazados, no pulses «Revisar». Pulsa ✕ y confirma. Las copias se quedan en este Mac. Si Khayt ya no responde, fuerza su salida, ábrelo de nuevo y pulsa ✕.</li>
@@ -126,7 +128,7 @@
         <p><strong>Si desde la beta.44 el propio Khayt laminó un modelo sin ajustes propios, como un STL, lamínalo de nuevo antes de imprimirlo.</strong> Khayt no indicaba ninguna placa, y el laminador suponía entonces una placa fría, así que la cama podía quedar demasiado fría o apagada. En una Snapmaker U1, la cama recibió 35 °C con los ajustes de PLA y no se calentó con los de PETG, ABS o ASA. Khayt también pudo usar los ajustes de PLA para un modelo de otro material.</p>
         <ul>
           <li>Con una impresora Bambu Lab, o con Bambu Studio, al archivo también le podían faltar los comandos de inicio y de fin propios de la impresora: bórralo de la impresora y lamina el modelo en Bambu Studio.</li>
-          <li>En Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker y las impresoras personalizadas del laminador («Custom», como MyKlipper), el archivo podía contener comandos de inicio o fin de otro fabricante.</li>
+          <li>En Voron, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker y las impresoras personalizadas del laminador («Custom», como MyKlipper), el archivo podía contener comandos de inicio o fin de otro fabricante.</li>
         </ul>
         <p>Los proyectos que llevan sus propios ajustes no están afectados.</p>
 
