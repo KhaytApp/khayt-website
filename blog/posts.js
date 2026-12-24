@@ -29,11 +29,11 @@
     },
     d: {
       en: 'Khayt could slice a file such as an STL without the printer’s own start and end commands, with PLA settings for another material, or with the bed too cold. Check those files before you print them.',
-      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر البداية والنهاية الخاصة بالطابعة، أو بإعدادات PLA لخامة أخرى، أو بسرير أبرد مما ينبغي. راجع هذه الملفات قبل أن تطبعها.'
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر البداية والنهاية الخاصة بالطابعة، أو بإعدادات PLA لخامة أخرى، أو بلوح أبرد مما ينبغي. راجع هذه الملفات قبل أن تطبعها.'
     },
     m: {
       en: 'Khayt could slice a file such as an STL without the printer’s own commands, with the wrong material settings or a cold bed. Check before you print.',
-      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر الطابعة، أو بإعدادات خامة أخرى، أو بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة.'
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر الطابعة، أو بإعدادات خامة أخرى، أو بلوح أبرد مما ينبغي. راجع ملفاتك قبل الطباعة.'
     }
   },
   {
