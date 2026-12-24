@@ -91,7 +91,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#before-en">开始之前</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#bambu-mac-en">在 Mac 上找到的 Bambu Lab 打印机还需要多一个步骤</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#kinds-en">每种打印机需要什么</a></li><li><a href="#keys-en">密钥和访问码保存在哪里</a></li><li><a href="#problems-en">如果无法连接</a></li></ul></details>
+        <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#before-en">开始之前</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#bambu-mac-en">在 Mac 上找到的 Bambu Lab 打印机还需要多一个步骤</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#height-en">以 256 毫米高度保存的 Bambu Lab 打印机</a></li><li><a href="#kinds-en">每种打印机需要什么</a></li><li><a href="#keys-en">密钥和访问码保存在哪里</a></li><li><a href="#problems-en">如果无法连接</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">开始之前</h2><ul><li>打印机已开机，并且与运行 Khayt 的电脑在同一网络上。</li><li>它支持以下之一：Klipper（Moonraker）、OctoPrint、PrusaLink、本地网络上的 Bambu Lab、Duet、Repetier-Server 或 Elegoo 光固化（SDCP）。Snapmaker U1 以 Klipper 方式连接。</li></ul></div>
         <h2 id="mac-en">在 Mac 上</h2>
         <ol class="hc-steps">
@@ -109,6 +109,7 @@
           <li><span class="t">测试并保存</span><p>点击<strong>测试连接</strong>。它会显示“已连接”和打印机的状态，或者失败的原因。然后保存。</p></li>
         </ol>
         <p>实时连接设置在<strong>专业版</strong>体验中显示。如果你看不到它们，请在设置（使用模式）中把应用从简易版切换到专业版；不会丢失任何数据。</p>
+        <div class="hc-callout" role="note"><h2 id="height-en">以 256 毫米高度保存的 Bambu Lab 打印机</h2><p>Bambu Lab 标明 X1C、X1E、P1S 和 P1P 的高度为 250 毫米。如果你之前在 Windows 或 Linux 上保存过这些打印机，请在打印机上按<strong>使用 250 毫米</strong>。在此之前，Khayt 不会向它发送高度超过 250 毫米的文件。</p></div>
         <h2 id="kinds-en">每种打印机需要什么</h2>
         <ul class="hc-list"><li><strong>Klipper（Moonraker）、OctoPrint、PrusaLink、Duet：</strong>地址，以及密钥（如果打印机要求）。PrusaLink 称之为密码（在打印机上：Settings ▸ Network ▸ PrusaLink）；在 Duet 上是机器密码（如果你设置了的话）。</li><li><strong>Repetier-Server：</strong>地址，以及该打印机在那台服务器上的 slug。</li><li><strong>Bambu Lab：</strong>地址、序列号和访问码。在打印机上开启局域网模式（LAN-only Mode）和开发者模式（Developer Mode）；访问码就在同一个界面上。开发者模式才是开放 Khayt 所用连接的设置。</li><li><strong>Elegoo 光固化（SDCP）：</strong>地址和主板 ID。Windows 和 Linux 用“扫描网络”找到它；在 Mac 上需要手动输入。</li><li><strong>Duet 和 Repetier-Server：</strong>“查找打印机”和“扫描网络”找不到它们。请手动输入地址。</li></ul>
         <h2 id="keys-en">密钥和访问码保存在哪里</h2>
@@ -118,7 +119,7 @@
         <div class="hc-foot"><p>这个页面有错误或遗漏吗？欢迎反馈至 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 或 <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>。</p><p><a href="/zh/help/">← 所有帮助主题</a></p></div>
       </div>
       <aside class="hc-side" aria-label="关于本页">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">本页内容</h2><ul><li><a href="#before-en">开始之前</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#bambu-mac-en">在 Mac 上找到的 Bambu Lab 打印机还需要多一个步骤</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#kinds-en">每种打印机需要什么</a></li><li><a href="#keys-en">密钥和访问码保存在哪里</a></li><li><a href="#problems-en">如果无法连接</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">本页内容</h2><ul><li><a href="#before-en">开始之前</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#bambu-mac-en">在 Mac 上找到的 Bambu Lab 打印机还需要多一个步骤</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#height-en">以 256 毫米高度保存的 Bambu Lab 打印机</a></li><li><a href="#kinds-en">每种打印机需要什么</a></li><li><a href="#keys-en">密钥和访问码保存在哪里</a></li><li><a href="#problems-en">如果无法连接</a></li></ul></nav>
         <nav aria-labelledby="topic-en"><h2 id="topic-en">本主题内容</h2><ul><li><a href="/zh/help/printer/" aria-current="page">连接打印机</a></li><li><a href="/zh/help/orcaslicer/">从 OrcaSlicer 发送切片文件</a></li><li><a href="/zh/connectors/help/">配对切片软件：其他内容</a></li><li><a href="/zh/help/cost/">打印机用量如何变成你的成本</a></li></ul></nav>
         <div class="hc-stuck"><h2>仍然没有解决？</h2><p>可在 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 提问，或在 GitHub 上提交 issue。请说明你使用的应用和版本。</p></div>
       </aside>

@@ -91,7 +91,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#before-en">始める前に</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#bambu-mac-en">Macで見つけたBambu Labのプリンターには、もうひと手間必要です</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#kinds-en">プリンターの種類ごとに必要なもの</a></li><li><a href="#keys-en">キーとアクセスコードの保管場所</a></li><li><a href="#problems-en">接続できない場合</a></li></ul></details>
+        <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#before-en">始める前に</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#bambu-mac-en">Macで見つけたBambu Labのプリンターには、もうひと手間必要です</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#height-en">高さ256 mmで保存されたBambu Labのプリンター</a></li><li><a href="#kinds-en">プリンターの種類ごとに必要なもの</a></li><li><a href="#keys-en">キーとアクセスコードの保管場所</a></li><li><a href="#problems-en">接続できない場合</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">始める前に</h2><ul><li>プリンターの電源が入っていて、Khaytを動かしているコンピューターと同じネットワーク上にあること。</li><li>次のいずれかに対応していること：Klipper（Moonraker）、OctoPrint、PrusaLink、ローカルネットワーク上のBambu Lab、Duet、Repetier-Server、Elegooのレジン機（SDCP）。Snapmaker U1はKlipperとして接続します。</li></ul></div>
         <h2 id="mac-en">Macの場合</h2>
         <ol class="hc-steps">
@@ -109,6 +109,7 @@
           <li><span class="t">テストして保存する</span><p><strong>接続テスト</strong>をクリックします。「接続済み」とプリンターの状態、または失敗した理由が表示されます。その後、保存します。</p></li>
         </ol>
         <p>ライブ接続の設定は<strong>プロフェッショナル</strong>のエクスペリエンスで表示されます。表示されない場合は、設定（エクスペリエンス）でアプリをシンプルからプロフェッショナルに切り替えてください。データは失われません。</p>
+        <div class="hc-callout" role="note"><h2 id="height-en">高さ256 mmで保存されたBambu Labのプリンター</h2><p>Bambu Labによると、X1C、X1E、P1S、P1Pの高さは250 mmです。WindowsまたはLinuxで以前に保存したプリンターは、プリンターの<strong>250 mm にする</strong>を押してください。それまで、Khaytは高さ250 mmを超えるファイルをそのプリンターに送信しません。</p></div>
         <h2 id="kinds-en">プリンターの種類ごとに必要なもの</h2>
         <ul class="hc-list"><li><strong>Klipper（Moonraker）、OctoPrint、PrusaLink、Duet：</strong>アドレスと、プリンターが求める場合はキー。PrusaLinkではパスワードと呼ばれます（プリンター上：設定 ▸ ネットワーク ▸ PrusaLink）。Duetでは、設定している場合はマシンのパスワードです。</li><li><strong>Repetier-Server：</strong>アドレスと、そのサーバー上でのプリンターのスラッグ。</li><li><strong>Bambu Lab：</strong>アドレス、シリアル番号、アクセスコード。プリンター上でLANのみモードと開発者モードをオンにします。アクセスコードは同じ画面にあります。Khaytが使う接続を開くのは開発者モードです。</li><li><strong>Elegooのレジン機（SDCP）：</strong>アドレスとメインボードID。WindowsとLinuxでは「ネットワークをスキャン」で見つかります。Macでは入力してください。</li><li><strong>DuetとRepetier-Server：</strong>「プリンターを探す」と「ネットワークをスキャン」では見つかりません。アドレスを入力してください。</li></ul>
         <h2 id="keys-en">キーとアクセスコードの保管場所</h2>
@@ -118,7 +119,7 @@
         <div class="hc-foot"><p>このページに誤りや不足がありますか？<a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>または<a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>でお知らせください。</p><p><a href="/ja/help/">← すべてのヘルプトピック</a></p></div>
       </div>
       <aside class="hc-side" aria-label="このページについて">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">このページの内容</h2><ul><li><a href="#before-en">始める前に</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#bambu-mac-en">Macで見つけたBambu Labのプリンターには、もうひと手間必要です</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#kinds-en">プリンターの種類ごとに必要なもの</a></li><li><a href="#keys-en">キーとアクセスコードの保管場所</a></li><li><a href="#problems-en">接続できない場合</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">このページの内容</h2><ul><li><a href="#before-en">始める前に</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#bambu-mac-en">Macで見つけたBambu Labのプリンターには、もうひと手間必要です</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#height-en">高さ256 mmで保存されたBambu Labのプリンター</a></li><li><a href="#kinds-en">プリンターの種類ごとに必要なもの</a></li><li><a href="#keys-en">キーとアクセスコードの保管場所</a></li><li><a href="#problems-en">接続できない場合</a></li></ul></nav>
         <nav aria-labelledby="topic-en"><h2 id="topic-en">このトピックの記事</h2><ul><li><a href="/ja/help/printer/" aria-current="page">プリンターを接続する</a></li><li><a href="/ja/help/orcaslicer/">OrcaSlicerからスライス済みファイルを送る</a></li><li><a href="/ja/connectors/help/">スライサーのペアリング：その他すべて</a></li><li><a href="/ja/help/cost/">プリンターの使用が原価になるしくみ</a></li></ul></nav>
         <div class="hc-stuck"><h2>まだお困りですか？</h2><p><a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>で質問するか、GitHubでissueを作成してください。使っているアプリとバージョンもお書きください。</p></div>
       </aside>
