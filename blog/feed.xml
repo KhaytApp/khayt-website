@@ -10,6 +10,26 @@
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
 
   <entry xml:lang="en">
+    <title>Mac beta.49: a change could be lost in sync</title>
+    <link href="https://khaytapp.com/blog/mac-beta-49.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-49/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Beta.49 of the Mac app fixes sync: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>ماك beta.49: تغيير قد يضيع في المزامنة</title>
+    <link href="https://khaytapp.com/ar/blog/mac-beta-49.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-49/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">تصلح beta.49 من تطبيق ماك المزامنة: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون أي رسالة. حدّث خيط على كل حواسيبك.</summary>
+  </entry>
+
+  <entry xml:lang="en">
     <title>Khayt 4.17.1: a change could be lost in sync</title>
     <link href="https://khaytapp.com/blog/khayt-4-17-1.html" rel="alternate" type="text/html"/>
     <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-1/en</id>

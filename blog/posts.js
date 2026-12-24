@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'mac-beta-49',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Mac beta.49: a change could be lost in sync',
+      ar: 'ماك beta.49: تغيير قد يضيع في المزامنة'
+    },
+    d: {
+      en: 'Beta.49 of the Mac app fixes sync: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.',
+      ar: 'تصلح beta.49 من تطبيق ماك المزامنة: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون أي رسالة. حدّث خيط على كل حواسيبك.'
+    },
+    m: {
+      en: 'Mac beta.49: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.',
+      ar: 'ماك beta.49: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون رسالة. حدّث خيط على كل حواسيبك.'
+    }
+  },
+  {
     slug: 'khayt-4-17-1',
     date: '2026-12-24',
     tag: { en: 'Release', ar: 'إصدار' },
