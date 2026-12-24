@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-17-1',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.17.1: a change could be lost in sync',
+      ar: 'خيط 4.17.1: تغيير قد يضيع في المزامنة'
+    },
+    d: {
+      en: 'Khayt 4.17.1 for Windows and Linux fixes sync: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.',
+      ar: 'يصلح خيط 4.17.1 لويندوز ولينكس المزامنة: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون أي رسالة. حدّث خيط على كل حواسيبك.'
+    },
+    m: {
+      en: 'Khayt 4.17.1 for Windows and Linux: when two devices changed the same job, one change, even a payment, could be lost. Update all your computers.',
+      ar: 'خيط 4.17.1 لويندوز ولينكس: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة. حدّث كل حواسيبك.'
+    }
+  },
+  {
     slug: 'khayt-4-17',
     date: '2026-12-23',
     tag: { en: 'Release', ar: 'إصدار' },
