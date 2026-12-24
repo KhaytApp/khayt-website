@@ -415,6 +415,48 @@ check('Links on a translated page stay in its language', () => {
   return `${n} links`;
 });
 
+check('Every link to a place on a page finds that place', () => {
+  // The Download buttons on /cloud/ said ./#download, which is the home
+  // page's section: they opened the Cloud page again and stayed at the top,
+  // in nine languages, and the link check above only looks at files.
+  const ids = new Map();
+  const idsOf = f => {
+    if (!ids.has(f)) ids.set(f, new Set([...fs.readFileSync(f, 'utf8').matchAll(/\sid="([^"]+)"/g)].map(m => m[1])));
+    return ids.get(f);
+  };
+  const bad = [];
+  let n = 0;
+  for (const p of pages()) {
+    for (const m of fs.readFileSync(p, 'utf8').replace(/<!--[\s\S]*?-->/g, '').matchAll(/<a\b[^>]*?\shref="([^"#:]*)#([^"]+)"/g)) {
+      let f = !m[1] ? p : m[1].startsWith('/') ? m[1].slice(1) : path.join(path.dirname(p), m[1]);
+      f = f.replace(/\?.*$/, '');
+      if (!f || f === '.' || f.endsWith('/') || (fs.existsSync(f) && fs.statSync(f).isDirectory())) f = path.join(f || '.', 'index.html');
+      if (!f.endsWith('.html') || !fs.existsSync(f)) continue; // a missing file is the check above
+      n++;
+      if (!idsOf(f).has(decodeURIComponent(m[2]))) bad.push(`${p}: ${m[1]}#${m[2]}`);
+    }
+  }
+  if (bad.length) throw new Error(`${bad.length} link(s) to a place that is not there:\n` + bad.slice(0, 12).join('\n'));
+  return `${n} links`;
+});
+
+check('The footer\'s Arabic line matches its own font', () => {
+  // Its font holds only the letters of the line as it was when the font was made.
+  const m = fs.readFileSync('scripts/make-fonts.js', 'utf8').match(/const TAGLINE = '([^']+)'/);
+  if (!m) throw new Error('could not find TAGLINE in scripts/make-fonts.js');
+  const bad = [];
+  let n = 0;
+  for (const p of pages()) {
+    for (const t of fs.readFileSync(p, 'utf8').matchAll(/<p class="ar-sub"([^>]*)>([^<]*)</g)) {
+      n++;
+      if (t[2] !== m[1]) bad.push(p + ': another line, run make-fonts.js');
+      if (!t[1].includes('lang="ar"')) bad.push(p + ': no lang="ar"');
+    }
+  }
+  if (bad.length) throw new Error(bad.slice(0, 12).join('\n'));
+  return n + ' pages';
+});
+
 check('No link spells out index.html', () => {
   // https://khaytapp.com/index.html#download is the same page as the
   // canonical https://khaytapp.com/, at a second URL — and every page on the

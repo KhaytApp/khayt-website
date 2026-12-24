@@ -258,8 +258,23 @@
       el.classList.toggle('open', open);
       if (burger) burger.setAttribute('aria-expanded', open ? 'true' : 'false');
     }
-    if (burger) burger.addEventListener('click', function () { setOpen(!el.classList.contains('open')); });
     var links = document.getElementById('navLinks');
+    if (burger) burger.addEventListener('click', function (e) {
+      var open = !el.classList.contains('open');
+      setOpen(open);
+      // The links come before the button in the page, so Tab from the button
+      // would walk past the menu it just opened. From the keyboard (a click
+      // with no pointer: detail is 0), opening it goes to the first link.
+      var first = open && e.detail === 0 && links && links.querySelector('a');
+      if (first) first.focus();
+    });
+    // Escape closes whichever menu is open and gives the focus back.
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      var menu = document.querySelector('.lang-menu[open]');
+      if (menu) { menu.open = false; menu.querySelector('summary').focus(); return; }
+      if (el.classList.contains('open')) { setOpen(false); if (burger) burger.focus(); }
+    });
     if (links) links.addEventListener('click', function (e) { if (e.target.tagName === 'A') setOpen(false); });
   }
 

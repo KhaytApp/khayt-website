@@ -636,6 +636,13 @@ body[dir="rtl"] .dl-link:hover .arr { transform: translateX(-3px); }
 .foot-brand { max-width: 340px; }
 .foot-brand .brand { font-size: 22px; }
 .foot-brand p { color: var(--muted); font-size: 14px; margin-top: 14px; }
+/* Its own small file (scripts/make-fonts.js), so a page in another language
+   does not download the Arabic alphabet for this one line. The home page needs
+   the alphabet anyway, for its Arabic invoice. */
+body:not([dir="rtl"], .home) .foot-brand .ar-sub { font-family: "Khayt Tagline", var(--font-ar); }
+/* The logo's font has no space in it, so the browser fetches the next family
+   for one: this small file, not Plex Arabic's bold Latin. */
+body:not([dir="rtl"], .home) { --font-wordmark: "Almarai", "Khayt Tagline", "IBM Plex Sans Arabic", sans-serif; }
 .foot-brand .ar-sub { font-family: var(--font-ar); color: var(--ink-soft); margin-top: 4px; font-size: 14px; }
 .foot-links { display: flex; gap: 54px; flex-wrap: wrap; }
 .foot-col h2 { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
@@ -1376,8 +1383,11 @@ body[dir="rtl"] .svc-sends .svc-to { font-family: var(--font-ar); font-size: 12p
   .plans-switches { align-items: flex-start; flex-direction: row; }
 }
 @media (max-width: 640px) {
-  .plan-grid, .svc-grid { grid-template-columns: 1fr; }
+  /* minmax(0, …): a long German word must not make the card wider than the phone. */
+  .plan-grid, .svc-grid { grid-template-columns: minmax(0, 1fr); }
+  .svc-text h3 { overflow-wrap: break-word; hyphens: auto; }
   .plan-tag { min-height: 0; }
+  .enc-list .k { flex: 0 1 auto; }
 }
 
 /* ============================================================================
@@ -2074,7 +2084,8 @@ body[dir="rtl"] .hc-main h2 { letter-spacing: 0; }
 .hc-main .hc-callout strong { color: inherit; font-weight: 700; }
 .hc-foot { border-top: 1px solid var(--line); padding-top: 22px; font-size: 15px; color: var(--muted); }
 .hc-main .hc-foot p { font-size: 15px; color: var(--muted); }
-.hc-foot a, .hc-main p a { color: var(--brand-2); }
+/* Underlined like every other link inside text: colour alone does not mark it. */
+.hc-foot a, .hc-main p a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
 .hc-side { position: sticky; top: 100px; display: grid; gap: 30px; }
 .hc-side h2 { font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 body[dir="rtl"] .hc-side h2 { font-family: var(--font-ar); letter-spacing: 0; font-size: 13px; }
@@ -2087,7 +2098,7 @@ body[dir="rtl"] .hc-side h2 { font-family: var(--font-ar); letter-spacing: 0; fo
 .hc-stuck h2 { font-family: var(--font-body); font-size: 15.5px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--ink); }
 body[dir="rtl"] .hc-stuck h2 { font-size: 15.5px; }
 .hc-stuck p { margin-top: 6px; font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
-.hc-stuck a { color: var(--brand-2); }
+.hc-stuck a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
 .hc-toc-m { display: none; }
 @media (max-width: 900px) {
   .hc-layout { grid-template-columns: 1fr; gap: 40px; }
