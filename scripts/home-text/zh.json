@@ -211,7 +211,7 @@
  "Khayt 3.0 stable — optional E2E-encrypted cloud: sync, teams, storefront, portal & AI assistant": "Khayt 3.0 稳定版 —— 可选的端到端加密云服务：同步、团队、店铺、门户和 AI 助手",
  "LAN tunnel & customer-portal hardening": "局域网隧道和客户门户加固",
  "Security & stability release — LAN order tracking tokens": "安全与稳定性版本 —— 局域网订单跟踪令牌",
- "Gift cards, signed e-invoicing, LAN quote approval": "礼品卡、签名电子发票、局域网报价批准",
+ "Gift cards, tax invoices with a QR code, LAN quote approval": "礼品卡、带 QR 码的税务发票、局域网报价批准",
  "Modular renderer, store validation, expanded tests": "模块化渲染器、存储验证、扩展测试",
  "Encrypted cloud sync": "加密云同步",
  "Opt-in sync across your devices, end-to-end encrypted — the server only ever sees ciphertext. Your sync passphrase never leaves your machine. Turn it off and Khayt runs 100% offline as before.": "可选开启的跨设备同步，端到端加密 —— 服务器只会看到密文。你的同步密码短语从不离开你的电脑。关闭它，Khayt 会像以前一样 100% 离线运行。",

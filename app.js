@@ -337,7 +337,7 @@
     { v: '3.0.0', date: '2026-07-04', beta: false, d: { en: 'Khayt 3.0 stable — optional E2E-encrypted cloud: sync, teams, storefront, portal & AI assistant', ar: 'خيط 3.0 مستقر — سحابة اختيارية مشفّرة: مزامنة، فِرق، متجر، بوابة ومساعد ذكي' } },
     { v: '2.3.3', date: '2026-06-11', beta: false, d: { en: 'LAN tunnel & customer-portal hardening', ar: 'تحسين نفق الشبكة وبوابة العملاء' } },
     { v: '2.3.0', date: '2026-06-04', beta: false, d: { en: 'Security & stability release — LAN order tracking tokens', ar: 'إصدار أمان واستقرار — رموز تتبّع الطلبات' } },
-    { v: '2.2.0', date: '2026-05-30', beta: false, d: { en: 'Gift cards, signed e-invoicing, LAN quote approval', ar: 'بطاقات هدايا، فواتير إلكترونية موقّعة، اعتماد العروض' } },
+    { v: '2.2.0', date: '2026-05-30', beta: false, d: { en: 'Gift cards, tax invoices with a QR code, LAN quote approval', ar: 'بطاقات هدايا، فواتير ضريبية برمز QR، اعتماد العروض' } },
     { v: '2.1.0', date: '2026-05-30', beta: false, d: { en: 'Modular renderer, store validation, expanded tests', ar: 'بنية معيارية، التحقق من البيانات، اختبارات موسّعة' } }
   ];
 
