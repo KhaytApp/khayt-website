@@ -131,11 +131,11 @@
     },
     d: {
       en: 'Beta.47 of the Mac app: a printer’s camera fills its card again and refreshes at the printer’s own rate, a paired iPhone keeps it awake on Wi-Fi, and a paired phone can fail a job at QC.',
-      ar: 'النسخة beta.47 من تطبيق ماك: كاميرا الطابعة تملأ بطاقتها من جديد وتتحدّث بسرعة الطابعة نفسها، وآيفون المقترن يبقيها مستيقظة عبر Wi-Fi، ويستطيع الهاتف المقترن إفشال طلب في فحص الجودة.'
+      ar: 'النسخة beta.47 من تطبيق ماك: كاميرا الطابعة تملأ بطاقتها من جديد وتُحدَّث بسرعة الطابعة نفسها، وآيفون المقترن يبقيها مستيقظة عبر Wi-Fi، ويستطيع الهاتف المقترن إفشال طلب في فحص الجودة.'
     },
     m: {
       en: 'Mac beta.47: printer cameras fill their card again and refresh at the printer’s rate, and a paired iPhone can fail a job at QC.',
-      ar: 'ماك beta.47: كاميرات الطابعات تملأ بطاقاتها من جديد وتتحدّث بسرعة الطابعة، ويستطيع آيفون المقترن إفشال طلب في فحص الجودة.'
+      ar: 'ماك beta.47: كاميرات الطابعات تملأ بطاقاتها من جديد وتُحدَّث بسرعة الطابعة، ويستطيع آيفون المقترن إفشال طلب في فحص الجودة.'
     }
   },
   {
