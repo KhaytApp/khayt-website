@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Khayt 4.17.2：Bambu Lab 用ファイルの確認を — Khayt</title>
-<meta name="description" content="Khayt を Bambu Studio や Bambu Lab のプリンターと使っている場合は、スライス済みファイルを確認してください。開始・終了コマンドがないことがあります。">
-<meta property="og:title" content="Khayt 4.17.2：Bambu Lab 用ファイルの確認を — Khayt">
-<meta property="og:description" content="Khayt を Bambu Studio や Bambu Lab のプリンターと使っている場合は、スライス済みファイルを確認してください。開始・終了コマンドがないことがあります。">
+<title>Khayt 4.17.2：スライス済みファイルの確認を — Khayt</title>
+<meta name="description" content="Khayt がスライスした STL などのファイルに、コマンドの不足、別の素材の設定、ベッドの温度不足があることがあります。印刷前に確認してください。">
+<meta property="og:title" content="Khayt 4.17.2：スライス済みファイルの確認を — Khayt">
+<meta property="og:description" content="Khayt がスライスした STL などのファイルに、コマンドの不足、別の素材の設定、ベッドの温度不足があることがあります。印刷前に確認してください。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -41,13 +41,13 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=756dd2b774">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Khayt 4.17.2：Bambu Lab 用ファイルの確認を",
-  "description": "Khayt を Bambu Studio や Bambu Lab のプリンターと使っている場合は、以前の Khayt 4 でスライスしたファイルを確認してください。プリンター専用の開始・終了コマンドが入っていないことがあります。",
+  "headline": "Khayt 4.17.2：スライス済みファイルの確認を",
+  "description": "STL のようなファイルを Khayt がスライスすると、プリンター専用の開始・終了コマンドがない、別の素材に PLA の設定が使われる、ベッドの温度が低すぎる、といったことがありました。印刷する前に確認してください。",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "ja",
@@ -111,7 +111,7 @@
         <span class="tag">リリース</span>
         <time datetime="2026-12-24">2026年12月24日</time>
       </div>
-      <h1>Khayt 4.17.2：Bambu Lab 用ファイルの確認を</h1>
+      <h1>Khayt 4.17.2：スライス済みファイルの確認を</h1>
       
 
       <div class="post-body">
@@ -119,6 +119,7 @@
         <p>Khayt を Bambu Studio または Bambu Lab のプリンターと使っている方が対象です。これまでの Khayt 4 はどのバージョンでも、STL のように設定を持たないファイルを、お使いのプリンター専用の開始・終了コマンドなしでスライスすることがありました。<strong>それらのファイルは二度と印刷しないでください。</strong>プリンターから削除し、モデルを Bambu Studio でスライスしてください。</p>
         <p>見積もりも確認してください。Bambu Studio でスライスした見積もりでは、時間が数分ずれていることがあります。また、バージョン 4.13.0 以降は、スライサーから重量が得られないことがありました。その場合 Khayt は以前の重量を残したまま、推定値を適用したと表示していました。該当する見積もりの重量、時間、価格を確認してください。</p>
         <p>Bambu Studio 自体で保存したプロジェクトには影響ありません。</p>
+        <p>Snapmaker U1 や Prusa MK4S など、ほかのプリンターでも、別の素材の設定やベッドの温度不足の影響を受けることがあります。Khayt がスライスしたファイルを印刷する前に、下の既知の問題をお読みください。</p>
 
         <h2>4.17.2 で変わること</h2>
         <ul>

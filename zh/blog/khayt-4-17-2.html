@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Khayt 4.17.2：检查为 Bambu Lab 切片的文件 — Khayt</title>
-<meta name="description" content="如果你将 Khayt 与 Bambu Studio 或 Bambu Lab 打印机一起使用，请检查切片过的文件：有些可能缺少打印机的开始和结束命令。">
-<meta property="og:title" content="Khayt 4.17.2：检查为 Bambu Lab 切片的文件 — Khayt">
-<meta property="og:description" content="如果你将 Khayt 与 Bambu Studio 或 Bambu Lab 打印机一起使用，请检查切片过的文件：有些可能缺少打印机的开始和结束命令。">
+<title>Khayt 4.17.2：请检查由 Khayt 切片的文件 — Khayt</title>
+<meta name="description" content="Khayt 切片 STL 之类的文件时，可能缺少打印机命令、使用其他材料的设置，或热床温度过低。请在打印之前检查。">
+<meta property="og:title" content="Khayt 4.17.2：请检查由 Khayt 切片的文件 — Khayt">
+<meta property="og:description" content="Khayt 切片 STL 之类的文件时，可能缺少打印机命令、使用其他材料的设置，或热床温度过低。请在打印之前检查。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -41,13 +41,13 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=756dd2b774">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Khayt 4.17.2：检查为 Bambu Lab 切片的文件",
-  "description": "如果你将 Khayt 与 Bambu Studio 或 Bambu Lab 打印机一起使用，请检查用较早的 Khayt 4 切片的文件：有些文件可能缺少打印机自己的开始和结束命令。",
+  "headline": "Khayt 4.17.2：请检查由 Khayt 切片的文件",
+  "description": "Khayt 切片 STL 之类的文件时，可能缺少打印机自己的开始和结束命令，对其他材料使用 PLA 设置，或者热床温度过低。请在打印之前检查这些文件。",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "zh-Hans",
@@ -111,7 +111,7 @@
         <span class="tag">发布</span>
         <time datetime="2026-12-24">2026年12月24日</time>
       </div>
-      <h1>Khayt 4.17.2：检查为 Bambu Lab 切片的文件</h1>
+      <h1>Khayt 4.17.2：请检查由 Khayt 切片的文件</h1>
       
 
       <div class="post-body">
@@ -119,6 +119,7 @@
         <p>如果你将 Khayt 与 Bambu Studio 或 Bambu Lab 打印机一起使用，请注意：此前任何版本的 Khayt 4 在切片没有自带设置的文件（例如 STL）时，都可能漏掉你的打印机自己的开始和结束命令。<strong>不要再打印这些文件。</strong>请从打印机上删除它们，并在 Bambu Studio 中切片该模型。</p>
         <p>也请检查你的报价。用 Bambu Studio 切片的报价，时间可能相差几分钟。从 4.13.0 版起，切片软件还可能没有给出重量；这时 Khayt 会保留旧的重量，却提示估算已应用。请检查这些报价的重量、时间和价格。</p>
         <p>你在 Bambu Studio 中保存的项目不受影响。</p>
+        <p>其他打印机（例如 Snapmaker U1 和 Prusa MK4S）也可能受到影响：使用了其他材料的设置，或热床温度过低。打印由 Khayt 切片的文件之前，请先阅读下面的已知问题。</p>
 
         <h2>4.17.2 的变化</h2>
         <ul>

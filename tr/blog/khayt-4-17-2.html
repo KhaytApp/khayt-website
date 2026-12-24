@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Khayt 4.17.2: Bambu Lab dosyalarınızı kontrol edin — Khayt</title>
-<meta name="description" content="Khayt’ı Bambu Studio ya da bir Bambu Lab yazıcısıyla mı kullanıyorsunuz? Dilimlenmiş dosyaları kontrol edin: başlangıç ve bitiş komutları eksik olabilir.">
-<meta property="og:title" content="Khayt 4.17.2: Bambu Lab dosyalarınızı kontrol edin — Khayt">
-<meta property="og:description" content="Khayt’ı Bambu Studio ya da bir Bambu Lab yazıcısıyla mı kullanıyorsunuz? Dilimlenmiş dosyaları kontrol edin: başlangıç ve bitiş komutları eksik olabilir.">
+<title>Khayt 4.17.2: Khayt’ın dilimlediği dosyaları kontrol edin — Khayt</title>
+<meta name="description" content="Khayt bir STL’yi yazıcı komutları olmadan, yanlış malzeme ayarlarıyla veya soğuk tablayla dilimleyebiliyordu. Yazdırmadan önce kontrol edin.">
+<meta property="og:title" content="Khayt 4.17.2: Khayt’ın dilimlediği dosyaları kontrol edin — Khayt">
+<meta property="og:description" content="Khayt bir STL’yi yazıcı komutları olmadan, yanlış malzeme ayarlarıyla veya soğuk tablayla dilimleyebiliyordu. Yazdırmadan önce kontrol edin.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -41,13 +41,13 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=756dd2b774">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Khayt 4.17.2: Bambu Lab dosyalarınızı kontrol edin",
-  "description": "Khayt’ı Bambu Studio ya da bir Bambu Lab yazıcısıyla kullanıyorsanız, önceki bir Khayt 4 ile dilimlediklerinizi kontrol edin: bazı dosyalarda yazıcının kendi başlangıç ve bitiş komutları eksik olabiliyordu.",
+  "headline": "Khayt 4.17.2: Khayt’ın dilimlediği dosyaları kontrol edin",
+  "description": "Khayt, STL gibi bir dosyayı yazıcının başlangıç ve bitiş komutları olmadan, başka bir malzeme için PLA ayarlarıyla veya fazla soğuk tablayla dilimleyebiliyordu. Bu dosyaları yazdırmadan önce kontrol edin.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "tr",
@@ -111,7 +111,7 @@
         <span class="tag">Sürüm</span>
         <time datetime="2026-12-24">24 Aralık 2026</time>
       </div>
-      <h1>Khayt 4.17.2: Bambu Lab dosyalarınızı kontrol edin</h1>
+      <h1>Khayt 4.17.2: Khayt’ın dilimlediği dosyaları kontrol edin</h1>
       
 
       <div class="post-body">
@@ -119,6 +119,7 @@
         <p>Khayt’ı Bambu Studio ya da bir Bambu Lab yazıcısıyla kullanıyorsanız bu sizi ilgilendirir. Khayt 4’ün önceki her sürümü, STL gibi kendi ayarları olmayan bir dosyayı yazıcınızın kendi başlangıç ve bitiş komutları olmadan dilimleyebiliyordu. <strong>Bu dosyaları yeniden yazdırmayın.</strong> Onları yazıcıdan silin ve modeli Bambu Studio’da dilimleyin.</p>
         <p>Tekliflerinizi de kontrol edin. Bambu Studio ile dilimlenen bir teklifte süre birkaç dakika yanlış olabilir. 4.13.0 sürümünden beri dilimleyici ağırlık da vermeyebiliyordu; Khayt o zaman eski ağırlığı koruyor ve tahminin uygulandığını söylüyordu. Bu tekliflerin ağırlığını, süresini ve fiyatını kontrol edin.</p>
         <p>Bambu Studio’nun kendisinde kaydettiğiniz projeler etkilenmez.</p>
+        <p>Snapmaker U1 ve Prusa MK4S gibi başka yazıcılar da yanlış malzemenin ayarlarından veya fazla soğuk tabladan etkilenebilir. Khayt’ın dilimlediği bir dosyayı yazdırmadan önce aşağıdaki bilinen sorunları okuyun.</p>
 
         <h2>4.17.2’de neler değişiyor</h2>
         <ul>

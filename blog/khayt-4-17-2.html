@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Khayt 4.17.2: check files sliced for Bambu Lab — Khayt</title>
-<meta name="description" content="If you use Khayt with Bambu Studio or a Bambu Lab printer, check what you sliced: some files could lack the printer’s own start and end commands.">
-<meta property="og:title" content="Khayt 4.17.2: check files sliced for Bambu Lab — Khayt">
-<meta property="og:description" content="If you use Khayt with Bambu Studio or a Bambu Lab printer, check what you sliced with an earlier Khayt 4: some files could come out without the printer’s own start and end commands.">
+<title>Khayt 4.17.2: check files that Khayt sliced — Khayt</title>
+<meta name="description" content="Khayt could slice a file such as an STL without the printer’s own commands, with the wrong material settings or a cold bed. Check before you print.">
+<meta property="og:title" content="Khayt 4.17.2: check files that Khayt sliced — Khayt">
+<meta property="og:description" content="Khayt could slice a file such as an STL without the printer’s own start and end commands, with PLA settings for another material, or with the bed too cold. Check those files before you print them.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,13 +38,13 @@
 <link rel="apple-touch-icon" href="../khayt-apple-icon.png">
 <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="../styles.css?v=756dd2b774">
+<link rel="stylesheet" href="../styles.css?v=68935e566d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Khayt 4.17.2: check files sliced for Bambu Lab",
-  "description": "If you use Khayt with Bambu Studio or a Bambu Lab printer, check what you sliced with an earlier Khayt 4: some files could come out without the printer’s own start and end commands.",
+  "headline": "Khayt 4.17.2: check files that Khayt sliced",
+  "description": "Khayt could slice a file such as an STL without the printer’s own start and end commands, with PLA settings for another material, or with the bed too cold. Check those files before you print them.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": [
@@ -77,10 +77,10 @@
 <a class="skip-link" href="#top" data-i18n="a11y.skip">Skip to content</a>
 
 <span hidden
-  data-page-title-en="Khayt 4.17.2: check files sliced for Bambu Lab — Khayt"
-  data-page-title-ar="خيط 4.17.2: راجع الملفات المقطّعة لـ Bambu Lab — خيط"
-  data-page-desc-en="If you use Khayt with Bambu Studio or a Bambu Lab printer, check what you sliced: some files could lack the printer’s own start and end commands."
-  data-page-desc-ar="إن كنت تستخدم خيط مع Bambu Studio أو طابعة Bambu Lab، فراجع ما قطّعته: قد تنقص بعض الملفات أوامر البداية والنهاية الخاصة بالطابعة."></span>
+  data-page-title-en="Khayt 4.17.2: check files that Khayt sliced — Khayt"
+  data-page-title-ar="خيط 4.17.2: راجع الملفات التي قطّعها خيط — خيط"
+  data-page-desc-en="Khayt could slice a file such as an STL without the printer’s own commands, with the wrong material settings or a cold bed. Check before you print."
+  data-page-desc-ar="كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر الطابعة، أو بإعدادات خامة أخرى، أو بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة."></span>
 
 <header class="nav" id="nav">
   <div class="nav-in">
@@ -111,14 +111,15 @@
         <span class="tag" data-lang="en">Release</span><span class="tag" data-lang="ar" hidden>إصدار</span>
         <time datetime="2026-12-24">24 December 2026</time>
       </div>
-      <h1 data-lang="en">Khayt 4.17.2: check files sliced for Bambu Lab</h1>
-      <h1 data-lang="ar" hidden>خيط 4.17.2: راجع الملفات المقطّعة لـ Bambu Lab</h1>
+      <h1 data-lang="en">Khayt 4.17.2: check files that Khayt sliced</h1>
+      <h1 data-lang="ar" hidden>خيط 4.17.2: راجع الملفات التي قطّعها خيط</h1>
 
       <div class="post-body" data-lang="en">
         <h2>Before you update: check what you sliced</h2>
         <p>This is for you if you use Khayt with Bambu Studio or a Bambu Lab printer. Any earlier version of Khayt 4 could slice a file that has no settings of its own, such as an STL, without your printer’s own start and end commands. <strong>Don’t print those files again.</strong> Delete them from the printer and slice the model in Bambu Studio.</p>
         <p>Check your quotes too. In a quote sliced with Bambu Studio, the time can be wrong by several minutes. Since version 4.13.0 the slicer could also give no weight; Khayt then kept the old weight and said the estimate was applied. Check the weight, time and price of those quotes.</p>
         <p>Projects you saved in Bambu Studio itself aren’t affected.</p>
+        <p>Other printers can be affected too, such as the Snapmaker U1 and the Prusa MK4S, by settings for the wrong material or a bed that is too cold. Read the known issues below before you print a file that Khayt sliced.</p>
 
         <h2>What changes in 4.17.2</h2>
         <ul>
@@ -151,6 +152,7 @@
         <p>يعنيك هذا إن كنت تستخدم خيط مع Bambu Studio أو مع طابعة Bambu Lab. فكل إصدار سابق من خيط 4 كان يمكن أن يقطّع ملفاً لا يحمل إعدادات خاصة به، مثل ملف STL، دون أوامر البداية والنهاية الخاصة بطابعتك. <strong>لا تطبع هذه الملفات مرة أخرى.</strong> احذفها من الطابعة وقطّع النموذج في Bambu Studio.</p>
         <p>وراجع عروض أسعارك أيضاً. ففي عرض السعر المقطّع باستخدام Bambu Studio قد يكون الوقت خاطئاً بعدة دقائق. ومنذ الإصدار <span dir="ltr">4.13.0</span> كان يمكن أيضاً ألا يعطي برنامج التقطيع وزناً، فيُبقي خيط الوزن القديم ويقول إن التقدير طُبِّق. راجع الوزن والوقت والسعر في هذه العروض.</p>
         <p>أما المشاريع التي حفظتها في Bambu Studio نفسه فلا تتأثر.</p>
+        <p>وقد تتأثر طابعات أخرى أيضاً، مثل Snapmaker U1 وPrusa MK4S، بإعدادات لخامة أخرى أو بسرير أبرد مما ينبغي. اقرأ المشكلات المعروفة أدناه قبل أن تطبع ملفاً قطّعه خيط.</p>
 
         <h2>ما الذي يتغير في <span dir="ltr">4.17.2</span></h2>
         <ul>

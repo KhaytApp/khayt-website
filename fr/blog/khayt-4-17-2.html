@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Khayt 4.17.2 : vérifiez vos fichiers pour Bambu Lab — Khayt</title>
-<meta name="description" content="Khayt avec Bambu Studio ou une imprimante Bambu Lab ? Vérifiez vos fichiers tranchés : les commandes de début et de fin pouvaient manquer.">
-<meta property="og:title" content="Khayt 4.17.2 : vérifiez vos fichiers pour Bambu Lab — Khayt">
-<meta property="og:description" content="Khayt avec Bambu Studio ou une imprimante Bambu Lab ? Vérifiez vos fichiers tranchés : les commandes de début et de fin pouvaient manquer.">
+<title>Khayt 4.17.2 : vérifiez les fichiers tranchés par Khayt — Khayt</title>
+<meta name="description" content="Khayt pouvait trancher un STL sans les commandes de l’imprimante, avec les réglages d’un autre matériau ou un plateau froid. Vérifiez vos fichiers.">
+<meta property="og:title" content="Khayt 4.17.2 : vérifiez les fichiers tranchés par Khayt — Khayt">
+<meta property="og:description" content="Khayt pouvait trancher un STL sans les commandes de l’imprimante, avec les réglages d’un autre matériau ou un plateau froid. Vérifiez vos fichiers.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -41,13 +41,13 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=756dd2b774">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Khayt 4.17.2 : vérifiez vos fichiers pour Bambu Lab",
-  "description": "Si vous utilisez Khayt avec Bambu Studio ou une imprimante Bambu Lab, vérifiez ce que vous avez tranché avec un Khayt 4 antérieur : il pouvait manquer les commandes de début et de fin de l’imprimante.",
+  "headline": "Khayt 4.17.2 : vérifiez les fichiers tranchés par Khayt",
+  "description": "Khayt pouvait trancher un fichier comme un STL sans les commandes de début et de fin de l’imprimante, avec des réglages PLA pour un autre matériau ou avec un plateau trop froid. Vérifiez ces fichiers avant d’imprimer.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "fr",
@@ -111,7 +111,7 @@
         <span class="tag">Version</span>
         <time datetime="2026-12-24">24 décembre 2026</time>
       </div>
-      <h1>Khayt 4.17.2 : vérifiez vos fichiers pour Bambu Lab</h1>
+      <h1>Khayt 4.17.2 : vérifiez les fichiers tranchés par Khayt</h1>
       
 
       <div class="post-body">
@@ -119,6 +119,7 @@
         <p>Cela vous concerne si vous utilisez Khayt avec Bambu Studio ou une imprimante Bambu Lab. Toute version antérieure de Khayt 4 pouvait trancher un fichier sans réglages propres, comme un STL, sans les commandes de début et de fin de votre imprimante. <strong>N’imprimez plus ces fichiers.</strong> Supprimez-les de l’imprimante et tranchez le modèle dans Bambu Studio.</p>
         <p>Vérifiez aussi vos devis. Dans un devis tranché avec Bambu Studio, le temps peut être faux de plusieurs minutes. Depuis la version 4.13.0, le slicer pouvait aussi ne donner aucun poids ; Khayt gardait alors l’ancien poids et indiquait que l’estimation était appliquée. Vérifiez le poids, le temps et le prix de ces devis.</p>
         <p>Les projets que vous avez enregistrés dans Bambu Studio même ne sont pas touchés.</p>
+        <p>D’autres imprimantes peuvent aussi être touchées, comme la Snapmaker U1 et la Prusa MK4S, par les réglages d’un autre matériau ou un plateau trop froid. Lisez les problèmes connus ci-dessous avant d’imprimer un fichier tranché par Khayt.</p>
 
         <h2>Ce qui change dans la 4.17.2</h2>
         <ul>

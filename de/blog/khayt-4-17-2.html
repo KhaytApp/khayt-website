@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Khayt 4.17.2: Dateien für Bambu Lab prüfen — Khayt</title>
-<meta name="description" content="Khayt mit Bambu Studio oder einem Drucker von Bambu Lab? Prüfen Sie geslicte Dateien: Start- und Endbefehle des Druckers konnten fehlen.">
-<meta property="og:title" content="Khayt 4.17.2: Dateien für Bambu Lab prüfen — Khayt">
-<meta property="og:description" content="Khayt mit Bambu Studio oder einem Drucker von Bambu Lab? Prüfen Sie geslicte Dateien: Start- und Endbefehle des Druckers konnten fehlen.">
+<title>Khayt 4.17.2: Von Khayt geslicte Dateien prüfen — Khayt</title>
+<meta name="description" content="Khayt konnte Dateien wie STL ohne Druckerbefehle, mit falschen Materialeinstellungen oder zu kaltem Druckbett slicen. Vor dem Drucken prüfen.">
+<meta property="og:title" content="Khayt 4.17.2: Von Khayt geslicte Dateien prüfen — Khayt">
+<meta property="og:description" content="Khayt konnte Dateien wie STL ohne Druckerbefehle, mit falschen Materialeinstellungen oder zu kaltem Druckbett slicen. Vor dem Drucken prüfen.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -41,13 +41,13 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=756dd2b774">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Khayt 4.17.2: Dateien für Bambu Lab prüfen",
-  "description": "Wenn Sie Khayt mit Bambu Studio oder einem Drucker von Bambu Lab nutzen, prüfen Sie, was Sie mit einem früheren Khayt 4 geslict haben: Manchen Dateien konnten die Start- und Endbefehle des Druckers fehlen.",
+  "headline": "Khayt 4.17.2: Von Khayt geslicte Dateien prüfen",
+  "description": "Khayt konnte eine Datei wie eine STL ohne die Start- und Endbefehle des Druckers slicen, mit PLA-Einstellungen für ein anderes Material oder mit zu kaltem Druckbett. Prüfen Sie diese Dateien vor dem Drucken.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "de",
@@ -111,7 +111,7 @@
         <span class="tag">Version</span>
         <time datetime="2026-12-24">24. Dezember 2026</time>
       </div>
-      <h1>Khayt 4.17.2: Dateien für Bambu Lab prüfen</h1>
+      <h1>Khayt 4.17.2: Von Khayt geslicte Dateien prüfen</h1>
       
 
       <div class="post-body">
@@ -119,6 +119,7 @@
         <p>Das betrifft Sie, wenn Sie Khayt mit Bambu Studio oder einem Drucker von Bambu Lab nutzen. Jede frühere Version von Khayt 4 konnte eine Datei ohne eigene Einstellungen, etwa eine STL, ohne die Start- und Endbefehle Ihres Druckers slicen. <strong>Drucken Sie diese Dateien nicht noch einmal.</strong> Löschen Sie sie vom Drucker und slicen Sie das Modell in Bambu Studio.</p>
         <p>Prüfen Sie auch Ihre Angebote. In einem mit Bambu Studio geslicten Angebot kann die Zeit um mehrere Minuten falsch sein. Seit Version 4.13.0 konnte der Slicer außerdem kein Gewicht liefern; Khayt behielt dann das alte Gewicht und meldete, die Schätzung sei übernommen. Prüfen Sie Gewicht, Zeit und Preis dieser Angebote.</p>
         <p>Projekte, die Sie in Bambu Studio selbst gespeichert haben, sind nicht betroffen.</p>
+        <p>Auch andere Drucker können betroffen sein, etwa der Snapmaker U1 und der Prusa MK4S: durch Einstellungen für das falsche Material oder ein zu kaltes Druckbett. Lesen Sie die bekannten Probleme unten, bevor Sie eine von Khayt geslicte Datei drucken.</p>
 
         <h2>Was sich in 4.17.2 ändert</h2>
         <ul>
