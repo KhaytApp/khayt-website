@@ -211,7 +211,7 @@
  "Khayt 3.0 stable — optional E2E-encrypted cloud: sync, teams, storefront, portal & AI assistant": "Khayt 3.0 kararlı — isteğe bağlı, uçtan uca şifreli bulut: eşitleme, ekipler, vitrin, portal ve yapay zekâ asistanı",
  "LAN tunnel & customer-portal hardening": "LAN tüneli ve müşteri portalının güçlendirilmesi",
  "Security & stability release — LAN order tracking tokens": "Güvenlik ve kararlılık sürümü — LAN sipariş takip belirteçleri",
- "Gift cards, signed e-invoicing, LAN quote approval": "Hediye kartları, imzalı e-faturalama, LAN üzerinden teklif onayı",
+ "Gift cards, tax invoices with a QR code, LAN quote approval": "Hediye kartları, QR kodlu vergi faturaları, LAN üzerinden teklif onayı",
  "Modular renderer, store validation, expanded tests": "Modüler renderer, veri deposu doğrulaması, genişletilmiş testler",
  "Encrypted cloud sync": "Şifreli bulut eşitlemesi",
  "Opt-in sync across your devices, end-to-end encrypted — the server only ever sees ciphertext. Your sync passphrase never leaves your machine. Turn it off and Khayt runs 100% offline as before.": "Cihazlarınız arasında isteğe bağlı, uçtan uca şifreli eşitleme — sunucu yalnızca şifreli metni görür. Eşitleme parolanız bilgisayarınızdan hiç çıkmaz. Kapatın, Khayt eskisi gibi %100 çevrimdışı çalışır.",

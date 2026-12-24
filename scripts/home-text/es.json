@@ -211,7 +211,7 @@
  "Khayt 3.0 stable — optional E2E-encrypted cloud: sync, teams, storefront, portal & AI assistant": "Khayt 3.0 estable: nube opcional con cifrado de extremo a extremo: sincronización, equipos, tienda, portal y asistente de IA",
  "LAN tunnel & customer-portal hardening": "Túnel LAN y refuerzo del portal del cliente",
  "Security & stability release — LAN order tracking tokens": "Versión de seguridad y estabilidad: tokens de seguimiento de pedidos por LAN",
- "Gift cards, signed e-invoicing, LAN quote approval": "Tarjetas de regalo, facturación electrónica firmada, aprobación de presupuestos por LAN",
+ "Gift cards, tax invoices with a QR code, LAN quote approval": "Tarjetas de regalo, facturas con impuestos y código QR, aprobación de presupuestos por LAN",
  "Modular renderer, store validation, expanded tests": "Renderer modular, validación del almacén, más pruebas",
  "Encrypted cloud sync": "Sincronización cifrada en la nube",
  "Opt-in sync across your devices, end-to-end encrypted — the server only ever sees ciphertext. Your sync passphrase never leaves your machine. Turn it off and Khayt runs 100% offline as before.": "Sincronización opcional entre tus dispositivos, cifrada de extremo a extremo: el servidor solo ve texto cifrado. Tu frase de contraseña de sincronización nunca sale de tu equipo. Desactívala y Khayt funciona 100 % sin conexión como antes.",

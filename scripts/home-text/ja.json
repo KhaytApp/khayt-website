@@ -211,7 +211,7 @@
  "Khayt 3.0 stable — optional E2E-encrypted cloud: sync, teams, storefront, portal & AI assistant": "Khayt 3.0 安定版 — 任意のE2E暗号化クラウド：同期、チーム、ストア、ポータル、AIアシスタント",
  "LAN tunnel & customer-portal hardening": "LANトンネルと顧客ポータルの強化",
  "Security & stability release — LAN order tracking tokens": "セキュリティと安定性のリリース — LANの注文追跡トークン",
- "Gift cards, signed e-invoicing, LAN quote approval": "ギフトカード、署名付き電子請求書、LANでの見積承認",
+ "Gift cards, tax invoices with a QR code, LAN quote approval": "ギフトカード、QRコード付き税額請求書、LANでの見積承認",
  "Modular renderer, store validation, expanded tests": "モジュール化したレンダラー、ストアの検証、テストの拡充",
  "Encrypted cloud sync": "暗号化されたクラウド同期",
  "Opt-in sync across your devices, end-to-end encrypted — the server only ever sees ciphertext. Your sync passphrase never leaves your machine. Turn it off and Khayt runs 100% offline as before.": "デバイス間のオプトイン同期、エンドツーエンドで暗号化。サーバーが見るのは暗号文だけです。同期パスフレーズがあなたのマシンから出ることはありません。オフにすれば、Khaytはこれまでどおり100%オフラインで動きます。",
