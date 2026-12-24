@@ -5,34 +5,48 @@
     <description>Updates for the native Khayt Mac app.</description>
     <language>en</language>
     <item>
-      <title>4.0.0-beta.49</title>
-      <pubDate>Thu, 24 Dec 2026 15:50:59 GMT</pubDate>
-      <sparkle:version>136</sparkle:version>
-      <sparkle:shortVersionString>4.0.0-beta.49</sparkle:shortVersionString>
+      <title>4.0.0-beta.50</title>
+      <pubDate>Thu, 24 Dec 2026 20:56:40 GMT</pubDate>
+      <sparkle:version>137</sparkle:version>
+      <sparkle:shortVersionString>4.0.0-beta.50</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[*Khayt for macOS only. The Windows and Linux app is on its own version — see
 [VERSIONING.md](https://github.com/KhaytApp/Khayt/blob/main/VERSIONING.md).*
 
-An early beta with one fix: syncing could lose work done on another computer.
+An early beta: it repairs the freeze in beta 49, and makes slicing inside Khayt safer.
 
 ### Before you update
 
-- Update Khayt on all your computers. Until each one has this fix, a computer that doesn't can still replace another computer's change, even a payment, without telling you. On a Mac the fix is in this beta; on Windows and Linux it is in Khayt 4.17.1.
+- If the notice about replaced changes is open in beta 49, don't press Review. Press ✕ and confirm. The copies stay on this Mac. If Khayt has already stopped responding, force it to quit, open it again and press ✕.
+- If Khayt itself sliced a model without settings, such as an STL, since beta 44, slice it again before you print it. Khayt didn't name a build plate, and the slicer then assumed a cool plate, so the bed could be too cool or off. On a Snapmaker U1 the bed got 35 °C with PLA settings, and no heat with PETG, ABS or ASA settings. Khayt can also have used PLA settings for a model in another material. For a Bambu Lab printer, or with Bambu Studio, the file could also lack the printer's own start and end commands: delete it from the printer and slice the model in Bambu Studio. For Voron, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker and the slicer's Custom printers (such as MyKlipper), the file could hold another maker's start or end commands. Projects that carry their own settings aren't affected.
 
 ### Fixed
 
-- **Fixed: when two devices changed the same job, one change, even a payment, could be lost without a message.** Khayt now brings in other devices' changes before it sends its own, and tells you if a change was replaced. The replaced copy is kept on this Mac, and any payment or refund in it is named with its job.
-- Mac: Khayt also looks for other devices' changes about every five minutes, even when nothing changed here.
-- Mac: if this book last synced with a different shop, automatic sync now pauses and tells you why, instead of mixing the two shops. If the shop is right, sync once by hand and it goes on.]]></description>
-      <sparkle:fullReleaseNotesLink>https://github.com/KhaytApp/khayt-mac/releases/tag/v4.0.0-beta.49</sparkle:fullReleaseNotesLink>
-      <enclosure url="https://github.com/KhaytApp/khayt-mac/releases/download/v4.0.0-beta.49/Khayt-4.0.0-beta.49.zip"
-                 length="56477168"
+- Khayt could stop responding and use several gigabytes of memory when you pressed Review in the notice about replaced changes. The list now opens quickly, however long it is. It shows up to 300 records, those with a payment first, says how many more there are, and Show in Finder has them all.
+- The notice no longer lists models only because Khayt read their file again (photo, plates, times, weights, colours). Beta 49 could add up to 2,000 of them at each start, although nothing of yours had changed. If a change you made yourself is replaced, Khayt still tells you and keeps the copy.
+- Khayt reads the kept copies once at each start, in the background, so it stays quick while the notice is open.
+- Beta 49 could, in some cases, replace a change of yours with another device's newer copy without telling you, and lose the kept copy. Payments and refunds on jobs weren't affected. If a record looks older than you remember, compare it with your other device, or with an earlier backup (Reveal Backups in the menu).
+- A WhatsApp delivery report on a customer is no longer listed as a replaced change, and stays on the customer after a sync.
+- When Khayt slices a model itself, it now names the printer's standard build plate, as the slicer does. If you use another plate, slice the model in your slicer. If a material needs a warm bed and its settings leave the bed cold on that plate, Khayt doesn't slice and says so.
+- When Khayt slices a model itself, it now uses settings for the job's or the loaded head's material. Before, it could use PLA settings for PETG, ABS, ASA or TPU. If your slicer has no settings for that material, Khayt doesn't slice and says so.
+- When Khayt slices a model itself, it now takes the printer's settings, and its start and end commands, from its own maker's profiles. Before, printers from some makers, such as Voron, could get another maker's.
+- If your slicer has no settings that fit the printer, Khayt doesn't slice a model without settings, and says what is missing.
+- Khayt no longer slices a model without settings for a Bambu Lab printer, or with Bambu Studio. It asks you to slice it in Bambu Studio.
+
+### Known issues
+
+- If a job has parts in different materials, Khayt uses the first part's material for every model without settings that it slices for that job. Slice the parts in other materials in your slicer.
+- Set the material on the job before Khayt slices a model without settings. If none is set, Khayt assumes PLA on a printer that reports its filaments; on any other printer it uses the filament last used in your slicer and doesn't name it. If the model is a project for another printer and names a different material than the job, a printer that doesn't report its filaments gets the project's material, and Khayt doesn't say so.
+- If your slicer is Bambu Studio, or has no profile for the spool you chose for customer quotes, the quote uses the estimate from the shape, and Khayt doesn't tell you.]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/KhaytApp/khayt-mac/releases/tag/v4.0.0-beta.50</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/KhaytApp/khayt-mac/releases/download/v4.0.0-beta.50/Khayt-4.0.0-beta.50.zip"
+                 length="56631101"
                  type="application/octet-stream"
-                 sparkle:edSignature="hcsehK0ALDig4yTDjR1N62sLxHkk0Bmn62M5XeYTHWC7YilrdDX4wKxOxeAm9WxqmNW35NoIlwyqBZ4NokApDg==" />
+                 sparkle:edSignature="BMLoiTQQ/2VDuTgo+K21n+SZx9A6qFjT8kCKg1HQWnEBvkX+x4zuS8DuL7GqPhkVJSDYqz+2biB1pxpK9U/tAg==" />
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: a86KIiBBCSqMbVSmexCukGa0vKuvhEg9EznDje21uzFukGozGolLS+TjtprrfsKHGZ+uTXfv6nttigpGLSkWBw==
-length: 2270
+edSignature: H8XSidLHsPH3xIO2cWgD1dAq6KMbQeS3sAFaSTRHPK6YUa+3aXY4suYoRgEJuQDK+QnKrts1fzneqIGoKvz9CA==
+length: 5461
 -->
