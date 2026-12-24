@@ -51,8 +51,8 @@
       <a href="../../ja/#features" data-i18n="nav.features">機能</a>
       <a href="../../ja/#platforms" data-i18n="nav.platforms">対応環境</a>
       <a href="../../ja/cloud/" data-i18n="nav.services">Khayt Cloud</a>
-      <details class="nav-menu"><summary data-i18n="nav.help">ヘルプ</summary><div class="nav-menu-list"><a href="../../help/" data-i18n="nav.center">ヘルプセンター</a><a href="../../ja/beta-thanks/" data-i18n="nav.thanks">ベータのお礼</a></div></details>
-      <a href="../../blog/" data-i18n="nav.blog">ブログ</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">ヘルプ</summary><div class="nav-menu-list"><a href="../../ja/help/" data-i18n="nav.center">ヘルプセンター</a><a href="../../ja/beta-thanks/" data-i18n="nav.thanks">ベータのお礼</a></div></details>
+      <a href="../../ja/blog/" data-i18n="nav.blog">ブログ</a>
       <a href="../../ja/#download" data-i18n="nav.download">ダウンロード</a>
     </nav>
     <div class="nav-right">
@@ -71,7 +71,7 @@
     <span class="eyebrow">フィラメント在庫</span>
     <h1>プリンターに遅れを取らないフィラメント在庫</h1>
     <p class="lede">Khaytはすべてのスプールの重さを記録し、ジョブが完了するとフィラメントを差し引きます。だから、色を約束する前に手元に何があるかがわかります。</p>
-    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../ja/#download">Khaytを無料でダウンロード</a> <a class="btn btn-ghost btn-lg" href="../../help/spools/">スプール管理のしくみ</a></p>
+    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../ja/#download">Khaytを無料でダウンロード</a> <a class="btn btn-ghost btn-lg" href="../../ja/help/spools/">スプール管理のしくみ</a></p>
     <div class="hc-applies"><span class="k">対応</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows と Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span></div>
     <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/inventory-en-640w.webp 640w, ../../screenshots/mac/inventory-en-1080w.webp 1080w, ../../screenshots/mac/inventory-en-1600w.webp 1600w, ../../screenshots/mac/inventory-en.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/inventory-en.png" width="2160" height="1319" alt="Mac版Khaytの在庫：素材、色、残りの重さが並ぶスプール" fetchpriority="high"></picture></figure>
   </div>
@@ -84,11 +84,11 @@
         <p>ジョブが完了すると、Khaytは各パーツのグラム数をサポート材も含めて、そのパーツに選んだスプールから差し引きます。実際に使ったフィラメントを入力すれば、代わりにその値を差し引きます。MoonrakerやDuetで動くプリンターは使ったグラム数を報告し、Khaytがそれを入力します。</p>
         <ul class="hc-list"><li>スプールが空になったら、残りは同じ素材の別のスプールから差し引かれます。</li><li>完了したジョブを前の段階に戻すと、グラム数が戻ることがあります。</li><li>失敗したプリントを廃棄として記録すると、そのグラム数をスプールから差し引けます。</li></ul>
         <h2 id="s2">残り少ないものがわかる</h2>
-        <p>スプールに発注点を設定するか、工房の在庫僅少のしきい値を使います。変更しない限り200 gです。発注点を下回ったスプールはまとめて一覧表示されます。</p>
+        <p>スプールに発注点を設定するか、工房の在庫不足のしきい値を使います。変更しない限り200 gです。発注点を下回ったスプールはまとめて一覧表示されます。</p>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/spools-low-stock.webp" alt="在庫僅少の通知が出ている在庫" width="1440" height="940" loading="lazy" decoding="async"></figure>
         <h2 id="s3">今ある棚をそのまま持ってくる</h2>
         <ul class="hc-list"><li>Spoolmanから：Khaytがスプールを一度にコピーします。Spoolman自体は読み取るだけで、変更しません。</li><li>スプレッドシートから：CSVファイルとして保存し、スプールを取り込みます。必須なのは素材の列だけです。</li><li>手入力で、Mac、Windows、Linux、iPhoneで。iPhoneではバーコードやラベルをスキャンすることもできます。</li></ul>
-        <p class="hc-more"><a href="../../help/spoolman/">Spoolmanから取り込む（英語） <span aria-hidden="true">→</span></a> &nbsp; <a href="../../help/csv/">CSVファイルから取り込む（英語） <span aria-hidden="true">→</span></a></p>
+        <p class="hc-more"><a href="../../ja/help/spoolman/">Spoolmanから取り込む <span aria-hidden="true">→</span></a> &nbsp; <a href="../../ja/help/csv/">CSVファイルから取り込む <span aria-hidden="true">→</span></a></p>
         <h2 id="s4">ラベル、NFCタグ、プリントヘッド</h2>
         <ul class="hc-list"><li>スプール用のQRラベルを印刷できます。iPhoneでスキャンするとそのスプールが開きます。</li><li>iPhoneはスプールをNFCタグに書き込めます。</li><li>スプールをマシンのヘッドに紐づけます。1本のスプールが入るヘッドは一度に1つです。Snapmaker U1では、Khaytがスプールの RFID タグを読み取ります。</li></ul>
         <h2 id="s5">工房全体の一部として</h2>
@@ -113,20 +113,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../ja/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>3Dプリント工房のための生産デスク。見積、キュー、請求、在庫を、すべてオフラインで。</p>
+        <p>3Dプリント工房のためのオールインワンの生産デスク。見積、キュー、請求、在庫を、すべてオフラインで。</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2>製品</h2>
           <a href="../../ja/#features">機能</a>
           <a href="../../ja/cloud/">Khayt Cloud</a>
-          <a href="../../blog/">ブログ</a>
-          <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer プラグイン</a>
+          <a href="../../ja/blog/">ブログ</a>
+          <a href="../../ja/connectors/" data-i18n="foot.orca">OrcaSlicer プラグイン</a>
           <a href="../../ja/filament-inventory/" data-i18n="foot.inv">フィラメント在庫</a>
           <a href="../../ja/3d-print-shop-software/" data-i18n="foot.soft">3Dプリント工房向けソフトウェア</a>
           <a href="../../ja/3d-print-pricing/" data-i18n="foot.price">価格と見積</a>
           <a href="../../ja/3d-print-vat-invoices/" data-i18n="foot.vat">VAT請求書</a>
-          <a href="../../help/">ヘルプセンター</a>
+          <a href="../../ja/help/">ヘルプセンター</a>
           <a href="../../ja/beta-thanks/" data-i18n="foot.thanks">ベータのお礼</a>
           <a href="../../ja/#download">ダウンロード</a>
         </div>
@@ -147,8 +147,8 @@
           <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">リリース</a>
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">スポンサー</a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener">ライセンス</a>
-          <a href="../../privacy/" data-i18n="foot.privacy">プライバシー</a>
-          <a href="../../terms/" data-i18n="foot.terms">利用規約</a>
+          <a href="../../ja/privacy/" data-i18n="foot.privacy">プライバシー</a>
+          <a href="../../ja/terms/" data-i18n="foot.terms">利用規約</a>
         </div>
       </div>
     </div>

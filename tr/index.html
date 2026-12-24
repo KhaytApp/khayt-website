@@ -12,9 +12,9 @@
    whole English page has painted (app.js keeps the same rule as a fallback). */
 try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(\/|$)/.test(location.pathname)){var q=new URLSearchParams(location.search).get('lang'),l=q||localStorage.getItem('khayt-lang');if(L.test(l)){localStorage.setItem('khayt-lang',l);location.replace('/'+l+'/'+location.hash)}}}catch(e){}</script>
 <title>Khayt — Ücretsiz 3D Baskı Atölyesi Yönetim Yazılımı</title>
-<meta name="description" content="Khayt, 3D baskı atölyenizi kendi Mac ve iPhone’unuzdan veya Windows/Linux’tan yönetir: teklifler, kuyruk, filament, vergi faturaları. Ücretsiz, önce çevrimdışı.">
+<meta name="description" content="Khayt, 3D baskı atölyenizi Mac ve iPhone’dan veya Windows/Linux’tan yönetir: teklifler, kuyruk, filament, vergi faturaları. Ücretsiz, çevrimdışı da çalışır.">
 <meta property="og:title" content="Khayt — Ücretsiz 3D Baskı Atölyesi Yönetim Yazılımı">
-<meta property="og:description" content="Khayt, 3D baskı atölyenizi kendi Mac ve iPhone’unuzdan veya Windows/Linux’tan yönetir: teklifler, kuyruk, filament, vergi faturaları. Ücretsiz, önce çevrimdışı.">
+<meta property="og:description" content="Khayt, 3D baskı atölyenizi Mac ve iPhone’dan veya Windows/Linux’tan yönetir: teklifler, kuyruk, filament, vergi faturaları. Ücretsiz, çevrimdışı da çalışır.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -198,13 +198,13 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <section class="section proof" id="features">
   <div class="wrap">
     <span class="eyebrow" data-i18n="proof.eyebrow">Ne yapar</span>
-    <h2 class="h2" data-i18n="proof.h2">Her baskı atölyesinin üzerinde döndüğü üç şey.</h2>
+    <h2 class="h2" data-i18n="proof.h2">Her baskı atölyesinin dayandığı üç şey.</h2>
 
     <div class="proof-row">
       <div class="proof-text">
         <p class="proof-k"><span class="proof-n" aria-hidden="true">01</span><span data-i18n="proof.k1">Para</span></p>
         <h3 data-i18n="proof.t1">Her işin ne kazandırdığını bilin</h3>
-        <p data-i18n="proof.d1">Her iş malzeme, yazıcı süresi, elektrik, işçilik ve hata payından fiyatlandırılır; ödenen ve hâlâ borç olan tutar görünür.</p>
+        <p data-i18n="proof.d1">Her iş malzeme, yazıcı süresi, elektrik, işçilik ve hata payından fiyatlandırılır; ödenen ve hâlâ tahsil edilecek tutar görünür.</p>
         <a class="proof-go" href="/tr/3d-print-pricing/"><span data-i18n="proof.go1">Fiyatlandırma nasıl çalışır</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
       <div class="proof-pic frame"><div class="frame-img-wrap"><picture><source type="image/webp" srcset="/screenshots/mac/calculator-en-640w.webp 640w, /screenshots/mac/calculator-en-1080w.webp 1080w, /screenshots/mac/calculator-en-1600w.webp 1600w, /screenshots/mac/calculator-en.webp 2160w" sizes="(max-width: 900px) 92vw, 640px"><img class="shot" src="/screenshots/mac/calculator-en.png" width="2160" height="1243" alt="Mac’te Khayt: hesaplayıcı" data-shot="screenshots/mac/calculator" data-alt="proof.alt1" loading="lazy" decoding="async"></picture></div></div>
@@ -214,7 +214,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="proof-text">
         <p class="proof-k"><span class="proof-n" aria-hidden="true">02</span><span data-i18n="proof.k2">İşler</span></p>
         <h3 data-i18n="proof.t2">Her iş, tekliften bitene kadar</h3>
-        <p data-i18n="proof.d2">Müşterinin onayladığı teklif bir işe dönüşür; pano onu beklemeden baskıya, oradan bitişe kadar her aşamadan geçirir.</p>
+        <p data-i18n="proof.d2">Müşterinin onayladığı teklif bir işe dönüşür; pano onu bekleme aşamasından baskıya, oradan bitişe kadar her aşamadan geçirir.</p>
         <a class="proof-go" href="/tr/3d-print-shop-software/"><span data-i18n="proof.go2">Atölyeyi yönetmek hakkında daha fazlası</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
       <div class="proof-pic frame"><div class="frame-img-wrap"><picture><source type="image/webp" srcset="/screenshots/site/board-en-640w.webp 640w, /screenshots/site/board-en-1080w.webp 1080w, /screenshots/site/board-en.webp 1280w" sizes="(max-width: 900px) 92vw, 640px"><img class="shot" src="/screenshots/site/board-en.png" width="1280" height="677" alt="Mac’te Khayt: üretim panosu" data-shot="screenshots/site/board" data-alt="proof.alt2" loading="lazy" decoding="async"></picture></div></div>
@@ -357,7 +357,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">Bilgisayarınız</span>
           <h3 data-i18n="plat.macapp">Mac için Khayt</h3>
-          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.48 · macOS 26+ · notarized</p>
+          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.48 · macOS 26+ · notarize edilmiş</p>
         </div>
         <div class="dl-pc-btns">
           <a class="btn btn-primary" href="https://github.com/KhaytApp/khayt-mac/releases" data-page data-mac-feed><span data-i18n="mn.dl">Apple silicon için indir</span></a>
@@ -472,7 +472,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/tr/home-text.js?v=81a5adadc1"></script>
+<script src="/tr/home-text.js?v=d979d0b0f4"></script>
 <script src="/data.js?v=cd12897a19"></script>
 <script src="/render.js?v=44b68a9040"></script>
 <script src="/app.js?v=b5b7cddf96"></script>
