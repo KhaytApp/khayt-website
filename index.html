@@ -90,8 +90,8 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="icon" type="image/png" sizes="16x16" href="khayt-favicon-16.png">
 <link rel="apple-touch-icon" href="khayt-apple-icon.png">
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="styles.css?v=68935e566d">
+<link rel="stylesheet" href="fonts/fonts.css?v=e213bdab35">
+<link rel="stylesheet" href="styles.css?v=d5af283bb3">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is Khayt free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The apps are free to use, with no account. Khayt Cloud is optional, and its plans are on the Khayt Cloud page."}},{"@type":"Question","name":"Where does my shop’s data live?","acceptedAnswer":{"@type":"Answer","text":"On your own computer. Your shop’s records go nowhere unless you turn on a service that needs them, such as Khayt Cloud. The app checks for updates and sends one anonymous install count a day; crash reports and usage statistics go only if you allow them. Settings ▸ General ▸ Internet use lists every call, and “Make no internet calls” stops them. The privacy policy says what each service keeps."}},{"@type":"Question","name":"Which languages does it speak?","acceptedAnswer":{"@type":"Answer","text":"Nine: English, Arabic, German, Spanish, French, Japanese, Portuguese (Brazil), Turkish and Chinese."}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -229,8 +229,8 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="flip-head">
           <span class="lab" data-i18n="flip.lab">Live invoice preview</span>
           <div class="flip-switch" id="flipSwitch">
-            <button type="button" class="on" data-side="front" aria-pressed="true" aria-label="English" lang="en">EN</button>
-            <button type="button" data-side="back" aria-pressed="false" aria-label="العربية" lang="ar">ع</button>
+            <button type="button" class="on" data-side="front" aria-pressed="true" aria-label="EN, English" lang="en">EN</button>
+            <button type="button" data-side="back" aria-pressed="false" aria-label="ع، العربية" lang="ar">ع</button>
           </div>
         </div>
         <div class="flip-card" id="flipCard">
@@ -246,7 +246,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
             <div class="r-total"><span class="k">Total cost</span><span class="v">SAR 38.50</span></div>
             <div class="r-qr"><span class="qr"></span><span class="qt">Simplified tax invoice<br>QR code</span></div>
           </div>
-          <div class="flip-face back" dir="rtl" lang="ar">
+          <div class="flip-face back" dir="rtl" lang="ar" aria-hidden="true">
             <div class="receipt-top">
               <div class="r-brand"><img src="khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true"><span class="ar" lang="ar">خيط</span></div>
               <span class="r-tag">فاتورة ضريبية · 1042#</span>
@@ -472,9 +472,9 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="data.js?v=b58c8c84b2"></script>
+<script src="data.js?v=1cc4488e30"></script>
 <script src="render.js?v=44b68a9040"></script>
-<script src="app.js?v=52b2cea0f9"></script>
+<script src="app.js?v=0a14628552"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
