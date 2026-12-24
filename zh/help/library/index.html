@@ -96,20 +96,20 @@
         <ol class="hc-steps">
           <li><span class="t">开始导入</span><p>选择<strong>账本 ▸ 添加模型…</strong>（⇧⌘I），或模型库工具栏中的<strong>导入模型</strong>。你也可以把文件、文件夹或压缩包拖放到模型库中的任何位置。</p></li>
           <li><span class="t">选择要添加的内容，并保留或移动原始文件</span><p>选择文件和文件夹；文件夹会连同所有子文件夹一起搜索，其中的压缩包也会被打开。在<strong>添加模型时</strong>下，<strong>保留我的原始文件</strong>是默认选项。<strong>移入 Khayt 的模型库</strong>会在每个副本校验通过后，把对应的原始文件移到废纸篓。</p></li>
-          <li><span class="t">如果 Khayt 询问，请检查</span><p>当文件可以合并为一个模型，或者 Khayt 不确定时，它会显示<strong>检查导入</strong>。为每一组选择<strong>合并</strong>、<strong>保持分开</strong>或<strong>保留为版本</strong>，可以重命名，然后点按<strong>导入</strong>。在此之前不会添加任何内容。你的选择会针对该文件夹被记住。</p></li>
+          <li><span class="t">如果 Khayt 询问，请检查</span><p>当文件可以合并为一个模型，或者 Khayt 不确定时，它会显示<strong>检查导入</strong>。为每一组选择<strong>合并</strong>、<strong>保持分开</strong>或<strong>保留为版本</strong>，可以重命名，然后点按<strong>导入</strong>。在此之前不会添加任何内容。Khayt 会记住你对该文件夹的选择。</p></li>
         </ol>
         <div class="hc-callout" role="note"><h2 id="move-en">移动会在所有同步位置删除原始文件</h2><p>如果原始文件在 iCloud Drive 或 Dropbox 中，把它们移入 Khayt 的模型库会把它们从同步该文件夹的所有设备上移除。除非你确实想这样做，否则请保留原始文件。</p></div>
         <h2 id="linked-en">改为关联文件夹</h2>
-        <p>对于 NAS、外置硬盘或共享文件夹，请使用设置中“模型库”部分的<strong>关联文件夹…</strong>。其中的模型会出现在模型库中，已测量尺寸并带有预览图，而文件本身原封不动地留在原处：不会拷贝、移动或删除任何内容。<strong>查找新模型</strong>会重新扫描它，<strong>取消关联</strong>会把这些模型从模型库中移除，文件保持不动。</p>
+        <p>对于 NAS、外置硬盘或共享文件夹，请使用设置中“模型库”部分的<strong>关联文件夹…</strong>。其中的模型会出现在模型库中，已测量尺寸并带有预览图，而文件本身原封不动地留在原处：不会复制、移动或删除任何内容。<strong>查找新模型</strong>会重新扫描它，<strong>取消关联</strong>会把这些模型从模型库中移除，文件保持不动。</p>
         <p>关联模型的文件保留在那台 Mac 上。你的其他电脑可以通过 Khayt Cloud 看到该模型，但看不到它的文件。</p>
         <p>在 Windows 和 Linux 上，它是“设置 ▸ <strong>模型库与文件</strong>”中的<strong>就地索引的文件夹</strong>，提供<strong>关联文件夹</strong>、<strong>查找新模型</strong>和<strong>取消关联</strong>。这里同样不会复制、移动或删除任何文件。</p>
         <h2 id="windows-en">在 Windows 和 Linux 上</h2>
         <ol class="hc-steps">
           <li><span class="t">打开模型库</span><p>打开<strong>模型库</strong>标签页。</p></li>
           <li><span class="t">添加文件</span><p>点击<strong>＋ 添加文件</strong>并选择一个或多个文件，或把文件拖放到该标签页上。这个按钮不能添加文件夹（请改为按上文关联）；可以添加 .zip。</p></li>
-          <li><span class="t">回答包含多个文件的 zip 的问题</span><p>Khayt 会询问<strong>是一个打印，还是多个？</strong>：由多个零件组成的一个打印，还是多个独立的打印。</p></li>
+          <li><span class="t">回答包含多个文件的 zip 的问题</span><p>Khayt 会询问<strong>是一个打印，还是多个？</strong>：由多个零件组成的一次打印，还是多次独立的打印。</p></li>
         </ol>
-        <p>Windows 和 Linux 总是拷贝文件，从不移动或删除原始文件。如果某个文件已在模型库中，Khayt 会先添加它，然后询问：<strong>这个文件你已经有了</strong>，并已勾选移除新副本。</p>
+        <p>Windows 和 Linux 总是复制文件，从不移动或删除原始文件。如果某个文件已在模型库中，Khayt 会先添加它，然后询问：<strong>这个文件你已经有了</strong>，并已勾选移除新副本。</p>
         <h2 id="types-en">哪些文件</h2>
         <ul class="hc-list"><li><strong>Mac：</strong>STL、3MF 和 OBJ 会被测量。G-code 会提供打印时间、克数和材料。二进制 G-code、STEP 及其他 CAD 文件以及光固化文件会保存在模型库中，但不带数据。压缩包：zip、rar、7z、tgz 和 gz。</li><li><strong>Windows 和 Linux：</strong>STL、3MF、OBJ 和 G-code，以及 .zip。超过 150 MB 的 STL 会被读取，但没有预览图。超过 1 GB 的 3MF、STL 或 OBJ 会被添加但不会被读取：请自己输入它的打印时间和重量。</li></ul>
         <h2 id="reads-en">Khayt 从每个文件中读取什么</h2>

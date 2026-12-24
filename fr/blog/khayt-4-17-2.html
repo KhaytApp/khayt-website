@@ -117,9 +117,9 @@
       <div class="post-body">
         <h2>Avant la mise à jour : vérifiez ce que vous avez tranché</h2>
         <p>Cela vous concerne si vous utilisez Khayt avec Bambu Studio ou une imprimante Bambu Lab. Toute version antérieure de Khayt 4 pouvait trancher un fichier sans réglages propres, comme un STL, sans les commandes de début et de fin de votre imprimante. <strong>N’imprimez plus ces fichiers.</strong> Supprimez-les de l’imprimante et tranchez le modèle dans Bambu Studio.</p>
-        <p>Vérifiez aussi vos devis. Dans un devis tranché avec Bambu Studio, le temps peut être faux de plusieurs minutes. Depuis la version 4.13.0, le slicer pouvait aussi ne donner aucun poids ; Khayt gardait alors l’ancien poids et indiquait que l’estimation était appliquée. Vérifiez le poids, le temps et le prix de ces devis.</p>
+        <p>Vérifiez aussi vos devis. Dans un devis tranché avec Bambu Studio, le temps peut être erroné de plusieurs minutes. Depuis la version 4.13.0, le slicer pouvait aussi ne donner aucun poids ; Khayt gardait alors l’ancien poids et indiquait que l’estimation était appliquée. Vérifiez le poids, le temps et le prix de ces devis.</p>
         <p>Les projets que vous avez enregistrés dans Bambu Studio même ne sont pas touchés.</p>
-        <p>D’autres imprimantes peuvent aussi être touchées, comme la Snapmaker U1 et la Prusa MK4S, par les réglages d’un autre matériau ou un plateau trop froid. Lisez les problèmes connus ci-dessous avant d’imprimer un fichier tranché par Khayt.</p>
+        <p>D’autres imprimantes peuvent aussi être touchées, comme la Snapmaker U1 et la Prusa MK4S, par des réglages prévus pour un autre matériau ou un plateau trop froid. Lisez les problèmes connus ci-dessous avant d’imprimer un fichier tranché par Khayt.</p>
 
         <h2>Ce qui change dans la 4.17.2</h2>
         <ul>
@@ -131,8 +131,8 @@
         <h2>Problèmes connus jusqu’à la prochaine version</h2>
         <ul>
           <li><strong>Code de démarrage ou limites de vitesse d’un autre fabricant.</strong> Un fichier que Khayt a converti pour une imprimante de la liste de votre slicer peut en contenir. Le code de démarrage est faux pour Voron, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech TX, Orca Arena, MyKlipper et WonderMaker ; les limites de vitesse peuvent aussi être fausses pour d’autres fabricants, comme RatRig. Avant d’imprimer un tel fichier, choisissez à nouveau le profil de votre propre imprimante dans votre slicer, et vérifiez le plateau et le code de démarrage. La même chose peut arriver quand Khayt tranche lui-même pour une telle imprimante, avec <strong>Trancher et imprimer</strong> ou pour un devis. Tranchez ces modèles dans votre slicer.</li>
-          <li><strong>Mauvaises dimensions pour deux imprimantes.</strong> Pour la Kingroon KP3S PRO S1, le fichier converti indique un plateau et une hauteur plus grands que ceux de l’imprimante. Pour la WonderMaker ZR, le coin avant gauche bloqué manque.</li>
-          <li><strong>Réglages d’un autre matériau et plateau trop froid.</strong> Quand Khayt tranche un modèle sans réglages propres, comme un STL, il peut utiliser des réglages PLA alors que la commande ou la tête chargée utilise un autre matériau ; nous l’avons vu sur la Snapmaker U1. Il n’indique pas non plus de plaque d’impression : le plateau peut donc être trop froid, ou pas chauffé du tout avec des réglages PETG, ABS ou ASA. Nous l’avons vu avec les Snapmaker U1, Kobra S1, Sovol SV08, K1 Max, Voron 2.4 et Prusa MK4S ; d’autres peuvent être touchées. Les pièces peuvent se décoller de la plaque. Pour certains fabricants, comme Voron, FlyingBear et Peopoly, le fichier peut aussi contenir les commandes de début et de fin d’un autre fabricant. <strong>Si vous avez un tel fichier, tranchez à nouveau le modèle dans votre slicer avant de l’imprimer,</strong> et tranchez-y vos modèles jusqu’à la prochaine version. Les projets qui ont leurs propres réglages ne sont pas touchés.</li>
+          <li><strong>Mauvaises dimensions pour deux imprimantes.</strong> Pour la Kingroon KP3S PRO S1, le fichier converti indique un plateau et une hauteur plus grands que ceux de l’imprimante. Pour la WonderMaker ZR, la zone interdite du coin avant gauche est absente.</li>
+          <li><strong>Réglages pour un autre matériau et plateau trop froid.</strong> Quand Khayt tranche un modèle sans réglages propres, comme un STL, il peut utiliser des réglages PLA alors que la commande ou la tête chargée utilise un autre matériau ; nous l’avons vu sur la Snapmaker U1. Il n’indique pas non plus de plaque d’impression : le plateau peut donc être trop froid, ou pas chauffé du tout avec des réglages PETG, ABS ou ASA. Nous l’avons vu avec les Snapmaker U1, Kobra S1, Sovol SV08, K1 Max, Voron 2.4 et Prusa MK4S ; d’autres peuvent être touchées. Les pièces peuvent se décoller de la plaque. Pour certains fabricants, comme Voron, FlyingBear et Peopoly, le fichier peut aussi contenir les commandes de début et de fin d’un autre fabricant. <strong>Si vous avez un tel fichier, tranchez à nouveau le modèle dans votre slicer avant de l’imprimer,</strong> et tranchez-y vos modèles jusqu’à la prochaine version. Les projets qui ont leurs propres réglages ne sont pas touchés.</li>
         </ul>
 
         <h2>Sur Mac</h2>
@@ -144,8 +144,8 @@
         </ul>
         <p>La conversion de fichiers sur Mac n’est pas touchée, pas plus que les devis dont le poids manque.</p>
 
-        <h2>L’obtenir</h2>
-        <p>Khayt pour Windows et Linux se met à jour depuis l’app. La version du Microsoft Store suivra plus tard et se met à jour via le Store. Les téléchargements sont dans la <a href="/fr/#download">section de téléchargement</a>. Les notes complètes : <a href="https://github.com/KhaytApp/Khayt/releases/tag/v4.17.2">Khayt 4.17.2</a>.</p>
+        <h2>Télécharger</h2>
+        <p>Khayt pour Windows et Linux se met à jour depuis l’app. La version du Microsoft Store suivra plus tard et se mettra à jour via le Store. Les téléchargements sont dans la <a href="/fr/#download">section de téléchargement</a>. Les notes complètes : <a href="https://github.com/KhaytApp/Khayt/releases/tag/v4.17.2">Khayt 4.17.2</a>.</p>
       </div>
       
     </div>
