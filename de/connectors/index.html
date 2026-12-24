@@ -97,11 +97,11 @@
     <div class="cx-grid cx-2">
       <div class="cx-card">
         <h3>Eine geslicte Platte an Khayt senden</h3>
-        <p>Senden Sie die Platte, die Sie gerade geslict haben, mit Druckzeit und Gramm in den Eingang <strong>Vom Slicer</strong> auf dem Computer Ihrer Werkstatt. Khayt liest beides aus der G-code-Datei selbst. Nichts wird zum Auftrag und kein Druck startet, bis Sie den Eingang öffnen und entscheiden, was daraus wird.</p>
+        <p>Senden Sie die Platte, die Sie gerade geslict haben, mit Druckzeit und Gramm in den Eingang <strong>Vom Slicer</strong> auf dem Computer Ihrer Werkstatt. Khayt liest beides aus der G-Code-Datei selbst. Nichts wird zum Auftrag und kein Druck startet, bis Sie den Eingang öffnen und entscheiden, was daraus wird.</p>
       </div>
       <div class="cx-card">
         <h3>Ihre Warteschlange, in einem Khayt-Tab</h3>
-        <p>Ein Khayt-Tab in Orca listet die offenen Aufträge der Werkstatt: die Auftragsnummer, ihre Stufe, die Maschine und den Namen der Datei, die Sie dafür gesendet haben. Er zeigt auch Ihre Maschinen und ob jede aktiv oder in Wartung ist, den Namen der Werkstatt und wie viele Dateien im Eingang warten. Nie einen Auftragstitel, denn ein Titel kann den Namen eines Kunden enthalten. Nie einen Kunden oder eine Notiz. Wenn Sie in Khayt unter „Verbundene Apps“ die Preise einschalten und diesen Slicer zulassen, zeigt der Tab den Preis, den Khayt für die von Ihnen exportierte Platte berechnet, und deren Kosten und Marge nur, wenn Sie „Preis und Kosten“ wählen. Der Preis wird im Arbeitsspeicher des Tabs gehalten, nie auf der Festplatte. Preise brauchen Khayt für Mac 4.0.0-beta.46 oder neuer, oder Khayt für Windows oder Linux 4.15.0 oder neuer.</p>
+        <p>Ein Khayt-Tab in Orca listet die offenen Aufträge der Werkstatt: die Auftragsnummer, ihren Status, die Maschine und den Namen der Datei, die Sie dafür gesendet haben. Er zeigt auch Ihre Maschinen und ob jede aktiv oder in Wartung ist, den Namen der Werkstatt und wie viele Dateien im Eingang warten. Nie einen Auftragstitel, denn ein Titel kann den Namen eines Kunden enthalten. Nie einen Kunden oder eine Notiz. Wenn Sie in Khayt unter „Verbundene Apps“ die Preise einschalten und diesen Slicer zulassen, zeigt der Tab den Preis, den Khayt für die von Ihnen exportierte Platte berechnet, und deren Kosten und Marge nur, wenn Sie „Preis und Kosten“ wählen. Der Preis bleibt im Arbeitsspeicher des Tabs, nie auf der Festplatte. Preise erfordern Khayt für Mac 4.0.0-beta.46 oder neuer, oder Khayt für Windows oder Linux 4.15.0 oder neuer.</p>
       </div>
     </div>
     </div>
@@ -112,7 +112,7 @@
       <h2 class="cx-h2">Drei Schritte, eine Zahl zum Prüfen</h2>
     </div>
     <ol class="cx-grid cx-3 cx-steps">
-      <li class="cx-card"><h3>In Khayt</h3><p>Öffnen Sie <strong>Verbundene Apps</strong> in der Seitenleiste (auf dem Mac unter „Werkstatt“). Schalten Sie <strong>Dateien von Slicern annehmen</strong> ein und klicken Sie dann auf <strong>Slicer koppeln</strong>. Khayt lauscht zwei Minuten lang.</p></li>
+      <li class="cx-card"><h3>In Khayt</h3><p>Öffnen Sie <strong>Verbundene Apps</strong> in der Seitenleiste (auf dem Mac unter „Werkstatt“). Schalten Sie <strong>Dateien von Slicern annehmen</strong> ein und klicken Sie dann auf <strong>Slicer koppeln</strong>. Khayt wartet zwei Minuten lang auf den Slicer.</p></li>
       <li class="cx-card"><h3>In OrcaSlicer</h3><p>Öffnen Sie den Khayt-Tab in Orca, geben Sie die Adresse ein, die Khayt zeigt, und klicken Sie auf Pair.</p></li>
       <li class="cx-card"><h3>Die Zahl prüfen</h3><p>Beide Bildschirme zeigen dieselbe 6-stellige Zahl. Stimmen die beiden Zahlen überein, lassen Sie den Slicer in Khayt zu. Wenn nicht, lehnen Sie ab.</p></li>
     </ol>
@@ -150,7 +150,7 @@
             <li>Laden Sie die Plugin-Datei (.whl) unten herunter.</li>
             <li>Öffnen Sie in OrcaSlicer <strong>Datei ▸ Plugins</strong>, installieren Sie es mit <strong>Lokales Plugin installieren</strong> und schalten Sie es mit <strong>Aktivieren</strong> ein. Orca fragt einmal, ob das Plugin Threads (Hintergrundaufgaben) erstellen darf: Wählen Sie <strong>Ja</strong>. Das Plugin sendet Dateien und spricht im Hintergrund mit Khayt; wählen Sie also Nein, bleibt es aus, und Orca fragt erneut, wenn Sie es das nächste Mal einschalten.</li>
             <li>Schalten Sie das Senden ein: Öffnen Sie in <strong>Vorbereiten</strong> die Prozesseinstellungen, schalten Sie <strong>Erweiterte Einstellungen</strong> ein, drücken Sie dann unter <strong>Sonstiges</strong> neben <strong>Slicing-Pipeline-Plugin</strong> auf <strong>Plugin hinzufügen</strong> und wählen Sie <strong>Khayt: send to inbox</strong>. Bis Sie das tun, wird nichts gesendet. Exportieren Sie den G-Code, und der Khayt-Tab zeigt den Preis der Werkstatt.</li>
-            <li>Koppeln Sie es mit Khayt: die drei Schritte oben, beginnend mit dem Schalter „Dateien von Slicern annehmen“. Beim ersten Pair fragt Orca einmal, ob es Netzwerkzugriff auf die Adresse Ihres Khayt-Computers erlauben soll. Wählen Sie <strong>Allow</strong>, nicht Full access: Das Plugin braucht nur diese eine Adresse.</li>
+            <li>Koppeln Sie es mit Khayt: die drei Schritte oben, beginnend mit dem Schalter „Dateien von Slicern annehmen“. Beim ersten Koppeln fragt Orca einmal, ob es Netzwerkzugriff auf die Adresse Ihres Khayt-Computers erlauben soll. Wählen Sie <strong>Allow</strong>, nicht Full access: Das Plugin braucht nur diese eine Adresse.</li>
         </ol>
         <p class="cx-p">Der Khayt-Tab ist auf Englisch oder Arabisch, je nach Sprache Ihres Computers. Die Sprachliste von OrcaSlicer selbst enthält kein Arabisch, daher folgt der Tab ihr nicht.</p>
         <!-- DOWNLOAD:en:START -->
@@ -159,13 +159,13 @@
           <p class="cx-get-k">Datei: <bdi dir="ltr">khayt_orca-0.2.3-py3-none-any.whl</bdi></p>
           <p class="cx-get-k">Erfordert: OrcaSlicer 2.5.1 oder neuer; Khayt für Mac 4.0.0-beta.44 oder neuer; Khayt für Windows oder Linux 4.13.0 oder neuer.</p>
           <div class="cx-sha"><span class="cx-sha-k">SHA-256, aus der Liste, die Khayt signiert</span><code dir="ltr"><span>4d07e19f</span><span>1757885a</span><span>e3c9f100</span><span>9c659cf5</span><span>c4084826</span><span>b87c9662</span><span>101c8337</span><span>391ea060</span></code></div>
-          <p class="cx-get-k">OrcaSlicer prüft die Datei eines Plugins nicht selbst. Um Ihre zu prüfen, vergleichen Sie diese Zahl mit dem SHA-256 der heruntergeladenen Datei.</p>
+          <p class="cx-get-k">OrcaSlicer prüft die Datei eines Plugins nicht selbst. Um Ihre Datei zu prüfen, vergleichen Sie diese Zahl mit dem SHA-256 der heruntergeladenen Datei.</p>
         </div>
         <!-- DOWNLOAD:en:END -->
       </div>
       <div class="cx-never">
         <span class="eyebrow">Was den Slicer nie erreicht</span>
-        <p class="cx-never-t">Sein Schlüssel öffnet die eigenen Routen des Slicers und sonst nichts.</p>
+        <p class="cx-never-t">Der Schlüssel des Plugins öffnet die eigenen Routen des Slicers und sonst nichts.</p>
         <ul>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Kunden: Namen, Telefonnummern, E-Mail-Adressen, Anschriften</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Auftragstitel, Auftragspreise und -kosten sowie Notizen</span></li>

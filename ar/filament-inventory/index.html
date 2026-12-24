@@ -6,9 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>تتبّع مخزون الخيط لورش الطباعة ثلاثية الأبعاد — خيط</title>
+<title>تتبّع مخزون خيط الطباعة لورش الطباعة ثلاثية الأبعاد — خيط</title>
 <meta name="description" content="تتبّع كل بكرة خيط بوزنها. يخصم خيط الغرامات حين تكتمل الطلبات، ويجمع البكرات التي توشك على النفاد، ويستورد من Spoolman أو CSV. مجاناً.">
-<meta property="og:title" content="تتبّع مخزون الخيط لورش الطباعة ثلاثية الأبعاد — خيط">
+<meta property="og:title" content="تتبّع مخزون خيط الطباعة لورش الطباعة ثلاثية الأبعاد — خيط">
 <meta property="og:description" content="تتبّع كل بكرة خيط بوزنها. يخصم خيط الغرامات حين تكتمل الطلبات، ويجمع البكرات التي توشك على النفاد، ويستورد من Spoolman أو CSV. مجاناً.">
 <meta property="og:image" content="https://khaytapp.com/og-image-ar.png">
 <meta property="og:image:width" content="1200">
@@ -68,9 +68,9 @@
 
 <section class="hc-head">
   <div class="wrap">
-    <span class="eyebrow">مخزون الخيط</span>
+    <span class="eyebrow">مخزون خيط الطباعة</span>
     <h1>مخزون خيط يواكب طابعاتك</h1>
-    <p class="lede">يحفظ خيط وزناً لكل بكرة ويخصم الخيط حين يكتمل الطلب، فتعرف ما لديك قبل أن تَعِد بلون.</p>
+    <p class="lede">يتتبّع خيط وزن كل بكرة ويخصم الخيط حين يكتمل الطلب، فتعرف ما لديك قبل أن تَعِد عميلاً بلون.</p>
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../ar/#download">نزّل خيط مجاناً</a> <a class="btn btn-ghost btn-lg" href="../../ar/help/spools/">كيف يعمل تتبّع البكرات</a></p>
     <div class="hc-applies"><span class="k">يعمل على</span><span class="meta-chip"><span class="dot"></span><span>ماك</span></span><span class="meta-chip"><span class="dot"></span><span>ويندوز ولينكس</span></span><span class="meta-chip"><span class="dot"></span><span>آيفون</span></span></div>
     <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/inventory-ar-640w.webp 640w, ../../screenshots/mac/inventory-ar-1080w.webp 1080w, ../../screenshots/mac/inventory-ar-1600w.webp 1600w, ../../screenshots/mac/inventory-ar.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/inventory-ar.png" width="2160" height="1319" alt="مخزون خيط على ماك: البكرات بمادتها ولونها والوزن المتبقي" fetchpriority="high"></picture></figure>
@@ -81,8 +81,8 @@
   <div class="wrap">
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">يُخصم الخيط حين تكتمل الطلبات</h2>
-        <p>حين يكتمل الطلب، يخصم خيط غرامات كل جزء، والدعامات معها، من البكرة المختارة لذلك الجزء. وإن أدخلت الخيط المستخدم فعلاً خصمه بدلاً منها. والطابعات التي تعمل بـ Moonraker أو Duet تُبلغ عن الغرامات التي استخدمتها، فيملؤها خيط.</p>
-        <ul class="hc-list"><li>إن نفدت البكرة، يُخصم الباقي من بكرات أخرى من المادة نفسها.</li><li>إعادة طلب مكتمل إلى الخلف يمكن أن تُرجع الغرامات.</li><li>الطباعة الفاشلة المسجّلة هدراً يمكن أن تخصم غراماتها من البكرة.</li></ul>
+        <p>حين يكتمل الطلب، يخصم خيط غرامات كل جزء، شاملةً الدعامات، من البكرة المختارة لذلك الجزء. وإن أدخلت الخيط المستخدم فعلاً خصمه بدلاً من ذلك. والطابعات التي تعمل بـ Moonraker أو Duet تُبلغ عن الغرامات التي استخدمتها، فيملؤها خيط.</p>
+        <ul class="hc-list"><li>إن نفدت البكرة، يُخصم الباقي من بكرات أخرى من المادة نفسها.</li><li>إرجاع طلب مكتمل إلى مرحلة سابقة يمكن أن يُرجع الغرامات.</li><li>الطباعة الفاشلة المسجّلة هدراً يمكن أن تخصم غراماتها من البكرة.</li></ul>
         <h2 id="s2">اعرف ما يوشك على النفاد</h2>
         <p>حدّد للبكرة حدّاً لإعادة الطلب، أو اعتمد حدّ المخزون المنخفض للورشة، وهو 200 غ ما لم تغيّره. وتُعرض البكرات التي تحت حدّها معاً.</p>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/spools-low-stock-ar.webp" alt="المخزون مع تنبيه المخزون المنخفض" width="1440" height="940" loading="lazy" decoding="async"></figure>
@@ -90,7 +90,7 @@
         <ul class="hc-list"><li>من Spoolman: ينسخ خيط بكراتك دفعة واحدة، ويُقرأ Spoolman فقط ولا يُغيَّر أبداً.</li><li>من جدول بيانات: احفظه ملفَّ CSV واستورد بكراتك. عمود المادة وحده مطلوب.</li><li>يدوياً، على ماك أو ويندوز أو لينكس أو الآيفون. وعلى الآيفون تستطيع أيضاً مسح باركود أو ملصق.</li></ul>
         <p class="hc-more"><a href="../../ar/help/spoolman/">الاستيراد من Spoolman <span aria-hidden="true">←</span></a> &nbsp; <a href="../../ar/help/csv/">الاستيراد من ملف CSV <span aria-hidden="true">←</span></a></p>
         <h2 id="s4">الملصقات وبطاقات NFC ورؤوس الطابعة</h2>
-        <ul class="hc-list"><li>اطبع ملصق QR للبكرة، ويمسحه الآيفون ليفتح البكرة.</li><li>يستطيع الآيفون كتابة البكرة على بطاقة NFC.</li><li>اربط البكرة برأس في الآلة، والبكرة في رأس واحد في كل مرة. وفي Snapmaker U1 يقرأ خيط بطاقة RFID في البكرة.</li></ul>
+        <ul class="hc-list"><li>اطبع ملصق QR للبكرة، ويمسحه الآيفون ليفتح البكرة.</li><li>يستطيع الآيفون كتابة البكرة على بطاقة NFC.</li><li>اربط البكرة برأس في الآلة، والبكرة في رأس واحد فقط في الوقت نفسه. وفي Snapmaker U1 يقرأ خيط بطاقة RFID في البكرة.</li></ul>
         <h2 id="s5">جزء من الورشة كلها</h2>
         <p>البكرات جزء من خيط، تطبيق مجاني يدير ورشة الطباعة ثلاثية الأبعاد: عروض الأسعار، والطلبات، والفواتير والمدفوعات، على ماك وآيفون، أو ويندوز ولينكس. تُحفظ ورشتك في ملف على جهازك، ولا يحتاج خيط إلى حساب.</p>
         <p class="hc-more"><a href="../../ar/3d-print-shop-software/">كل ما يفعله خيط لورشة الطباعة <span aria-hidden="true">←</span></a></p>
@@ -122,7 +122,7 @@
           <a href="../../ar/cloud/">سحابة خيط</a>
           <a href="../../ar/blog/">المدوّنة</a>
           <a href="../../ar/connectors/" data-i18n="foot.orca">إضافة OrcaSlicer</a>
-          <a href="../../ar/filament-inventory/" data-i18n="foot.inv">مخزون الخيط</a>
+          <a href="../../ar/filament-inventory/" data-i18n="foot.inv">مخزون خيط الطباعة</a>
           <a href="../../ar/3d-print-shop-software/" data-i18n="foot.soft">برنامج لورش الطباعة ثلاثية الأبعاد</a>
           <a href="../../ar/3d-print-pricing/" data-i18n="foot.price">التسعير وعروض الأسعار</a>
           <a href="../../ar/3d-print-vat-invoices/" data-i18n="foot.vat">الفواتير الضريبية</a>
