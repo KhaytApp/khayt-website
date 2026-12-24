@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=9092fb2314">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 </head>
 <body class="page">
 
@@ -118,10 +118,10 @@
 
       <h2 id="accept-files-en">不使用插件发送文件</h2>
       <p>能够上传到 OctoPrint 打印主机的切片软件，无需插件也能发送到同一个收件箱。它只发送文件：不显示队列。开启<strong>接收来自切片软件的文件</strong>后，Khayt 会显示这台电脑的地址和一个 OctoPrint 密钥：也就是你为切片软件添加 OctoPrint 主机时，它要求填写的两项内容。</p>
-      <p>Khayt 只接受已切片的文件（G-code、二进制 G-code 以及已切片的 .gcode.3mf 打印盘），每个最大 1 GB，并且它绝不会开始打印，即使切片软件在上传后要求打印也一样。</p>
+      <p>Khayt 只接受已切片的文件（G-code、二进制 G-code 以及已切片的 .gcode.3mf 打印板），每个最大 1 GB，并且它绝不会开始打印，即使切片软件在上传后要求打印也一样。</p>
 
       <h2>已配对的切片软件能看到和不能看到什么</h2>
-      <p>它可以把切片发送到“来自切片软件”收件箱，并查看作业队列：只有作业编号、阶段和机器，绝不包括标题或客户。除作业外，它还能看到你的机器以及每台是在运行还是在维护中、工作室名称，以及收件箱中有多少文件在等待。它永远无法读取你的账本、客户、作业价格或设置，也永远看不到你的局域网 PIN。如果你在已连接的应用中开启价格并允许这个切片软件，它还会得到 Khayt 为你导出的打印盘算出的价格；只有当你选择“价格和成本”时，它才会得到该打印盘的成本和利润率。它的密钥只能打开切片软件自己的路由，别的什么都打不开。Khayt 把这个密钥保存在这台电脑上，存放在系统的受保护存储中（在 Mac 上是钥匙串），而不是你的账本中。</p>
+      <p>它可以把切片发送到“来自切片软件”收件箱，并查看作业队列：只有作业编号、阶段和机器，绝不包括标题或客户。除作业外，它还能看到你的机器以及每台是在运行还是在维护中、工作室名称，以及收件箱中有多少文件在等待。它永远无法读取你的账本、客户、作业价格或设置，也永远看不到你的局域网 PIN。如果你在已连接的应用中开启价格并允许这个切片软件，它还会得到 Khayt 为你导出的打印板算出的价格；只有当你选择“价格和成本”时，它才会得到该打印板的成本和利润率。它的密钥只能访问切片软件自己的接口，别的什么都访问不了。Khayt 把这个密钥保存在这台电脑上，存放在系统的受保护存储中（在 Mac 上是钥匙串），而不是你的账本中。</p>
 
       <h2>“来自切片软件”收件箱</h2>
       <p>切片软件发送的内容会在“已连接的应用”界面的“来自切片软件”收件箱中等待，附带切片软件自己的重量和打印时间、发送它的是哪个切片软件，以及切片软件请求的是什么（报价、作业还是打印）。对每个文件，你可以选择：</p>
@@ -203,7 +203,6 @@
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">赞助</a>
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">真正的金属 3D 打印</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
-          <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">许可证</a>
           <a href="/zh/privacy/" data-i18n="foot.privacy">隐私</a>
           <a href="/zh/terms/" data-i18n="foot.terms">条款</a>

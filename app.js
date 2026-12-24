@@ -55,20 +55,11 @@
     'fq.h2': { en: 'Questions, answered.', ar: 'أسئلة وأجوبة.' },
     'fq.more': { en: 'More in the Help centre', ar: 'المزيد في مركز المساعدة' },
     'soon.badge': { en: 'Coming soon', ar: 'قريبًا' },
-    'soon.mac': { en: 'Coming soon on Mac', ar: 'قريبًا على ماك' },
     'soon.eyebrow': { en: 'What’s coming', ar: 'ما القادم' },
     'soon.h2': { en: 'Being built now.', ar: 'قيد البناء الآن.' },
     'soon.lede': { en: 'Written, and on its way to a release. No dates: each item stays here until it ships, then it moves into the app and off this list.', ar: 'مكتوبة وفي طريقها إلى إصدار. بلا مواعيد: يبقى كل بند هنا حتى يصدر، ثم ينتقل إلى التطبيق ويخرج من هذه القائمة.' },
-    'soon.c1.t': { en: 'Watch a printer’s camera from anywhere', ar: 'شاهد كاميرا الطابعة من أي مكان' },
-    'soon.c1.d': { en: 'From your iPhone, through Khayt Cloud, not only on the shop’s Wi-Fi.', ar: 'من الآيفون عبر سحابة خيط، لا على شبكة الورشة فقط.' },
-    'soon.c2.t': { en: 'Purchase orders on the iPhone', ar: 'أوامر الشراء على الآيفون' },
-    'soon.c2.d': { en: 'Draft a purchase order from the phone and mark it received, on the shop’s Wi-Fi. Works now with the latest Khayt for Windows and Linux.', ar: 'أنشئ أمر شراء من الهاتف وسجّل استلامه، على شبكة الورشة. يعمل الآن مع أحدث إصدار من خيط لويندوز ولينكس.' },
-    'soon.c3.t': { en: 'Invoice numbers for jobs made on a phone', ar: 'أرقام الفواتير لطلبات الهاتف' },
-    'soon.c3.d': { en: 'A job started on the phone gets its invoice number when it reaches the shop’s computer. Works now with the latest Khayt for Windows and Linux.', ar: 'الطلب الذي يبدأ على الهاتف يأخذ رقم فاتورته حين يصل إلى حاسوب الورشة. يعمل الآن مع أحدث إصدار من خيط لويندوز ولينكس.' },
-    'soon.c4.t': { en: 'Send to printer from the iPhone', ar: 'أرسل إلى الطابعة من الآيفون' },
-    'soon.c4.d': { en: 'Start a sliced job on one of your printers from the phone.', ar: 'ابدأ طباعة ملف جاهز للطباعة على إحدى طابعاتك من الهاتف.' },
     'soon.c5.t': { en: 'Khayt Store', ar: 'متجر خيط' },
-    'soon.c5.d': { en: 'Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.', ar: 'متجرك الإلكتروني الخاص، متصل بخيط: منتجاتك، وطلبات تصل إلى خيط طلباتٍ للورشة، والدفع عبر مزوّد الدفع الخاص بك، ومساعد ذكاء اصطناعي اختياري يستخدم حسابك الخاص.' },
+    'soon.c5.d': { en: 'Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.', ar: 'متجرك الإلكتروني الخاص، متصل بخيط: منتجاتك، وطلبات العملاء تدخل قائمة طلبات الورشة في خيط، والدفع عبر مزوّد الدفع الخاص بك، ومساعد ذكاء اصطناعي اختياري يستخدم حسابك الخاص.' },
     'fq.q1': { en: 'Is Khayt free?', ar: 'هل خيط مجاني؟' },
     'fq.a1': { en: 'Yes. The apps are free to use, with no account. Khayt Cloud is optional, and its plans are on the Khayt Cloud page.', ar: 'نعم. التطبيقات مجانية، بلا حساب. وسحابة خيط اختيارية، وخططها في صفحة سحابة خيط.' },
     'fq.q2': { en: 'Where does my shop’s data live?', ar: 'أين تُحفظ بيانات ورشتي؟' },
@@ -158,26 +149,23 @@
     'ban.tag':{ en: 'Kickstarter project', ar: 'مشروع على Kickstarter',
       de: 'Kickstarter-Projekt', es: 'Proyecto de Kickstarter', fr: 'Projet Kickstarter', ja: 'Kickstarterプロジェクト',
       'pt-br': 'Projeto do Kickstarter', tr: 'Kickstarter projesi', zh: 'Kickstarter 项目' },
-    'ban.newtab':{ en: '(opens in a new tab)', ar: '(يُفتح في نافذة جديدة)' },
+    'ban.newtab':{ en: '(opens in a new tab)', ar: '(يُفتح في علامة تبويب جديدة)' },
     'ban.disc':{ en: 'We may earn a reward if you use these links.', ar: 'قد نحصل على مكافأة إن استخدمت هذه الروابط.' },
     'ban.choose':{ en: 'Choose a slide', ar: 'اختر شريحة' },
-    'ban.s1':{ en: '1 of 3', ar: '1 من 3' },
-    'ban.s2':{ en: '2 of 3', ar: '2 من 3' },
-    'ban.s3':{ en: '3 of 3', ar: '3 من 3' },
+    'ban.s1':{ en: '1 of 2', ar: '1 من 2' },
+    'ban.s2':{ en: '2 of 2', ar: '2 من 2' },
     'ban.go1':{ en: 'Show slide 1', ar: 'اعرض الشريحة 1' },
     'ban.go2':{ en: 'Show slide 2', ar: 'اعرض الشريحة 2' },
-    'ban.go3':{ en: 'Show slide 3', ar: 'اعرض الشريحة 3' },
     'ban.pause':{ en: 'Pause the slides', ar: 'أوقف تبديل الشرائح' },
     'ban.play':{ en: 'Play the slides', ar: 'شغّل تبديل الشرائح' },
-    'ban.status':{ en: 'Slide {n} of 3', ar: 'الشريحة {n} من 3' },
+    'ban.status':{ en: 'Slide {n} of 2', ar: 'الشريحة {n} من 2' },
     'ban.cta':{ en: 'See it on Kickstarter', ar: 'شاهده على Kickstarter' },
     'ban.arrow':{ en: '→', ar: '←' },
     'ty.tag':   { en: 'Beta thank-you', ar: 'شكرًا لمختبري خيط' },
-    'ty.text':  { en: 'The top 5 helpers get Khayt Cloud Creator for life.', ar: 'يحصل أكثر 5 مساعدين على باقة المبدع في سحابة خيط مدى الحياة.' },
+    'ty.text':  { en: 'The top 5 helpers get Khayt Cloud Creator for life.', ar: 'يحصل أفضل 5 مساعدين على خطة المبدع في سحابة خيط مدى الحياة.' },
     'ty.cta':   { en: 'Send a report', ar: 'أرسل بلاغًا' },
     'ban.d_sp':{ en: 'Metal 3D printing on your desktop — prints real stainless-steel parts.', ar: 'طباعة ثلاثية الأبعاد بالمعدن على مكتبك، تطبع قطعًا حقيقية من الفولاذ المقاوم للصدأ.' },
     'ban.d_rv':{ en: 'Standalone 3D scanner — scan without a computer.', ar: 'ماسح ضوئي ثلاثي الأبعاد مستقل، يمسح دون حاجة إلى حاسوب.' },
-    'ban.d_ax':{ en: 'Multi-colour 3D printer with 8 independent tool heads.', ar: 'طابعة ثلاثية الأبعاد متعددة الألوان بثمانية رؤوس طباعة مستقلة.' },
     'faq.eyebrow':{ en: 'Questions', ar: 'أسئلة' },
     'stat.free': { en: 'Free to use', ar: 'مجاني للاستخدام' },
     'stat.langs':{ en: 'Languages', ar: 'لغات' },
@@ -187,7 +175,7 @@
     'mn.badge':  { en: 'Beta', ar: 'تجريبي' },
     'mn.h':      { en: 'Khayt for macOS, rebuilt native', ar: 'تطبيق خيط لماك، مُعاد بناؤه أصليًا' },
     'mn.p':      { en: 'Not Electron in a Mac costume — a real Mac app: native windows, the menu bar, Quick Look, Shortcuts, desktop widgets for what is printing and what is next, and ⌘K to jump to any job, customer or model. It runs the same tax, pricing and estimator rules as the desktop app, and shared tests check that it agrees with them, so it reads the same book and gets the same answers.',
-                   ar: 'ليس إلكترون بثوب ماك — تطبيق ماك حقيقي: نوافذ أصلية، وشريط القوائم، والعرض السريع، والاختصارات، وأدوات سطح المكتب لما يُطبع الآن وما يليه، و⌘K للانتقال إلى أي طلب أو عميل أو نموذج. يشغّل قواعد الضريبة والتسعير والتقدير نفسها الموجودة في تطبيق سطح المكتب، وتتحقّق اختبارات مشتركة من أنه يوافقها، فيقرأ الدفتر نفسه ويعطي الإجابات نفسها.' },
+                   ar: 'ليس إلكترون بثوب ماك — تطبيق ماك حقيقي: نوافذ أصلية، وشريط القوائم، والعرض السريع، والاختصارات، وأدوات سطح المكتب لما يُطبع الآن وما يليه، و⁦⌘K⁩ للانتقال إلى أي طلب أو عميل أو نموذج. يشغّل قواعد الضريبة والتسعير والتقدير نفسها الموجودة في تطبيق سطح المكتب، وتتحقّق اختبارات مشتركة من أنه يوافقها، فيقرأ الدفتر نفسه ويعطي الإجابات نفسها.' },
     'mn.warn':   { en: 'It is a beta, and it is now Khayt on the Mac. It opens the same book on disk as the desktop app, so there is nothing to move or export. The desktop app’s last macOS build keeps working but gets no further updates on macOS.',
                    ar: 'إنه إصدار تجريبي، وهو الآن تطبيق خيط على ماك. يفتح الدفتر نفسه على القرص الذي يفتحه تطبيق سطح المكتب، فلا شيء تنقله أو تصدّره. آخر نسخة من تطبيق سطح المكتب لماك تبقى تعمل، لكنها لن تتلقى تحديثات أخرى على ماك.' },
     'mn.dl':     { en: 'Download for Apple silicon', ar: 'حمّل لمعالجات آبل' },
@@ -199,7 +187,7 @@
 
     'ip.badge': { en: 'Beta', ar: 'تجريبي' },
     'ip.h':      { en: 'Khayt for iPhone', ar: 'تطبيق خيط للآيفون' },
-    'ip.p':      { en: 'The shop in your pocket: orders, inventory, machines and customers, paired with your Mac or PC over the shop’s Wi-Fi, or through Khayt Cloud when you are away. Prints show as Live Activities on the Lock Screen and in the Dynamic Island, and keep updating even with the app closed, with the Mac app’s iPhone progress option turned on. Record a payment at the counter, price a model from your print library and send the customer the price, send the customer a WhatsApp update with a photo of the finished part, scan a spool or job label to open it, read and write NFC spool tags, look up a new product by its barcode, and watch a printer’s camera. Siri, Shortcuts and Control Center actions, a Focus filter for shop alerts, and side-by-side views on iPhone Duo.', ar: 'الورشة في جيبك: الطلبات والمخزون والطابعات والعملاء، مقترنة بجهاز ماك أو الحاسوب عبر شبكة الورشة، أو عبر سحابة خيط حين تكون بعيداً. تظهر الطباعة كأنشطة حيّة على شاشة القفل وفي الجزيرة الديناميكية، وتبقى تتحدّث حتى والتطبيق مغلق، عند تشغيل خيار تقدّم الطباعة على آيفون في تطبيق ماك. سجّل دفعة عند الكاونتر، وسعّر نموذجاً من مكتبة الطباعة وأرسل السعر للعميل، وأرسل للعميل تحديثاً عبر واتساب مع صورة القطعة المنتهية، وامسح ملصق بكرة أو طلب لفتحه، واقرأ واكتب بطاقات NFC على البكرات، وابحث عن منتج جديد برمزه الشريطي، وشاهد كاميرا الطابعة. أوامر Siri والاختصارات ومركز التحكم، ومرشّح تركيز لتنبيهات الورشة، وعرض جنباً إلى جنب على iPhone Duo.' },
+    'ip.p':      { en: 'The shop in your pocket: orders, inventory, machines and customers, paired with your Mac or PC over the shop’s Wi-Fi, or through Khayt Cloud when you are away. Prints show as Live Activities on the Lock Screen and in the Dynamic Island, and keep updating even with the app closed, with the Mac app’s iPhone progress option turned on. Record a payment at the counter, price a model from your print library and send the customer the price, send the customer a WhatsApp update with a photo of the finished part, scan a spool or job label to open it, read and write NFC spool tags, look up a new product by its barcode, draft a purchase order and mark it received, send a job’s sliced file to a printer, and watch a printer’s camera, away from the shop too. Siri, Shortcuts and Control Center actions, a Focus filter for shop alerts, and side-by-side views on iPhone Duo.', ar: 'الورشة في جيبك: الطلبات والمخزون والطابعات والعملاء، مقترنة بجهاز ماك أو الحاسوب عبر شبكة الورشة، أو عبر سحابة خيط حين تكون بعيداً. تظهر الطباعة كأنشطة حيّة على شاشة القفل وفي الجزيرة الديناميكية، وتبقى محدَّثة حتى والتطبيق مغلق، عند تشغيل خيار تقدّم الطباعة على آيفون في تطبيق ماك. سجّل دفعة عند الكاونتر، وسعّر نموذجاً من مكتبة الطباعة وأرسل السعر للعميل، وأرسل للعميل تحديثاً عبر واتساب مع صورة القطعة المنتهية، وامسح ملصق بكرة أو طلب لفتحه، واقرأ واكتب بطاقات NFC على البكرات، وابحث عن منتج جديد برمزه الشريطي، وأنشئ أمر شراء وسجّل استلامه، وأرسل ملف الطلب المقطّع إلى الطابعة، وشاهد كاميرا الطابعة حتى وأنت بعيد عن الورشة. أوامر Siri والاختصارات ومركز التحكم، ومرشّح تركيز لتنبيهات الورشة، وعرض جنباً إلى جنب على iPhone Duo.' },
     'ip.warn':  { en: 'It is a beta, and it installs only through TestFlight — Apple’s app for trying an app before it is released. It is not on the App Store yet.', ar: 'إنه إصدار تجريبي، ولا يُثبَّت إلا عبر TestFlight — تطبيق Apple لتجربة التطبيقات قبل إصدارها. وليس على App Store بعد.' },
     'ip.tf':     { en: 'Requires TestFlight', ar: 'يتطلّب TestFlight' },
     'ip.join':   { en: 'Join the beta on TestFlight', ar: 'انضمّ إلى النسخة التجريبية عبر TestFlight' },
@@ -223,7 +211,7 @@
     'ext.safari':   { en: 'Safari: it comes with the Khayt Mac app. Switch it on in Safari › Settings › Extensions.', ar: 'Safari: تأتي مع تطبيق خيط لماك. فعّلها من Safari ‹ الإعدادات ‹ الإضافات.' },
     'ext.priv':     { en: 'What the extension reads', ar: 'ما تقرؤه الإضافة' },
 
-    'ip.shot.home': { en: 'Shop Pulse on iPhone: the queue, money owed, the pipeline and what needs attention', ar: 'نبض الورشة على الآيفون: قائمة الانتظار والمستحقات وسير العمل وما يحتاج إلى انتباه' },
+    'ip.shot.home': { en: 'Shop Pulse on iPhone: the queue, money owed, the pipeline and what needs attention', ar: 'نبض الورشة على الآيفون: الطابور والمستحقات وسير العمل وما يحتاج إلى انتباه' },
     'ip.shot.order': { en: 'An order on iPhone, with its print progress and the stage to move it to', ar: 'طلب على الآيفون، مع تقدّم طباعته والمرحلة التالية' },
     'ip.shot.inventory': { en: 'Inventory on iPhone: spools with the grams left on each', ar: 'المخزون على الآيفون: البكرات والغرامات المتبقية في كلٍّ منها' },
     'ip.shot.lock': { en: 'A print on the iPhone Lock Screen: the printer, the file, the time left, when it ends and how far along it is', ar: 'طباعة على شاشة قفل الآيفون: الطابعة والملف والوقت المتبقي وموعد الانتهاء ومقدار ما أُنجز' },
@@ -290,7 +278,7 @@
     'dl.exe':    { en: 'Installer (.exe)', ar: 'المثبّت (.exe)' },
     'dl.portable':{ en: 'Portable (.exe)', ar: 'نسخة محمولة (.exe)' },
     'dl.store':  { en: 'Microsoft Store', ar: 'متجر Microsoft' },
-    'dl.store.b':{ en: 'Updates through the Store', ar: 'يتحدّث عبر المتجر' },
+    'dl.store.b':{ en: 'Updates through the Store', ar: 'يُحدَّث عبر المتجر' },
     'dl.portable_where': { en: 'x64 · on the releases page', ar: 'x64 · في صفحة الإصدارات' },
     'dl.deb':    { en: 'Debian / Ubuntu (.deb)', ar: 'دبيان / أوبنتو (.deb)' },
     'dl.latest': { en: 'latest', ar: 'الأحدث' },
@@ -346,7 +334,7 @@
     { v: '3.0.0', date: '2026-07-04', beta: false, d: { en: 'Khayt 3.0 stable — optional E2E-encrypted cloud: sync, teams, storefront, portal & AI assistant', ar: 'خيط 3.0 مستقر — سحابة اختيارية مشفّرة: مزامنة، فِرق، متجر، بوابة ومساعد ذكي' } },
     { v: '2.3.3', date: '2026-06-11', beta: false, d: { en: 'LAN tunnel & customer-portal hardening', ar: 'تحسين نفق الشبكة وبوابة العملاء' } },
     { v: '2.3.0', date: '2026-06-04', beta: false, d: { en: 'Security & stability release — LAN order tracking tokens', ar: 'إصدار أمان واستقرار — رموز تتبّع الطلبات' } },
-    { v: '2.2.0', date: '2026-05-30', beta: false, d: { en: 'Gift cards, signed e-invoicing, LAN quote approval', ar: 'بطاقات هدايا، فواتير إلكترونية موقّعة، اعتماد العروض' } },
+    { v: '2.2.0', date: '2026-05-30', beta: false, d: { en: 'Gift cards, tax invoices with a QR code, LAN quote approval', ar: 'بطاقات هدايا، فواتير ضريبية برمز QR، اعتماد العروض' } },
     { v: '2.1.0', date: '2026-05-30', beta: false, d: { en: 'Modular renderer, store validation, expanded tests', ar: 'بنية معيارية، التحقق من البيانات، اختبارات موسّعة' } }
   ];
 
@@ -894,7 +882,7 @@
 
   // TEMPORARY referral banner (Turki, Dec 11; #refBanner in index.html; Figma 99:828). Delete
   // with it. CSS scroll-snap does the moving; this only turns it about every
-  // 6 s, wires the dots and the pause button, and says "Slide n of 3" when the
+  // 6 s, wires the dots and the pause button, and says "Slide n of 2" when the
   // visitor changes slide (never for the automatic turns, which would chatter).
   // It stops while the pointer is over it or focus is in it, and never turns by
   // itself for someone who asked for reduced motion.

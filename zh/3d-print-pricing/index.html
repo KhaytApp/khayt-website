@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="../../styles.css?v=9092fb2314">
+<link rel="stylesheet" href="../../styles.css?v=68935e566d">
 </head>
 <body class="page" dir="ltr">
 
@@ -51,8 +51,8 @@
       <a href="../../zh/#features" data-i18n="nav.features">功能</a>
       <a href="../../zh/#platforms" data-i18n="nav.platforms">平台</a>
       <a href="../../zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
-      <details class="nav-menu"><summary data-i18n="nav.help">帮助</summary><div class="nav-menu-list"><a href="../../help/" data-i18n="nav.center">帮助中心</a><a href="../../zh/beta-thanks/" data-i18n="nav.thanks">测试版致谢</a></div></details>
-      <a href="../../blog/" data-i18n="nav.blog">博客</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">帮助</summary><div class="nav-menu-list"><a href="../../zh/help/" data-i18n="nav.center">帮助中心</a><a href="../../zh/beta-thanks/" data-i18n="nav.thanks">测试版致谢</a></div></details>
+      <a href="../../zh/blog/" data-i18n="nav.blog">博客</a>
       <a href="../../zh/#download" data-i18n="nav.download">下载</a>
     </nav>
     <div class="nav-right">
@@ -71,7 +71,7 @@
     <span class="eyebrow">定价与报价</span>
     <h1>按你的实际成本为每次 3D 打印定价</h1>
     <p class="lede">一个零件的成本不只是耗材。Khayt 会加上打印机的损耗、电费和你的时间，再计入失败的打印，价格以客户可以批准的报价发出。</p>
-    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../zh/#download">免费下载 Khayt</a> <a class="btn btn-ghost btn-lg" href="../../help/cost/">打印机的使用如何变成你的成本</a></p>
+    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../zh/#download">免费下载 Khayt</a> <a class="btn btn-ghost btn-lg" href="../../zh/help/cost/">打印机的使用如何变成你的成本</a></p>
     <div class="hc-applies"><span class="k">支持</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows 和 Linux</span></span></div>
     <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/calculator-en-640w.webp 640w, ../../screenshots/mac/calculator-en-1080w.webp 1080w, ../../screenshots/mac/calculator-en-1600w.webp 1600w, ../../screenshots/mac/calculator-en.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/calculator-en.png" width="2160" height="1319" alt="Mac 上 Khayt 的计算器：零件的重量和打印时间，以及要收取的价格" fetchpriority="high"></picture></figure>
   </div>
@@ -81,20 +81,20 @@
   <div class="wrap">
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">打印成本包括什么</h2>
-        <p>在 Windows 和 Linux 上，拖入 STL、3MF 或 g-code，Khayt 会进行估算，或用 OrcaSlicer、Bambu Studio 或 Snapmaker Orca 切片，得出精确的报价。在 Mac 上，从模型库中选择一个模型，Khayt 会使用它的切片数据，或按形状估算。</p>
-        <ul class="hc-list"><li>耗材：零件用掉的克数，按线轴的价格计算。</li><li>损耗：打印小时 × 打印机每小时的损耗费率。</li><li>电费：打印小时 × 打印机功率 × 你的每 kWh 电价。</li><li>人工：每个明细行一次准备，加上每件的后处理，× 你的人工费率。</li><li>附加：其他材料、包装和耗材。</li><li>失败：总价按你的失败缓冲上调。</li></ul>
+        <p>在 Windows 和 Linux 上，拖入 STL、3MF 或 g-code，Khayt 会进行估算，或用你自己的切片软件（如 OrcaSlicer、Snapmaker Orca 或 PrusaSlicer）切片，得出精确的报价。在 Mac 上，从模型库中选择一个模型，Khayt 会使用它的切片数据，或按形状估算。</p>
+        <ul class="hc-list"><li>耗材：零件用掉的克数，按线轴的价格计算。</li><li>损耗：打印小时 × 打印机每小时的损耗费率。</li><li>电费：打印小时 × 打印机功率 × 你的每 kWh 电价。</li><li>人工：每个明细行一次准备，加上每件的后处理，× 你的人工费率。</li><li>附加：其他材料、包装和消耗品。</li><li>失败：总价按你的失败缓冲上调。</li></ul>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-cost-where.webp" alt="计算器的成本费率，以及一个打印机预设" width="1024" height="674" loading="lazy" decoding="async"></figure>
         <h2 id="s2">你自己的费率</h2>
         <p>电价在 设置 ▸ 定价与税务 中设置。打印机的功率和损耗来自它的机器页面，人工、准备、后处理和失败来自计算器；把它们保存为打印机预设即可重复使用。零件上填写的值优先于机器，机器优先于预设，预设优先于默认值。</p>
-        <ul class="hc-list"><li>在你设置自己的值之前，默认值只是以你工作室货币表示的普通数字，不会换算，所以请设置你自己的值。</li><li>要把房租和其他每月成本分摊到打印上，请打开“按打印小时把固定成本计入报价”。除非你打开，它是关闭的；它会在报价中加一行，而不是计入零件成本。</li></ul>
-        <p class="hc-more"><a href="../../help/cost/">打印机的使用如何变成你的成本（英文） <span aria-hidden="true">→</span></a></p>
+        <ul class="hc-list"><li>在你设置自己的值之前，默认值只是以你工作室货币表示的普通数字，不会换算，所以请设置你自己的值。</li><li>要把房租和其他每月成本分摊到打印上，请打开“按打印小时把固定成本计入报价”。它默认关闭，需要你自己打开；它会在报价中加一行，而不是计入零件成本。</li></ul>
+        <p class="hc-more"><a href="../../zh/help/cost/">打印机的使用如何变成你的成本 <span aria-hidden="true">→</span></a></p>
         <h2 id="s3">打印之后</h2>
         <p>运行 Moonraker 或 Duet 的打印机会报告用掉的克数，Khayt 会自动填入。实际的时间和克数会改变从线轴扣除的耗材量和机器的工时，从而改变之后报价中的损耗费率。作业本身的成本保持估算时的数值。</p>
         <h2 id="s4">发送报价并获得批准</h2>
         <p>把价格以 PDF 或链接发给客户。客户批准后，报价会变成队列中带发票号的作业。</p>
         <ul class="hc-list"><li>以 PDF 形式，用你喜欢的方式发送。</li><li>以你 Wi-Fi 内的链接发送，无需 Khayt Cloud。</li><li>以在任何地方都能打开的链接发送，需要 Khayt Cloud。你可以要求定金并添加付款链接。</li><li>除非你在设置中设定其他有效期，报价有效期为 7 天。</li><li>为你自己网站准备的报价表单会为客户的文件定价并把请求发给你，如果你开启该功能，Khayt 可以自动把它转成报价。</li></ul>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-quote-ways.webp" alt="报价页面，“财务”下有“报价单”和“复制报价链接”" width="1024" height="674" loading="lazy" decoding="async"></figure>
-        <p class="hc-more"><a href="../../help/quote/">发送报价并获得批准（英文） <span aria-hidden="true">→</span></a></p>
+        <p class="hc-more"><a href="../../zh/help/quote/">发送报价并获得批准 <span aria-hidden="true">→</span></a></p>
         <h2 id="s5">整个工作室的一部分</h2>
         <p>定价是 Khayt 的一部分。Khayt 是一款运营 3D 打印工作室的免费应用：报价、订单、发票和付款，在你自己的 Mac 和 iPhone 上，或在 Windows 和 Linux 上。</p>
         <p class="hc-more"><a href="../../zh/3d-print-shop-software/">Khayt 能为打印工作室做的一切 <span aria-hidden="true">→</span></a></p>
@@ -117,20 +117,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../zh/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>面向 3D 打印工作室的生产工作台：报价、队列、开票和耗材库存，完全离线。</p>
+        <p>面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存，完全离线。</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2>产品</h2>
           <a href="../../zh/#features">功能</a>
           <a href="../../zh/cloud/">Khayt Cloud</a>
-          <a href="../../blog/">博客</a>
-          <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
+          <a href="../../zh/blog/">博客</a>
+          <a href="../../zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="../../zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
           <a href="../../zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室管理软件</a>
           <a href="../../zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="../../zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
-          <a href="../../help/">帮助中心</a>
+          <a href="../../zh/help/">帮助中心</a>
           <a href="../../zh/beta-thanks/" data-i18n="foot.thanks">测试版致谢</a>
           <a href="../../zh/#download">下载</a>
         </div>
@@ -151,8 +151,8 @@
           <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">版本发布</a>
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">赞助</a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener">许可证</a>
-          <a href="../../privacy/" data-i18n="foot.privacy">隐私</a>
-          <a href="../../terms/" data-i18n="foot.terms">条款</a>
+          <a href="../../zh/privacy/" data-i18n="foot.privacy">隐私</a>
+          <a href="../../zh/terms/" data-i18n="foot.terms">条款</a>
         </div>
       </div>
     </div>

@@ -41,13 +41,13 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=9092fb2314">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Khayt 4.14 与 Mac beta.45：只凭数字配对，多付的钱会保留",
-  "description": "手机现在只凭数字配对，超出账单的付款会作为应退还客户的款项保留，已开具的发票会保留开具时的税额和卖方信息。贷记单会显示退回的增值税，还可以一次处理多个作业或客户。适用于 Windows 和 Linux 应用以及 Mac 测试版。",
+  "description": "手机现在只凭数字配对，超出账单的付款会作为应退还客户的款项保留，已开具的发票会保留开具时的税额和卖方信息。贷项通知单会显示退回的增值税，还可以一次处理多个作业或客户。适用于 Windows 和 Linux 应用以及 Mac 测试版。",
   "datePublished": "2026-12-09",
   "dateModified": "2026-12-09",
   "inLanguage": "zh-Hans",
@@ -119,7 +119,7 @@
 
         <h2>更新前须知</h2>
         <p>手机现在只凭数字与你的电脑配对：手机和电脑显示同一个 6 位数字，你在电脑上批准。已经配对的手机可以继续使用。仍在每个请求中发送所有者 PIN 的手机有 7 天时间凭数字重新配对。<a href="/zh/help/iphone/">配对你的 iPhone</a> 会告诉你怎么做。</p>
-        <p>在 Windows 和 Linux 上，会计导出现在会把每张贷记单拆分为收入和增值税两部分，并在发票作废的当天将其扣除。重新导出一个你已经导出过的期间可能会得到不同的总额，所以请重新导入整个期间。完整说明解释了每一行。</p>
+        <p>在 Windows 和 Linux 上，会计导出现在会把每张贷项通知单拆分为收入和增值税两部分，并在发票作废的当天将其扣除。重新导出一个你已经导出过的期间可能会得到不同的总额，所以请重新导入整个期间。完整说明解释了每一行。</p>
         <p>API 令牌不再能更改机器。在 Mac 上，它也不再能记录付款或发货作业：这些是已配对手机的操作。</p>
 
         <h2>超出账单的付款会保留</h2>
@@ -127,8 +127,8 @@
         <p>在 Windows 和 Linux 上，把作业的价格降到低于已付金额时，Khayt 会询问：<strong>保留为应退款项</strong>还是<strong>立即退款</strong>。在你做出选择之前，什么都不会改变。</p>
 
         <h2>发票保留开具时的信息</h2>
-        <p>已开具的发票会保留开具时的增值税税率、计税方式、增值税号和卖方信息，所以在你更改设置后重印，显示的仍是客户当时拿到的内容。贷记单会显示你的增值税号和地址以及它退回的增值税，并带有与你的发票相同的 QR 码。在 Windows 和 Linux 上，贷记单还有自己的编号。<a href="/zh/help/credit-note/">贷记单</a>中有详细说明。</p>
-        <p>有一项限制，来自 Windows 和 Linux 的说明：用于沙特电子发票第二阶段的贷记单目前仅为纸质。它们打印时带有增值税和 QR 码，但尚未生成 XML、签名或发送给税务机关。</p>
+        <p>已开具的发票会保留开具时的增值税税率、计税方式、增值税号和卖方信息，所以在你更改设置后重印，显示的仍是客户当时拿到的内容。贷项通知单会显示你的增值税号和地址以及它退回的增值税，并带有与你的发票相同的 QR 码。在 Windows 和 Linux 上，贷项通知单还有自己的编号。<a href="/zh/help/credit-note/">贷项通知单</a>中有详细说明。</p>
+        <p>有一项限制：对于沙特的工作室，Khayt 的发票和贷项通知单都只支持电子发票第一阶段。它们打印时带有增值税和 QR 码。第二阶段要求把它们发送给税务机关，Khayt 尚不符合其规定。</p>
         <p>新工作室不再默认开启沙特税务发票。设置过程中，使用沙特里亚尔的工作室会被询问是否已在沙特阿拉伯进行增值税登记。已经设置好的工作室不受影响。</p>
 
         <h2>一次处理多个</h2>
@@ -144,7 +144,7 @@
         <p>Windows 和 Linux 应用中约有 170 处文字得到更正，现在通篇把你的业务称为 «ورشة»。在 Mac 上，阿拉伯文中的菜单路径现在指向正确的方向。</p>
 
         <h2>获取方式</h2>
-        <p>Windows 和 Linux 在应用内更新；Microsoft Store 版本通过 Store 更新。Mac 测试版会自动更新。两者都在<a href="/zh/#download">下载部分</a>。完整说明：<a href="https://github.com/KhaytApp/Khayt/releases/tag/v4.14.0">Khayt 4.14.0</a> 和 <a href="https://github.com/KhaytApp/khayt-mac/releases/tag/v4.0.0-beta.45">Khayt for Mac 4.0.0-beta.45</a>。</p>
+        <p>Khayt 的 Windows 和 Linux 版在应用内更新；Microsoft Store 版本通过 Store 更新。Mac 测试版会自动更新。两者都在<a href="/zh/#download">下载部分</a>。完整说明：<a href="https://github.com/KhaytApp/Khayt/releases/tag/v4.14.0">Khayt 4.14.0</a> 和 <a href="https://github.com/KhaytApp/khayt-mac/releases/tag/v4.0.0-beta.45">Khayt for Mac 4.0.0-beta.45</a>。</p>
       </div>
       
     </div>
@@ -198,7 +198,6 @@
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">赞助</a>
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">真正的金属 3D 打印</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
-          <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">许可证</a>
           <a href="/zh/privacy/" data-i18n="foot.privacy">隐私</a>
           <a href="/zh/terms/" data-i18n="foot.terms">条款</a>

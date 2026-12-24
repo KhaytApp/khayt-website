@@ -20,6 +20,91 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'khayt-4-17-2',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.17.2: check files that Khayt sliced',
+      ar: 'خيط 4.17.2: راجع الملفات التي قطّعها خيط'
+    },
+    d: {
+      en: 'Khayt could slice a file such as an STL without the printer’s own start and end commands, with PLA settings for another material, or with the bed too cold. Check those files before you print them.',
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر البداية والنهاية الخاصة بالطابعة، أو بإعدادات PLA لخامة أخرى، أو بلوح أبرد مما ينبغي. راجع هذه الملفات قبل أن تطبعها.'
+    },
+    m: {
+      en: 'Khayt could slice a file such as an STL without the printer’s own commands, with the wrong material settings or a cold bed. Check before you print.',
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر الطابعة، أو بإعدادات خامة أخرى، أو بلوح أبرد مما ينبغي. راجع ملفاتك قبل الطباعة.'
+    }
+  },
+  {
+    slug: 'mac-beta-49',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Mac beta.49: a change could be lost in sync',
+      ar: 'ماك beta.49: تغيير قد يضيع في المزامنة'
+    },
+    d: {
+      en: 'Beta.49 of the Mac app fixes sync: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.',
+      ar: 'تصلح beta.49 من تطبيق ماك المزامنة: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون أي رسالة. حدّث خيط على كل حواسيبك.'
+    },
+    m: {
+      en: 'Mac beta.49: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.',
+      ar: 'ماك beta.49: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون رسالة. حدّث خيط على كل حواسيبك.'
+    }
+  },
+  {
+    slug: 'khayt-4-17-1',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.17.1: a change could be lost in sync',
+      ar: 'خيط 4.17.1: تغيير قد يضيع في المزامنة'
+    },
+    d: {
+      en: 'Khayt 4.17.1 for Windows and Linux fixes sync: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.',
+      ar: 'يصلح خيط 4.17.1 لويندوز ولينكس المزامنة: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون أي رسالة. حدّث خيط على كل حواسيبك.'
+    },
+    m: {
+      en: 'Khayt 4.17.1 for Windows and Linux: when two devices changed the same job, one change, even a payment, could be lost. Update all your computers.',
+      ar: 'خيط 4.17.1 لويندوز ولينكس: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة. حدّث كل حواسيبك.'
+    }
+  },
+  {
+    slug: 'khayt-4-17',
+    date: '2026-12-23',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.17: convert your Bambu projects again',
+      ar: 'خيط 4.17: أعد تحويل مشاريع Bambu'
+    },
+    d: {
+      en: 'Khayt 4.17 for Windows and Linux stops files made for another printer before they are sliced or sent. Convert original Bambu projects again before you print them. A paired iPhone can now send a print, pause or stop one, and watch a printer’s camera.',
+      ar: 'يوقف خيط 4.17 لويندوز ولينكس الملفات المجهّزة لطابعة أخرى قبل تقطيعها أو إرسالها. أعد تحويل مشاريع Bambu الأصلية قبل طباعتها. وصار الآيفون المقترن يرسل طباعة، ويوقفها مؤقتاً أو نهائياً، ويشاهد كاميرا الطابعة.'
+    },
+    m: {
+      en: 'Khayt 4.17 for Windows and Linux: convert original Bambu projects again before printing. Your iPhone can now send, pause and stop prints.',
+      ar: 'خيط 4.17 لويندوز ولينكس: أعد تحويل مشاريع Bambu الأصلية قبل الطباعة. وصار الآيفون يرسل الطباعة ويوقفها.'
+    }
+  },
+  {
+    slug: 'mac-beta-48',
+    date: '2026-12-23',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Mac beta.48: convert your Bambu projects again',
+      ar: 'ماك beta.48: أعد تحويل مشاريع Bambu'
+    },
+    d: {
+      en: 'Beta.48 of the Mac app stops files made for another printer before they are sliced or sent. Convert original Bambu projects again before you print them. It also works with the iPhone beta’s remote camera, purchase orders and invoice numbers.',
+      ar: 'النسخة beta.48 من تطبيق ماك توقف الملفات المجهّزة لطابعة أخرى قبل تقطيعها أو إرسالها. أعد تحويل مشاريع Bambu الأصلية قبل طباعتها. وتعمل أيضاً مع الكاميرا عن بُعد وأوامر الشراء وأرقام الفواتير في آيفون التجريبي.'
+    },
+    m: {
+      en: 'Mac beta.48: convert original Bambu projects again before printing. Files for the wrong printer are stopped, and the iPhone beta can do more with the Mac.',
+      ar: 'ماك beta.48: أعد تحويل مشاريع Bambu الأصلية قبل الطباعة. وتُوقَف ملفات الطابعات الأخرى، ويفعل آيفون التجريبي المزيد مع الماك.'
+    }
+  },
+  {
     slug: 'khayt-4-16',
     date: '2026-12-21',
     tag: { en: 'Release', ar: 'إصدار' },
@@ -80,11 +165,11 @@
     },
     d: {
       en: 'Beta.47 of the Mac app: a printer’s camera fills its card again and refreshes at the printer’s own rate, a paired iPhone keeps it awake on Wi-Fi, and a paired phone can fail a job at QC.',
-      ar: 'النسخة beta.47 من تطبيق ماك: كاميرا الطابعة تملأ بطاقتها من جديد وتتحدّث بسرعة الطابعة نفسها، وآيفون المقترن يبقيها مستيقظة عبر Wi-Fi، ويستطيع الهاتف المقترن إفشال طلب في فحص الجودة.'
+      ar: 'النسخة beta.47 من تطبيق ماك: كاميرا الطابعة تملأ بطاقتها من جديد وتُحدَّث بسرعة الطابعة نفسها، وآيفون المقترن يبقيها مستيقظة عبر Wi-Fi، ويستطيع الهاتف المقترن إفشال طلب في فحص الجودة.'
     },
     m: {
       en: 'Mac beta.47: printer cameras fill their card again and refresh at the printer’s rate, and a paired iPhone can fail a job at QC.',
-      ar: 'ماك beta.47: كاميرات الطابعات تملأ بطاقاتها من جديد وتتحدّث بسرعة الطابعة، ويستطيع آيفون المقترن إفشال طلب في فحص الجودة.'
+      ar: 'ماك beta.47: كاميرات الطابعات تملأ بطاقاتها من جديد وتُحدَّث بسرعة الطابعة، ويستطيع آيفون المقترن إفشال طلب في فحص الجودة.'
     }
   },
   {
@@ -119,23 +204,6 @@
     m: {
       en: 'Khayt for OrcaSlicer 0.2.2 shows your shop’s price for the plate you just exported, worked out by Khayt. Off until the owner turns it on.',
       ar: 'خيط لـ OrcaSlicer ‏0.2.2 يعرض سعر متجرك للّوحة التي صدّرتها للتو، يحسبه خيط. مطفأ حتى يفعّله المالك.'
-    }
-  },
-  {
-    slug: 'axiloop-referral',
-    date: '2026-12-11',
-    tag: { en: 'Referral', ar: 'إحالة' },
-    t: {
-      en: 'Axiloop (referral link)',
-      ar: 'Axiloop (رابط إحالة)'
-    },
-    d: {
-      en: 'A link to Axiloop. This is a referral link; we may earn a reward if you use it.',
-      ar: 'رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.'
-    },
-    m: {
-      en: 'A link to Axiloop. This is a referral link; we may earn a reward if you use it.',
-      ar: 'رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.'
     }
   },
   {

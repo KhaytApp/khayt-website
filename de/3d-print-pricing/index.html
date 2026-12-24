@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="../../styles.css?v=9092fb2314">
+<link rel="stylesheet" href="../../styles.css?v=68935e566d">
 </head>
 <body class="page" dir="ltr">
 
@@ -51,8 +51,8 @@
       <a href="../../de/#features" data-i18n="nav.features">Funktionen</a>
       <a href="../../de/#platforms" data-i18n="nav.platforms">Plattformen</a>
       <a href="../../de/cloud/" data-i18n="nav.services">Khayt Cloud</a>
-      <details class="nav-menu"><summary data-i18n="nav.help">Hilfe</summary><div class="nav-menu-list"><a href="../../help/" data-i18n="nav.center">Hilfe-Center</a><a href="../../de/beta-thanks/" data-i18n="nav.thanks">Beta-Dankeschön</a></div></details>
-      <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">Hilfe</summary><div class="nav-menu-list"><a href="../../de/help/" data-i18n="nav.center">Hilfe-Center</a><a href="../../de/beta-thanks/" data-i18n="nav.thanks">Beta-Dankeschön</a></div></details>
+      <a href="../../de/blog/" data-i18n="nav.blog">Blog</a>
       <a href="../../de/#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
@@ -71,7 +71,7 @@
     <span class="eyebrow">Kalkulation und Angebote</span>
     <h1>Kalkulieren Sie jeden 3D-Druck nach dem, was er Sie kostet</h1>
     <p class="lede">Die Kosten eines Teils sind mehr als sein Filament. Khayt rechnet den Verschleiß des Druckers, seinen Strom und Ihre Zeit hinzu, berücksichtigt dann Fehldrucke, und der Preis geht als Angebot hinaus, das Ihr Kunde bestätigen kann.</p>
-    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../de/#download">Khayt kostenlos laden</a> <a class="btn btn-ghost btn-lg" href="../../help/cost/">Wie die Druckernutzung zu Ihren Kosten wird</a></p>
+    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../de/#download">Khayt kostenlos laden</a> <a class="btn btn-ghost btn-lg" href="../../de/help/cost/">Wie die Druckernutzung zu Ihren Kosten wird</a></p>
     <div class="hc-applies"><span class="k">Läuft auf</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span></div>
     <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/calculator-en-640w.webp 640w, ../../screenshots/mac/calculator-en-1080w.webp 1080w, ../../screenshots/mac/calculator-en-1600w.webp 1600w, ../../screenshots/mac/calculator-en.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/calculator-en.png" width="2160" height="1319" alt="Der Rechner von Khayt auf dem Mac: Gewicht und Druckzeit eines Teils und was Sie berechnen" fetchpriority="high"></picture></figure>
   </div>
@@ -81,20 +81,20 @@
   <div class="wrap">
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">Was in die Kosten eines Drucks einfließt</h2>
-        <p>Unter Windows und Linux ziehen Sie eine STL-, 3MF- oder g-code-Datei hinein: Khayt schätzt sie oder slict sie für ein genaues Angebot mit OrcaSlicer, Bambu Studio oder Snapmaker Orca. Auf dem Mac wählen Sie ein Modell aus Ihrer Bibliothek: Khayt nutzt seine Slicer-Werte oder schätzt nach seiner Form.</p>
-        <ul class="hc-list"><li>Filament: die Gramm, die das Teil verbraucht, zum Preis der Spule.</li><li>Verschleiß: Druckstunden × Verschleißsatz des Druckers pro Stunde.</li><li>Strom: Druckstunden × Leistung des Druckers × Ihr Preis pro kWh.</li><li>Arbeit: Vorbereitung einmal pro Position, dazu Nachbearbeitung pro Stück, × Ihr Arbeitssatz.</li><li>Extras: weitere Materialien, Verpackung und Verbrauchsmaterial.</li><li>Fehldrucke: Die Summe wird um Ihren Fehlerpuffer erhöht.</li></ul>
+        <p>Unter Windows und Linux ziehen Sie eine STL-, 3MF- oder g-code-Datei hinein: Khayt schätzt sie oder slict sie für ein genaues Angebot mit Ihrem eigenen Slicer, etwa OrcaSlicer, Snapmaker Orca oder PrusaSlicer. Auf dem Mac wählen Sie ein Modell aus Ihrer Bibliothek: Khayt nutzt seine Slicer-Werte oder schätzt nach seiner Form.</p>
+        <ul class="hc-list"><li>Filament: die Gramm, die das Teil verbraucht, zum Preis der Spule.</li><li>Verschleiß: Druckstunden × Verschleißsatz des Druckers pro Stunde.</li><li>Strom: Druckstunden × Leistung des Druckers × Ihr Preis pro kWh.</li><li>Arbeit: Vorbereitung einmal pro Position, dazu Nachbearbeitung pro Stück, × Ihr Stundensatz.</li><li>Extras: weitere Materialien, Verpackung und Verbrauchsmaterial.</li><li>Fehldrucke: Die Summe wird um Ihren Fehlerpuffer erhöht.</li></ul>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-cost-where.webp" alt="Die Kostensätze des Rechners, mit einem Druckerpreset" width="1024" height="674" loading="lazy" decoding="async"></figure>
         <h2 id="s2">Ihre eigenen Sätze</h2>
         <p>Ihren Strompreis legen Sie unter Einstellungen ▸ Preise &amp; Steuern fest. Leistung und Verschleiß eines Druckers kommen aus seinem Maschinenblatt, Arbeit, Vorbereitung, Nachbearbeitung und Fehldrucke aus dem Rechner; speichern Sie sie als Druckerpreset, um sie wiederzuverwenden. Ein an einem Teil eingegebener Wert hat Vorrang vor der Maschine, die Maschine vor einem Preset und ein Preset vor den Standardwerten.</p>
         <ul class="hc-list"><li>Bis Sie eigene festlegen, sind die Standardwerte einfache Zahlen in der Währung Ihrer Werkstatt, nicht umgerechnet. Legen Sie also eigene fest.</li><li>Um Miete und andere monatliche Kosten auf Ihre Drucke zu verteilen, schalten Sie „Meine Fixkosten pro Druckstunde in Angebote einrechnen“ ein. Es ist aus, solange Sie es nicht einschalten, und fügt dem Angebot eine Zeile hinzu statt den Kosten des Teils.</li></ul>
-        <p class="hc-more"><a href="../../help/cost/">Wie die Druckernutzung zu Ihren Kosten wird (Englisch) <span aria-hidden="true">→</span></a></p>
+        <p class="hc-more"><a href="../../de/help/cost/">Wie die Druckernutzung zu Ihren Kosten wird <span aria-hidden="true">→</span></a></p>
         <h2 id="s3">Nach dem Druck</h2>
         <p>Drucker mit Moonraker oder Duet melden die verbrauchten Gramm, und Khayt trägt sie ein. Die tatsächliche Zeit und die tatsächlichen Gramm ändern, wie viel Filament von den Spulen abgebucht wird, und die Stunden der Maschine und damit den Verschleißsatz in späteren Angeboten. Die Kosten des Auftrags selbst bleiben, wie sie geschätzt wurden.</p>
         <h2 id="s4">Das Angebot senden und bestätigen lassen</h2>
         <p>Senden Sie dem Kunden Ihren Preis als PDF oder Link. Bestätigt er, wird das Angebot zu einem Auftrag mit Rechnungsnummer in der Warteschlange.</p>
-        <ul class="hc-list"><li>Als PDF, verschickt, wie Sie möchten.</li><li>Als Link in Ihrem Wi-Fi, ohne Khayt Cloud.</li><li>Als Link, der überall funktioniert, mit Khayt Cloud. Sie können eine Anzahlung verlangen und einen Zahlungslink hinzufügen.</li><li>Ein Angebot gilt 7 Tage, sofern Sie in den Einstellungen keine andere Gültigkeit festlegen.</li><li>Ein Angebotsformular für Ihre eigene Website kalkuliert die Datei eines Kunden und sendet Ihnen die Anfrage, die Khayt automatisch in ein Angebot umwandeln kann, wenn Sie das einschalten.</li></ul>
+        <ul class="hc-list"><li>Als PDF, verschickt, wie Sie möchten.</li><li>Als Link in Ihrem WLAN, ohne Khayt Cloud.</li><li>Als Link, der überall funktioniert, mit Khayt Cloud. Sie können eine Anzahlung verlangen und einen Zahlungslink hinzufügen.</li><li>Ein Angebot gilt 7 Tage, sofern Sie in den Einstellungen keine andere Gültigkeit festlegen.</li><li>Ein Angebotsformular für Ihre eigene Website kalkuliert die Datei eines Kunden und sendet Ihnen die Anfrage, die Khayt automatisch in ein Angebot umwandeln kann, wenn Sie das einschalten.</li></ul>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-quote-ways.webp" alt="Die Seite eines Angebots, mit „Angebot“ und „Angebotslink kopieren“ unter „Finanzen“" width="1024" height="674" loading="lazy" decoding="async"></figure>
-        <p class="hc-more"><a href="../../help/quote/">Ein Angebot senden und bestätigen lassen (Englisch) <span aria-hidden="true">→</span></a></p>
+        <p class="hc-more"><a href="../../de/help/quote/">Ein Angebot senden und bestätigen lassen <span aria-hidden="true">→</span></a></p>
         <h2 id="s5">Ein Teil der ganzen Werkstatt</h2>
         <p>Die Kalkulation ist ein Teil von Khayt, einer kostenlosen App, mit der Sie eine 3D-Druckwerkstatt führen: Angebote, Aufträge, Rechnungen und Zahlungen, auf Ihrem eigenen Mac und iPhone oder unter Windows und Linux.</p>
         <p class="hc-more"><a href="../../de/3d-print-shop-software/">Alles, was Khayt für eine Druckwerkstatt tut <span aria-hidden="true">→</span></a></p>
@@ -117,20 +117,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../de/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>Der Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager, vollständig offline.</p>
+        <p>Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager, vollständig offline.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2>Produkt</h2>
           <a href="../../de/#features">Funktionen</a>
           <a href="../../de/cloud/">Khayt Cloud</a>
-          <a href="../../blog/">Blog</a>
-          <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer-Plugin</a>
+          <a href="../../de/blog/">Blog</a>
+          <a href="../../de/connectors/" data-i18n="foot.orca">OrcaSlicer-Plugin</a>
           <a href="../../de/filament-inventory/" data-i18n="foot.inv">Filament-Lager</a>
           <a href="../../de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
           <a href="../../de/3d-print-pricing/" data-i18n="foot.price">Kalkulation und Angebote</a>
           <a href="../../de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
-          <a href="../../help/">Hilfe-Center</a>
+          <a href="../../de/help/">Hilfe-Center</a>
           <a href="../../de/beta-thanks/" data-i18n="foot.thanks">Beta-Dankeschön</a>
           <a href="../../de/#download">Download</a>
         </div>
@@ -151,8 +151,8 @@
           <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">Versionen</a>
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">Unterstützen</a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener">Lizenz</a>
-          <a href="../../privacy/" data-i18n="foot.privacy">Datenschutz</a>
-          <a href="../../terms/" data-i18n="foot.terms">Nutzungsbedingungen</a>
+          <a href="../../de/privacy/" data-i18n="foot.privacy">Datenschutz</a>
+          <a href="../../de/terms/" data-i18n="foot.terms">Nutzungsbedingungen</a>
         </div>
       </div>
     </div>

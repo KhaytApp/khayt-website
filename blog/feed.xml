@@ -5,9 +5,109 @@
   <link href="https://khaytapp.com/blog/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://khaytapp.com/blog/" rel="alternate" type="text/html"/>
   <id>https://khaytapp.com/blog/</id>
-  <updated>2026-12-21T12:00:00Z</updated>
+  <updated>2026-12-24T12:00:00Z</updated>
   <author><name>Khayt</name><uri>https://khaytapp.com/</uri></author>
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.17.2: check files that Khayt sliced</title>
+    <link href="https://khaytapp.com/blog/khayt-4-17-2.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-2/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Khayt could slice a file such as an STL without the printer’s own start and end commands, with PLA settings for another material, or with the bed too cold. Check those files before you print them.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.17.2: راجع الملفات التي قطّعها خيط</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-17-2.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-2/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر البداية والنهاية الخاصة بالطابعة، أو بإعدادات PLA لخامة أخرى، أو بلوح أبرد مما ينبغي. راجع هذه الملفات قبل أن تطبعها.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Mac beta.49: a change could be lost in sync</title>
+    <link href="https://khaytapp.com/blog/mac-beta-49.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-49/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Beta.49 of the Mac app fixes sync: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>ماك beta.49: تغيير قد يضيع في المزامنة</title>
+    <link href="https://khaytapp.com/ar/blog/mac-beta-49.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-49/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">تصلح beta.49 من تطبيق ماك المزامنة: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون أي رسالة. حدّث خيط على كل حواسيبك.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.17.1: a change could be lost in sync</title>
+    <link href="https://khaytapp.com/blog/khayt-4-17-1.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-1/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Khayt 4.17.1 for Windows and Linux fixes sync: when two devices changed the same job, one change, even a payment, could be lost without a message. Update Khayt on all your computers.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.17.1: تغيير قد يضيع في المزامنة</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-17-1.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-1/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">يصلح خيط 4.17.1 لويندوز ولينكس المزامنة: حين يغيّر جهازان الطلب نفسه، كان يمكن أن يضيع أحد التغييرين، حتى لو كان دفعة، دون أي رسالة. حدّث خيط على كل حواسيبك.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.17: convert your Bambu projects again</title>
+    <link href="https://khaytapp.com/blog/khayt-4-17.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-23:/blog/khayt-4-17/en</id>
+    <published>2026-12-23T12:00:00Z</published>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Khayt 4.17 for Windows and Linux stops files made for another printer before they are sliced or sent. Convert original Bambu projects again before you print them. A paired iPhone can now send a print, pause or stop one, and watch a printer’s camera.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.17: أعد تحويل مشاريع Bambu</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-17.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-23:/blog/khayt-4-17/ar</id>
+    <published>2026-12-23T12:00:00Z</published>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">يوقف خيط 4.17 لويندوز ولينكس الملفات المجهّزة لطابعة أخرى قبل تقطيعها أو إرسالها. أعد تحويل مشاريع Bambu الأصلية قبل طباعتها. وصار الآيفون المقترن يرسل طباعة، ويوقفها مؤقتاً أو نهائياً، ويشاهد كاميرا الطابعة.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Mac beta.48: convert your Bambu projects again</title>
+    <link href="https://khaytapp.com/blog/mac-beta-48.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-23:/blog/mac-beta-48/en</id>
+    <published>2026-12-23T12:00:00Z</published>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Beta.48 of the Mac app stops files made for another printer before they are sliced or sent. Convert original Bambu projects again before you print them. It also works with the iPhone beta’s remote camera, purchase orders and invoice numbers.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>ماك beta.48: أعد تحويل مشاريع Bambu</title>
+    <link href="https://khaytapp.com/ar/blog/mac-beta-48.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-23:/blog/mac-beta-48/ar</id>
+    <published>2026-12-23T12:00:00Z</published>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">النسخة beta.48 من تطبيق ماك توقف الملفات المجهّزة لطابعة أخرى قبل تقطيعها أو إرسالها. أعد تحويل مشاريع Bambu الأصلية قبل طباعتها. وتعمل أيضاً مع الكاميرا عن بُعد وأوامر الشراء وأرقام الفواتير في آيفون التجريبي.</summary>
+  </entry>
 
   <entry xml:lang="en">
     <title>Khayt 4.16: invoice numbers for jobs made on a phone</title>
@@ -86,7 +186,7 @@
     <published>2026-12-19T12:00:00Z</published>
     <updated>2026-12-19T12:00:00Z</updated>
     <category term="إصدار"/>
-    <summary type="text">النسخة beta.47 من تطبيق ماك: كاميرا الطابعة تملأ بطاقتها من جديد وتتحدّث بسرعة الطابعة نفسها، وآيفون المقترن يبقيها مستيقظة عبر Wi-Fi، ويستطيع الهاتف المقترن إفشال طلب في فحص الجودة.</summary>
+    <summary type="text">النسخة beta.47 من تطبيق ماك: كاميرا الطابعة تملأ بطاقتها من جديد وتُحدَّث بسرعة الطابعة نفسها، وآيفون المقترن يبقيها مستيقظة عبر Wi-Fi، ويستطيع الهاتف المقترن إفشال طلب في فحص الجودة.</summary>
   </entry>
 
   <entry xml:lang="en">
@@ -127,26 +227,6 @@
     <updated>2026-12-17T12:00:00Z</updated>
     <category term="إصدار"/>
     <summary type="text">صار تبويب خيط في OrcaSlicer يعرض سعر متجرك للّوحة التي صدّرتها للتو، يحسبه خيط على حاسوب المتجر نفسه. تبقى الأسعار مطفأة حتى يفعّلها المالك ويختار برامج التقطيع التي يحق لها رؤيتها.</summary>
-  </entry>
-
-  <entry xml:lang="en">
-    <title>Axiloop (referral link)</title>
-    <link href="https://khaytapp.com/blog/axiloop-referral.html" rel="alternate" type="text/html"/>
-    <id>tag:khaytapp.com,2026-12-11:/blog/axiloop-referral/en</id>
-    <published>2026-12-11T12:00:00Z</published>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <category term="Referral"/>
-    <summary type="text">A link to Axiloop. This is a referral link; we may earn a reward if you use it.</summary>
-  </entry>
-
-  <entry xml:lang="ar">
-    <title>Axiloop (رابط إحالة)</title>
-    <link href="https://khaytapp.com/ar/blog/axiloop-referral.html" rel="alternate" type="text/html"/>
-    <id>tag:khaytapp.com,2026-12-11:/blog/axiloop-referral/ar</id>
-    <published>2026-12-11T12:00:00Z</published>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <category term="إحالة"/>
-    <summary type="text">رابط إلى Axiloop. هذا رابط إحالة؛ قد نحصل على مكافأة إن استخدمته.</summary>
   </entry>
 
   <entry xml:lang="en">

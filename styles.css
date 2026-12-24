@@ -710,6 +710,21 @@ body[dir="rtl"] .dl-link:hover .arr { transform: translateX(-3px); }
   .frame-title { display: none; }
   .hero-stat { gap: 18px; }
 }
+/* Small phones (360 px): the top bar has to fit with the 44px touch buttons below. */
+@media (max-width: 380px) {
+  .nav-in { padding-inline: 14px; gap: 6px; }
+  .brand { gap: 8px; }
+  .nav-right { gap: 4px; }
+}
+/* 320 px, the narrowest phones: everything stays, a little closer together. */
+@media (max-width: 340px) {
+  .nav-in { padding-inline: 10px; gap: 4px; }
+  .nav-right { gap: 3px; }
+  .nav-right .btn { padding-inline: 12px; }
+  .brand { gap: 5px; font-size: 17px; }
+  .brand img { width: 28px; height: 28px; }
+  .brand .ar { font-size: 15px; }
+}
 
 /* direct-edit overrides */
 
@@ -1110,6 +1125,13 @@ body[dir="rtl"] .cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset
   border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
 .post-body blockquote { margin: 26px 0 0; padding-inline-start: 18px; border-inline-start: 3px solid var(--brand);
   color: var(--ink-soft); font-size: 16.5px; line-height: 1.65; }
+/* A warning at the top of a post whose release turned out to have a fault. */
+.post-note { background: var(--callout); border-inline-start: 4px solid var(--amber); border-radius: 10px; padding: 18px 22px 20px; }
+.post-body .post-note h2 { font-size: 19px; letter-spacing: -0.01em; margin-top: 0; color: var(--callout-ink); }
+.post-body .post-note :is(p, li, strong) { color: var(--callout-ink); }
+.post-body .post-note p { font-size: 16px; line-height: 1.6; margin-top: 10px; }
+.post-body .post-note ul { margin-top: 8px; }
+.post-body .post-note li { font-size: 16px; line-height: 1.6; margin-top: 6px; }
 .post-back { display: inline-block; font-family: var(--font-mono); font-size: 12.5px; font-weight: 600;
   color: var(--brand-2); text-decoration: none; letter-spacing: .03em; }
 .post-back:hover { color: var(--navy-ink); }
@@ -2079,7 +2101,7 @@ body[dir="rtl"] .hc-stuck h2 { font-size: 15.5px; }
 }
 
 /* ===== TEMPORARY referral banner (Turki, Dec 11; Figma 99:828) =====
-   Snowpod, Revopoint, Axiloop, one slide each, under the header and above the
+   Snowpod and Revopoint, one slide each, under the header and above the
    hero. Switched off by the hidden attribute on #refBanner (index.html); delete
    this block with it when the banner ends. Heights are fixed, so the hero never
    moves when the banner loads or turns. */
@@ -2261,11 +2283,12 @@ body.home .ref-pause { inline-size: 26px; block-size: 26px; }
   body.home .ref-desc { display: none; }
 }
 @media (max-width: 640px) {
-  body.home .ref-link { display: flex; block-size: 40px; min-block-size: 0; padding: 0 12px; }
-  body.home .ref-text { display: flex; }
-  body.home .ref-head { flex-direction: row; align-items: center; }
+  body.home .ref-link { display: flex; block-size: auto; min-block-size: 40px; padding: 6px 12px; }
+  /* The button goes under the name when both don't fit, so it is never cut off. */
+  body.home .ref-text { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; }
+  body.home .ref-head { flex: 0 1 auto; flex-flow: row wrap; align-items: center; gap: 2px 10px; }
   body.home .ref-tag { display: none; }
-  body.home .ref-go { margin-inline-start: auto; font-size: 13px; }
+  body.home .ref-go { font-size: 13px; }
   body.home .ref-bar { align-items: center; padding-top: 0; min-block-size: 28px; }
   body.home .ref-disc { font-size: 11.5px; }
 }

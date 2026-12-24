@@ -37,7 +37,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="../../styles.css?v=9092fb2314">
+<link rel="stylesheet" href="../../styles.css?v=68935e566d">
 </head>
 <body class="page">
 
@@ -55,7 +55,7 @@
     <nav class="nav-links" id="navLinks">
       <a href="../../#features" data-i18n="nav.features">Features</a>
       <a href="../../#platforms" data-i18n="nav.platforms">Platforms</a>
-      <a href="../../cloud/" data-i18n="nav.services">Pricing</a>
+      <a href="../../cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Help</summary><div class="nav-menu-list"><a href="../../help/" data-i18n="nav.center">Help centre</a><a href="../../beta-thanks/" data-i18n="nav.thanks">Beta thank-you</a></div></details>
       <a href="../../blog/" data-i18n="nav.blog">Blog</a>
       <a href="../../#download" data-i18n="nav.download">Download</a>
@@ -79,8 +79,8 @@
     <h1 data-lang="en">Create a job or a quote</h1>
     <h1 data-lang="ar" hidden>إنشاء طلب أو عرض سعر</h1>
     <p class="lede" data-lang="en">A job and a quote are made on the same sheet. Save it as a quote to send the customer a price first, or take the job straight into the queue.</p>
-    <p class="lede" data-lang="ar" hidden>يُنشأ الطلب وعرض السعر في النافذة نفسها. احفظه عرضَ سعر لترسل السعر إلى العميل أولاً، أو استلم الطلب مباشرة إلى «الطلبات».</p>
-    <div class="hc-applies"><span class="k" data-lang="en">Applies to</span><span class="k" data-lang="ar" hidden>ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Mac</span><span data-lang="ar" hidden>ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Windows and Linux</span><span data-lang="ar" hidden>ويندوز ولينكس</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en">iPhone</span><span data-lang="ar" hidden>آيفون</span></span><span class="when" data-lang="en">· Updated 6 December 2026</span><span class="when" data-lang="ar" hidden>· آخر تحديث 6 ديسمبر 2026</span></div>
+    <p class="lede" data-lang="ar" hidden>يُنشأ الطلب وعرض السعر في النافذة نفسها. احفظه كعرض سعر لترسل السعر إلى العميل أولاً، أو استلم الطلب مباشرة إلى الطابور.</p>
+    <div class="hc-applies"><span class="k" data-lang="en">Applies to</span><span class="k" data-lang="ar" hidden>ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Mac</span><span data-lang="ar" hidden>ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en">Windows and Linux</span><span data-lang="ar" hidden>ويندوز ولينكس</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en">iPhone</span><span data-lang="ar" hidden>آيفون</span></span><span class="when" data-lang="en">· Updated 24 December 2026</span><span class="when" data-lang="ar" hidden>· آخر تحديث 24 ديسمبر 2026</span></div>
   </div>
 </section>
 
@@ -102,7 +102,7 @@
         <figure class="cx-shot hc-shot hc-shot-phone"><img src="../../screenshots/help/mac-job-mac.webp" alt="A new job, with a customer, a part and its price" width="620" height="638" loading="lazy" decoding="async"><figcaption>A job on the Mac: the customer, the parts and the price Khayt works out.</figcaption></figure>
         <h2 id="windows-en">On Windows and Linux</h2>
         <ol class="hc-steps">
-          <li><span class="t">Start a new job</span><p>Open <strong>Jobs Log</strong> and click <strong>New job</strong>.</p></li>
+          <li><span class="t">Start a new job</span><p>Click <strong>New job</strong> in the top bar.</p></li>
           <li><span class="t">Fill it in</span><p>Name, customer, due date and notes; then the parts (filament, grams, hours, quantity) and <strong>Add part</strong>; then the markup and discount, or set the price yourself, with any shipping and extra charges.</p></li>
           <li><span class="t">Save it</span><p>Click <strong>Save as quote</strong>, or <strong>Take job</strong>.</p></li>
         </ol>
@@ -110,7 +110,7 @@
         <h2 id="file-en">Price a print from a sliced file (Windows and Linux)</h2>
         <ol class="hc-steps">
           <li><span class="t">Open the Calculator and add the file</span><p>Drop an STL, OBJ, 3MF or G-code file on the Calculator, or use <strong>Parse from file</strong>. A G-code or a sliced 3MF fills in the weight and the print time; for a project with several plates, pick the plate. An STL or OBJ is only an estimate.</p></li>
-          <li><span class="t">For exact figures, slice it</span><p><strong>Slice for exact quote</strong> slices an STL or OBJ for you. It needs your slicer set up in Settings.</p></li>
+          <li><span class="t">For exact figures, slice it</span><p><strong>Slice for exact quote</strong> slices an STL or OBJ for you. It needs your slicer set up in Settings. From Khayt 4.17.2 it can’t slice them with Bambu Studio or for a Bambu Lab printer: slice those in Bambu Studio. For other printers, read the <a href="../../blog/khayt-4-17-2.html">known issues</a> first.</p></li>
           <li><span class="t">Make the job or the quote</span><p>Add the part to the cart, then <strong>Create job &amp; add to Jobs</strong>, or <strong>Save as Quote</strong>.</p></li>
         </ol>
         <h2 id="iphone-en">On the iPhone</h2>
@@ -133,17 +133,17 @@
         <div class="hc-before"><h2 id="before-ar">قبل أن تبدأ</h2><ul><li>لبكراتك تكلفة ووزن: فمنهما تأتي تكلفة المادة.</li><li>أسعارك الخاصة، إن كانت لديك (اهتلاك الآلة، والكهرباء، والعمل، ونسبة الإخفاق). وإلى أن تضبطها، يستخدم خيط قيمه الافتراضية.</li></ul></div>
         <h2 id="mac-ar">على ماك</h2>
         <ol class="hc-steps">
-          <li><span class="t">ابدأ طلباً جديداً</span><p>اختر <strong>ملف ← «طلب جديد»</strong> (⌘N)، أو <strong>+</strong> في شريط أدوات الطلبات. وللبدء من نموذج، اختره في المكتبة واضغط <strong>«عرض سعر»</strong> أو <strong>«طلب جديد»</strong>؛ وإن اخترت عدة نماذج صارت طلباً واحداً.</p></li>
-          <li><span class="t">سمّه واختر العميل</span><p>املأ <strong>«الاسم»</strong>، واختر <strong>«العميل»</strong> (أو اتركه «بلا عميل»)، و<strong>«تاريخ التسليم»</strong> إن كنت تعرفه؛ وإلا قدّره خيط من «الطلبات».</p></li>
+          <li><span class="t">ابدأ طلباً جديداً</span><p>اختر <strong>ملف ← «طلب جديد»</strong> (<span dir="ltr">⌘N</span>)، أو <strong>+</strong> في شريط أدوات الطلبات. وللبدء من نموذج، اختره في المكتبة واضغط <strong>«عرض سعر»</strong> أو <strong>«طلب جديد»</strong>؛ وإن اخترت عدة نماذج صارت طلباً واحداً.</p></li>
+          <li><span class="t">سمّه واختر العميل</span><p>املأ <strong>«الاسم»</strong>، واختر <strong>«العميل»</strong> (أو اتركه «بلا عميل»)، و<strong>«تاريخ التسليم»</strong> إن كنت تعرفه؛ وإلا قدّره خيط من الطابور.</p></li>
           <li><span class="t">أضف القطع</span><p>لكل قطعة، حدّد الخيط والغرامات والساعات والكمية، ثم <strong>«إضافة قطعة»</strong>. والقطعة القادمة من نموذج تصل مملوءة، من الملف المقطَّع أو تقديراً من شكل النموذج. ويحتاج الطلب قطعة واحدة على الأقل لها وزن أو وقت طباعة.</p></li>
-          <li><span class="t">حدّد السعر</span><p>استخدم <strong>«نسبة الإضافة المستهدفة»</strong> و<strong>«خصم»</strong>، أو <strong>«أو حدّد السعر»</strong>. وفي <strong>«خيارات تسعير أخرى»</strong> رسوم الاستعجال، والتقريب، ورسوم المتاجر، والرسوم الإضافية، والشحن، والعربون المستلم.</p></li>
-          <li><span class="t">احفظه</span><p>اضغط <strong>«حفظ كعرض سعر»</strong> لترسل السعر أولاً، أو <strong>«استلام الطلب»</strong> لتضعه في «الطلبات».</p></li>
+          <li><span class="t">حدّد السعر</span><p>استخدم <strong>«نسبة الإضافة المستهدفة»</strong> و<strong>«خصم»</strong>، أو <strong>«أو حدّد السعر»</strong>. وفي <strong>«خيارات تسعير أخرى»</strong> رسوم الاستعجال، والتقريب، ورسوم الأسواق الإلكترونية، والرسوم الإضافية، والشحن، والعربون المستلم.</p></li>
+          <li><span class="t">احفظه</span><p>اضغط <strong>«حفظ كعرض سعر»</strong> لترسل السعر أولاً، أو <strong>«استلام الطلب»</strong> لتضعه في الطابور.</p></li>
         </ol>
         <p>تحسب نافذة «طلب جديد» تكلفة القطع بأسعارك دون اختيار طابعة. ولتسعير طباعة على طابعة بعينها وإعداداتها، ابدأ من <strong>«الحاسبة»</strong> بدلاً من ذلك، ثم «إنشاء عرض سعر» أو «إنشاء طلب».</p>
         <figure class="cx-shot hc-shot hc-shot-phone"><img src="../../screenshots/help/mac-job-mac-ar.webp" alt="طلب جديد، فيه عميل وقطعة وسعرها" width="620" height="638" loading="lazy" decoding="async"><figcaption>طلب على ماك: العميل، والقطع، والسعر الذي يحسبه خيط.</figcaption></figure>
         <h2 id="windows-ar">على ويندوز ولينكس</h2>
         <ol class="hc-steps">
-          <li><span class="t">ابدأ طلباً جديداً</span><p>افتح <strong>«سجل الطلبات»</strong> وانقر <strong>«طلب جديد»</strong>.</p></li>
+          <li><span class="t">ابدأ طلباً جديداً</span><p>انقر <strong>«طلب جديد»</strong> في الشريط العلوي.</p></li>
           <li><span class="t">املأه</span><p>الاسم والعميل وتاريخ التسليم والملاحظات؛ ثم القطع (الخيط والغرامات والساعات والكمية) و«إضافة قطعة»؛ ثم نسبة الإضافة والخصم، أو حدّد السعر بنفسك، مع أي شحن ورسوم إضافية.</p></li>
           <li><span class="t">احفظه</span><p>انقر <strong>«حفظ كعرض سعر»</strong>، أو <strong>«قبول الطلب»</strong>.</p></li>
         </ol>
@@ -151,7 +151,7 @@
         <h2 id="file-ar">سعّر طباعة من ملف مقطَّع (ويندوز ولينكس)</h2>
         <ol class="hc-steps">
           <li><span class="t">افتح الحاسبة وأضف الملف</span><p>أفلت ملف STL أو OBJ أو 3MF أو G-code على الحاسبة، أو استخدم <strong>«استخراج بيانات الملف»</strong>. وملف G-code أو 3MF المقطَّع يملأ الوزن ووقت الطباعة؛ ولمشروع فيه عدة ألواح، اختر اللوح. أمّا STL أو OBJ فتقدير فقط.</p></li>
-          <li><span class="t">للأرقام الدقيقة، قطّعه</span><p><strong>«قطّع لعرض سعر دقيق»</strong> يقطّع ملف STL أو OBJ لك. ويحتاج برنامج التقطيع مضبوطاً في الإعدادات.</p></li>
+          <li><span class="t">للأرقام الدقيقة، قطّعه</span><p><strong>«قطّع لعرض سعر دقيق»</strong> يقطّع ملف STL أو OBJ لك. ويحتاج برنامج التقطيع مضبوطاً في الإعدادات. ومن خيط <span dir="ltr">4.17.2</span> لا يمكنه تقطيعها باستخدام Bambu Studio أو لطابعة Bambu Lab: قطّعها في Bambu Studio. وللطابعات الأخرى، اقرأ <a href="../../blog/khayt-4-17-2.html">المشكلات المعروفة</a> أولاً.</p></li>
           <li><span class="t">أنشئ الطلب أو عرض السعر</span><p>أضف القطعة إلى السلة، ثم <strong>«إنشاء طلب وإضافته إلى الطلبات»</strong>، أو <strong>«حفظ كعرض سعر»</strong>.</p></li>
         </ol>
         <h2 id="iphone-ar">على الآيفون</h2>
@@ -159,7 +159,7 @@
         <h2 id="price-ar">كيف يحسب خيط السعر</h2>
         <ul class="hc-list"><li><strong>المادة:</strong> تكلفة البكرة مقسومة على وزنها، مضروبة في الغرامات التي تستهلكها القطعة.</li><li><strong>الوقت والعمل:</strong> اهتلاك الآلة والكهرباء والعمل عن الساعات، مع التحضير والتشطيب وهامش للطباعات الفاشلة. وأسعارك الخاصة تحلّ محل القيم الافتراضية في خيط.</li><li><strong>السعر:</strong> التكلفة مضافاً إليها نسبة الإضافة. ونسبة الإضافة نسبة من التكلفة.</li></ul>
         <h2 id="next-ar">بعد ذلك</h2>
-        <p>يحصل عرض السعر على رقم عرض. وحين يعتمده العميل، يصير طلباً برقم فاتورة: انظر <a href="../quote/">إرسال عرض سعر واعتماده</a>. وحين يصل المال، انظر <a href="../payment/">تسجيل دفعة أو عربون</a>.</p>
+        <p>يحصل عرض السعر على رقم عرض. وحين يعتمده العميل، يصير طلباً برقم فاتورة: انظر <a href="../quote/">إرسال عرض سعر واعتماده</a>. وحين تصلك دفعة، انظر <a href="../payment/">تسجيل دفعة أو عربون</a>.</p>
         <div class="hc-foot"><p>هل في هذه الصفحة خطأ أو نقص؟ أخبرنا في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> أو على <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="../">كل موضوعات المساعدة →</a></p></div>
       </div>
       <aside class="hc-side" aria-label="عن هذه الصفحة">
@@ -185,7 +185,7 @@
         <div class="foot-col">
           <h2 data-i18n="foot.product">Product</h2>
           <a href="../../#features" data-i18n="nav.features">Features</a>
-          <a href="../../cloud/" data-i18n="nav.services">Pricing</a>
+          <a href="../../cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="../../blog/" data-i18n="nav.blog">Blog</a>
           <a href="../../connectors/" data-i18n="foot.orca">OrcaSlicer plugin</a>
           <a href="../../filament-inventory/" data-i18n="foot.inv">Filament inventory</a>
@@ -214,7 +214,6 @@
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">Sponsor</a>
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">real metal 3D printing</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(referral link)</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(referral link)</small></a>
-          <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(referral link)</small></a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">License</a>
           <a href="../../privacy/" data-i18n="foot.privacy">Privacy</a>
           <a href="../../terms/" data-i18n="foot.terms">Terms</a>

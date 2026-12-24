@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=9092fb2314">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 </head>
 <body class="page">
 
@@ -97,7 +97,7 @@
     <div class="cx-grid cx-2">
       <div class="cx-card">
         <h3>Envoyer une tranche à Khayt</h3>
-        <p>Envoyez le plateau que vous venez de trancher dans la boîte <strong>Depuis le trancheur</strong> de l’ordinateur de votre atelier, avec le temps d’impression et les grammes. Khayt lit les deux dans le fichier G-code lui-même. Rien ne devient une tâche et aucune impression ne démarre tant que vous n’avez pas ouvert la boîte et décidé de ce que c’est.</p>
+        <p>Envoyez le plateau que vous venez de trancher dans la boîte <strong>Depuis le trancheur</strong> de l’ordinateur de votre atelier, avec le temps d’impression et les grammes. Khayt lit les deux dans le fichier G-code lui-même. Rien ne devient une tâche et aucune impression ne démarre tant que vous n’avez pas ouvert la boîte et décidé ce que c’est.</p>
       </div>
       <div class="cx-card">
         <h3>Votre file, dans un onglet Khayt</h3>
@@ -114,7 +114,7 @@
     <ol class="cx-grid cx-3 cx-steps">
       <li class="cx-card"><h3>Dans Khayt</h3><p>Ouvrez <strong>Apps connectées</strong> dans la barre latérale (sous Production sur le Mac). Activez <strong>Accepter les fichiers des trancheurs</strong>, puis cliquez sur <strong>Associer un trancheur</strong>. Khayt écoute pendant deux minutes.</p></li>
       <li class="cx-card"><h3>Dans OrcaSlicer</h3><p>Ouvrez l’onglet Khayt dans Orca, saisissez l’adresse affichée par Khayt et cliquez sur Pair.</p></li>
-      <li class="cx-card"><h3>Vérifiez le nombre</h3><p>Les deux écrans affichent le même nombre à 6 chiffres. S’ils correspondent, approuvez dans Khayt. Sinon, refusez.</p></li>
+      <li class="cx-card"><h3>Vérifiez le nombre</h3><p>Les deux écrans affichent le même nombre à 6 chiffres. Si les deux nombres correspondent, approuvez dans Khayt. Sinon, refusez.</p></li>
     </ol>
     </div>
 
@@ -150,7 +150,7 @@
             <li>Téléchargez le plugin (.zip) ci-dessous et ouvrez-le. Sous Windows, extrayez-le d’abord. Si votre navigateur l’a déjà décompressé, ouvrez le dossier <strong><bdi dir="ltr">khayt-orca-0.2.4</bdi></strong>.</li>
             <li>Dans OrcaSlicer, ouvrez <strong>Fichier ▸ Plugins</strong>, cliquez sur <strong>Installer un plugin local</strong> et choisissez <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>. Ne renommez pas le fichier. Cet ordinateur a besoin d’internet pour l’installation : OrcaSlicer télécharge une bibliothèque utilisée par le plugin. Activez-le ensuite avec <strong>Activer</strong>. Orca demande une fois si le plugin peut créer des threads (tâches en arrière-plan) : choisissez <strong>Oui</strong>. Le plugin envoie les fichiers et dialogue avec Khayt en arrière-plan ; si vous choisissez Non, il reste donc désactivé, et Orca redemande la prochaine fois que vous l’activez.</li>
             <li>Activez l’envoi : dans <strong>Préparer</strong>, ouvrez les paramètres de traitement, activez <strong>Avancé</strong>, puis sous <strong>Autres</strong>, à côté de <strong>Plugin de pipeline de découpe</strong>, appuyez sur <strong>Ajouter un plugin</strong> et choisissez <strong>Khayt: send to inbox</strong>. Tant que vous ne l’avez pas fait, rien n’est envoyé. Exportez le G-code et l’onglet Khayt affiche le prix de l’atelier.</li>
-            <li>Associez-le à Khayt : les trois étapes ci-dessus, en commençant par l’interrupteur Accepter les fichiers des trancheurs. Au premier Pair, Orca demande une fois d’autoriser l’accès réseau à l’adresse de votre ordinateur Khayt. Choisissez <strong>Allow</strong>, et non Accès complet : le plugin n’a besoin que de cette seule adresse.</li>
+            <li>Associez-le à Khayt : les trois étapes ci-dessus, en commençant par l’interrupteur Accepter les fichiers des trancheurs. Au premier Pair, Orca demande une fois d’autoriser l’accès réseau à l’adresse de votre ordinateur Khayt. Choisissez <strong>Allow</strong>, et non Full access : le plugin n’a besoin que de cette seule adresse.</li>
         </ol>
         <p class="cx-p">L’onglet Khayt est en anglais ou en arabe, selon la langue de votre ordinateur. La liste des langues d’OrcaSlicer ne comporte pas l’arabe, donc l’onglet ne la suit pas.</p>
         <p class="cx-p">La mise à jour depuis la version 0.2.3 ou antérieure demande quelques étapes de plus : <a href="/blog/khayt-for-orcaslicer-0-2-4.html">voir l’article sur la 0.2.4</a>.</p>
@@ -224,7 +224,6 @@
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">Soutenir</a>
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">impression 3D en vrai métal</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(lien de parrainage)</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(lien de parrainage)</small></a>
-          <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">(lien de parrainage)</small></a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">Licence</a>
           <a href="/fr/privacy/" data-i18n="foot.privacy">Confidentialité</a>
           <a href="/fr/terms/" data-i18n="foot.terms">Conditions</a>

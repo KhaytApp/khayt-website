@@ -91,9 +91,9 @@ const DIRS = [
   // The signed list the apps poll once a day (index.json) and the signed
   // manifests it names: static JSON, which GitHub Pages sends as
   // application/json with an ETag and no cookies. And the slicer plugin's
-  // file (.whl), whose sha256 is in a signed row of that list:
-  // check-connectors.js refuses any .whl the list does not name.
-  { dir: 'connectors/', ext: ['.html', '.json', '.whl'] },
+  // file (.whl or .zip), whose sha256 is in a signed row of that list:
+  // check-connectors.js refuses any the list does not name.
+  { dir: 'connectors/', ext: ['.html', '.json', '.whl', '.zip'] },
 ];
 
 // ---- What it does not -------------------------------------------------------

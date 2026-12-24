@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=9092fb2314">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">オーナーとマネージャーのiPhoneには工房の帳簿が入っているので、工房を離れても読むことができます。オーナーのiPhoneで行った変更はそこで待機し、あとで送られます。</p>
     
-    <div class="hc-applies"><span class="k">対象</span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="when">· 2026年12月6日更新</span></div>
+    <div class="hc-applies"><span class="k">対象</span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>WindowsとLinux</span></span><span class="when">· 2026年12月24日更新</span></div>
   </div>
 </section>
 
@@ -106,16 +106,15 @@
           <li><span class="t">サインイン</span><p><strong>Khayt Cloudにサインイン</strong>をタップし、工房のアカウントのメールアドレスとパスワード、それに<strong>お店のパスフレーズ</strong>（工房の同期パスフレーズ）を入力します。</p></li>
         </ol>
         <h2 id="cloud-can-en">Khayt Cloud経由で、どこからでも</h2>
-        <ul class="hc-list"><li>プリンターのライブ状況と、印刷の一時停止、再開、停止。コマンドはMacを経由するので、Macの電源が入っている必要があります。</li><li>最後の同期時点のモデルライブラリ。価格はiPhone上で計算されます。</li></ul>
-        <div class="hc-callout" role="note"><h2 id="shop-en">工房のWi-Fiが必要なもの</h2><p>プリンターのカメラの視聴、ファイルの見積、印刷物の写真の追加には、いずれもiPhoneがMacと同じ工房のWi-Fiにつながっている必要があります。iPhoneがプリンターを直接操作することはありません。一時停止、再開、停止はMacを経由します。</p></div>
-        <p class="hc-soon"><span class="soon-badge">近日公開</span> Khayt Cloud経由で、どこからでもプリンターのカメラを見ること。</p>
+        <ul class="hc-list"><li>プリンターのライブ状況と、印刷の一時停止、再開、停止。コマンドは工房のコンピューターを経由するので、起動している必要があります。WindowsとLinuxではKhayt 4.17以降が必要で、Khayt Cloudのロックを解除しておきます。</li><li>プリンターのカメラ：iPhoneでプリンターを開きます。見ている間だけ、数秒ごとに静止画が届きます。画像は工房の鍵で封をされるため、Khayt Cloudには見えません。コンピューターには、MacならKhayt 4.0.0-beta.48以降、WindowsかLinuxなら4.17以降が必要で、開いてKhayt Cloudにサインインしておきます（WindowsとLinuxではロックも解除します）。どのコンピューターが画像を送るかは、オーナーが設定 ▸ Khayt Cloudで選びます：<strong>このMacをカメラに使う</strong>、WindowsとLinuxでは<strong>このコンピューターをカメラに使う</strong>。閲覧者にはオーナーの許可が必要です：<a href="/ja/help/team/">チームアカウント</a>をご覧ください。プリンター自身のキーが必要なカメラとRTSPカメラは、iPhoneには表示されません。</li><li>ジョブのスライス済みファイルをプリンターに送り、ベッドが空なら印刷を開始すること：<a href="/ja/help/send-to-printer/">iPhoneからプリンターに送信する</a>をご覧ください。Macからは、まだBambu Labのプリンターにファイルを送信できません。</li><li>最後の同期時点のモデルライブラリ。価格はiPhone上で計算されます。</li></ul>
+        <div class="hc-callout" role="note"><h2 id="shop-en">工房のWi-Fiが必要なもの</h2><p>ファイルの見積、印刷物の写真の追加には、いずれもiPhoneがMacと同じ工房のWi-Fiにつながっている必要があります。iPhoneがプリンターを直接操作することはありません。一時停止、再開、停止は工房のコンピューターを経由します。</p></div>
         <h2 id="viewer-en">クラウドからのみサインインした閲覧者</h2>
         <p>Macとペアリングせずに閲覧者としてKhayt CloudにサインインしたiPhoneは、工房を表示できますが変更はできません。画面には<strong>閲覧専用のサインイン</strong>と表示されます。</p>
         <div class="hc-foot"><p>このページに誤りや不足がありますか？<a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>または<a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>でお知らせください。</p><p><a href="/ja/help/">← すべてのヘルプトピック</a></p></div>
       </div>
       <aside class="hc-side" aria-label="このページについて">
         <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">このページの内容</h2><ul><li><a href="#before-en">始める前に</a></li><li><a href="#who-en">外出先で使えるiPhone</a></li><li><a href="#changes-en">外出中の変更</a></li><li><a href="#cloud-en">iPhoneをKhayt Cloudにサインインさせる</a></li><li><a href="#cloud-can-en">Khayt Cloud経由で、どこからでも</a></li><li><a href="#shop-en">工房のWi-Fiが必要なもの</a></li><li><a href="#viewer-en">クラウドからのみサインインした閲覧者</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">このトピックの記事</h2><ul><li><a href="/ja/help/iphone/">iPhoneをMacとペアリングする</a></li><li><a href="/ja/help/iphone-away/" aria-current="page">工房の外でiPhoneができること</a></li><li><a href="/ja/help/notifications/">通知とライブアクティビティ</a></li><li><a href="/ja/help/purchase-orders/">iPhoneから発注書を作る</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">このトピックの記事</h2><ul><li><a href="/ja/help/iphone/">iPhoneをMacとペアリングする</a></li><li><a href="/ja/help/iphone-away/" aria-current="page">工房の外でiPhoneができること</a></li><li><a href="/ja/help/notifications/">通知とライブアクティビティ</a></li><li><a href="/ja/help/purchase-orders/">iPhoneから発注書を作る</a></li><li><a href="/ja/help/send-to-printer/">iPhoneからプリンターに送信する</a></li></ul></nav>
         <div class="hc-stuck"><h2>まだ解決しませんか？</h2><p><a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>で質問するか、GitHubでissueを作成してください。使っているアプリとバージョンもお書きください。</p></div>
       </aside>
     </div>
@@ -142,7 +141,7 @@
           <a href="/ja/connectors/" data-i18n="foot.orca">OrcaSlicer プラグイン</a>
           <a href="/ja/filament-inventory/" data-i18n="foot.inv">フィラメント在庫</a>
           <a href="/ja/3d-print-shop-software/" data-i18n="foot.soft">3Dプリント工房向けソフトウェア</a>
-          <a href="/ja/3d-print-pricing/" data-i18n="foot.price">価格設定と見積</a>
+          <a href="/ja/3d-print-pricing/" data-i18n="foot.price">価格と見積</a>
           <a href="/ja/3d-print-vat-invoices/" data-i18n="foot.vat">VAT請求書</a>
           <a href="/ja/help/" data-i18n="foot.help">ヘルプセンター</a>
           <a href="/ja/beta-thanks/" data-i18n="foot.thanks">ベータのお礼</a>
@@ -166,7 +165,6 @@
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">スポンサー</a>
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">本物の金属で3Dプリント</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（紹介リンク）</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（紹介リンク）</small></a>
-          <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（紹介リンク）</small></a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">ライセンス</a>
           <a href="/ja/privacy/" data-i18n="foot.privacy">プライバシー</a>
           <a href="/ja/terms/" data-i18n="foot.terms">利用規約</a>

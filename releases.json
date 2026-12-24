@@ -1,59 +1,83 @@
 {
  "releases": [
   {
+   "tag": "v4.17.2",
+   "name": "Khayt v4.17.2",
+   "date": "2026-12-24",
+   "prerelease": false,
+   "note": "If you use Khayt with Bambu Studio or a Bambu Lab printer, check what you sliced with any earlier version of Khayt 4.",
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.17.2",
+   "assets": [
+    {
+     "name": "Khayt-4.17.2.AppImage",
+     "size": 176008939,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/Khayt-4.17.2.AppImage"
+    },
+    {
+     "name": "Khayt-4.17.2.exe",
+     "size": 154520434,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/Khayt-4.17.2.exe"
+    },
+    {
+     "name": "Khayt-Setup-4.17.2.exe",
+     "size": 154785204,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/Khayt-Setup-4.17.2.exe"
+    },
+    {
+     "name": "Khayt-Setup-4.17.2.exe.blockmap",
+     "size": 162275,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/Khayt-Setup-4.17.2.exe.blockmap"
+    },
+    {
+     "name": "khayt_4.17.2_amd64.deb",
+     "size": 141548324,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/khayt_4.17.2_amd64.deb"
+    },
+    {
+     "name": "latest-linux.yml",
+     "size": 518,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/latest-linux.yml"
+    },
+    {
+     "name": "latest-mac.yml",
+     "size": 543,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/latest-mac.yml"
+    },
+    {
+     "name": "latest.yml",
+     "size": 342,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/latest.yml"
+    },
+    {
+     "name": "release-gates.json",
+     "size": 142808,
+     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/release-gates.json"
+    }
+   ]
+  },
+  {
+   "tag": "v4.17.1",
+   "name": "Khayt v4.17.1",
+   "date": "2026-12-24",
+   "prerelease": false,
+   "note": "When two devices changed the same job, one change, even a payment, could be lost without a message.",
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.17.1"
+  },
+  {
+   "tag": "v4.17.0",
+   "name": "Khayt v4.17.0",
+   "date": "2026-12-23",
+   "prerelease": false,
+   "note": "If Khayt converted a Bambu project for another printer, convert it again before you print it.",
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.17.0"
+  },
+  {
    "tag": "v4.16.0",
    "name": "Khayt v4.16.0",
    "date": "2026-12-21",
    "prerelease": false,
    "note": "Phone jobs get your next invoice number when they reach the shop's computer.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.16.0",
-   "assets": [
-    {
-     "name": "Khayt-4.16.0.AppImage",
-     "size": 175854284,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-4.16.0.AppImage"
-    },
-    {
-     "name": "Khayt-4.16.0.exe",
-     "size": 154391872,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-4.16.0.exe"
-    },
-    {
-     "name": "Khayt-Setup-4.16.0.exe",
-     "size": 154656610,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-Setup-4.16.0.exe"
-    },
-    {
-     "name": "Khayt-Setup-4.16.0.exe.blockmap",
-     "size": 162665,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-Setup-4.16.0.exe.blockmap"
-    },
-    {
-     "name": "khayt_4.16.0_amd64.deb",
-     "size": 141421760,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/khayt_4.16.0_amd64.deb"
-    },
-    {
-     "name": "latest-linux.yml",
-     "size": 518,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/latest-linux.yml"
-    },
-    {
-     "name": "latest-mac.yml",
-     "size": 543,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/latest-mac.yml"
-    },
-    {
-     "name": "latest.yml",
-     "size": 342,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/latest.yml"
-    },
-    {
-     "name": "release-gates.json",
-     "size": 115566,
-     "browser_download_url": "https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/release-gates.json"
-    }
-   ]
+   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v4.16.0"
   },
   {
    "tag": "v4.15.0",
@@ -262,30 +286,6 @@
    "prerelease": false,
    "note": "Desktop: licence warnings where a sale is edited.",
    "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.35"
-  },
-  {
-   "tag": "v3.11.34",
-   "name": "Khayt v3.11.34",
-   "date": "2026-10-29",
-   "prerelease": false,
-   "note": "Desktop: an imported quote-form request opens costed, not at 0.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.34"
-  },
-  {
-   "tag": "v3.11.33",
-   "name": "Khayt v3.11.33",
-   "date": "2026-10-29",
-   "prerelease": false,
-   "note": "Desktop: a quote-form G-code is imported, not left queued.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.33"
-  },
-  {
-   "tag": "v3.11.32",
-   "name": "Khayt v3.11.32",
-   "date": "2026-10-29",
-   "prerelease": false,
-   "note": "Desktop: a quote-form request's model file is saved with the quote before the request is deleted.",
-   "html_url": "https://github.com/KhaytApp/Khayt/releases/tag/v3.11.32"
   }
  ]
 }

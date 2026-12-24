@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=9092fb2314">
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">Khayt Cloud 会让你登录的每台电脑上的工作室账本保持一致。账本在离开你的电脑之前就已用只有你知道的密码短语加密。</p>
     
-    <div class="hc-applies"><span class="k">适用于</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows 和 Linux</span></span><span class="when">· 更新于 2026 年 12 月 6 日</span></div>
+    <div class="hc-applies"><span class="k">适用于</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows 和 Linux</span></span><span class="when">· 更新于 2026 年 12 月 24 日</span></div>
   </div>
 </section>
 
@@ -93,7 +93,7 @@
       <div class="hc-main">
         <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#before-en">开始之前</a></li><li><a href="#passphrase-en">妥善保管你的同步密码短语</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#what-en">哪些内容会同步</a></li><li><a href="#when-en">何时同步</a></li><li><a href="#conflicts-en">当两台电脑更改了同一内容时</a></li><li><a href="#versions-en">早期版本和退出登录</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">开始之前</h2><ul><li>一个 Khayt Cloud 账户。免费账户已包含同步；请参阅<a href="/zh/cloud/">价格</a>。账户需要在 Windows 或 Linux 应用中创建；Mac 应用登录已有的账户。</li></ul></div>
-        <div class="hc-callout" role="note"><h2 id="passphrase-en">妥善保管你的同步密码短语</h2><p>你的账本用同步密语加密，这个密语从不离开你的电脑。Khayt 看不到它，也无法重置它。在 Windows 和 Linux 上，如果忘了，打开 设置 ▸ <strong>Khayt Cloud</strong>，点 <strong>忘记同步密码？使用恢复密钥</strong>：你注册时保存的恢复密钥会打开你的数据，然后你设置新的密语。Mac 没有恢复密钥，Mac 上用于员工 PIN 的恢复码也打不开同步。没有密语也没有恢复密钥时，Khayt Cloud 中的副本无法打开。你自己电脑上的账本不受影响。“忘记密码？”重置的是账户密码，而不是密语。</p></div>
+        <div class="hc-callout" role="note"><h2 id="passphrase-en">妥善保管你的同步密码短语</h2><p>你的账本用同步密码短语加密，这个密码短语从不离开你的电脑。Khayt 看不到它，也无法重置它。如果忘了，打开 设置 ▸ <strong>Khayt Cloud</strong>（在 Mac 上是其中的登录窗口），点 <strong>忘记同步密码？使用恢复密钥</strong>：你注册时保存的恢复密钥会打开你的数据，然后你设置新的密码短语。Mac 可以使用这个密钥，但不会生成；用于员工 PIN 的恢复码也打不开同步。没有密码短语也没有恢复密钥时，Khayt Cloud 中的副本无法打开。你自己电脑上的账本不受影响。“忘记密码？”重置的是账户密码，而不是密码短语。</p></div>
         <h2 id="windows-en">在 Windows 和 Linux 上</h2>
         <ol class="hc-steps">
           <li><span class="t">打开 Khayt Cloud</span><p>打开设置 ▸ <strong>Khayt Cloud</strong>。</p></li>
@@ -111,7 +111,7 @@
         <h2 id="when-en">何时同步</h2>
         <p>更改会在你保存几秒后发送，如果连接中断会重试。要把其他电脑的更改取到 Mac 上，请打开设置 ▸ Khayt Cloud，点按<strong>检查云端…</strong>，输入口令并点按<strong>检查</strong>，然后点按<strong>下载仅存在于云端的内容</strong>。在 Windows 和 Linux 上，使用“立即同步”。</p>
         <h2 id="conflicts-en">当两台电脑更改了同一内容时</h2>
-        <p>Khayt 逐条记录做出判断：对作业或客户较晚的更改优先。日志（例如废料和维护）只会追加，所以其中的内容不会丢失。删除优先于编辑。当你的更改被覆盖或搁置时，Khayt 会告诉你。</p>
+        <p>Khayt 逐条记录做出判断：对作业或客户较晚的更改优先。日志（例如废料和维护）只会追加，所以其中的内容不会丢失。删除优先于编辑。当你的更改被覆盖或搁置时，Khayt 会告诉你。在 Windows 和 Linux 上，从 Khayt 4.17.1 起，它还会将被覆盖的副本保留 60 天，并说明被覆盖的付款或退款的金额。重新录入之前，请先检查该订单。在 Mac 上，从 beta.49 起，它同样会保留被覆盖的副本，并将其中的任何付款或退款连同所属订单一起列出。</p>
         <h2 id="versions-en">早期版本和退出登录</h2>
         <ul class="hc-list"><li>在 Windows 和 Linux 上，<strong>快照历史</strong>会列出保存在 Khayt Cloud 中的账本早期版本（最多 20 个）。恢复其中一个会替换这台电脑上的数据，并同步到其他电脑。它还会用该副本中的设置替换这台电脑的设置，<strong>从云端恢复</strong>也是如此。</li><li>退出登录（Windows 和 Linux 上为<strong>断开连接</strong>，Mac 上为<strong>退出云端登录…</strong>）会把账本留在电脑上，Khayt Cloud 中的副本也会保留。</li></ul>
         <div class="hc-foot"><p>这个页面有错误或遗漏？欢迎反馈至 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 或 <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>。</p><p><a href="/zh/help/">← 所有帮助主题</a></p></div>
@@ -169,7 +169,6 @@
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="foot.sponsor">赞助</a>
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">真正的金属 3D 打印</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
-          <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（推荐链接）</small></a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">许可证</a>
           <a href="/zh/privacy/" data-i18n="foot.privacy">隐私</a>
           <a href="/zh/terms/" data-i18n="foot.terms">条款</a>

@@ -32,7 +32,8 @@ function check(name, fn) {
 }
 
 function blogPosts() {
-  return fs.readdirSync('blog').filter(f => f.endsWith('.html') && f !== 'index.html');
+  return fs.readdirSync('blog').filter(f => f.endsWith('.html') && f !== 'index.html'
+    && !require('./pages.js').REMOVED_POSTS.includes('blog/' + f));
 }
 
 // Every HTML page the site serves — shared with check-links.js.
@@ -273,39 +274,29 @@ function dictionaries() {
   return found;
 }
 
-check('index.html says in its HTML what app.js says on load', () => {
-  // app.js rewrites every data-i18n element from DICT once the page runs, so
-  // a stale sentence in the HTML is invisible in a browser — and is exactly
-  // what a crawler, a link preview and a reader without JS get. A conflict
-  // resolution once took one PR's whole index.html and dropped another's
-  // corrections from it ("no telemetry", "cleared by FATOORA", a download
-  // link) while every page still looked right with JS on.
-  const vm = require('vm');
-  const { body } = dictionaries().find(d => d.file === 'app.js');
-  const dict = vm.runInNewContext('(' + body.slice(body.indexOf('{')) + '\n})');
-  const html = fs.readFileSync('index.html', 'utf8');
-  const decode = t => t.replace(/&nbsp;/g, '\u00a0').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
-    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
-  const norm = t => decode(t).replace(/\s+/g, ' ').trim();
+check('Every page says in its HTML what its scripts say on load', () => {
+  // The scripts rewrite every data-i18n element once the page runs, so a stale
+  // sentence in the HTML is easy to miss in a browser, and is exactly what a
+  // crawler, a link preview and a reader without JS get. This check read
+  // index.html only until 137 nav links still said "Pricing" three days after
+  // the string became "Khayt Cloud", and the Cloud page's own HTML denied a
+  // feature its script described. It covers every English page and the post
+  // template now; the other languages are generated from them.
+  const { all, split } = require('./sync-static-text.js');
+  const found = all();
+  const n = found.reduce((s, p) => s + p.compared, 0);
+  if (found.length < 50 || n < 2000) throw new Error(`only compared ${n} elements in ${found.length} pages — the extraction is wrong, not the pages`);
+  if (!found.some(p => p.file === 'scripts/post-template.html')) throw new Error('the post template was not read');
   const bad = [];
-  let n = 0;
-  // Leaf elements only: text with no markup inside, so what JS would assign
-  // as textContent is exactly what sits between the tags.
-  for (const m of html.matchAll(/data-i18n="([^"]+)"[^>]*>([^<]*)</g)) {
-    const e = dict[m[1]];
-    if (!e || typeof e.en !== 'string') continue;
-    n++;
-    if (norm(m[2]) !== norm(e.en)) bad.push(`${m[1]}: HTML "${norm(m[2]).slice(0, 60)}" but app.js "${e.en.slice(0, 60)}"`);
+  for (const p of found) for (const d of p.diffs) {
+    bad.push(d.want === null ? `${p.file}: no string for ${d.key}`
+      : `${p.file}: ${d.key}: HTML "${d.now.slice(0, 60)}" but the script says "${d.want.slice(0, 60)}"`);
   }
-  for (const m of html.matchAll(/<(\w+)[^>]*\sdata-i18n-html="([^"]+)"[^>]*>([\s\S]*?)<\/\1>/g)) {
-    const e = dict[m[2]];
-    if (!e || typeof e.en !== 'string') continue;
-    n++;
-    if (norm(m[3]) !== norm(e.en)) bad.push(`${m[2]}: HTML differs from app.js`);
-  }
-  if (n < 50) throw new Error(`only compared ${n} elements — the extraction is wrong, not the page`);
-  if (bad.length) throw new Error(bad.join('\n') + '\n\nRun `node scripts/sync-static-text.js` to copy app.js\'s English into the HTML.');
-  return n + ' elements match';
+  if (bad.length) throw new Error(bad.slice(0, 20).join('\n') + (bad.length > 20 ? `\n… and ${bad.length - 20} more` : '') +
+    '\n\nRun `node scripts/sync-static-text.js` to copy the strings into the HTML.');
+  const two = split();
+  if (two.length) throw new Error('The home page and the other pages say these differently:\n' + two.join('\n'));
+  return `${n} elements in ${found.length} pages match`;
 });
 
 check('No duplicate dictionary keys', () => {
@@ -365,6 +356,40 @@ check('Every internal link resolves', () => {
   }
   if (bad.length) throw new Error(bad.join('\n'));
   return n + ' references';
+});
+
+check('Links on a translated page stay in its language', () => {
+  // The translated landing pages sent the menu, the body and the footer to the
+  // English pages long after those had copies in every language (Dec 24, 2026).
+  // A link that means to change the language says so with hreflang; any other
+  // link to a page that exists in this page's language must go to that copy.
+  const all = new Set(pages());
+  const codes = require('./landing-text.js').LOCALES.map(l => l.code).filter(c => c !== 'en');
+  const bad = [];
+  let n = 0;
+  for (const p of all) {
+    const lang = p.split('/')[0];
+    if (!codes.includes(lang) || pages.REDIRECTS.includes(p)) continue;
+    const html = fs.readFileSync(p, 'utf8').replace(/<!--[\s\S]*?-->/g, '');
+    for (const [, attrs] of html.matchAll(/<a\b([^>]*)>/g)) {
+      if (/\bhreflang=/.test(attrs)) continue;
+      const href = (attrs.match(/\bhref="([^"]*)"/) || [])[1];
+      if (!href) continue;
+      const u = new URL(href, 'https://khaytapp.com/' + p.replace(/index\.html$/, ''));
+      if (u.host !== 'khaytapp.com') continue;
+      let f = decodeURIComponent(u.pathname).slice(1);
+      if (f === '' || f.endsWith('/')) f += 'index.html';
+      if (!all.has(f)) continue;
+      n++;
+      const first = f.split('/')[0];
+      if (first === lang) continue;
+      const copy = lang + '/' + (codes.includes(first) ? f.slice(first.length + 1) : f);
+      if (all.has(copy)) bad.push(`${p}: ${href} should go to /${copy.replace(/index\.html$/, '')}`);
+    }
+  }
+  if (!n) throw new Error('found no links to check');
+  if (bad.length) throw new Error(`${bad.length} link(s) leave the page's language:\n` + bad.slice(0, 12).join('\n'));
+  return `${n} links`;
 });
 
 check('No link spells out index.html', () => {

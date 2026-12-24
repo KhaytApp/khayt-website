@@ -146,6 +146,11 @@ function build(code) {
   html = html.replace(/<[^>]*\sdata-i18n-aria="([^"]+)"[^>]*>/g, (tag, key) =>
     dict[key] ? tag.replace(/aria-label="[^"]*"/, 'aria-label="' + attr(tr(key)) + '"') : tag);
 
+  // The Mac version line is written by the release, so it is not in the
+  // dictionary; only its last word needs translating.
+  const NOTARIZED = { ar: 'موثّق', de: 'notarisiert', es: 'notarizada', fr: 'notarisée', ja: '公証済み', 'pt-br': 'notarizado', tr: 'notarize edilmiş', zh: '已通过 Apple 公证' };
+  html = html.replace(/(\sdata-mac-version>[^<]*· )notarized</, (whole, start) => start + NOTARIZED[code] + '<');
+
   // The prerendered blocks, in this language.
   const blocks = {
     faqLd: () => RENDER.faqLd([1, 2, 3].map(n => [tr('fq.q' + n), tr('fq.a' + n)]), loc.hreflang === 'ar' ? 'ar' : loc.hreflang)
@@ -287,7 +292,10 @@ if (check) fs.writeFileSync('index.html', index);
 const stale = [];
 for (const [file, body] of Object.entries(want)) {
   const have = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
-  const same = file.endsWith('.html') ? mask(have) === mask(body) : have === body;
+  // Masked for --check only. Masking the write too meant a release that changed
+  // nothing but versions was never written: on 23 December 2026 the eight copies
+  // still offered v4.16.0 after index.html had moved to v4.17.0.
+  const same = check && file.endsWith('.html') ? mask(have) === mask(body) : have === body;
   if (same) continue;
   if (check) stale.push(file);
   else { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, body); console.log('wrote ' + file); }

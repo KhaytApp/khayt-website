@@ -12,9 +12,9 @@
    whole English page has painted (app.js keeps the same rule as a fallback). */
 try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(\/|$)/.test(location.pathname)){var q=new URLSearchParams(location.search).get('lang'),l=q||localStorage.getItem('khayt-lang');if(L.test(l)){localStorage.setItem('khayt-lang',l);location.replace('/'+l+'/'+location.hash)}}}catch(e){}</script>
 <title>Khayt — 無料の3Dプリント工房管理ソフトウェア</title>
-<meta name="description" content="Khaytは自分のMacとiPhone、またはWindowsとLinuxで3Dプリント工房を回します。見積、生産キュー、フィラメント在庫、税額請求書。無料、オフラインファースト。">
+<meta name="description" content="Khaytは自分のMacとiPhone、またはWindowsとLinuxで3Dプリント工房を回します。見積、生産キュー、フィラメント在庫、税務請求書。無料、オフラインファースト。">
 <meta property="og:title" content="Khayt — 無料の3Dプリント工房管理ソフトウェア">
-<meta property="og:description" content="Khaytは自分のMacとiPhone、またはWindowsとLinuxで3Dプリント工房を回します。見積、生産キュー、フィラメント在庫、税額請求書。無料、オフラインファースト。">
+<meta property="og:description" content="Khaytは自分のMacとiPhone、またはWindowsとLinuxで3Dプリント工房を回します。見積、生産キュー、フィラメント在庫、税務請求書。無料、オフラインファースト。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -52,7 +52,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   "downloadUrl": "https://khaytapp.com/#download",
   "image": "https://khaytapp.com/og-image.png",
   "inLanguage": ["en", "ar", "de", "es", "fr", "pt", "tr", "zh", "ja"],
-  "description": "\u81ea\u5206\u306eMac\u30fbPC\u30fbiPhone\u30673D\u30d7\u30ea\u30f3\u30c8\u5de5\u623f\u3092\u56de\u3059\u7121\u6599\u30a2\u30d7\u30ea\u3002\u5b9f\u4f7f\u7528\u91cf\u30d9\u30fc\u30b9\u306e\u898b\u7a4d\u3001\u30ad\u30e5\u30fc\u3001\u30d5\u30a3\u30e9\u30e1\u30f3\u30c8\u5728\u5eab\u3001\u30d7\u30ea\u30f3\u30bf\u30fc\u306e\u30e9\u30a4\u30d6\u5236\u5fa1\u3001VAT\u30fbQR\u4ed8\u304d\u7a0e\u984d\u8acb\u6c42\u66f8\u3002\u30c7\u30fc\u30bf\u306f\u624b\u5143\u306b\u3001\u30a2\u30ab\u30a6\u30f3\u30c8\u4e0d\u8981\u3002",
+  "description": "\u81ea\u5206\u306eMac\u30fbPC\u30fbiPhone\u30673D\u30d7\u30ea\u30f3\u30c8\u5de5\u623f\u3092\u56de\u3059\u7121\u6599\u30a2\u30d7\u30ea\u3002\u5b9f\u4f7f\u7528\u91cf\u30d9\u30fc\u30b9\u306e\u898b\u7a4d\u3001\u30ad\u30e5\u30fc\u3001\u30d5\u30a3\u30e9\u30e1\u30f3\u30c8\u5728\u5eab\u3001\u30d7\u30ea\u30f3\u30bf\u30fc\u306e\u30e9\u30a4\u30d6\u5236\u5fa1\u3001VAT\u30fbQR\u4ed8\u304d\u7a0e\u52d9\u8acb\u6c42\u66f8\u3002\u30c7\u30fc\u30bf\u306f\u624b\u5143\u306b\u3001\u30a2\u30ab\u30a6\u30f3\u30c8\u4e0d\u8981\u3002",
   "license": "https://github.com/KhaytApp/Khayt/blob/main/LICENSE",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -93,8 +93,8 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=9092fb2314">
-<!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Khaytは無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。アプリは無料で、アカウントも不要です。Khayt Cloudは任意で、プランはKhayt Cloudのページにあります。"}},{"@type":"Question","name":"工房のデータはどこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"お使いのコンピュータ上にあります。Khayt Cloud など、それを必要とするサービスをオンにしない限り、ショップの記録はどこにも送信されません。アプリはアップデートを確認し、匿名のインストール数を1日1回送信します。クラッシュレポートと利用統計は、許可した場合にのみ送信されます。設定 ▸ 一般 ▸ インターネット利用ですべての通信を確認でき、「インターネット通信をしない」で止められます。各サービスが何を保存するかはプライバシーポリシーに記載されています。"}},{"@type":"Question","name":"対応言語は？","acceptedAnswer":{"@type":"Answer","text":"9言語：英語、アラビア語、ドイツ語、スペイン語、フランス語、日本語、ポルトガル語（ブラジル）、トルコ語、中国語。"}}]}</script><!-- PRERENDER:faqLd:END -->
+<link rel="stylesheet" href="/styles.css?v=68935e566d">
+<!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Khaytは無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。アプリは無料で、アカウントも不要です。Khayt Cloudは任意で、プランはKhayt Cloudのページにあります。"}},{"@type":"Question","name":"工房のデータはどこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"お使いのコンピュータ上にあります。Khayt Cloud など、それを必要とするサービスをオンにしない限り、工房の記録はどこにも送信されません。アプリはアップデートを確認し、匿名のインストール数を1日1回送信します。クラッシュレポートと利用統計は、許可した場合にのみ送信されます。設定 ▸ 一般 ▸ インターネット利用ですべての通信を確認でき、「インターネット通信をしない」で止められます。各サービスが何を保存するかはプライバシーポリシーに記載されています。"}},{"@type":"Question","name":"対応言語は？","acceptedAnswer":{"@type":"Answer","text":"9言語：英語、アラビア語、ドイツ語、スペイン語、フランス語、日本語、ポルトガル語（ブラジル）、トルコ語、中国語。"}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
 
@@ -139,20 +139,17 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <section class="ref-banner" id="refBanner" aria-roledescription="carousel" aria-label="紹介リンク" data-i18n-aria="ban.label">
   <div class="wrap">
     <div class="ref-track" id="refTrack">
-      <div class="ref-slide" role="group" aria-roledescription="slide" aria-label="1 / 3" data-i18n-aria="ban.s1">
+      <div class="ref-slide" role="group" aria-roledescription="slide" aria-label="1 / 2" data-i18n-aria="ban.s1">
         <a class="ref-link" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><span class="ref-art"><img src="/ref-banner/snowpod-1x.webp" srcset="/ref-banner/snowpod-2x.webp 2x" width="105" height="144" alt="Snowpod" decoding="async"></span><span class="ref-text"><span class="ref-tag" data-i18n="ban.tag">Kickstarterプロジェクト</span><span class="ref-head"><span class="ref-name"><bdi>Snowpod</bdi></span><span class="ref-pill" data-i18n="ban.pill">紹介リンク</span></span><span class="ref-desc" data-i18n="ban.d_sp">デスクトップで金属3Dプリント — 本物のステンレス鋼パーツを印刷します。</span><span class="ref-go"><span data-i18n="ban.cta">Kickstarterで見る</span> <span class="ref-arrow" aria-hidden="true" data-i18n="ban.arrow">→</span></span></span><span class="sr-only" data-i18n="ban.newtab">（新しいタブで開きます）</span></a>
       </div>
-      <div class="ref-slide" role="group" aria-roledescription="slide" aria-label="2 / 3" data-i18n-aria="ban.s2">
+      <div class="ref-slide" role="group" aria-roledescription="slide" aria-label="2 / 2" data-i18n-aria="ban.s2">
         <a class="ref-link" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><span class="ref-art"><img src="/ref-banner/revopoint-1x.webp" srcset="/ref-banner/revopoint-2x.webp 2x" width="200" height="144" alt="Revopoint MIRACO 2" decoding="async"></span><span class="ref-text"><span class="ref-tag" data-i18n="ban.tag">Kickstarterプロジェクト</span><span class="ref-head"><span class="ref-name"><bdi>Revopoint MIRACO 2</bdi></span><span class="ref-pill" data-i18n="ban.pill">紹介リンク</span></span><span class="ref-desc" data-i18n="ban.d_rv">スタンドアロンの3Dスキャナー — コンピューターなしでスキャンできます。</span><span class="ref-go"><span data-i18n="ban.cta">Kickstarterで見る</span> <span class="ref-arrow" aria-hidden="true" data-i18n="ban.arrow">→</span></span></span><span class="sr-only" data-i18n="ban.newtab">（新しいタブで開きます）</span></a>
-      </div>
-      <div class="ref-slide" role="group" aria-roledescription="slide" aria-label="3 / 3" data-i18n-aria="ban.s3">
-        <a class="ref-link" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><span class="ref-art"><img src="/ref-banner/axiloop-1x.webp" srcset="/ref-banner/axiloop-2x.webp 2x" width="200" height="144" alt="Axiloop MC8" decoding="async"></span><span class="ref-text"><span class="ref-tag" data-i18n="ban.tag">Kickstarterプロジェクト</span><span class="ref-head"><span class="ref-name"><bdi>Axiloop MC8</bdi></span><span class="ref-pill" data-i18n="ban.pill">紹介リンク</span></span><span class="ref-desc" data-i18n="ban.d_ax">8つの独立したツールヘッドを備えたマルチカラー3Dプリンター。</span><span class="ref-go"><span data-i18n="ban.cta">Kickstarterで見る</span> <span class="ref-arrow" aria-hidden="true" data-i18n="ban.arrow">→</span></span></span><span class="sr-only" data-i18n="ban.newtab">（新しいタブで開きます）</span></a>
       </div>
     </div>
     <div class="ref-bar">
       <p class="ref-disc" data-i18n="ban.disc">これらのリンクを利用すると、私たちが報酬を受け取ることがあります。</p>
       <div class="ref-ctl">
-        <div class="ref-dots" role="group" aria-label="スライドを選ぶ" data-i18n-aria="ban.choose"><button type="button" class="ref-dot" data-go="0" aria-label="スライド1を表示" data-i18n-aria="ban.go1" aria-current="true"></button><button type="button" class="ref-dot" data-go="1" aria-label="スライド2を表示" data-i18n-aria="ban.go2"></button><button type="button" class="ref-dot" data-go="2" aria-label="スライド3を表示" data-i18n-aria="ban.go3"></button></div>
+        <div class="ref-dots" role="group" aria-label="スライドを選ぶ" data-i18n-aria="ban.choose"><button type="button" class="ref-dot" data-go="0" aria-label="スライド1を表示" data-i18n-aria="ban.go1" aria-current="true"></button><button type="button" class="ref-dot" data-go="1" aria-label="スライド2を表示" data-i18n-aria="ban.go2"></button></div>
         <button type="button" class="ref-pause" id="refPause" aria-label="スライドを一時停止" data-i18n-aria="ban.pause"><svg class="i-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="4" y="3" width="2.6" height="10" rx="1"/><rect x="9.4" y="3" width="2.6" height="10" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5 3.2v9.6a.6.6 0 0 0 .9.5l7.4-4.8a.6.6 0 0 0 0-1L5.9 2.7a.6.6 0 0 0-.9.5Z"/></svg></button>
       </div>
     </div>
@@ -207,7 +204,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="proof-text">
         <p class="proof-k"><span class="proof-n" aria-hidden="true">01</span><span data-i18n="proof.k1">お金</span></p>
         <h3 data-i18n="proof.t1">ジョブごとの利益がわかる</h3>
-        <p data-i18n="proof.d1">各ジョブは材料、プリンタ時間、電気代、作業、失敗の見込みから価格が決まり、支払い済みの額と未払いの額が表示されます。</p>
+        <p data-i18n="proof.d1">各ジョブは材料、プリンターの稼働時間、電気代、作業、失敗の見込みから価格が決まり、支払い済みの額と未払いの額が表示されます。</p>
         <a class="proof-go" href="/ja/3d-print-pricing/"><span data-i18n="proof.go1">価格の決まり方</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
       <div class="proof-pic frame"><div class="frame-img-wrap"><picture><source type="image/webp" srcset="/screenshots/mac/calculator-en-640w.webp 640w, /screenshots/mac/calculator-en-1080w.webp 1080w, /screenshots/mac/calculator-en-1600w.webp 1600w, /screenshots/mac/calculator-en.webp 2160w" sizes="(max-width: 900px) 92vw, 640px"><img class="shot" src="/screenshots/mac/calculator-en.png" width="2160" height="1243" alt="Mac版Khayt：計算機" data-shot="screenshots/mac/calculator" data-alt="proof.alt1" loading="lazy" decoding="async"></picture></div></div>
@@ -308,10 +305,6 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
     <h2 class="h2" data-i18n="soon.h2">いま作っているもの。</h2>
     <p class="soon-lede" data-i18n="soon.lede">開発が済み、リリースに向かっているものです。日付はお約束しません。リリースされるまでここに載せ、リリースされたらアプリに入り、この一覧から外れます。</p>
     <div class="soon-grid">
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c1.t">どこからでもプリンターのカメラを見る</h3><p data-i18n="soon.c1.d">iPhoneから、Khayt Cloud経由で。工房のWi-Fiの中だけでなく。</p></article>
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.mac">Macにも近日公開</span><h3 data-i18n="soon.c2.t">iPhoneで発注書</h3><p data-i18n="soon.c2.d">工房のWi-Fiで、iPhoneから発注書を作り、入荷を記録できます。最新のKhayt for Windows/Linuxでは、すでに使えます。</p></article>
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.mac">Macにも近日公開</span><h3 data-i18n="soon.c3.t">iPhoneで作ったジョブにも請求書番号</h3><p data-i18n="soon.c3.d">iPhoneで始めたジョブは、工房のコンピューターに届いた時点で請求書番号が付きます。最新のKhayt for Windows/Linuxでは、すでに使えます。</p></article>
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c4.t">iPhoneからプリンターへ送信</h3><p data-i18n="soon.c4.d">スライス済みのジョブを、iPhoneからプリンターで開始。</p></article>
       <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Khaytとつながる自分のオンラインストア。出品、ジョブとして届く注文、自分の決済サービスでの支払い、そして自分のAIアカウントを使う任意のAIアシスタント。</p></article>
     </div>
   </div>
@@ -334,7 +327,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       </details>
       <details class="faq-item" open>
         <summary data-i18n="fq.q2">工房のデータはどこに保存されますか？</summary>
-        <p data-i18n="fq.a2">お使いのコンピュータ上にあります。Khayt Cloud など、それを必要とするサービスをオンにしない限り、ショップの記録はどこにも送信されません。アプリはアップデートを確認し、匿名のインストール数を1日1回送信します。クラッシュレポートと利用統計は、許可した場合にのみ送信されます。設定 ▸ 一般 ▸ インターネット利用ですべての通信を確認でき、「インターネット通信をしない」で止められます。各サービスが何を保存するかはプライバシーポリシーに記載されています。</p>
+        <p data-i18n="fq.a2">お使いのコンピュータ上にあります。Khayt Cloud など、それを必要とするサービスをオンにしない限り、工房の記録はどこにも送信されません。アプリはアップデートを確認し、匿名のインストール数を1日1回送信します。クラッシュレポートと利用統計は、許可した場合にのみ送信されます。設定 ▸ 一般 ▸ インターネット利用ですべての通信を確認でき、「インターネット通信をしない」で止められます。各サービスが何を保存するかはプライバシーポリシーに記載されています。</p>
       </details>
       <details class="faq-item" open>
         <summary data-i18n="fq.q3">対応言語は？</summary>
@@ -364,7 +357,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">お使いのコンピュータ</span>
           <h3 data-i18n="plat.macapp">Mac版Khayt</h3>
-          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.47 · macOS 26+ · notarized</p>
+          <p class="dl-pc-m" dir="ltr" data-mac-version>4.0.0-beta.49 · macOS 26+ · 公証済み</p>
         </div>
         <div class="dl-pc-btns">
           <a class="btn btn-primary" href="https://github.com/KhaytApp/khayt-mac/releases" data-page data-mac-feed><span data-i18n="mn.dl">Appleシリコン版をダウンロード</span></a>
@@ -375,10 +368,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">お使いのコンピュータ</span>
           <h3>Windows</h3>
-          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.16.0</span> · x64 · Windows 10/11</p>
+          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · Windows 10/11</p>
         </div>
         <div class="dl-pc-btns">
-          <a class="btn btn-dl" data-dl="win-exe" href="https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-Setup-4.16.0.exe"><span data-i18n="dl.exe">インストーラー（.exe）</span></a>
+          <a class="btn btn-dl" data-dl="win-exe" href="https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/Khayt-Setup-4.17.2.exe"><span data-i18n="dl.exe">インストーラー（.exe）</span></a>
           <a class="btn btn-dl" href="https://apps.microsoft.com/detail/9P4GR79Z84ZG" rel="noopener"><span data-i18n="dl.store">Microsoft Store</span></a>
         </div>
       </div>
@@ -386,11 +379,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">お使いのコンピュータ</span>
           <h3>Linux</h3>
-          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.16.0</span> · x64 · AppImage / deb</p>
+          <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · AppImage / deb</p>
         </div>
         <div class="dl-pc-btns">
-          <a class="btn btn-dl" data-dl="linux-appimage" href="https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/Khayt-4.16.0.AppImage"><span>AppImage</span></a>
-          <a class="btn btn-dl" data-dl="linux-deb" href="https://github.com/KhaytApp/Khayt/releases/download/v4.16.0/khayt_4.16.0_amd64.deb"><span data-i18n="dl.deb">Debian / Ubuntu（.deb）</span></a>
+          <a class="btn btn-dl" data-dl="linux-appimage" href="https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/Khayt-4.17.2.AppImage"><span>AppImage</span></a>
+          <a class="btn btn-dl" data-dl="linux-deb" href="https://github.com/KhaytApp/Khayt/releases/download/v4.17.2/khayt_4.17.2_amd64.deb"><span data-i18n="dl.deb">Debian / Ubuntu（.deb）</span></a>
         </div>
       </div>
       <div class="dl-pc" id="iphone" data-os="ios">
@@ -442,7 +435,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
           <a href="/ja/connectors/" data-i18n="foot.orca">OrcaSlicer プラグイン</a>
           <a href="/ja/filament-inventory/" data-i18n="foot.inv">フィラメント在庫</a>
           <a href="/ja/3d-print-shop-software/" data-i18n="foot.soft">3Dプリント工房向けソフトウェア</a>
-          <a href="/ja/3d-print-pricing/" data-i18n="foot.price">価格設定と見積</a>
+          <a href="/ja/3d-print-pricing/" data-i18n="foot.price">価格と見積</a>
           <a href="/ja/3d-print-vat-invoices/" data-i18n="foot.vat">VAT請求書</a>
           <a href="/ja/help/" data-i18n="foot.help">ヘルプセンター</a>
           <a href="/ja/beta-thanks/" data-i18n="foot.thanks">ベータのお礼</a>
@@ -466,7 +459,6 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener" data-i18n="oss.sponsor">スポンサー</a>
           <a class="foot-ref" href="https://snowpod-real-metal-3d-printing-on-your.kckb.me/turki97223" target="_blank" rel="sponsored noopener"><bdi>Snowpod</bdi>: <span data-i18n="foot.snowpod">本物の金属で3Dプリント</span> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（紹介リンク）</small></a>
           <a class="foot-ref" href="https://revopoint.kckb.me/turki24706" target="_blank" rel="sponsored noopener"><bdi>Revopoint</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（紹介リンク）</small></a>
-          <a class="foot-ref" href="https://axiloop.kckb.me/turki70506" target="_blank" rel="sponsored noopener"><bdi>Axiloop</bdi> <span aria-hidden="true">↗</span><small data-i18n="foot.referral">（紹介リンク）</small></a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot.license">ライセンス</a>
           <a href="/ja/privacy/" data-i18n="foot.privacy">プライバシー</a>
           <a href="/ja/terms/" data-i18n="foot.terms">利用規約</a>
@@ -480,10 +472,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/ja/home-text.js?v=839c53b3db"></script>
-<script src="/data.js?v=cd12897a19"></script>
+<script src="/ja/home-text.js?v=7b37e97136"></script>
+<script src="/data.js?v=b58c8c84b2"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=165934ba7f"></script>
+<script src="/app.js?v=093a0511de"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

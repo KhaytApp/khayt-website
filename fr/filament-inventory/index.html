@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="../../styles.css?v=9092fb2314">
+<link rel="stylesheet" href="../../styles.css?v=68935e566d">
 </head>
 <body class="page" dir="ltr">
 
@@ -51,8 +51,8 @@
       <a href="../../fr/#features" data-i18n="nav.features">Fonctionnalités</a>
       <a href="../../fr/#platforms" data-i18n="nav.platforms">Plateformes</a>
       <a href="../../fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
-      <details class="nav-menu"><summary data-i18n="nav.help">Aide</summary><div class="nav-menu-list"><a href="../../help/" data-i18n="nav.center">Centre d’aide</a><a href="../../fr/beta-thanks/" data-i18n="nav.thanks">Merci aux testeurs</a></div></details>
-      <a href="../../blog/" data-i18n="nav.blog">Blog</a>
+      <details class="nav-menu"><summary data-i18n="nav.help">Aide</summary><div class="nav-menu-list"><a href="../../fr/help/" data-i18n="nav.center">Centre d’aide</a><a href="../../fr/beta-thanks/" data-i18n="nav.thanks">Merci aux testeurs</a></div></details>
+      <a href="../../fr/blog/" data-i18n="nav.blog">Blog</a>
       <a href="../../fr/#download" data-i18n="nav.download">Télécharger</a>
     </nav>
     <div class="nav-right">
@@ -71,7 +71,7 @@
     <span class="eyebrow">Inventaire de filament</span>
     <h1>Un inventaire de filament qui suit le rythme de vos imprimantes</h1>
     <p class="lede">Khayt garde un poids pour chaque bobine et retire le filament quand une tâche est terminée, pour savoir ce que vous avez avant de promettre une couleur.</p>
-    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../fr/#download">Télécharger Khayt, gratuit</a> <a class="btn btn-ghost btn-lg" href="../../help/spools/">Comment fonctionne le suivi des bobines</a></p>
+    <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../fr/#download">Télécharger Khayt, gratuit</a> <a class="btn btn-ghost btn-lg" href="../../fr/help/spools/">Comment fonctionne le suivi des bobines</a></p>
     <div class="hc-applies"><span class="k">Fonctionne sur</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span></div>
     <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/inventory-en-640w.webp 640w, ../../screenshots/mac/inventory-en-1080w.webp 1080w, ../../screenshots/mac/inventory-en-1600w.webp 1600w, ../../screenshots/mac/inventory-en.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/inventory-en.png" width="2160" height="1319" alt="L’inventaire de Khayt sur Mac : les bobines avec leur matière, leur couleur et le poids restant" fetchpriority="high"></picture></figure>
   </div>
@@ -82,13 +82,13 @@
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">Le filament est retiré quand les tâches sont terminées</h2>
         <p>Quand une tâche est terminée, Khayt retire les grammes de chaque pièce, supports compris, de la bobine choisie pour cette pièce. Si vous saisissez le filament réellement utilisé, il retire cette valeur à la place. Les imprimantes sous Moonraker ou Duet indiquent les grammes utilisés, et Khayt les remplit.</p>
-        <ul class="hc-list"><li>Si une bobine est vide, le reste est retiré d’autres bobines de la même matière.</li><li>Ramener une tâche terminée en arrière peut remettre les grammes.</li><li>Une impression ratée enregistrée comme déchet peut retirer ses grammes de la bobine.</li></ul>
+        <ul class="hc-list"><li>Si une bobine est vide, le reste est retiré d’autres bobines de la même matière.</li><li>Remettre une tâche terminée à une étape précédente peut rendre ses grammes à la bobine.</li><li>Une impression ratée enregistrée comme déchet peut retirer ses grammes de la bobine.</li></ul>
         <h2 id="s2">Sachez ce qui va manquer</h2>
         <p>Donnez un seuil de réapprovisionnement à une bobine, ou utilisez le seuil de stock bas de l’atelier, qui est de 200 g sauf si vous le changez. Les bobines sous leur seuil sont listées ensemble.</p>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/spools-low-stock.webp" alt="L’inventaire avec l’alerte de stock bas" width="1440" height="940" loading="lazy" decoding="async"></figure>
         <h2 id="s3">Apportez l’étagère que vous avez déjà</h2>
         <ul class="hc-list"><li>Depuis Spoolman : Khayt copie vos bobines en une fois. Spoolman est seulement lu, jamais modifié.</li><li>Depuis un tableur : enregistrez-le en fichier CSV et importez vos bobines. Seule la colonne de la matière est obligatoire.</li><li>À la main, sur Mac, Windows, Linux ou iPhone. Sur l’iPhone, vous pouvez aussi scanner un code-barres ou une étiquette.</li></ul>
-        <p class="hc-more"><a href="../../help/spoolman/">Importer depuis Spoolman (en anglais) <span aria-hidden="true">→</span></a> &nbsp; <a href="../../help/csv/">Importer depuis un fichier CSV (en anglais) <span aria-hidden="true">→</span></a></p>
+        <p class="hc-more"><a href="../../fr/help/spoolman/">Importer depuis Spoolman <span aria-hidden="true">→</span></a> &nbsp; <a href="../../fr/help/csv/">Importer depuis un fichier CSV <span aria-hidden="true">→</span></a></p>
         <h2 id="s4">Étiquettes, tags NFC et têtes d’impression</h2>
         <ul class="hc-list"><li>Imprimez une étiquette QR pour une bobine. L’iPhone la scanne pour ouvrir la bobine.</li><li>L’iPhone peut écrire une bobine sur un tag NFC.</li><li>Liez une bobine à une tête de la machine ; une bobine n’est que dans une tête à la fois. Sur une Snapmaker U1, Khayt lit le tag RFID de la bobine.</li></ul>
         <h2 id="s5">Une partie de tout l’atelier</h2>
@@ -113,20 +113,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../fr/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>Le bureau de production des ateliers d’impression 3D : devis, file, facturation et inventaire, entièrement hors ligne.</p>
+        <p>Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire, entièrement hors ligne.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2>Produit</h2>
           <a href="../../fr/#features">Fonctionnalités</a>
           <a href="../../fr/cloud/">Khayt Cloud</a>
-          <a href="../../blog/">Blog</a>
-          <a href="../../connectors/" data-i18n="foot.orca">Plugin OrcaSlicer</a>
+          <a href="../../fr/blog/">Blog</a>
+          <a href="../../fr/connectors/" data-i18n="foot.orca">Plugin OrcaSlicer</a>
           <a href="../../fr/filament-inventory/" data-i18n="foot.inv">Inventaire de filament</a>
           <a href="../../fr/3d-print-shop-software/" data-i18n="foot.soft">Logiciel pour atelier d’impression 3D</a>
           <a href="../../fr/3d-print-pricing/" data-i18n="foot.price">Prix et devis</a>
           <a href="../../fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures avec TVA</a>
-          <a href="../../help/">Centre d’aide</a>
+          <a href="../../fr/help/">Centre d’aide</a>
           <a href="../../fr/beta-thanks/" data-i18n="foot.thanks">Merci aux testeurs</a>
           <a href="../../fr/#download">Télécharger</a>
         </div>
@@ -147,8 +147,8 @@
           <a href="https://github.com/KhaytApp/Khayt/releases" target="_blank" rel="noopener">Versions</a>
           <a href="https://github.com/sponsors/Alballaa" target="_blank" rel="noopener">Soutenir</a>
           <a href="https://github.com/KhaytApp/Khayt/blob/main/LICENSE" target="_blank" rel="noopener">Licence</a>
-          <a href="../../privacy/" data-i18n="foot.privacy">Confidentialité</a>
-          <a href="../../terms/" data-i18n="foot.terms">Conditions</a>
+          <a href="../../fr/privacy/" data-i18n="foot.privacy">Confidentialité</a>
+          <a href="../../fr/terms/" data-i18n="foot.terms">Conditions</a>
         </div>
       </div>
     </div>
