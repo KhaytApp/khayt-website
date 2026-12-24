@@ -129,7 +129,7 @@
         <li><strong>Ajouter à la bibliothèque</strong>, <strong>Nouvelle commande</strong> ou <strong>Nouveau devis</strong>, pour le prendre, ou</li>
         <li><strong>Écarter</strong>, pour le jeter.</li>
       </ul>
-      <p>Dans les deux cas, le fichier quitte la boîte. Rien ne devient une tâche et aucune impression ne démarre tant que vous n’avez pas choisi : ce qu’un trancheur a demandé n’est qu’une suggestion. Le même fichier envoyé deux fois n’est conservé qu’une fois : l’onglet Khayt d’OrcaSlicer le signale, et Khayt sur le Mac aussi. Sous Windows et Linux, un fichier G-code binaire (.bgcode) ne peut pas encore être pris depuis la boîte, seulement écarté : envoyez plutôt du G-code normal. Il n’y a pas de limite de temps : un fichier attend jusqu’à ce que vous le preniez ou l’écartiez. Jusqu’à 100 fichiers peuvent attendre ; au-delà, le trancheur est informé que la boîte est pleine jusqu’à ce que vous en libériez. Un fichier peut faire jusqu’à 1 Go.</p>
+      <p>Dans les deux cas, le fichier quitte la boîte. Rien ne devient une tâche et aucune impression ne démarre tant que vous n’avez pas choisi : ce qu’un trancheur a demandé n’est qu’une suggestion. Le même fichier envoyé deux fois n’est conservé qu’une fois : l’onglet Khayt d’OrcaSlicer le signale, et Khayt sur le Mac aussi. Sous Windows et Linux, un fichier G-code binaire (.bgcode) ne peut pas encore être pris depuis la boîte, seulement écarté : envoyez plutôt du G-code normal. Il n’y a pas de limite de temps : un fichier attend jusqu’à ce que vous le preniez ou l’écartiez. Jusqu’à 100 fichiers peuvent attendre ; au-delà, le trancheur est informé que la boîte est pleine jusqu’à ce que vous en retiriez. Un fichier peut faire jusqu’à 1 Go.</p>
       <p>La boîte est un dossier sur cet ordinateur, en dehors de votre livre : à côté du livre sur le Mac, dans le dossier de données propre à Khayt sous Windows et Linux. Khayt ne la synchronise pas et ne l’envoie nulle part.</p>
 
       <h2>Retirer un trancheur associé</h2>
@@ -153,7 +153,7 @@
       <h3>Sur le Mac : le PIN LAN n’a pas pu être lu dans le Trousseau</h3>
       <p>Rien n’a été associé. Définissez de nouveau le PIN LAN dans Réglages → En ligne, puis associez le trancheur. Définir le PIN déconnecte les téléphones associés avec lui : associez-les donc à nouveau. Les trancheurs associés le restent.</p>
       <h3>Le trancheur indique que la boîte est pleine</h3>
-      <p>100 fichiers sont en attente. Ouvrez Apps connectées dans Khayt, prenez ou écartez-en quelques-uns dans la boîte Depuis le trancheur, et renvoyez.</p>
+      <p>100 fichiers sont en attente. Ouvrez Apps connectées dans Khayt, prenez-en ou écartez-en quelques-uns dans la boîte Depuis le trancheur, et renvoyez.</p>
     </div>
     
    </div>
@@ -216,7 +216,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=2cb64a4168"></script>
+<script src="/site.js?v=dcba1ba6f5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
