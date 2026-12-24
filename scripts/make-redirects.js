@@ -50,7 +50,7 @@ const DESC = {
 const GONE = {
   en: 'This post has been removed', ar: 'أُزيل هذا المقال', de: 'Dieser Beitrag wurde entfernt',
   es: 'Esta entrada se ha eliminado', fr: 'Cet article a été retiré', ja: 'この記事は削除されました',
-  'pt-br': 'Este post foi removido', tr: 'Bu yazı kaldırıldı', zh: '这篇文章已移除',
+  'pt-br': 'Este post foi removido', tr: 'Bu yazı kaldırıldı', zh: '这篇博客文章已移除',
 };
 
 const GONE_DESC = {
