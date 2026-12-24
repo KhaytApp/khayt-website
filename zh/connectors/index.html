@@ -148,7 +148,7 @@
         <p class="cx-p">需要 OrcaSlicer 2.5.1 或更高版本，以及同一网络中的 Khayt for Mac、Windows 或 Linux。该插件以 MIT 许可证开源：<a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>。</p>
         <ol class="cx-install">
             <li>下载下面的插件（.zip）并打开它。在 Windows 上请先解压。如果浏览器已经解压，请打开文件夹 <strong><bdi dir="ltr">khayt-orca-0.2.4</bdi></strong>。</li>
-            <li>在 OrcaSlicer 中，打开<strong>文件 ▸ 插件</strong>，点击<strong>安装本地插件</strong>并选择 <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>。不要更改文件名。然后用<strong>激活</strong>启用它。Orca 会询问一次是否允许该插件创建线程（后台任务）：选择<strong>是</strong>。插件在后台发送文件并与 Khayt 通信，所以如果你选择“否”，它会保持关闭，下次你启用它时 Orca 会再次询问。</li>
+            <li>在 OrcaSlicer 中，打开<strong>文件 ▸ 插件</strong>，点击<strong>安装本地插件</strong>并选择 <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>。不要更改文件名。安装时，这台电脑需要联网：OrcaSlicer 会下载插件要用到的一个库。然后用<strong>激活</strong>启用它。Orca 会询问一次是否允许该插件创建线程（后台任务）：选择<strong>是</strong>。插件在后台发送文件并与 Khayt 通信，所以如果你选择“否”，它会保持关闭，下次你启用它时 Orca 会再次询问。</li>
             <li>开启发送：在<strong>准备</strong>中打开工艺设置，打开<strong>高级</strong>，然后在<strong>其他</strong>下、<strong>切片流水线插件</strong>旁边按<strong>添加插件</strong>，并选择<strong>Khayt: send to inbox</strong>。在你完成这一步之前，不会发送任何内容。导出 G-code 后，Khayt 标签页会显示工作室的价格。</li>
             <li>与 Khayt 配对：按照上面的三个步骤，从“接收来自切片软件的文件”开关开始。第一次点击 Pair 时，Orca 会询问一次是否允许网络访问你 Khayt 电脑的地址。选择<strong>Allow</strong>，而不是“完全访问”：插件只需要那一个地址。</li>
         </ol>
