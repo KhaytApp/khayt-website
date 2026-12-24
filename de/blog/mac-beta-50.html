@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Mac beta.50: Langer Sync-Hinweis konnte Khayt blockieren — Khayt</title>
-<meta name="description" content="In beta.49 konnte eine lange Liste ersetzter Änderungen Khayt einfrieren. Beta.50 behebt das. Bis dahin: nicht „Prüfen“ drücken, Hinweis schließen.">
-<meta property="og:title" content="Mac beta.50: Langer Sync-Hinweis konnte Khayt blockieren — Khayt">
-<meta property="og:description" content="In beta.49 konnte eine lange Liste ersetzter Änderungen Khayt einfrieren. Beta.50 behebt das. Bis dahin: nicht „Prüfen“ drücken, Hinweis schließen.">
+<title>Mac beta.50: Von Khayt geslicte Dateien prüfen — Khayt</title>
+<meta name="description" content="Khayt auf dem Mac konnte eine STL mit zu kaltem Druckbett slicen: vor dem Drucken prüfen. Der Sync-Hinweis, der Khayt einfror, ist behoben.">
+<meta property="og:title" content="Mac beta.50: Von Khayt geslicte Dateien prüfen — Khayt">
+<meta property="og:description" content="Khayt auf dem Mac konnte eine STL mit zu kaltem Druckbett slicen: vor dem Drucken prüfen. Der Sync-Hinweis, der Khayt einfror, ist behoben.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,8 +46,8 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Mac beta.50: Langer Sync-Hinweis konnte Khayt blockieren",
-  "description": "In beta.49 konnte eine lange Liste ersetzter Änderungen Khayt auf dem Mac einfrieren oder verlangsamen. Beta.50 behebt das. Drücken Sie bis zum Update nicht „Prüfen“ im Hinweis; schließen Sie ihn mit dem ✕.",
+  "headline": "Mac beta.50: Von Khayt geslicte Dateien prüfen",
+  "description": "Khayt konnte eine Datei wie eine STL mit zu kaltem Druckbett oder Einstellungen für das falsche Material slicen: Prüfen Sie diese Dateien vor dem Drucken. Beta.50 behebt auch einen langen Sync-Hinweis, der Khayt einfrieren konnte.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "de",
@@ -111,18 +111,33 @@
         <span class="tag">Version</span>
         <time datetime="2026-12-24">24. Dezember 2026</time>
       </div>
-      <h1>Mac beta.50: Langer Sync-Hinweis konnte Khayt blockieren</h1>
+      <h1>Mac beta.50: Von Khayt geslicte Dateien prüfen</h1>
       
 
       <div class="post-body">
-        <h2>Was das Problem war</h2>
+        <h2>Vor dem Update</h2>
+        <ul>
+          <li>Wenn in beta.49 der Hinweis auf ersetzte Änderungen zu sehen ist, klicken Sie nicht auf „Prüfen“. Klicken Sie auf ✕ und bestätigen Sie. Die Kopien bleiben auf diesem Mac. Reagiert Khayt schon nicht mehr, beenden Sie es sofort, öffnen Sie es erneut und klicken Sie auf ✕.</li>
+          <li>Nennt der Hinweis eine Zahlung oder Erstattung, notieren Sie den Auftrag, bevor Sie ihn schließen, und prüfen Sie diesen Auftrag.</li>
+          <li>In beta.49 kann beim nächsten Öffnen von Khayt ein neuer Hinweis erscheinen. Schließen Sie ihn genauso.</li>
+        </ul>
+
+        <h2>Prüfen Sie Dateien, die Khayt geslict hat</h2>
+        <p><strong>Wenn Khayt seit beta.44 selbst ein Modell ohne eigene Einstellungen geslict hat, zum Beispiel eine STL, slicen Sie es vor dem Drucken neu.</strong> Khayt nannte keine Druckplatte, und der Slicer ging dann von einer kühlen Platte aus. Das Druckbett konnte deshalb zu kühl oder ganz aus sein. Auf einem Snapmaker U1 bekam das Bett mit PLA-Einstellungen 35 °C und wurde mit Einstellungen für PETG, ABS oder ASA nicht beheizt. Khayt kann außerdem PLA-Einstellungen für ein Modell aus einem anderen Material verwendet haben.</p>
+        <ul>
+          <li>Für einen Drucker von Bambu Lab oder mit Bambu Studio konnten der Datei auch die eigenen Start- und Endbefehle des Druckers fehlen: Löschen Sie sie vom Drucker und slicen Sie das Modell in Bambu Studio.</li>
+          <li>Bei Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker und den eigenen („Custom“) Druckern des Slicers, etwa MyKlipper, konnte die Datei Start- oder Endbefehle eines anderen Herstellers enthalten.</li>
+        </ul>
+        <p>Projekte mit eigenen Einstellungen sind nicht betroffen.</p>
+
+        <h2>Das Einfrieren in beta.49 ist behoben</h2>
         <p>In beta.49 für den Mac konnte eine lange Liste ersetzter Änderungen Khayt einfrieren, und Khayt konnte langsam sein, solange der Hinweis dazu offen war. Beta.50 behebt das. Die meisten dieser Einträge waren nur Khayts eigene Notizen zu Bibliotheksdateien, etwa dass es nach einem Bild gesucht hatte. Die Kopien bleiben erhalten.</p>
 
-        <h2>Bis Sie aktualisiert haben</h2>
+        <h2>Bekannte Probleme</h2>
         <ul>
-          <li>Drücken Sie im Hinweis nicht <strong>Prüfen</strong>.</li>
-          <li>Schließen Sie den Hinweis mit dem ✕. Wenn Khayt nachfragt, wählen Sie <strong>Hinweis schließen</strong>. Die Kopien bleiben im Ordner „sync-conflicts“ neben Ihren Sicherungen. In beta.49 kann beim nächsten Öffnen von Khayt ein neuer Hinweis erscheinen. Schließen Sie ihn genauso.</li>
-          <li>Nennt der Hinweis eine Zahlung oder Erstattung, notieren Sie den Auftrag, bevor Sie ihn schließen, und prüfen Sie diesen Auftrag.</li>
+          <li>Hat ein Auftrag Teile aus verschiedenen Materialien, verwendet Khayt für jedes Modell ohne Einstellungen, das es für diesen Auftrag slict, das Material des ersten Teils. Slicen Sie die Teile aus anderen Materialien in Ihrem Slicer.</li>
+          <li>Legen Sie das Material im Auftrag fest, bevor Khayt ein Modell ohne Einstellungen slict. Fehlt es, nimmt Khayt bei einem Drucker, der seine Filamente meldet, PLA an; bei jedem anderen verwendet es das zuletzt in Ihrem Slicer benutzte Filament und nennt es nicht. Ist das Modell ein Projekt für einen anderen Drucker und nennt es ein anderes Material als der Auftrag, gilt bei einem Drucker, der seine Filamente nicht meldet, das Material des Projekts, und Khayt sagt es Ihnen nicht.</li>
+          <li>Ist Ihr Slicer Bambu Studio oder hat er kein Profil für die Spule, die Sie für Kundenangebote gewählt haben, verwendet das Angebot die Schätzung aus der Form, und Khayt sagt es Ihnen nicht.</li>
         </ul>
 
         <h2>So bekommen Sie es</h2>

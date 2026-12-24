@@ -10,23 +10,43 @@
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
 
   <entry xml:lang="en">
-    <title>Mac beta.50: a long sync notice could freeze Khayt</title>
+    <title>Mac beta.50: check files that Khayt sliced</title>
     <link href="https://khaytapp.com/blog/mac-beta-50.html" rel="alternate" type="text/html"/>
     <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-50/en</id>
     <published>2026-12-24T12:00:00Z</published>
     <updated>2026-12-24T12:00:00Z</updated>
     <category term="Release"/>
-    <summary type="text">In beta.49, a long list of replaced changes could freeze Khayt on the Mac or make it slow. Beta.50 fixes that. Until you have updated, don’t press Review in the sync notice; close it with the ✕.</summary>
+    <summary type="text">Khayt could slice a file such as an STL with the bed too cold or with the wrong material settings: check those files before you print them. Beta.50 also fixes a long sync notice that could freeze Khayt.</summary>
   </entry>
 
   <entry xml:lang="ar">
-    <title>ماك beta.50: تنبيه مزامنة طويل قد يجمّد خيط</title>
+    <title>ماك beta.50: راجع الملفات التي قطّعها خيط</title>
     <link href="https://khaytapp.com/ar/blog/mac-beta-50.html" rel="alternate" type="text/html"/>
     <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-50/ar</id>
     <published>2026-12-24T12:00:00Z</published>
     <updated>2026-12-24T12:00:00Z</updated>
     <category term="إصدار"/>
-    <summary type="text">في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك أو تبطئه. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة» في تنبيه المزامنة، بل أغلقه بعلامة ✕.</summary>
+    <summary type="text">كان يمكن أن يقطّع خيط ملفاً مثل STL بسرير أبرد مما ينبغي أو بإعدادات خامة أخرى: راجع هذه الملفات قبل أن تطبعها. وتصلح beta.50 أيضاً تنبيه مزامنة طويلاً كان يمكن أن يجمّد خيط.</summary>
+  </entry>
+
+  <entry xml:lang="en">
+    <title>Khayt 4.17.2: check files that Khayt sliced</title>
+    <link href="https://khaytapp.com/blog/khayt-4-17-2.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-2/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">Khayt could slice a file such as an STL without the printer’s own start and end commands, with PLA settings for another material, or with the bed too cold. Check those files before you print them.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط 4.17.2: راجع الملفات التي قطّعها خيط</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-4-17-2.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-4-17-2/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر البداية والنهاية الخاصة بالطابعة، أو بإعدادات PLA لخامة أخرى، أو بسرير أبرد مما ينبغي. راجع هذه الملفات قبل أن تطبعها.</summary>
   </entry>
 
   <entry xml:lang="en">

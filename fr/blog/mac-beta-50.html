@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Mac beta.50 : un long avis pouvait bloquer Khayt — Khayt</title>
-<meta name="description" content="Dans la beta.49, une longue liste de modifications remplacées pouvait bloquer Khayt sur Mac. La beta.50 corrige cela. D’ici là, fermez l’avis.">
-<meta property="og:title" content="Mac beta.50 : un long avis pouvait bloquer Khayt — Khayt">
-<meta property="og:description" content="Dans la beta.49, une longue liste de modifications remplacées pouvait bloquer Khayt sur Mac. La beta.50 corrige cela. D’ici là, fermez l’avis.">
+<title>Mac beta.50 : vérifiez les fichiers tranchés par Khayt — Khayt</title>
+<meta name="description" content="Sur Mac, Khayt pouvait trancher un STL avec un plateau trop froid. Vérifiez avant d’imprimer. L’avis qui bloquait Khayt est corrigé.">
+<meta property="og:title" content="Mac beta.50 : vérifiez les fichiers tranchés par Khayt — Khayt">
+<meta property="og:description" content="Sur Mac, Khayt pouvait trancher un STL avec un plateau trop froid. Vérifiez avant d’imprimer. L’avis qui bloquait Khayt est corrigé.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,8 +46,8 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Mac beta.50 : un long avis pouvait bloquer Khayt",
-  "description": "Dans la beta.49, une longue liste de modifications remplacées pouvait bloquer Khayt sur Mac ou le ralentir. La beta.50 corrige cela. D’ici là, n’appuyez pas sur Examiner dans l’avis ; fermez-le avec le ✕.",
+  "headline": "Mac beta.50 : vérifiez les fichiers tranchés par Khayt",
+  "description": "Khayt pouvait trancher un fichier comme un STL avec un plateau trop froid ou les réglages d’un autre matériau : vérifiez ces fichiers avant d’imprimer. La beta.50 corrige aussi un long avis qui pouvait bloquer Khayt.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "fr",
@@ -111,18 +111,33 @@
         <span class="tag">Version</span>
         <time datetime="2026-12-24">24 décembre 2026</time>
       </div>
-      <h1>Mac beta.50 : un long avis pouvait bloquer Khayt</h1>
+      <h1>Mac beta.50 : vérifiez les fichiers tranchés par Khayt</h1>
       
 
       <div class="post-body">
-        <h2>Quel était le problème</h2>
+        <h2>Avant la mise à jour</h2>
+        <ul>
+          <li>Si l’avis de modifications remplacées est affiché dans la beta.49, ne cliquez pas sur « Examiner ». Cliquez sur ✕ et confirmez. Les copies restent sur ce Mac. Si Khayt ne répond déjà plus, forcez-le à quitter, rouvrez-le et cliquez sur ✕.</li>
+          <li>Si l’avis mentionne un paiement ou un remboursement, notez la commande avant de le fermer, puis vérifiez cette commande.</li>
+          <li>Dans la beta.49, un nouvel avis peut apparaître à la prochaine ouverture de Khayt. Fermez-le de la même façon.</li>
+        </ul>
+
+        <h2>Vérifiez les fichiers tranchés par Khayt</h2>
+        <p><strong>Si, depuis la beta.44, Khayt a tranché lui-même un modèle sans réglages propres, par exemple un STL, tranchez-le à nouveau avant de l’imprimer.</strong> Khayt n’indiquait aucun plateau, et le slicer supposait alors un plateau froid : le plateau chauffant pouvait être trop froid ou éteint. Sur une Snapmaker U1, le plateau chauffait à 35 °C avec les réglages PLA, et pas du tout avec les réglages PETG, ABS ou ASA. Khayt a aussi pu utiliser les réglages PLA pour un modèle dans un autre matériau.</p>
+        <ul>
+          <li>Pour une imprimante Bambu Lab, ou avec Bambu Studio, le fichier pouvait aussi ne pas contenir les commandes de début et de fin de l’imprimante : supprimez-le de l’imprimante et tranchez le modèle dans Bambu Studio.</li>
+          <li>Pour Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker et les imprimantes « Custom » du slicer (comme MyKlipper), le fichier pouvait contenir les commandes de début ou de fin d’un autre fabricant.</li>
+        </ul>
+        <p>Les projets qui portent leurs propres réglages ne sont pas concernés.</p>
+
+        <h2>Le blocage de la beta.49 est corrigé</h2>
         <p>Dans la beta.49 pour Mac, une longue liste de modifications remplacées pouvait bloquer Khayt, et Khayt pouvait être lent tant que l’avis était ouvert. La beta.50 corrige cela. La plupart de ces entrées n’étaient que des notes de Khayt sur des fichiers de la bibliothèque, par exemple qu’il avait cherché une image. Les copies sont conservées.</p>
 
-        <h2>En attendant la mise à jour</h2>
+        <h2>Problèmes connus</h2>
         <ul>
-          <li>N’appuyez pas sur <strong>Examiner…</strong> dans l’avis.</li>
-          <li>Fermez l’avis avec le ✕. Si Khayt demande une confirmation, choisissez <strong>Fermer l’avis</strong>. Les copies restent dans le dossier sync-conflicts à côté de vos sauvegardes. Dans la beta.49, un nouvel avis peut apparaître à la prochaine ouverture de Khayt. Fermez-le de la même façon.</li>
-          <li>Si l’avis mentionne un paiement ou un remboursement, notez la commande avant de le fermer, puis vérifiez cette commande.</li>
+          <li>Si une commande contient des pièces de matériaux différents, Khayt utilise le matériau de la première pièce pour chaque modèle sans réglages qu’il tranche pour cette commande. Tranchez les pièces des autres matériaux dans votre slicer.</li>
+          <li>Indiquez le matériau dans la commande avant que Khayt ne tranche un modèle sans réglages. S’il n’y en a pas, Khayt suppose du PLA sur une imprimante qui signale ses filaments ; sur toute autre, il utilise le dernier filament utilisé dans votre slicer, sans le nommer. Si le modèle est un projet pour une autre imprimante et indique un autre matériau que la commande, une imprimante qui ne signale pas ses filaments reçoit celui du projet, et Khayt ne vous le dit pas.</li>
+          <li>Si votre slicer est Bambu Studio, ou s’il n’a pas de profil pour la bobine choisie pour les devis clients, le devis utilise l’estimation d’après la forme, et Khayt ne vous le dit pas.</li>
         </ul>
 
         <h2>L’obtenir</h2>

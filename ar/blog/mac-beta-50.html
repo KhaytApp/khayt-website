@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>ماك beta.50: تنبيه مزامنة طويل قد يجمّد خيط — خيط</title>
-<meta name="description" content="في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة»، بل أغلق التنبيه.">
-<meta property="og:title" content="ماك beta.50: تنبيه مزامنة طويل قد يجمّد خيط — خيط">
-<meta property="og:description" content="في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة»، بل أغلق التنبيه.">
+<title>ماك beta.50: راجع الملفات التي قطّعها خيط — خيط</title>
+<meta name="description" content="كان يمكن أن يقطّع خيط على ماك ملفاً مثل STL بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة. وأُصلح تنبيه المزامنة الذي كان يجمّد خيط.">
+<meta property="og:title" content="ماك beta.50: راجع الملفات التي قطّعها خيط — خيط">
+<meta property="og:description" content="كان يمكن أن يقطّع خيط على ماك ملفاً مثل STL بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة. وأُصلح تنبيه المزامنة الذي كان يجمّد خيط.">
 <meta property="og:image" content="https://khaytapp.com/og-image-ar.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,8 +46,8 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "ماك beta.50: تنبيه مزامنة طويل قد يجمّد خيط",
-  "description": "في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك أو تبطئه. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة» في تنبيه المزامنة، بل أغلقه بعلامة ✕.",
+  "headline": "ماك beta.50: راجع الملفات التي قطّعها خيط",
+  "description": "كان يمكن أن يقطّع خيط ملفاً مثل STL بسرير أبرد مما ينبغي أو بإعدادات خامة أخرى: راجع هذه الملفات قبل أن تطبعها. وتصلح beta.50 أيضاً تنبيه مزامنة طويلاً كان يمكن أن يجمّد خيط.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "ar",
@@ -77,10 +77,10 @@
 <a class="skip-link" href="#top" data-i18n="a11y.skip">تخطّ إلى المحتوى</a>
 
 <span hidden
-  data-page-title-en="Mac beta.50: a long sync notice could freeze Khayt — Khayt"
-  data-page-title-ar="ماك beta.50: تنبيه مزامنة طويل قد يجمّد خيط — خيط"
-  data-page-desc-en="In beta.49, a long list of replaced changes could freeze Khayt on the Mac. Beta.50 fixes it. Until you update, don’t press Review; close the notice."
-  data-page-desc-ar="في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة»، بل أغلق التنبيه."></span>
+  data-page-title-en="Mac beta.50: check files that Khayt sliced — Khayt"
+  data-page-title-ar="ماك beta.50: راجع الملفات التي قطّعها خيط — خيط"
+  data-page-desc-en="Khayt on the Mac could slice a file such as an STL with the bed too cold. Check before you print. A sync notice that froze Khayt is fixed."
+  data-page-desc-ar="كان يمكن أن يقطّع خيط على ماك ملفاً مثل STL بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة. وأُصلح تنبيه المزامنة الذي كان يجمّد خيط."></span>
 
 <header class="nav" id="nav">
   <div class="nav-in">
@@ -111,32 +111,62 @@
         <span class="tag" data-lang="en" hidden>Release</span><span class="tag" data-lang="ar">إصدار</span>
         <time datetime="2026-12-24">24 ديسمبر 2026</time>
       </div>
-      <h1 data-lang="en" hidden>Mac beta.50: a long sync notice could freeze Khayt</h1>
-      <h1 data-lang="ar">ماك beta.50: تنبيه مزامنة طويل قد يجمّد خيط</h1>
+      <h1 data-lang="en" hidden>Mac beta.50: check files that Khayt sliced</h1>
+      <h1 data-lang="ar">ماك beta.50: راجع الملفات التي قطّعها خيط</h1>
 
       <div class="post-body" data-lang="en" hidden>
-        <h2>What was wrong</h2>
+        <h2>Before you update</h2>
+        <ul>
+          <li>If the notice about replaced changes is open in beta.49, don't press Review. Press ✕ and confirm. The copies stay on this Mac. If Khayt has already stopped responding, force it to quit, open it again and press ✕.</li>
+          <li>If the notice names a payment or a refund, write down the job before you close it, and check that job.</li>
+          <li>In beta.49 a new notice can appear the next time you open Khayt. Close it the same way.</li>
+        </ul>
+
+        <h2>Check files that Khayt sliced</h2>
+        <p><strong>If Khayt itself sliced a model without settings, such as an STL, since beta.44, slice it again before you print it.</strong> Khayt didn't name a build plate, and the slicer then assumed a cool plate, so the bed could be too cool or off. On a Snapmaker U1 the bed got 35 °C with PLA settings, and no heat with PETG, ABS or ASA settings. Khayt can also have used PLA settings for a model in another material.</p>
+        <ul>
+          <li>For a Bambu Lab printer, or with Bambu Studio, the file could also lack the printer's own start and end commands: delete it from the printer and slice the model in Bambu Studio.</li>
+          <li>For Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker and the slicer's Custom printers (such as MyKlipper), the file could hold another maker's start or end commands.</li>
+        </ul>
+        <p>Projects that carry their own settings aren't affected.</p>
+
+        <h2>The freeze in beta.49 is fixed</h2>
         <p>In beta.49 for the Mac, a long list of replaced changes could freeze Khayt, and Khayt could be slow while the notice about them was open. Beta.50 fixes that. Most of those entries were only Khayt’s own notes about library files, for example that it had looked for a picture. The copies are kept.</p>
 
-        <h2>Until you have updated</h2>
+        <h2>Known issues</h2>
         <ul>
-          <li>Don’t press <strong>Review…</strong> in the notice.</li>
-          <li>Close the notice with the ✕. If Khayt asks, choose <strong>Close Notice</strong>. The copies stay in the sync-conflicts folder beside your backups. In beta.49 a new notice can appear the next time you open Khayt. Close it the same way.</li>
-          <li>If the notice names a payment or a refund, write down the job before you close it, and check that job.</li>
+          <li>If a job has parts in different materials, Khayt uses the first part's material for every model without settings that it slices for that job. Slice the parts in other materials in your slicer.</li>
+          <li>Set the material on the job before Khayt slices a model without settings. If none is set, Khayt assumes PLA on a printer that reports its filaments; on any other printer it uses the filament last used in your slicer and doesn't name it. If the model is a project for another printer and names a different material than the job, a printer that doesn't report its filaments gets the project's material, and Khayt doesn't say so.</li>
+          <li>If your slicer is Bambu Studio, or has no profile for the spool you chose for customer quotes, the quote uses the estimate from the shape, and Khayt doesn't tell you.</li>
         </ul>
 
         <h2>Get it</h2>
         <p>The Mac beta updates itself. Downloads are in the <a href="/ar/#download">download section</a>. The full notes: <a href="https://github.com/KhaytApp/khayt-mac/releases/tag/v4.0.0-beta.50">Khayt for Mac 4.0.0-beta.50</a>.</p>
       </div>
       <div class="post-body" data-lang="ar">
-        <h2>ماذا كانت المشكلة</h2>
+        <h2>قبل التحديث</h2>
+        <ul>
+          <li>إذا كان تنبيه التغييرات المستبدلة ظاهرًا في <span dir="ltr">beta.49</span>، فلا تضغط زر «مراجعة». اضغط ✕ ثم أكّد. تبقى النسخ على هذا الماك. وإذا توقف خيط عن الاستجابة، فأنهِه إجباريًا وافتحه من جديد ثم اضغط ✕.</li>
+          <li>إن ذكر التنبيه دفعة أو استرداداً، فدوّن الطلب قبل أن تغلقه، ثم راجع ذلك الطلب.</li>
+          <li>وفي <span dir="ltr">beta.49</span> قد يظهر تنبيه جديد عند فتح خيط في المرة القادمة. أغلقه بالطريقة نفسها.</li>
+        </ul>
+
+        <h2>راجع الملفات التي قطّعها خيط</h2>
+        <p><strong>إذا قطّع خيط بنفسه منذ <span dir="ltr">beta.44</span> نموذجًا ليست له إعدادات خاصة به، مثل ملف STL، فقطّعه من جديد قبل أن تطبعه.</strong> لم يكن خيط يحدد لوح الطباعة، فكان برنامج التقطيع يفترض لوحًا باردًا، لذلك قد يكون السرير أبرد مما يلزم أو مطفأً. على Snapmaker U1 كانت حرارة السرير 35 °م مع إعدادات PLA، وبقي بلا تسخين مع إعدادات PETG أو ABS أو ASA. وقد يكون خيط استخدم أيضًا إعدادات PLA لنموذج من مادة أخرى.</p>
+        <ul>
+          <li>ومع طابعة Bambu Lab أو مع Bambu Studio قد يخلو الملف أيضًا من أوامر البداية والنهاية الخاصة بالطابعة: احذفه من الطابعة وقطّع النموذج في Bambu Studio.</li>
+          <li>ومع طابعات Voron وRatRig وVzbot وBlocks وDeltaMaker وPeopoly وCoLiDo وSecKit وVivedino وFlyingBear وInfiMech وOrca Arena وWonderMaker والطابعات المخصصة في برنامج التقطيع (مثل MyKlipper)، قد يحتوي الملف على أوامر بداية أو نهاية تخص شركة أخرى.</li>
+        </ul>
+        <p>المشاريع التي تحمل إعداداتها غير متأثرة.</p>
+
+        <h2>أُصلح التجمّد في <span dir="ltr">beta.49</span></h2>
         <p>في <span dir="ltr">beta.49</span> على ماك كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط، وأن يصبح بطيئاً ما دام التنبيه الخاص بها مفتوحاً. وتصلح <span dir="ltr">beta.50</span> ذلك. ومعظم هذه السجلات كانت مجرد ملاحظات خيط نفسه عن ملفات المكتبة، مثل أنه بحث عن صورة. والنسخ محفوظة.</p>
 
-        <h2>إلى أن تحدّث</h2>
+        <h2>مشكلات معروفة</h2>
         <ul>
-          <li>لا تضغط <strong>مراجعة…</strong> في التنبيه.</li>
-          <li>أغلق التنبيه بعلامة ✕. وإن سألك خيط، فاختر <strong>إغلاق التنبيه</strong>. وتبقى النسخ في مجلد <span dir="ltr">sync-conflicts</span> بجانب نسخك الاحتياطية. وفي <span dir="ltr">beta.49</span> قد يظهر تنبيه جديد عند فتح خيط في المرة القادمة. أغلقه بالطريقة نفسها.</li>
-          <li>إن ذكر التنبيه دفعة أو استرداداً، فدوّن الطلب قبل أن تغلقه، ثم راجع ذلك الطلب.</li>
+          <li>إذا كانت في الطلب قطع من خامات مختلفة، فإن خيط يستخدم خامة القطعة الأولى لكل نموذج بلا إعدادات يقطّعه لذلك الطلب. قطّع القطع ذات الخامات الأخرى في برنامج التقطيع.</li>
+          <li>حدّد الخامة في الطلب قبل أن يقطّع خيط نموذجًا بلا إعدادات. إذا لم تُحدَّد، يفترض خيط أنها PLA على الطابعة التي تُبلغ عن خيوط الطباعة المحمّلة فيها، أما على غيرها فيستخدم آخر خيط طباعة استُخدم في برنامج التقطيع من دون أن يذكره. وإذا كان النموذج مشروعًا لطابعة أخرى ويذكر خامة غير خامة الطلب، فإن الطابعة التي لا تُبلغ عن خيوطها تأخذ خامة المشروع، ولا يخبرك خيط بذلك.</li>
+          <li>إذا كان برنامج التقطيع لديك هو Bambu Studio، أو لم يكن فيه ملف إعدادات للبكرة التي اخترتها لعروض أسعار العملاء، فإن عرض السعر يعتمد على التقدير من شكل النموذج، ولا يخبرك خيط بذلك.</li>
         </ul>
 
         <h2>احصل عليه</h2>

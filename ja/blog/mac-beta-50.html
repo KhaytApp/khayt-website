@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Mac beta.50：長い同期通知で固まる問題を修正 — Khayt</title>
-<meta name="description" content="beta.49 では、置き換えられた変更の一覧が長いと Mac の Khayt が固まることがありました。beta.50 で修正します。それまでは「確認」を押さないでください。">
-<meta property="og:title" content="Mac beta.50：長い同期通知で固まる問題を修正 — Khayt">
-<meta property="og:description" content="beta.49 では、置き換えられた変更の一覧が長いと Mac の Khayt が固まることがありました。beta.50 で修正します。それまでは「確認」を押さないでください。">
+<title>Mac beta.50：スライス済みファイルの確認を — Khayt</title>
+<meta name="description" content="Mac の Khayt が STL などをスライスすると、ベッドの温度が低すぎることがありました。印刷前に確認してください。同期通知で固まる問題も修正しました。">
+<meta property="og:title" content="Mac beta.50：スライス済みファイルの確認を — Khayt">
+<meta property="og:description" content="Mac の Khayt が STL などをスライスすると、ベッドの温度が低すぎることがありました。印刷前に確認してください。同期通知で固まる問題も修正しました。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,8 +46,8 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Mac beta.50：長い同期通知で固まる問題を修正",
-  "description": "beta.49 では、置き換えられた変更の一覧が長いと、Mac の Khayt が固まったり遅くなったりすることがありました。beta.50 で修正します。更新するまでは、同期の通知で「確認」を押さず、✕ で閉じてください。",
+  "headline": "Mac beta.50：スライス済みファイルの確認を",
+  "description": "STL のようなファイルを Khayt がスライスすると、ベッドの温度が低すぎたり、別の素材の設定が使われたりすることがありました。印刷する前に確認してください。長い同期通知で Khayt が固まる問題も beta.50 で修正しました。",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "ja",
@@ -111,18 +111,33 @@
         <span class="tag">リリース</span>
         <time datetime="2026-12-24">2026年12月24日</time>
       </div>
-      <h1>Mac beta.50：長い同期通知で固まる問題を修正</h1>
+      <h1>Mac beta.50：スライス済みファイルの確認を</h1>
       
 
       <div class="post-body">
-        <h2>何が問題だったか</h2>
+        <h2>アップデートの前に</h2>
+        <ul>
+          <li>beta.49 で、置き換えられた変更についてのお知らせが表示されている場合は、「確認」を押さないでください。✕ を押して確定してください。コピーはこの Mac に残ります。Khayt がすでに応答しない場合は、強制終了してからもう一度開き、✕ を押してください。</li>
+          <li>通知に入金や返金が書かれている場合は、閉じる前にジョブを書き留め、そのジョブを確認してください。</li>
+          <li>beta.49 では、次に Khayt を開いたときに新しい通知が表示されることがあります。同じ方法で閉じてください。</li>
+        </ul>
+
+        <h2>Khayt がスライスしたファイルを確認してください</h2>
+        <p><strong>beta.44 以降に、STL のように独自の設定を持たないモデルを Khayt 自身がスライスした場合は、印刷する前にもう一度スライスしてください。</strong>Khayt がビルドプレートを指定していなかったため、スライサーは低温用のプレートとみなし、ベッドの温度が低すぎるか、オフになることがありました。Snapmaker U1 では、ベッドは PLA の設定で 35 °C になり、PETG、ABS、ASA の設定では加熱されませんでした。また、別の材料のモデルに PLA の設定が使われていることもあります。</p>
+        <ul>
+          <li>Bambu Lab のプリンター用、または Bambu Studio でスライスした場合は、プリンター専用の開始コマンドと終了コマンドもファイルに入っていないことがあります。プリンターからファイルを削除し、モデルを Bambu Studio でスライスしてください。</li>
+          <li>Voron、RatRig、Vzbot、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech、Orca Arena、WonderMaker、およびスライサーの「Custom」プリンター（MyKlipper など）では、ファイルに別のメーカーの開始コマンドや終了コマンドが入っていることがありました。</li>
+        </ul>
+        <p>独自の設定を持つプロジェクトには影響ありません。</p>
+
+        <h2>beta.49 で固まる問題を修正しました</h2>
         <p>Mac 版の beta.49 では、置き換えられた変更の一覧が長いと Khayt が固まり、その通知を開いている間は動作が遅くなることがありました。beta.50 はこれを修正します。それらの項目のほとんどは、画像を探したことなど、ライブラリのファイルについて Khayt 自身が残した記録でした。コピーは保管されています。</p>
 
-        <h2>更新するまでは</h2>
+        <h2>既知の問題</h2>
         <ul>
-          <li>通知の<strong>確認…</strong>を押さないでください。</li>
-          <li>通知は ✕ で閉じてください。Khayt が確認を求めたら、<strong>通知を閉じる</strong>を選びます。コピーはバックアップの隣の sync-conflicts フォルダに残ります。beta.49 では、次に Khayt を開いたときに新しい通知が表示されることがあります。同じ方法で閉じてください。</li>
-          <li>通知に入金や返金が書かれている場合は、閉じる前にジョブを書き留め、そのジョブを確認してください。</li>
+          <li>1 つのジョブに素材の異なるパーツがある場合、Khayt はそのジョブで設定のないモデルをスライスするとき、すべてに最初のパーツの素材を使います。ほかの素材のパーツは、スライサーでスライスしてください。</li>
+          <li>設定のないモデルを Khayt にスライスさせる前に、ジョブに素材を設定してください。設定がない場合、フィラメントを通知するプリンターでは PLA とみなし、それ以外のプリンターではスライサーで最後に使ったフィラメントを、名前を示さずに使います。モデルが別のプリンター用のプロジェクトで、ジョブと異なる素材が指定されている場合、フィラメントを通知しないプリンターではプロジェクトの素材が使われますが、Khayt はそのことをお知らせしません。</li>
+          <li>スライサーが Bambu Studio の場合、またはお客様向け見積もりに選んだスプールのプロファイルがスライサーにない場合、見積もりには形状からの概算が使われますが、Khayt はそのことをお知らせしません。</li>
         </ul>
 
         <h2>入手方法</h2>

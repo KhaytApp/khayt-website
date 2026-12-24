@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Mac beta.50: um aviso longo podia travar o Khayt — Khayt</title>
-<meta name="description" content="Na beta.49, uma lista longa de alterações substituídas podia travar o Khayt no Mac. A beta.50 corrige isso. Até atualizar, não clique em Revisar.">
-<meta property="og:title" content="Mac beta.50: um aviso longo podia travar o Khayt — Khayt">
-<meta property="og:description" content="Na beta.49, uma lista longa de alterações substituídas podia travar o Khayt no Mac. A beta.50 corrige isso. Até atualizar, não clique em Revisar.">
+<title>Mac beta.50: confira os arquivos que o Khayt fatiou — Khayt</title>
+<meta name="description" content="No Mac, o Khayt podia fatiar um STL com a mesa fria demais. Confira antes de imprimir. O aviso que travava o Khayt foi corrigido.">
+<meta property="og:title" content="Mac beta.50: confira os arquivos que o Khayt fatiou — Khayt">
+<meta property="og:description" content="No Mac, o Khayt podia fatiar um STL com a mesa fria demais. Confira antes de imprimir. O aviso que travava o Khayt foi corrigido.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,8 +46,8 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Mac beta.50: um aviso longo podia travar o Khayt",
-  "description": "Na beta.49, uma lista longa de alterações substituídas podia travar o Khayt no Mac ou deixá-lo lento. A beta.50 corrige isso. Até atualizar, não clique em Revisar no aviso; feche-o com o ✕.",
+  "headline": "Mac beta.50: confira os arquivos que o Khayt fatiou",
+  "description": "O Khayt podia fatiar um arquivo como um STL com a mesa fria demais ou com configurações de outro material: confira esses arquivos antes de imprimir. A beta.50 também corrige um aviso longo que podia travar o Khayt.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "pt-BR",
@@ -111,18 +111,33 @@
         <span class="tag">Versão</span>
         <time datetime="2026-12-24">24 de dezembro de 2026</time>
       </div>
-      <h1>Mac beta.50: um aviso longo podia travar o Khayt</h1>
+      <h1>Mac beta.50: confira os arquivos que o Khayt fatiou</h1>
       
 
       <div class="post-body">
-        <h2>Qual era o problema</h2>
+        <h2>Antes de atualizar</h2>
+        <ul>
+          <li>Se o aviso de alterações substituídas estiver aberto na beta.49, não clique em “Revisar”. Clique em ✕ e confirme. As cópias ficam neste Mac. Se o Khayt já não responde, force o encerramento, abra-o de novo e clique em ✕.</li>
+          <li>Se o aviso citar um pagamento ou reembolso, anote o trabalho antes de fechá-lo e confira esse trabalho.</li>
+          <li>Na beta.49, um novo aviso pode aparecer na próxima vez que você abrir o Khayt. Feche-o do mesmo jeito.</li>
+        </ul>
+
+        <h2>Confira os arquivos que o Khayt fatiou</h2>
+        <p><strong>Se, desde a beta.44, o próprio Khayt fatiou um modelo sem configurações próprias, como um STL, fatie-o de novo antes de imprimir.</strong> O Khayt não informava a placa de impressão, e o fatiador então supunha uma placa fria, por isso a mesa podia ficar fria demais ou desligada. Em uma Snapmaker U1, a mesa recebeu 35 °C com as configurações de PLA e não foi aquecida com as de PETG, ABS ou ASA. O Khayt também pode ter usado as configurações de PLA para um modelo em outro material.</p>
+        <ul>
+          <li>Para uma impressora Bambu Lab, ou com o Bambu Studio, também podiam faltar no arquivo os comandos de início e de fim da impressora: apague-o da impressora e fatie o modelo no Bambu Studio.</li>
+          <li>Para Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker e as impressoras “Custom” do fatiador (como MyKlipper), o arquivo podia conter comandos de início ou fim de outro fabricante.</li>
+        </ul>
+        <p>Os projetos que trazem as próprias configurações não são afetados.</p>
+
+        <h2>O travamento da beta.49 foi corrigido</h2>
         <p>Na beta.49 para Mac, uma lista longa de alterações substituídas podia travar o Khayt, e ele podia ficar lento enquanto o aviso estava aberto. A beta.50 corrige isso. A maioria desses itens eram só anotações do próprio Khayt sobre arquivos da biblioteca, por exemplo que ele tinha procurado uma imagem. As cópias são guardadas.</p>
 
-        <h2>Até você atualizar</h2>
+        <h2>Problemas conhecidos</h2>
         <ul>
-          <li>Não clique em <strong>Revisar…</strong> no aviso.</li>
-          <li>Feche o aviso com o ✕. Se o Khayt perguntar, escolha <strong>Fechar aviso</strong>. As cópias ficam na pasta sync-conflicts ao lado dos seus backups. Na beta.49, um novo aviso pode aparecer na próxima vez que você abrir o Khayt. Feche-o do mesmo jeito.</li>
-          <li>Se o aviso citar um pagamento ou reembolso, anote o trabalho antes de fechá-lo e confira esse trabalho.</li>
+          <li>Se um trabalho tiver peças de materiais diferentes, o Khayt usa o material da primeira peça em todos os modelos sem configurações que ele fatia para esse trabalho. Fatie as peças de outros materiais no seu fatiador.</li>
+          <li>Defina o material no trabalho antes que o Khayt fatie um modelo sem configurações. Se não houver nenhum, o Khayt supõe PLA em uma impressora que informa seus filamentos; em qualquer outra, usa o último filamento usado no seu fatiador e não diz qual é. Se o modelo for um projeto para outra impressora e indicar um material diferente do trabalho, uma impressora que não informa seus filamentos recebe o material do projeto, e o Khayt não avisa.</li>
+          <li>Se o seu fatiador for o Bambu Studio, ou não tiver um perfil para o carretel escolhido para os orçamentos de clientes, o orçamento usa a estimativa pela forma, e o Khayt não avisa.</li>
         </ul>
 
         <h2>Baixe</h2>

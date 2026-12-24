@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Mac beta.50: uzun bir bildirim Khayt’ı dondurabiliyordu — Khayt</title>
-<meta name="description" content="Beta.49’da uzun bir değişiklik listesi Mac’te Khayt’ı dondurabiliyordu. Beta.50 bunu düzeltir. O zamana kadar İncele’ye basmayın, bildirimi kapatın.">
-<meta property="og:title" content="Mac beta.50: uzun bir bildirim Khayt’ı dondurabiliyordu — Khayt">
-<meta property="og:description" content="Beta.49’da uzun bir değişiklik listesi Mac’te Khayt’ı dondurabiliyordu. Beta.50 bunu düzeltir. O zamana kadar İncele’ye basmayın, bildirimi kapatın.">
+<title>Mac beta.50: Khayt’ın dilimlediği dosyaları kontrol edin — Khayt</title>
+<meta name="description" content="Mac’te Khayt bir STL’yi fazla soğuk tablayla dilimleyebiliyordu. Yazdırmadan önce kontrol edin. Khayt’ı donduran bildirim düzeltildi.">
+<meta property="og:title" content="Mac beta.50: Khayt’ın dilimlediği dosyaları kontrol edin — Khayt">
+<meta property="og:description" content="Mac’te Khayt bir STL’yi fazla soğuk tablayla dilimleyebiliyordu. Yazdırmadan önce kontrol edin. Khayt’ı donduran bildirim düzeltildi.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,8 +46,8 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Mac beta.50: uzun bir bildirim Khayt’ı dondurabiliyordu",
-  "description": "Beta.49’da, yeri başka kopyayla değiştirilen değişikliklerin uzun listesi Mac’te Khayt’ı dondurabiliyor veya yavaşlatabiliyordu. Beta.50 bunu düzeltir. Güncelleyene kadar bildirimde İncele’ye basmayın; ✕ ile kapatın.",
+  "headline": "Mac beta.50: Khayt’ın dilimlediği dosyaları kontrol edin",
+  "description": "Khayt, STL gibi bir dosyayı fazla soğuk tablayla veya başka malzemenin ayarlarıyla dilimleyebiliyordu: bu dosyaları yazdırmadan önce kontrol edin. Beta.50, Khayt’ı dondurabilen uzun bir bildirimi de düzeltir.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "tr",
@@ -111,18 +111,33 @@
         <span class="tag">Sürüm</span>
         <time datetime="2026-12-24">24 Aralık 2026</time>
       </div>
-      <h1>Mac beta.50: uzun bir bildirim Khayt’ı dondurabiliyordu</h1>
+      <h1>Mac beta.50: Khayt’ın dilimlediği dosyaları kontrol edin</h1>
       
 
       <div class="post-body">
-        <h2>Sorun neydi</h2>
+        <h2>Güncellemeden önce</h2>
+        <ul>
+          <li>Beta.49’da değiştirilen kayıtlarla ilgili bildirim açıksa “İncele” düğmesine basmayın. ✕ düğmesine basıp onaylayın. Kopyalar bu Mac’te kalır. Khayt zaten yanıt vermiyorsa çıkmaya zorlayın, yeniden açın ve ✕ düğmesine basın.</li>
+          <li>Bildirimde bir ödeme veya iade geçiyorsa, kapatmadan önce işi not alın ve o işi kontrol edin.</li>
+          <li>Beta.49’da Khayt’ı bir sonraki açışınızda yeni bir bildirim çıkabilir. Onu da aynı şekilde kapatın.</li>
+        </ul>
+
+        <h2>Khayt’ın dilimlediği dosyaları kontrol edin</h2>
+        <p><strong>Khayt, beta.44’ten bu yana STL gibi kendi ayarları olmayan bir modeli kendisi dilimlediyse yazdırmadan önce yeniden dilimleyin.</strong> Khayt baskı plakasını belirtmiyordu, dilimleyici de soğuk bir plaka varsayıyordu; bu yüzden tabla yeterince ısınmayabiliyor ya da kapalı kalabiliyordu. Snapmaker U1’de tabla PLA ayarlarıyla 35 °C oldu, PETG, ABS ya da ASA ayarlarıyla hiç ısıtılmadı. Khayt, başka malzemeden bir model için de PLA ayarlarını kullanmış olabilir.</p>
+        <ul>
+          <li>Bambu Lab yazıcılarında ya da Bambu Studio ile dosyada yazıcının kendi başlangıç ve bitiş komutları da eksik olabilir: dosyayı yazıcıdan silin ve modeli Bambu Studio’da dilimleyin.</li>
+          <li>Voron, RatRig, Vzbot, Blocks, DeltaMaker, Peopoly, CoLiDo, SecKit, Vivedino, FlyingBear, InfiMech, Orca Arena, WonderMaker ve dilimleyicideki “Custom” yazıcılar (örneğin MyKlipper) için dosyada başka bir üreticinin başlangıç veya bitiş komutları bulunabiliyordu.</li>
+        </ul>
+        <p>Kendi ayarlarını taşıyan projeler etkilenmez.</p>
+
+        <h2>Beta.49’daki donma düzeltildi</h2>
         <p>Mac için beta.49’da, yeri başka kopyayla değiştirilen değişikliklerin uzun listesi Khayt’ı dondurabiliyordu ve ilgili bildirim açıkken Khayt yavaşlayabiliyordu. Beta.50 bunu düzeltir. Bu kayıtların çoğu, Khayt’ın kitaplık dosyaları hakkındaki kendi notlarıydı; örneğin bir resim aradığı. Kopyalar saklanır.</p>
 
-        <h2>Güncelleyene kadar</h2>
+        <h2>Bilinen sorunlar</h2>
         <ul>
-          <li>Bildirimde <strong>İncele…</strong> düğmesine basmayın.</li>
-          <li>Bildirimi ✕ ile kapatın. Khayt sorarsa <strong>Bildirimi Kapat</strong> seçeneğini seçin. Kopyalar yedeklerinizin yanındaki sync-conflicts klasöründe kalır. Beta.49’da Khayt’ı bir sonraki açışınızda yeni bir bildirim çıkabilir. Onu da aynı şekilde kapatın.</li>
-          <li>Bildirimde bir ödeme veya iade geçiyorsa, kapatmadan önce işi not alın ve o işi kontrol edin.</li>
+          <li>Bir işte farklı malzemelerden parçalar varsa Khayt, o iş için dilimlediği ayarsız modellerin hepsinde ilk parçanın malzemesini kullanır. Diğer malzemelerdeki parçaları kendi dilimleyicinizde dilimleyin.</li>
+          <li>Khayt ayarsız bir modeli dilimlemeden önce işte malzemeyi belirleyin. Malzeme yoksa Khayt, filamentlerini bildiren bir yazıcıda PLA varsayar; diğer yazıcılarda dilimleyicinizde en son kullanılan filamenti kullanır ve adını söylemez. Model başka bir yazıcı için hazırlanmış bir projeyse ve işten farklı bir malzeme belirtiyorsa, filamentlerini bildirmeyen bir yazıcıda projenin malzemesi kullanılır ve Khayt bunu size söylemez.</li>
+          <li>Dilimleyiciniz Bambu Studio ise veya müşteri teklifleri için seçtiğiniz makaraya uygun bir profil içermiyorsa teklif, modelin şeklinden yapılan tahmini kullanır ve Khayt bunu size söylemez.</li>
         </ul>
 
         <h2>Edinin</h2>

@@ -24,16 +24,33 @@
     date: '2026-12-24',
     tag: { en: 'Release', ar: 'إصدار' },
     t: {
-      en: 'Mac beta.50: a long sync notice could freeze Khayt',
-      ar: 'ماك beta.50: تنبيه مزامنة طويل قد يجمّد خيط'
+      en: 'Mac beta.50: check files that Khayt sliced',
+      ar: 'ماك beta.50: راجع الملفات التي قطّعها خيط'
     },
     d: {
-      en: 'In beta.49, a long list of replaced changes could freeze Khayt on the Mac or make it slow. Beta.50 fixes that. Until you have updated, don’t press Review in the sync notice; close it with the ✕.',
-      ar: 'في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك أو تبطئه. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة» في تنبيه المزامنة، بل أغلقه بعلامة ✕.'
+      en: 'Khayt could slice a file such as an STL with the bed too cold or with the wrong material settings: check those files before you print them. Beta.50 also fixes a long sync notice that could freeze Khayt.',
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL بسرير أبرد مما ينبغي أو بإعدادات خامة أخرى: راجع هذه الملفات قبل أن تطبعها. وتصلح beta.50 أيضاً تنبيه مزامنة طويلاً كان يمكن أن يجمّد خيط.'
     },
     m: {
-      en: 'In beta.49, a long list of replaced changes could freeze Khayt on the Mac. Beta.50 fixes it. Until you update, don’t press Review; close the notice.',
-      ar: 'في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة»، بل أغلق التنبيه.'
+      en: 'Khayt on the Mac could slice a file such as an STL with the bed too cold. Check before you print. A sync notice that froze Khayt is fixed.',
+      ar: 'كان يمكن أن يقطّع خيط على ماك ملفاً مثل STL بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة. وأُصلح تنبيه المزامنة الذي كان يجمّد خيط.'
+    }
+  },
+  {
+    slug: 'khayt-4-17-2',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Khayt 4.17.2: check files that Khayt sliced',
+      ar: 'خيط 4.17.2: راجع الملفات التي قطّعها خيط'
+    },
+    d: {
+      en: 'Khayt could slice a file such as an STL without the printer’s own start and end commands, with PLA settings for another material, or with the bed too cold. Check those files before you print them.',
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر البداية والنهاية الخاصة بالطابعة، أو بإعدادات PLA لخامة أخرى، أو بسرير أبرد مما ينبغي. راجع هذه الملفات قبل أن تطبعها.'
+    },
+    m: {
+      en: 'Khayt could slice a file such as an STL without the printer’s own commands, with the wrong material settings or a cold bed. Check before you print.',
+      ar: 'كان يمكن أن يقطّع خيط ملفاً مثل STL دون أوامر الطابعة، أو بإعدادات خامة أخرى، أو بسرير أبرد مما ينبغي. راجع ملفاتك قبل الطباعة.'
     }
   },
   {
