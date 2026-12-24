@@ -10,6 +10,26 @@
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
 
   <entry xml:lang="en">
+    <title>Mac beta.50: a long sync notice could freeze Khayt</title>
+    <link href="https://khaytapp.com/blog/mac-beta-50.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-50/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">In beta.49, a long list of replaced changes could freeze Khayt on the Mac or make it slow. Beta.50 fixes that. Until you have updated, don’t press Review in the sync notice; close it with the ✕.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>ماك beta.50: تنبيه مزامنة طويل قد يجمّد خيط</title>
+    <link href="https://khaytapp.com/ar/blog/mac-beta-50.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-50/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك أو تبطئه. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة» في تنبيه المزامنة، بل أغلقه بعلامة ✕.</summary>
+  </entry>
+
+  <entry xml:lang="en">
     <title>Mac beta.49: a change could be lost in sync</title>
     <link href="https://khaytapp.com/blog/mac-beta-49.html" rel="alternate" type="text/html"/>
     <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-49/en</id>

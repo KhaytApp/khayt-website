@@ -20,6 +20,23 @@
   'use strict';
   root.KHAYT_POSTS = [
   {
+    slug: 'mac-beta-50',
+    date: '2026-12-24',
+    tag: { en: 'Release', ar: 'إصدار' },
+    t: {
+      en: 'Mac beta.50: a long sync notice could freeze Khayt',
+      ar: 'ماك beta.50: تنبيه مزامنة طويل قد يجمّد خيط'
+    },
+    d: {
+      en: 'In beta.49, a long list of replaced changes could freeze Khayt on the Mac or make it slow. Beta.50 fixes that. Until you have updated, don’t press Review in the sync notice; close it with the ✕.',
+      ar: 'في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك أو تبطئه. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة» في تنبيه المزامنة، بل أغلقه بعلامة ✕.'
+    },
+    m: {
+      en: 'In beta.49, a long list of replaced changes could freeze Khayt on the Mac. Beta.50 fixes it. Until you update, don’t press Review; close the notice.',
+      ar: 'في beta.49 كان يمكن لقائمة طويلة من التغييرات المستبدلة أن تجمّد خيط على ماك. وتصلح beta.50 ذلك. وحتى تحدّث، لا تضغط «مراجعة»، بل أغلق التنبيه.'
+    }
+  },
+  {
     slug: 'mac-beta-49',
     date: '2026-12-24',
     tag: { en: 'Release', ar: 'إصدار' },
