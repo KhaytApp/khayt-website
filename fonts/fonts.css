@@ -192,3 +192,13 @@
   src: url(almarai-wordmark.woff2) format('woff2');
   unicode-range: U+62e, U+637, U+64a;
 }
+
+/* Khayt Tagline 400 — tagline */
+@font-face {
+  font-family: 'Khayt Tagline';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(khayt-tagline-tagline.woff2) format('woff2');
+  unicode-range: U+20, U+623, U+625-62c, U+62e-62f, U+631, U+637, U+639, U+644-646, U+64a, U+654-655, U+2014;
+}

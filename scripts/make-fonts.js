@@ -63,6 +63,11 @@ const FAMILIES = 'family=Archivo:wght@700;800;900' +
   '&family=JetBrains+Mono:wght@400;600' +
   '&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700';
 const WORDMARK = 'خيط';
+// The Arabic line in every page's footer. It was the only thing that made the
+// pages in the other eight languages download Plex Arabic's whole alphabet
+// (33KB), so it has its own few letters, under its own family name. Change the
+// line in the footer and this has to be made again.
+const TAGLINE = 'خيط — مدير إنتاج الطباعة ثلاثية الأبعاد';
 const KEEP = new Set(['latin', 'latin-ext', 'arabic']);
 
 // The repository directory for each family's licence in google/fonts.
@@ -101,6 +106,11 @@ const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   const markBlock = mark.match(/@font-face \{([\s\S]*?)\}/);
   if (!markBlock) throw new Error('no @font-face in the Almarai text= response');
   blocks.push({ subset: 'wordmark', body: markBlock[1] });
+  const line = await get('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400&display=swap&text=' +
+    encodeURIComponent(TAGLINE));
+  const lineBlock = line.match(/@font-face \{([\s\S]*?)\}/);
+  if (!lineBlock) throw new Error('no @font-face in the tagline text= response');
+  blocks.push({ subset: 'tagline', body: lineBlock[1].replace(/font-family:[^;]+;/, "font-family: 'Khayt Tagline';") });
 
   const field = (body, name) => {
     const m = body.match(new RegExp(name + ':\\s*([^;]+);'));

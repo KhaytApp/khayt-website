@@ -92,8 +92,8 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="icon" type="image/png" sizes="16x16" href="/khayt-favicon-16.png">
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/fonts/fonts.css?v=46abfcad90">
-<link rel="stylesheet" href="/styles.css?v=68935e566d">
+<link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
+<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Ist Khayt kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Die Apps sind kostenlos nutzbar, ohne Konto. Khayt Cloud ist optional, ihre Tarife stehen auf der Khayt-Cloud-Seite."}},{"@type":"Question","name":"Wo liegen die Daten meiner Werkstatt?","acceptedAnswer":{"@type":"Answer","text":"Auf Ihrem eigenen Computer. Die Daten Ihrer Werkstatt gehen nirgendwohin, außer Sie schalten einen Dienst ein, der sie braucht, etwa Khayt Cloud. Die App sucht nach Updates und sendet einmal am Tag eine anonyme Installationszählung; Absturzberichte und Nutzungsstatistiken nur, wenn Sie es erlauben. Einstellungen ▸ Allgemein ▸ Internetnutzung listet jede Verbindung auf, und „Keine Internetverbindungen herstellen“ stoppt sie. Die Datenschutzerklärung sagt, was jeder Dienst speichert."}},{"@type":"Question","name":"Welche Sprachen spricht es?","acceptedAnswer":{"@type":"Answer","text":"Neun: Englisch, Arabisch, Deutsch, Spanisch, Französisch, Japanisch, Portugiesisch (Brasilien), Türkisch und Chinesisch."}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -231,8 +231,8 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <div class="flip-head">
           <span class="lab" data-i18n="flip.lab">Live-Rechnungsvorschau</span>
           <div class="flip-switch" id="flipSwitch">
-            <button type="button" class="on" data-side="front" aria-pressed="true" aria-label="English" lang="en">EN</button>
-            <button type="button" data-side="back" aria-pressed="false" aria-label="العربية" lang="ar">ع</button>
+            <button type="button" class="on" data-side="front" aria-pressed="true" aria-label="EN, English" lang="en">EN</button>
+            <button type="button" data-side="back" aria-pressed="false" aria-label="ع، العربية" lang="ar">ع</button>
           </div>
         </div>
         <div class="flip-card" id="flipCard">
@@ -248,7 +248,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
             <div class="r-total"><span class="k">Total cost</span><span class="v">SAR 38.50</span></div>
             <div class="r-qr"><span class="qr"></span><span class="qt">Simplified tax invoice<br>QR code</span></div>
           </div>
-          <div class="flip-face back" dir="rtl" lang="ar">
+          <div class="flip-face back" dir="rtl" lang="ar" aria-hidden="true">
             <div class="receipt-top">
               <div class="r-brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true"><span class="ar" lang="ar">خيط</span></div>
               <span class="r-tag">فاتورة ضريبية · 1042#</span>
@@ -475,9 +475,9 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 </footer>
 
 <script src="/de/home-text.js?v=d3fc5f4614"></script>
-<script src="/data.js?v=b58c8c84b2"></script>
+<script src="/data.js?v=1cc4488e30"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=52b2cea0f9"></script>
+<script src="/app.js?v=0a14628552"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
