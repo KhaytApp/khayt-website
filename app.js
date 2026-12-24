@@ -538,6 +538,14 @@
     var sw = document.getElementById('flipSwitch');
     var card = document.getElementById('flipCard');
     if (!sw || !card) return;
+    // The Arabic side gets its font when the card comes near (see .ar-near in styles.css).
+    var near = function () { card.classList.add('ar-near'); };
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        if (es.some(function (x) { return x.isIntersecting; })) { near(); io.disconnect(); }
+      }, { rootMargin: '300px 0px' });
+      io.observe(card);
+    } else near();
     sw.addEventListener('click', function (e) {
       var btn = e.target.closest('button');
       if (!btn) return;
