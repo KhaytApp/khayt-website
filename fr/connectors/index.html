@@ -96,12 +96,12 @@
     </div>
     <div class="cx-grid cx-2">
       <div class="cx-card">
-        <h3>Envoyer une tranche à Khayt</h3>
+        <h3>Envoyer un plateau tranché à Khayt</h3>
         <p>Envoyez le plateau que vous venez de trancher dans la boîte <strong>Depuis le trancheur</strong> de l’ordinateur de votre atelier, avec le temps d’impression et les grammes. Khayt lit les deux dans le fichier G-code lui-même. Rien ne devient une tâche et aucune impression ne démarre tant que vous n’avez pas ouvert la boîte et décidé ce que c’est.</p>
       </div>
       <div class="cx-card">
         <h3>Votre file, dans un onglet Khayt</h3>
-        <p>Un onglet Khayt dans Orca liste les tâches ouvertes de l’atelier : le numéro de la tâche, son étape, la machine et le nom du fichier que vous avez envoyé pour elle. Il affiche aussi vos machines et si chacune est active ou en maintenance, le nom de l’atelier et le nombre de fichiers en attente dans la boîte. Jamais le titre d’une tâche, car un titre peut contenir le nom d’un client. Jamais un client ou une note. Si vous activez les prix dans Apps connectées de Khayt et autorisez ce trancheur, l’onglet affiche le prix que Khayt calcule pour le plateau que vous avez exporté, et son coût et sa marge uniquement si vous choisissez « Prix et coût ». Le prix est gardé dans la mémoire de l’onglet, jamais sur le disque. Les prix demandent Khayt pour Mac 4.0.0-beta.46 ou ultérieur, ou Khayt pour Windows ou Linux 4.15.0 ou ultérieur.</p>
+        <p>Un onglet Khayt dans Orca liste les tâches ouvertes de l’atelier : le numéro de la tâche, son étape, la machine et le nom du fichier que vous avez envoyé pour elle. Il affiche aussi vos machines et si chacune est active ou en maintenance, le nom de l’atelier et le nombre de fichiers en attente dans la boîte. Jamais le titre d’une tâche, car un titre peut contenir le nom d’un client. Jamais un client ou une note. Si vous activez les prix dans Apps connectées de Khayt et autorisez ce trancheur, l’onglet affiche le prix que Khayt calcule pour le plateau que vous avez exporté, et son coût et sa marge uniquement si vous choisissez « Prix et coût ». Le prix est gardé dans la mémoire de l’onglet, jamais sur le disque. Les prix nécessitent Khayt pour Mac 4.0.0-beta.46 ou ultérieur, ou Khayt pour Windows ou Linux 4.15.0 ou ultérieur.</p>
       </div>
     </div>
     </div>
@@ -150,7 +150,7 @@
             <li>Téléchargez le plugin (.zip) ci-dessous et ouvrez-le. Sous Windows, extrayez-le d’abord. Si votre navigateur l’a déjà décompressé, ouvrez le dossier <strong><bdi dir="ltr">khayt-orca-0.2.4</bdi></strong>.</li>
             <li>Dans OrcaSlicer, ouvrez <strong>Fichier ▸ Plugins</strong>, cliquez sur <strong>Installer un plugin local</strong> et choisissez <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>. Ne renommez pas le fichier. Cet ordinateur a besoin d’internet pour l’installation : OrcaSlicer télécharge une bibliothèque utilisée par le plugin. Activez-le ensuite avec <strong>Activer</strong>. Orca demande une fois si le plugin peut créer des threads (tâches en arrière-plan) : choisissez <strong>Oui</strong>. Le plugin envoie les fichiers et dialogue avec Khayt en arrière-plan ; si vous choisissez Non, il reste donc désactivé, et Orca redemande la prochaine fois que vous l’activez.</li>
             <li>Activez l’envoi : dans <strong>Préparer</strong>, ouvrez les paramètres de traitement, activez <strong>Avancé</strong>, puis sous <strong>Autres</strong>, à côté de <strong>Plugin de pipeline de découpe</strong>, appuyez sur <strong>Ajouter un plugin</strong> et choisissez <strong>Khayt: send to inbox</strong>. Tant que vous ne l’avez pas fait, rien n’est envoyé. Exportez le G-code et l’onglet Khayt affiche le prix de l’atelier.</li>
-            <li>Associez-le à Khayt : les trois étapes ci-dessus, en commençant par l’interrupteur Accepter les fichiers des trancheurs. Au premier Pair, Orca demande une fois d’autoriser l’accès réseau à l’adresse de votre ordinateur Khayt. Choisissez <strong>Allow</strong>, et non Full access : le plugin n’a besoin que de cette seule adresse.</li>
+            <li>Associez-le à Khayt : les trois étapes ci-dessus, en commençant par l’interrupteur Accepter les fichiers des trancheurs. À la première association, Orca demande une fois d’autoriser l’accès réseau à l’adresse de votre ordinateur Khayt. Choisissez <strong>Allow</strong>, et non Full access : le plugin n’a besoin que de cette seule adresse.</li>
         </ol>
         <p class="cx-p">L’onglet Khayt est en anglais ou en arabe, selon la langue de votre ordinateur. La liste des langues d’OrcaSlicer ne comporte pas l’arabe, donc l’onglet ne la suit pas.</p>
         <p class="cx-p">La mise à jour depuis la version 0.2.3 ou antérieure demande quelques étapes de plus : <a href="/blog/khayt-for-orcaslicer-0-2-4.html">voir l’article sur la 0.2.4</a>.</p>
@@ -171,9 +171,9 @@
         <ul>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Les clients : noms, téléphones, e-mails, adresses</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Les titres des tâches, les prix et coûts des tâches, et les notes</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Votre livre, et votre PIN LAN</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Votre registre, et votre PIN LAN</span></li>
         </ul>
-        <p class="cx-note">Khayt conserve la clé du plugin sur l’ordinateur que vous avez associé, dans le stockage protégé du système. Ce que le trancheur envoie reste sur cet ordinateur, dans un dossier Depuis le trancheur en dehors de votre livre, et rien de tout cela ne va vers Khayt Cloud.</p>
+        <p class="cx-note">Khayt conserve la clé du plugin sur l’ordinateur que vous avez associé, dans le stockage protégé du système. Ce que le trancheur envoie reste sur cet ordinateur, dans un dossier Depuis le trancheur en dehors de votre registre, et rien de tout cela ne va vers Khayt Cloud.</p>
       </div>
     </div>
   </div>
