@@ -304,7 +304,11 @@
  "Coming soon": "近日公開",
  "What’s coming": "これから",
  "Being built now.": "いま作っているもの。",
- "Written, and on its way to a release. No dates: each item stays here until it ships, then it moves into the app and off this list.": "開発が済み、リリースに向かっているものです。日付はお約束しません。リリースされるまでここに載せ、リリースされたらアプリに入り、この一覧から外れます。",
+ "No dates: each item stays here until it ships, then it moves into the app and off this list.": "日付はお約束しません。リリースされるまでここに載せ、リリースされたらアプリに入り、この一覧から外れます。",
  "Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.": "Khaytとつながる自分のオンラインストア。出品、ジョブとして届く注文、自分の決済サービスでの支払い、そして自分のAIアカウントを使う任意のAIアシスタント。",
+ "A library that tidies itself": "自動で整うライブラリ",
+ "Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.": "1つの印刷物のばらばらのパーツを Khayt が見つけ、あなたが確認したあとで1つのモデルにまとめます。ファイルの移動や削除はしません。リンクしたフォルダの新しいファイルは自動で一覧に表示され、そこで修正できます。",
+ "The library on the iPhone, in its own tab": "iPhoneのライブラリに専用のタブ",
+ "Search your models, look at the parts of each one, and check what was added.": "モデルを検索し、それぞれのパーツを見て、追加されたものを確認できます。",
  "Khayt Store": "Khayt Store"
 }
