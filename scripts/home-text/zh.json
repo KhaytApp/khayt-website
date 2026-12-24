@@ -304,7 +304,11 @@
  "Coming soon": "即将推出",
  "What’s coming": "即将到来",
  "Being built now.": "正在打造中。",
- "Written, and on its way to a release. No dates: each item stays here until it ships, then it moves into the app and off this list.": "已经写好，正在走向发布。不给日期：每一项在发布前都留在这里，发布后进入应用，并从这份清单中移除。",
+ "No dates: each item stays here until it ships, then it moves into the app and off this list.": "不给日期：每一项在发布前都留在这里，发布后进入应用，并从这份清单中移除。",
  "Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.": "你自己的网店，与 Khayt 相连：你的商品、作为任务进来的订单、通过你自己的支付服务商收款，以及使用你自己 AI 账户的可选 AI 助手。",
+ "A library that tidies itself": "会自动整理的模型库",
+ "Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.": "Khayt 会找出同一件打印品的零散部件，在你检查之后把它们合并为一个模型。不会移动或删除任何文件。关联文件夹中的新文件会自动出现在一份清单中，你可以在那里更正。",
+ "The library on the iPhone, in its own tab": "iPhone 上的模型库，有自己的标签页",
+ "Search your models, look at the parts of each one, and check what was added.": "搜索你的模型，查看每个模型的部件，并检查新添加的内容。",
  "Khayt Store": "Khayt Store"
 }

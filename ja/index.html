@@ -303,9 +303,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   <div class="wrap">
     <span class="eyebrow" data-i18n="soon.eyebrow">これから</span>
     <h2 class="h2" data-i18n="soon.h2">いま作っているもの。</h2>
-    <p class="soon-lede" data-i18n="soon.lede">開発が済み、リリースに向かっているものです。日付はお約束しません。リリースされるまでここに載せ、リリースされたらアプリに入り、この一覧から外れます。</p>
+    <p class="soon-lede" data-i18n="soon.lede">日付はお約束しません。リリースされるまでここに載せ、リリースされたらアプリに入り、この一覧から外れます。</p>
     <div class="soon-grid">
       <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Khaytとつながる自分のオンラインストア。出品、ジョブとして届く注文、自分の決済サービスでの支払い、そして自分のAIアカウントを使う任意のAIアシスタント。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c6.t">自動で整うライブラリ</h3><p data-i18n="soon.c6.d">1つの印刷物のばらばらのパーツを Khayt が見つけ、あなたが確認したあとで1つのモデルにまとめます。ファイルの移動や削除はしません。リンクしたフォルダの新しいファイルは自動で一覧に表示され、そこで修正できます。</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">近日公開</span><h3 data-i18n="soon.c7.t">iPhoneのライブラリに専用のタブ</h3><p data-i18n="soon.c7.d">モデルを検索し、それぞれのパーツを見て、追加されたものを確認できます。</p></article>
     </div>
   </div>
 </section>
@@ -472,10 +474,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/ja/home-text.js?v=7b37e97136"></script>
+<script src="/ja/home-text.js?v=9f04f77f21"></script>
 <script src="/data.js?v=b58c8c84b2"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=093a0511de"></script>
+<script src="/app.js?v=b517884cfb"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

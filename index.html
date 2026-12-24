@@ -301,9 +301,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   <div class="wrap">
     <span class="eyebrow" data-i18n="soon.eyebrow">What’s coming</span>
     <h2 class="h2" data-i18n="soon.h2">Being built now.</h2>
-    <p class="soon-lede" data-i18n="soon.lede">Written, and on its way to a release. No dates: each item stays here until it ships, then it moves into the app and off this list.</p>
+    <p class="soon-lede" data-i18n="soon.lede">No dates: each item stays here until it ships, then it moves into the app and off this list.</p>
     <div class="soon-grid">
       <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Coming soon</span><h3 data-i18n="soon.c5.t">Khayt Store</h3><p data-i18n="soon.c5.d">Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Coming soon</span><h3 data-i18n="soon.c6.t">A library that tidies itself</h3><p data-i18n="soon.c6.d">Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">Coming soon</span><h3 data-i18n="soon.c7.t">The library on the iPhone, in its own tab</h3><p data-i18n="soon.c7.d">Search your models, look at the parts of each one, and check what was added.</p></article>
     </div>
   </div>
 </section>
@@ -472,7 +474,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 
 <script src="data.js?v=b58c8c84b2"></script>
 <script src="render.js?v=44b68a9040"></script>
-<script src="app.js?v=093a0511de"></script>
+<script src="app.js?v=b517884cfb"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

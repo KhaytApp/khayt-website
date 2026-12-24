@@ -304,7 +304,11 @@
  "Coming soon": "Demnächst",
  "What’s coming": "Was kommt",
  "Being built now.": "Gerade in Arbeit.",
- "Written, and on its way to a release. No dates: each item stays here until it ships, then it moves into the app and off this list.": "Geschrieben und auf dem Weg in eine Version. Ohne Termine: Jeder Punkt bleibt hier, bis er erscheint, dann wandert er in die App und von dieser Liste.",
+ "No dates: each item stays here until it ships, then it moves into the app and off this list.": "Ohne Termine: Jeder Punkt bleibt hier, bis er erscheint, dann wandert er in die App und von dieser Liste.",
  "Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account.": "Ihr eigener Onlineshop, verbunden mit Khayt: Ihre Artikel, Bestellungen, die als Aufträge ankommen, bezahlt über Ihren eigenen Zahlungsanbieter, und ein optionaler KI-Assistent, der Ihr eigenes KI-Konto nutzt.",
+ "A library that tidies itself": "Eine Bibliothek, die sich selbst aufräumt",
+ "Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.": "Khayt findet die losen Teile eines Drucks und macht daraus ein Modell, sobald Sie sie geprüft haben. Keine Datei wird verschoben oder gelöscht. Neue Dateien in Ihren verknüpften Ordnern erscheinen von selbst, in einer Liste, die Sie korrigieren können.",
+ "The library on the iPhone, in its own tab": "Die Bibliothek auf dem iPhone, in einem eigenen Tab",
+ "Search your models, look at the parts of each one, and check what was added.": "Durchsuchen Sie Ihre Modelle, sehen Sie sich die Teile jedes Modells an und prüfen Sie, was hinzugekommen ist.",
  "Khayt Store": "Khayt Store"
 }
