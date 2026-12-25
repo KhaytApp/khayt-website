@@ -1035,7 +1035,6 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
   max-width: calc(66 * var(--ch)); background: var(--tint); color: var(--ink); border-radius: var(--radius);
   font-weight: 600; font-size: 16px; line-height: 1.5; }
 .page-head .cloud-free svg { flex: none; margin-top: 2px; }
-#what h2 { margin-top: 14px; }
 #what .feat-grid { margin-top: 32px; }
 .section.tight { padding-block: clamp(28px, 4vw, 48px); }
 .section.alt { background: var(--paper-2); border-block: 1px solid var(--line); }
@@ -1304,10 +1303,13 @@ body[dir="rtl"] .plan-feats li { padding: 6px 18px 6px 0; }
 .svc-t tbody td { font-size: 14px; line-height: 1.55; color: var(--ink-soft); }
 .svc-d { display: block; margin-top: 4px; font-family: var(--font-body, inherit); font-size: 14px; font-weight: 400; line-height: 1.5; letter-spacing: 0; color: var(--ink-soft); }
 .svc-k { display: none; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-#status { margin-top: 24px; scroll-margin-top: 90px; }
-/* The Latin faces hold no Arabic, so these would fall to a system face. */
-body[dir="rtl"] :is(.plan-top h3, .plan-cta, .promise h3, .svc-t tbody th, .svc-d) { font-family: var(--font-ar); letter-spacing: 0; }
-body[dir="rtl"] :is(.plan-top h3, .promise h3) { font-weight: 700; }
+.cloud-page .section .h2 { margin-top: 16px; }
+.cloud-page .plans-head .lede { margin-top: 14px; }
+#status { margin-top: 28px; scroll-margin-top: 90px; }
+/* The Latin faces hold no Arabic, so in Arabic these would fall to a system face. */
+body[dir="rtl"] .cloud-page :is(h1, h2, h3, summary, .btn, .svc-t tbody th, .svc-d) { font-family: var(--font-ar); letter-spacing: 0; }
+body[dir="rtl"] .cloud-page :is(h1, h2, h3, summary) { font-weight: 700; }
+body[dir="rtl"] .cloud-page :is(h1, h2) { line-height: 1.25; }
 @media (max-width: 760px) {
   .svc-t, .svc-t tbody, .svc-t tr, .svc-t tbody th, .svc-t tbody td { display: block; width: auto; }
   .svc-t thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
