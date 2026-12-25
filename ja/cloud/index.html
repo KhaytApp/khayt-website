@@ -201,6 +201,10 @@
         <p data-i18n="sv.faq.a6">はい、iPhoneで見られます。見ている間だけ、工房のコンピューターが数秒ごとに静止画を送ります。コンピューターが起動していて、Khaytを開き、Khayt Cloudにサインインしている必要があります。WindowsとLinuxではロックの解除も必要です。画像は工房の鍵で暗号化されるため、Khayt Cloudには見えません。プリンター自身のキーが必要なカメラとRTSPカメラは、iPhoneには表示されません。</p>
       </details>
       <details class="faq-item">
+        <summary data-i18n="sv.faq.q9">公開したお客様ページをすべて確認できますか？</summary>
+        <p data-i18n="sv.faq.a9">はい。工房のオーナーがcloud.khaytapp.com/ja/accountにログインして「お客様ページ」を開くと、公開中の注文と見積もりのページがすべて表示されます。番号、メールアドレス、金額で検索し、ページを開いたり取り下げたりできます。取り下げたままになるのは、ジョブを削除したページだけです。ジョブが残っていると、Khaytアプリで公開を取り消さないかぎり、次にジョブを変更したときにページが再び公開されます。支店には別のアカウントがあります。</p>
+      </details>
+      <details class="faq-item">
         <summary data-i18n="sv.faq.q7">オフにするとどうなりますか？</summary>
         <p data-i18n="sv.faq.a7">Khaytはオフラインでの動作に戻ります。帳簿はあなたのコンピューターに残ります。</p>
       </details>
@@ -269,10 +273,10 @@
   </div>
 </footer>
 
-<script src="/ja/services-text.js?v=72874ac224"></script>
+<script src="/ja/services-text.js?v=806de40f70"></script>
 <script src="/data.js?v=2b39d93683"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/services.js?v=b1ecedb715"></script>
+<script src="/services.js?v=7b52c6eec8"></script>
 <script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>

@@ -201,6 +201,10 @@
         <p data-i18n="sv.faq.a6">Yes, on the iPhone. The shop’s computer sends a still every few seconds, only while you watch. It has to be on, with Khayt open and signed in to Khayt Cloud, and unlocked on Windows and Linux. The picture is sealed with your shop’s key, so Khayt Cloud can’t see it. Cameras that need the printer’s own key, and RTSP cameras, don’t show on the phone.</p>
       </details>
       <details class="faq-item">
+        <summary data-i18n="sv.faq.q9">Can I see all the customer pages I’ve published?</summary>
+        <p data-i18n="sv.faq.a9">Yes. The shop’s owner signs in at cloud.khaytapp.com/account and opens “Customer pages”: it lists every order and quote page your shop has online. Search by number, email or amount, open a page, or take it down. A page stays down for good only if its job was deleted. Otherwise it comes back at the job’s next change, unless you unpublish it in the Khayt app. A branch has its own account.</p>
+      </details>
+      <details class="faq-item">
         <summary data-i18n="sv.faq.q7">What happens if I turn it off?</summary>
         <p data-i18n="sv.faq.a7">Khayt goes back to working offline. Your book stays on your computer.</p>
       </details>
@@ -271,7 +275,7 @@
 
 <script src="../data.js?v=2b39d93683"></script>
 <script src="../render.js?v=44b68a9040"></script>
-<script src="../services.js?v=b1ecedb715"></script>
+<script src="../services.js?v=7b52c6eec8"></script>
 <script src="../site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
