@@ -88,7 +88,7 @@ function page(slug, loc) {
 
   const shot = PAGES[slug].shot;
   const sbase = shot.file + (ar ? '-ar' : '-en');
-  const srcset = [640, 1080, 1600].map(w => `${up}${sbase}-${w}w.webp ${w}w`).join(', ') + `, ${up}${sbase}.webp ${shot.w}w`;
+  const srcset = [640, 1080, 1600].filter(w => w < shot.w).map(w => `${up}${sbase}-${w}w.webp ${w}w`).join(', ') + `, ${up}${sbase}.webp ${shot.w}w`;
   const cta2 = d.cta2 && typeof d.cta2 === 'object' ? d.cta2.text : d.cta2;
   const alts = LOCALES.map(l => `<link rel="alternate" hreflang="${l.hreflang}" href="${urlOf(l.code, slug)}">`).join('\n')
     + `\n<link rel="alternate" hreflang="x-default" href="${urlOf('en', slug)}">`;
