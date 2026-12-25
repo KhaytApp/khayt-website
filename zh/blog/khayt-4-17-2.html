@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个工作室”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
+<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个店铺”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
 <meta property="og:url" content="https://khaytapp.com/zh/blog/khayt-4-17-2.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="zh_CN">
@@ -137,7 +137,7 @@
           <li><strong>其他厂商的起始代码或速度限制。</strong>Khayt 为你切片软件列表中的打印机转换的文件，可能带有这些内容。以下打印机的起始代码是错误的：Voron、Vzbot、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech TX、Orca Arena、MyKlipper、WonderMaker；RatRig 等其他厂商的速度限制也可能有误。打印这类文件之前，请在切片软件中重新选择你自己打印机的配置，并检查热床和起始代码。Khayt 自身为这类打印机切片时（<strong>切片并打印</strong>或报价），也可能出现同样的问题。请在你的切片软件中切片这些模型。</li>
           <li><strong>两款打印机的尺寸错误。</strong>对于 Kingroon KP3S PRO S1，转换后的文件标注的热床和高度大于打印机的实际尺寸。对于 WonderMaker ZR，则缺少左前角的禁打区域。</li>
           <li><strong>使用其他材料的设置，以及热床温度过低。</strong>Khayt 切片没有自带设置的模型（例如 STL）时，即使订单或已装料的打印头是其他材料，也可能使用 PLA 设置；我们在 Snapmaker U1 上见过这种情况。它也没有指定打印板，因此热床温度可能过低；使用 PETG、ABS 或 ASA 设置时，甚至可能完全不加热。我们在 Snapmaker U1、Kobra S1、Sovol SV08、K1 Max、Voron 2.4 和 Prusa MK4S 上见过这种情况，其他打印机也可能受影响。打印件可能会从打印板上脱落。对于部分厂商（例如 Voron、FlyingBear 和 Peopoly），文件还可能包含其他厂商的起始和结束命令。<strong>如果你有这样的文件，请在打印之前用切片软件重新切片该模型，</strong>并在下一个版本之前都在切片软件中切片。自带设置的项目不受影响。</li>
-          <li><strong>发票上的增值税为 0。</strong>Windows 和 Linux，Khayt 4.14.0 至 4.17.2：如果你在设置中把货币改为 SAR，并回答已进行增值税登记，新发票上的增值税可能显示为 0。请打开设置，确认增值税已开启且税率正确，然后保存一次。之后检查更改以来开具的发票。这个问题将在下一个版本中修复。在首次设置时回答该问题的新工作室不受影响。如果你在 Mac 上使用这样的工作室账本：在设置中关闭增值税并保存，然后按你的税率重新开启并保存。</li>
+          <li><strong>发票上的增值税为 0。</strong>Windows 和 Linux，Khayt 4.14.0 至 4.17.2：如果你在设置中把货币改为 SAR，并回答已进行增值税登记，新发票上的增值税可能显示为 0。请打开设置，确认增值税已开启且税率正确，然后保存一次。之后检查更改以来开具的发票。这个问题将在下一个版本中修复。在首次设置时回答该问题的新店铺不受影响。如果你在 Mac 上使用这样的店铺账本：在设置中关闭增值税并保存，然后按你的税率重新开启并保存。</li>
           <li><strong>切片得到的数据可能变回估算值。</strong>Windows 和 Linux，3.6.0 至 4.17.2：如果你点击<strong>切片以获得精确报价</strong>之后再更改打印机或填充率，切片软件给出的重量和时间会被粗略的估算值取代，报价也会按估算值保存。价格可能偏低或偏高。请先选好打印机和填充率，最后再切片，并在保存前核对重量和时间。拖入时就已经切片的文件不受影响。下一版本会修复。</li>
           <li><strong>添加零件之前，屏幕上的价格偏高。</strong>Windows 和 Linux，4.11.0 至 4.17.2：数量大于 1 时，在你点击<strong>将零件添加到购物车</strong>之前，报价计算器会为每一件都计入准备时间。订单和报价保存时的价格是正确的。请先点击<strong>将零件添加到购物车</strong>，再把价格告诉客户。下一版本会修复。</li>
           <li><strong>“今天”页面上有几个按钮不起作用或打开的内容不对。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：<strong>谁欠我钱</strong>和<strong>催款</strong>会打开全部订单的列表。请在该列表的付款筛选中选择<strong>有欠款</strong>。快用完的线轴旁边的<strong>补货</strong>按下后没有任何反应，请改从<strong>耗材库存</strong>下单。两处都将在下一个版本中修复。</li>
@@ -172,7 +172,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
+        <p data-i18n="foot.desc">面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -183,7 +183,7 @@
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室软件</a>
+          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>

@@ -6,9 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>面向 3D 打印工作室的耗材库存管理 — Khayt</title>
+<title>面向 3D 打印店铺的耗材库存管理 — Khayt</title>
 <meta name="description" content="按重量跟踪每一个耗材线轴。作业完成时 Khayt 自动扣除克数，把库存不足的线轴集中列出，并可从 Spoolman 或 CSV 导入。免费。">
-<meta property="og:title" content="面向 3D 打印工作室的耗材库存管理 — Khayt">
+<meta property="og:title" content="面向 3D 打印店铺的耗材库存管理 — Khayt">
 <meta property="og:description" content="按重量跟踪每一个耗材线轴。作业完成时 Khayt 自动扣除克数，把库存不足的线轴集中列出，并可从 Spoolman 或 CSV 导入。免费。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -84,16 +84,16 @@
         <p>作业完成时，Khayt 会把每个零件的克数（包括支撑）从为该零件选定的线轴上扣除。如果你输入实际使用的耗材，它就改扣这个数值。运行 Moonraker 或 Duet 的打印机会报告所用克数，由 Khayt 自动填入。</p>
         <ul class="hc-list"><li>如果一个线轴用完，剩余部分从同材料的其他线轴扣除。</li><li>把已完成的作业退回之前的阶段，可以把克数加回去。</li><li>把失败的打印记为废料，可以从线轴扣除其克数。</li></ul>
         <h2 id="s2">知道什么快用完了</h2>
-        <p>为线轴设置补货点，或使用工作室的库存不足阈值（默认为 200 g，可自行修改）。低于补货点的线轴会集中列出。</p>
+        <p>为线轴设置补货点，或使用店铺的库存不足阈值（默认为 200 g，可自行修改）。低于补货点的线轴会集中列出。</p>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/spools-low-stock.webp" alt="显示库存不足提醒的耗材库存" width="1440" height="940" loading="lazy" decoding="async"></figure>
         <h2 id="s3">把现有的货架直接搬进来</h2>
         <ul class="hc-list"><li>从 Spoolman：Khayt 一次性复制你的线轴。Khayt 只读取 Spoolman，从不修改它。</li><li>从电子表格：另存为 CSV 文件并导入线轴。只有材料一列是必填的。</li><li>手动添加，在 Mac、Windows、Linux 或 iPhone 上。在 iPhone 上还可以扫描条码或标签。</li></ul>
         <p class="hc-more"><a href="../../zh/help/spoolman/">从 Spoolman 导入 <span aria-hidden="true">→</span></a> &nbsp; <a href="../../zh/help/csv/">从 CSV 文件导入 <span aria-hidden="true">→</span></a></p>
         <h2 id="s4">标签、NFC 标签和打印头</h2>
         <ul class="hc-list"><li>为线轴打印二维码标签，用 iPhone 扫描即可打开该线轴。</li><li>iPhone 可以把线轴写入 NFC 标签。</li><li>把线轴关联到机器上的某个打印头；一个线轴同一时间只在一个打印头中。在 Snapmaker U1 上，Khayt 会读取线轴的 RFID 标签。</li></ul>
-        <h2 id="s5">整个工作室的一部分</h2>
-        <p>线轴是 Khayt 的一部分。Khayt 是一款运营 3D 打印工作室的免费应用：报价、作业、发票和付款，在你自己的 Mac 和 iPhone 上，或在 Windows 和 Linux 上。你的工作室数据保存在你电脑上的一个文件里，Khayt 无需账户。</p>
-        <p class="hc-more"><a href="../../zh/3d-print-shop-software/">Khayt 能为打印工作室做的一切 <span aria-hidden="true">→</span></a></p>
+        <h2 id="s5">整个店铺的一部分</h2>
+        <p>线轴是 Khayt 的一部分。Khayt 是一款运营 3D 打印店铺的免费应用：报价、作业、发票和付款，在你自己的 Mac 和 iPhone 上，或在 Windows 和 Linux 上。你的店铺数据保存在你电脑上的一个文件里，Khayt 无需账户。</p>
+        <p class="hc-more"><a href="../../zh/3d-print-shop-software/">Khayt 能为打印店铺做的一切 <span aria-hidden="true">→</span></a></p>
       </div>
   </div>
 </section>
@@ -113,7 +113,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../zh/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
+        <p>面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
@@ -123,7 +123,7 @@
           <a href="../../zh/blog/">博客</a>
           <a href="../../zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="../../zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="../../zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室管理软件</a>
+          <a href="../../zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺管理软件</a>
           <a href="../../zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="../../zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="../../zh/help/">帮助中心</a>

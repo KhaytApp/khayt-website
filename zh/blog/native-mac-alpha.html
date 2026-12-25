@@ -8,13 +8,13 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>macOS 版 Khayt 原生重建：alpha 版现状 — Khayt</title>
-<meta name="description" content="不是套着 Mac 外衣的 Electron：真正的 Mac 窗口、菜单栏、快速查看、快捷指令。它已经能做什么，以及 alpha 版对工作室账本意味着什么。">
+<meta name="description" content="不是套着 Mac 外衣的 Electron：真正的 Mac 窗口、菜单栏、快速查看、快捷指令。它已经能做什么，以及 alpha 版对店铺账本意味着什么。">
 <meta property="og:title" content="macOS 版 Khayt 原生重建：alpha 版现状 — Khayt">
-<meta property="og:description" content="不是套着 Mac 外衣的 Electron：真正的 Mac 窗口、菜单栏、快速查看、快捷指令。它已经能做什么，以及 alpha 版对工作室账本意味着什么。">
+<meta property="og:description" content="不是套着 Mac 外衣的 Electron：真正的 Mac 窗口、菜单栏、快速查看、快捷指令。它已经能做什么，以及 alpha 版对店铺账本意味着什么。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个工作室”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
+<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个店铺”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
 <meta property="og:url" content="https://khaytapp.com/zh/blog/native-mac-alpha.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="zh_CN">
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "macOS 版 Khayt，原生重建——alpha 版现状",
-  "description": "不是套着 Mac 外衣的 Electron：真正的 Mac 窗口、菜单栏、快速查看、快捷指令。它已经能做什么，alpha 版对工作室账本意味着什么，以及为什么 Windows 和 Linux 应用不会消失。",
+  "description": "不是套着 Mac 外衣的 Electron：真正的 Mac 窗口、菜单栏、快速查看、快捷指令。它已经能做什么，alpha 版对店铺账本意味着什么，以及为什么 Windows 和 Linux 应用不会消失。",
   "datePublished": "2026-09-14",
   "dateModified": "2026-09-14",
   "inLanguage": "zh-Hans",
@@ -127,16 +127,16 @@
 
         <h2>这里的“alpha”意味着什么</h2>
 
-        <p>就是字面意思。请同时保留安装稳定版——它们读取同一个文件，所以无论如何都不会丢失任何东西，但 <strong>alpha 版还不是工作室应该用来开账单的版本</strong>。打开它，使用它，告诉我们哪里不对，而那张用来付房租的发票，请用稳定版开具。</p>
+        <p>就是字面意思。请同时保留安装稳定版——它们读取同一个文件，所以无论如何都不会丢失任何东西，但 <strong>alpha 版还不是店铺应该用来开账单的版本</strong>。打开它，使用它，告诉我们哪里不对，而那张用来付房租的发票，请用稳定版开具。</p>
 
         <p>它经过签名和公证，所以能顺利打开，而不会和 Gatekeeper 纠缠，并且会自动更新。它需要较新的 macOS 和 Apple 芯片。</p>
 
         <h2>最近加入了什么</h2>
 
         <ul>
-          <li><strong>Mac 自己登录云端。</strong>在 alpha.9 之前，迁移到新 Mac 的工作室账本带着一个那台机器无法读取的云端令牌，所有云功能都会停止，唯一的办法是打开另一个应用。现在它会询问服务器、账户、密码和同步密码短语，其余的自己完成——并且在写入任何内容<em>之前</em>先检查密码短语。</li>
+          <li><strong>Mac 自己登录云端。</strong>在 alpha.9 之前，迁移到新 Mac 的店铺账本带着一个那台机器无法读取的云端令牌，所有云功能都会停止，唯一的办法是打开另一个应用。现在它会询问服务器、账户、密码和同步密码短语，其余的自己完成——并且在写入任何内容<em>之前</em>先检查密码短语。</li>
           <li><strong>从你已经在做的产品创建作业。</strong>产品目录中的产品有“据此新建订单”：它的零件、组件、利润率和名称都会填好。作业会注明这个产品，产品目录告诉你某样东西已经做了十四次时，统计的正是这个。</li>
-          <li><strong>AI 辅助界面。</strong>Khayt 的 AI 功能过去可能在一个应用中开启而在另一个应用中没有，所以 Mac 上的工作室可能被告知某个功能正在运行，却无法看到它发送了什么，更不用说拒绝了。现在有一个界面同时包含两部分：你使用哪个服务商，以及每个功能各有一个开关，旁边写着该功能会传输什么。</li>
+          <li><strong>AI 辅助界面。</strong>Khayt 的 AI 功能过去可能在一个应用中开启而在另一个应用中没有，所以 Mac 上的店铺可能被告知某个功能正在运行，却无法看到它发送了什么，更不用说拒绝了。现在有一个界面同时包含两部分：你使用哪个服务商，以及每个功能各有一个开关，旁边写着该功能会传输什么。</li>
           <li><strong>快速查看不再让应用退出。</strong>在模型库中按 ⌘Y 浏览时，应用会在第二个模型时消失——没有错误、没有崩溃报告，事后也没有任何可查看的东西。现在每次查看都是全新的，两种进入方式也都走同一扇门。</li>
         </ul>
 
@@ -162,7 +162,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
+        <p data-i18n="foot.desc">面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -173,7 +173,7 @@
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室软件</a>
+          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
