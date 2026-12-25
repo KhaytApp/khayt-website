@@ -445,9 +445,9 @@ function build(file, en) {
   // The Arabic share card (node scripts/make-og.js --ar).
   html = html.replace(/https:\/\/khaytapp\.com\/og-image\.png/g, 'https://khaytapp.com/og-image-ar.png');
 
-  // Fonts: preload the Arabic body face, not the Latin one.
+  // Fonts: preload the two Arabic faces the first view uses (body and bold), not the Latin one.
   html = html.replace(/<link rel="preload" href="([^"]*?)fonts\/archivo-latin\.woff2" as="font" type="font\/woff2" crossorigin>/,
-    (m, pre) => `<link rel="preload" href="${pre}fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>`);
+    (m, pre) => [400, 700].map(w => `<link rel="preload" href="${pre}fonts/ibm-plex-sans-arabic-arabic-${w}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n'));
 
   // The prerendered blocks, in Arabic — after the URL pass, so the static
   // markup is exactly what the page's own script writes over it.

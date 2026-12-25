@@ -43,8 +43,9 @@ const CSP = grab(/<meta http-equiv="Content-Security-Policy"[^>]*>/, 'the CSP');
 const SCHEME = grab(/<script>try\{var c=localStorage[^<]*<\/script>/, 'the colour-scheme script');
 const ASSETS = grab(/<link rel="icon" type="image\/x-icon"[\s\S]*?<link rel="stylesheet" href="\.\.\/\.\.\/styles\.css[^>]*>/, 'the asset links');
 const TAIL = grab(/<script src="\.\.\/\.\.\/site\.js[\s\S]*<\/html>\s*$/, 'the closing scripts');
-// An Arabic page preloads the Arabic face instead, as every ar/ page does.
-const ASSETS_AR = ASSETS.replace('fonts/archivo-latin.woff2', 'fonts/ibm-plex-sans-arabic-arabic-400.woff2');
+// An Arabic page preloads the two Arabic faces instead, as every ar/ page does.
+const ASSETS_AR = ASSETS.replace(/<link rel="preload"[^>]*fonts\/archivo-latin\.woff2[^>]*>/,
+  m => [400, 700].map(w => m.replace('archivo-latin', `ibm-plex-sans-arabic-arabic-${w}`)).join('\n'));
 const ARROW_DL = grab(/<svg width="15" height="15"[^>]*>[\s\S]*?<\/svg>/, 'the download icon');
 
 const SKIP = { en: 'Skip to content', ar: 'تخطّ إلى المحتوى', de: 'Zum Inhalt springen', es: 'Saltar al contenido', fr: 'Aller au contenu', ja: '本文へスキップ', 'pt-br': 'Pular para o conteúdo', tr: 'İçeriğe atla', zh: '跳到正文' };

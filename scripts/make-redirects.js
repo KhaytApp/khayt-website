@@ -81,7 +81,7 @@ for (const m of MOVES) for (const l of LOCALES) {
 <meta name="robots" content="noindex">
 <title>${esc(m.title[l.code])}</title>
 <meta name="description" content="${esc(m.desc[l.code])}">
-<link rel="preload" href="/fonts/${l.code === 'ar' ? 'ibm-plex-sans-arabic-arabic-400' : 'archivo-latin'}.woff2" as="font" type="font/woff2" crossorigin>
+${(l.code === 'ar' ? ['ibm-plex-sans-arabic-arabic-400', 'ibm-plex-sans-arabic-arabic-700'] : ['archivo-latin']).map(f => `<link rel="preload" href="/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n')}
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="alternate" type="application/atom+xml" title="Khayt blog" href="/blog/feed.xml">
 <meta http-equiv="refresh" content="0; url=${to}">
