@@ -127,6 +127,8 @@
         sitekey: SITE_KEY,
         language: lang === 'pt-BR' ? 'pt-br' : lang === 'zh-Hans' ? 'zh-cn' : lang,
         theme: 'auto',
+        // The normal box is 300px wide: too wide for the form on a 320px phone.
+        size: box.parentElement.clientWidth < 300 ? 'compact' : 'normal',
         action: 'beta-thanks-report'
       });
     };
