@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=112762637b">
+<link rel="stylesheet" href="/styles.css?v=2ed72da6c1">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">¿Vienes de una hoja de cálculo? Guárdala como archivo CSV e importa tus bobinas y clientes de una vez.</p>
     
-    <div class="hc-applies"><span class="k">Se aplica a</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span><span class="when">· Actualizado el 6 de diciembre de 2026</span></div>
+    <div class="hc-applies"><span class="k">Se aplica a</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span><span class="when">· Actualizado el 25 de diciembre de 2026</span></div>
   </div>
 </section>
 
@@ -91,7 +91,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>En esta página</summary><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#start-en">Empieza la importación</a></li><li><a href="#spools-en">Columnas para bobinas</a></li><li><a href="#customers-en">Columnas para clientes</a></li><li><a href="#dupes-en">Los registros existentes nunca se modifican</a></li></ul></details>
+        <details class="hc-toc-m"><summary>En esta página</summary><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#start-en">Empieza la importación</a></li><li><a href="#spools-en">Columnas para bobinas</a></li><li><a href="#customers-en">Columnas para clientes</a></li><li><a href="#dupes-en">Los registros existentes nunca se modifican</a></li><li><a href="#export-en">Exporta facturas y gastos para tu contable</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">Antes de empezar</h2><ul><li>Un archivo CSV guardado en UTF-8, con una fila de encabezado. Pon a las columnas los nombres de abajo y Khayt las asigna por ti.</li><li>Números escritos tal cual, con dígitos occidentales y sin separadores de miles: <code>1000</code>, no <code>1,000</code>.</li></ul></div>
         <h2 id="start-en">Empieza la importación</h2>
         <ol class="hc-steps">
@@ -106,10 +106,14 @@
         <h2 id="customers-en">Columnas para clientes</h2>
         <p>Usa estos nombres de encabezado: <code>nameEn</code>, <code>nameAr</code>, <code>phone</code>, <code>email</code>, <code>city</code>, <code>address</code>, <code>vatNumber</code>, <code>company</code>, <code>notes</code>. Solo <code>nameEn</code> es obligatorio.</p>
         <div class="hc-callout" role="note"><h2 id="dupes-en">Los registros existentes nunca se modifican</h2><p>Una fila que coincide con algo que ya está en Khayt se omite, no se actualiza. Esto vale también dentro del archivo: dos filas de la misma bobina entran como una sola, así que añade las demás después en Khayt. Una bobina coincide cuando su material, su marca y su color son los mismos; un cliente coincide por el nombre en inglés, el teléfono o el correo electrónico. Una fila a la que le falta un campo obligatorio se descarta.</p></div>
+        <h2 id="export-en">Exporta facturas y gastos para tu contable</h2>
+        <p>En Windows y Linux, abre <strong>Informes</strong> y pulsa <strong>CSV contable</strong> (aparece en la experiencia Profesional). Elige facturas o gastos y luego el formato: CSV genérico, QuickBooks, Xero, Zoho Books, Wafeq o Daftra.</p>
+        <p>En el Mac, elige <strong>Libro ▸ Exportar para el contable</strong> y luego el formato. Khayt escribe dos archivos: uno de facturas y otro de gastos.</p>
+        <p>Xero y Zoho Books necesitan un código de cuenta de ventas y un código de impuesto en cada factura. Para Wafeq y Daftra, los nombres de los impuestos deben escribirse exactamente como están configurados allí.</p>
         <div class="hc-foot"><p>¿Hay algo mal o falta algo en esta página? Cuéntanoslo en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o en <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/es/help/">← Todos los temas de ayuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Acerca de esta página">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">En esta página</h2><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#start-en">Empieza la importación</a></li><li><a href="#spools-en">Columnas para bobinas</a></li><li><a href="#customers-en">Columnas para clientes</a></li><li><a href="#dupes-en">Los registros existentes nunca se modifican</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">En esta página</h2><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#start-en">Empieza la importación</a></li><li><a href="#spools-en">Columnas para bobinas</a></li><li><a href="#customers-en">Columnas para clientes</a></li><li><a href="#dupes-en">Los registros existentes nunca se modifican</a></li><li><a href="#export-en">Exporta facturas y gastos para tu contable</a></li></ul></nav>
         <nav aria-labelledby="topic-en"><h2 id="topic-en">En este tema</h2><ul><li><a href="/es/help/spools/">Controla las bobinas de filamento</a></li><li><a href="/es/help/spoolman/">Importa tus bobinas desde Spoolman</a></li><li><a href="/es/help/csv/" aria-current="page">Importa bobinas y clientes desde un archivo CSV</a></li></ul></nav>
         <div class="hc-stuck"><h2>¿Sigues atascado?</h2><p>Pregunta en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o abre una incidencia en GitHub. Di qué app y qué versión usas.</p></div>
       </aside>

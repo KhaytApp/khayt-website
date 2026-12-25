@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=112762637b">
+<link rel="stylesheet" href="/styles.css?v=2ed72da6c1">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">Sie kommen von einer Tabelle? Speichern Sie sie als CSV-Datei und importieren Sie Ihre Spulen und Kunden in einem Schritt.</p>
     
-    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="when">· Aktualisiert am 6. Dezember 2026</span></div>
+    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="when">· Aktualisiert am 25. Dezember 2026</span></div>
   </div>
 </section>
 
@@ -91,7 +91,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Auf dieser Seite</summary><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#start-en">Den Import starten</a></li><li><a href="#spools-en">Spalten für Spulen</a></li><li><a href="#customers-en">Spalten für Kunden</a></li><li><a href="#dupes-en">Vorhandene Einträge werden nie geändert</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Auf dieser Seite</summary><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#start-en">Den Import starten</a></li><li><a href="#spools-en">Spalten für Spulen</a></li><li><a href="#customers-en">Spalten für Kunden</a></li><li><a href="#dupes-en">Vorhandene Einträge werden nie geändert</a></li><li><a href="#export-en">Rechnungen und Ausgaben für die Buchhaltung exportieren</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">Bevor Sie beginnen</h2><ul><li>Eine CSV-Datei, als UTF-8 gespeichert, mit einer Kopfzeile. Benennen Sie die Spalten wie unten, und Khayt ordnet sie für Sie zu.</li><li>Zahlen schlicht geschrieben, mit westlichen Ziffern und ohne Tausendertrennzeichen: <code>1000</code>, nicht <code>1,000</code>.</li></ul></div>
         <h2 id="start-en">Den Import starten</h2>
         <ol class="hc-steps">
@@ -106,10 +106,14 @@
         <h2 id="customers-en">Spalten für Kunden</h2>
         <p>Verwenden Sie diese Spaltennamen: <code>nameEn</code>, <code>nameAr</code>, <code>phone</code>, <code>email</code>, <code>city</code>, <code>address</code>, <code>vatNumber</code>, <code>company</code>, <code>notes</code>. Nur <code>nameEn</code> ist Pflicht.</p>
         <div class="hc-callout" role="note"><h2 id="dupes-en">Vorhandene Einträge werden nie geändert</h2><p>Eine Zeile, die zu etwas passt, das bereits in Khayt ist, wird übersprungen, nicht aktualisiert. Das gilt auch innerhalb der Datei: Zwei Zeilen für die gleiche Spule werden als eine importiert; fügen Sie die übrigen danach in Khayt hinzu. Eine Spule passt, wenn Material, Marke und Farbe gleich sind; ein Kunde passt über den englischen Namen, die Telefonnummer oder die E-Mail. Eine Zeile, der ein Pflichtfeld fehlt, wird verworfen.</p></div>
+        <h2 id="export-en">Rechnungen und Ausgaben für die Buchhaltung exportieren</h2>
+        <p>Öffnen Sie unter Windows und Linux <strong>Berichte</strong> und klicken Sie auf <strong>Buchhaltungs-CSV</strong> (es erscheint im Modus Professionell). Wählen Sie Rechnungen oder Ausgaben und dann das Format: allgemeine CSV, QuickBooks, Xero, Zoho Books, Wafeq oder Daftra.</p>
+        <p>Wählen Sie auf dem Mac <strong>Buch ▸ Für den Steuerberater exportieren</strong> und dann das Format. Khayt schreibt zwei Dateien: eine mit Rechnungen und eine mit Ausgaben.</p>
+        <p>Xero und Zoho Books brauchen auf jeder Rechnung eine Erlöskontonummer und einen Steuercode. Für Wafeq und Daftra müssen die Steuernamen genau so geschrieben sein, wie sie dort angelegt sind.</p>
         <div class="hc-foot"><p>Stimmt auf dieser Seite etwas nicht oder fehlt etwas? Sagen Sie es uns in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> oder auf <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/de/help/">← Alle Hilfethemen</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Über diese Seite">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Auf dieser Seite</h2><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#start-en">Den Import starten</a></li><li><a href="#spools-en">Spalten für Spulen</a></li><li><a href="#customers-en">Spalten für Kunden</a></li><li><a href="#dupes-en">Vorhandene Einträge werden nie geändert</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Auf dieser Seite</h2><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#start-en">Den Import starten</a></li><li><a href="#spools-en">Spalten für Spulen</a></li><li><a href="#customers-en">Spalten für Kunden</a></li><li><a href="#dupes-en">Vorhandene Einträge werden nie geändert</a></li><li><a href="#export-en">Rechnungen und Ausgaben für die Buchhaltung exportieren</a></li></ul></nav>
         <nav aria-labelledby="topic-en"><h2 id="topic-en">In diesem Thema</h2><ul><li><a href="/de/help/spools/">Filamentspulen verfolgen</a></li><li><a href="/de/help/spoolman/">Ihre Spulen aus Spoolman importieren</a></li><li><a href="/de/help/csv/" aria-current="page">Spulen und Kunden aus einer CSV-Datei importieren</a></li></ul></nav>
         <div class="hc-stuck"><h2>Kommen Sie nicht weiter?</h2><p>Fragen Sie in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> oder eröffnen Sie ein Issue auf GitHub. Nennen Sie die App und die Version, die Sie nutzen.</p></div>
       </aside>

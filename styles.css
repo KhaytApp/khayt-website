@@ -1042,74 +1042,17 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
 .nav-links a.here { color: var(--ink); background: var(--paper-3); }
 
 /* A two-column split that stacks. Used for prose beside a summary panel. */
-.split { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(28px, 4vw, 56px); align-items: start; margin-top: 30px; }
-.split > div > p { color: var(--ink-soft); font-size: 16px; line-height: 1.65; margin-top: 14px; text-wrap: pretty; }
-.split > div > p:first-child { margin-top: 18px; }
-@media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
-
 /* The offline promise — the one claim the whole services page rests on. */
 .promise { display: flex; gap: 20px; align-items: flex-start; background: var(--wash);
   border: 1px solid var(--tint-2); border-radius: var(--radius); padding: clamp(22px, 3vw, 32px); }
 .promise-mark { width: 44px; height: 44px; border-radius: 12px; flex: none; display: grid; place-items: center;
   background: var(--brand); color: var(--on-brand); }
 .promise-mark svg { width: 24px; height: 24px; }
-.promise h2 { font-family: var(--font-display); font-size: clamp(19px, 2.2vw, 24px); font-weight: 800; letter-spacing: -0.02em; }
+.promise :is(h2, h3) { font-family: var(--font-display); font-size: clamp(19px, 2.2vw, 24px); font-weight: 800; letter-spacing: -0.02em; }
 .promise p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; margin-top: 9px; text-wrap: pretty; max-width: calc(74 * var(--ch)); }
 @media (max-width: 560px) { .promise { flex-direction: column; gap: 14px; } }
 
 .fineprint { margin-top: 20px; color: var(--muted); font-size: 13.5px; line-height: 1.6; max-width: calc(88 * var(--ch)); text-wrap: pretty; }
-
-/* The sends table reuses .cmp wholesale — it only needs its own column widths
-   and left-aligned body cells, since .cmp centres its tick columns. */
-/* Why Khayt: four pillars, then the dated comparison, which borrows the
-   services page's text table (.cmp.sends) with five columns, so it scrolls
-   sooner than the services table does. */
-.why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 36px; }
-@media (max-width: 1000px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .why-grid { grid-template-columns: 1fr; } }
-.why-cmp-h { font-family: var(--font-display); font-weight: 800; font-size: 22px; margin: 48px 0 16px; }
-.cmp.sends.vs { min-width: 960px; }
-.cmp.sends.vs col.v-c0 { width: 16%; } .cmp.sends.vs col.v-c { width: 21%; }
-.cmp.sends.vs thead th a { color: inherit; text-decoration: none; border-bottom: 1px dotted var(--line); }
-.cmp.sends.vs thead th a:hover { color: var(--brand-2); }
-.cmp.sends { min-width: 760px; }
-.cmp.sends col.s-c1 { width: 24%; } .cmp.sends col.s-c2 { width: 42%; } .cmp.sends col.s-c3 { width: 34%; }
-.cmp.sends thead th { text-align: start; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em;
-  text-transform: uppercase; color: var(--muted); font-weight: 600; padding: 16px 16px 13px; }
-.cmp.sends tbody th { position: sticky; inset-inline-start: 0; z-index: 2; background: var(--paper);
-  text-align: start; font-weight: 600; color: var(--ink); font-size: 14px; padding: 15px 16px;
-  border-bottom: 1px solid var(--line-soft); vertical-align: top; }
-.cmp.sends tbody th a { color: inherit; text-decoration: none; border-bottom: 1px dotted var(--line); }
-.cmp.sends tbody th a:hover { color: var(--brand-2); border-bottom-color: var(--brand); }
-.cmp.sends tbody td { text-align: start; vertical-align: top; color: var(--ink-soft); font-size: 14px;
-  line-height: 1.55; padding: 15px 16px; text-wrap: pretty; }
-.cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset -1px 0 0 var(--line); }
-body[dir="rtl"] .cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset 1px 0 0 var(--line); }
-@media (max-width: 700px) {
-  /* Three columns of prose cannot fit a phone, and unlike the mode comparison
-     these cells are sentences, not ticks — so this one keeps its scroller and
-     its sticky service name, which is the column you navigate by. */
-  .cmp.sends { min-width: 620px; font-size: 13px; }
-  .cmp.sends col.s-c1 { width: 26%; }
-  .cmp.sends.vs { min-width: 820px; }
-  .cmp.sends tbody th, .cmp.sends tbody td, .cmp.sends thead th { padding: 12px 11px; font-size: 13px; }
-}
-
-/* Key/value panel beside the encryption prose. */
-.enc-list { list-style: none; margin: 18px 0 0; padding: 0; border: 1px solid var(--line);
-  border-radius: var(--radius); background: var(--paper); overflow: hidden; }
-.enc-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
-  padding: 14px 18px; border-bottom: 1px solid var(--line-soft); }
-.enc-list li:last-child { border-bottom: 0; }
-.enc-list .k { font-family: var(--font-mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); flex: none; }
-.enc-list .v { font-size: 14px; font-weight: 600; color: var(--ink); text-align: end; }
-
-.status-card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper);
-  padding: 22px; display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
-.status-row { display: flex; align-items: center; gap: 10px; font-size: 14.5px; color: var(--ink-soft); font-weight: 500; }
-.status-row .dot { width: 9px; height: 9px; border-radius: 50%; background: #e9c46a; flex: none; }
-.status-row .dot.stable { background: var(--live); }
-.status-card .btn { justify-content: center; margin-top: 4px; }
 
 /* ---------- Blog ---------- */
 
@@ -1300,7 +1243,7 @@ body.deep .section.paper {
 body[dir="rtl"] .seg-btn { font-family: var(--font-ar); font-size: 12.5px; }
 @media (max-width: 360px) { .seg-btn { padding-inline: 11px; } }
 
-.plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; align-items: start; }
+.plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
 .plan {
   background: var(--card); border: 1px solid var(--line); border-radius: 18px;
   padding: 26px 24px; display: flex; flex-direction: column; height: 100%;
@@ -1339,68 +1282,59 @@ body[dir="rtl"] .plan-feats li { padding: 6px 18px 6px 0; }
   content: ""; position: absolute; inset-inline-start: 0; top: 14px;
   width: 6px; height: 6px; border-radius: 50%; background: var(--brand-2);
 }
-.plan-cta { margin-top: auto; padding-top: 0; }
-.plan .plan-cta { margin-top: 20px; justify-content: center; }
+/* The button sits at the foot of the card, so the four line up. */
+.plan-feats { margin-bottom: 20px; }
+.plan-cta { margin-top: auto; }
+.plan .plan-cta { justify-content: center; }
 .plan-cta.is-dead { color: var(--muted); border: 1px solid var(--line); background: transparent; cursor: default; }
 
-/* ---------- The switchboard ---------- */
-.svc-bar { display: flex; align-items: center; gap: 14px; margin-top: 22px; flex-wrap: wrap; }
 .btn-sm { padding: 9px 16px; font-size: 13.5px; }
-.svc-count { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
-body[dir="rtl"] .svc-count { font-family: var(--font-ar); font-size: 13px; }
-.svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 20px; align-items: start; }
-.svc {
-  position: relative; background: var(--card); border: 1px solid var(--line);
-  border-radius: 16px; padding: 20px; transition: border-color .18s;
+/* ---------- The nine services: one table ----------
+   Below 760 px each row is a stack and .svc-k names the cell, so nothing
+   scrolls sideways. */
+.svc-t { width: 100%; margin-top: 26px; border-collapse: separate; border-spacing: 0; table-layout: fixed;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.svc-t th, .svc-t td { text-align: start; vertical-align: top; padding: 15px 18px; border-bottom: 1px solid var(--line-soft); overflow-wrap: break-word; }
+.svc-t tbody tr:last-child > * { border-bottom: 0; }
+.svc-t tbody tr { scroll-margin-top: 90px; }
+.svc-t thead th { font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom-color: var(--line); }
+.svc-t thead th:nth-child(1) { width: 32%; }
+.svc-t thead th:nth-child(2) { width: 38%; }
+.svc-t tbody th { font-family: var(--font-display); font-size: 16px; font-weight: 700; line-height: 1.35; color: var(--ink); }
+.svc-t tbody td { font-size: 14px; line-height: 1.55; color: var(--ink-soft); }
+.svc-d { display: block; margin-top: 4px; font-family: var(--font-body, inherit); font-size: 14px; font-weight: 400; line-height: 1.5; letter-spacing: 0; color: var(--ink-soft); }
+.svc-k { display: none; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+#status { margin-top: 24px; scroll-margin-top: 90px; }
+/* The Latin faces hold no Arabic, so these would fall to a system face. */
+body[dir="rtl"] :is(.plan-top h3, .plan-cta, .promise h3, .svc-t tbody th, .svc-d) { font-family: var(--font-ar); letter-spacing: 0; }
+body[dir="rtl"] :is(.plan-top h3, .promise h3) { font-weight: 700; }
+@media (max-width: 760px) {
+  .svc-t, .svc-t tbody, .svc-t tr, .svc-t tbody th, .svc-t tbody td { display: block; width: auto; }
+  .svc-t thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .svc-t tbody tr { padding: 16px 18px; border-bottom: 1px solid var(--line-soft); }
+  .svc-t tbody tr:last-child { border-bottom: 0; }
+  .svc-t tbody th, .svc-t tbody td { padding: 0; border: 0; }
+  .svc-t tbody td { margin-top: 12px; }
+  .svc-k { display: block; margin-bottom: 2px; }
 }
-.svc.is-on { border-color: rgba(233,196,106,0.42); }
-.svc-head { display: flex; align-items: flex-start; gap: 14px; }
-.svc-ico { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: var(--tint); color: var(--brand-2); flex: none; }
-.svc-ico svg { width: 19px; height: 19px; }
-.svc-text { flex: 1; min-width: 0; }
-.svc-text h3 { font-family: var(--font-display); font-size: 17.5px; font-weight: 700; letter-spacing: -0.015em; margin: 0; color: var(--ink); }
-.svc-text p { color: var(--ink-soft); font-size: 13.5px; margin: 8px 0 0; line-height: 1.55; text-wrap: pretty; }
 
-/* The switch is a preview of the app's own, so it is drawn like the app's own.
-   Knob offset is logical, not left/right — in Arabic the whole page mirrors. */
-.sw {
-  flex: none; width: 44px; height: 25px; border-radius: 100px; cursor: pointer; padding: 0;
-  position: relative; margin-top: 2px;
-  border: 1px solid var(--line); background: rgba(255,255,255,0.06);
-  transition: background .18s, border-color .18s;
-}
-.sw[aria-checked="true"] { border-color: #2fd07a; background: rgba(47,208,122,0.28); }
-.sw-knob {
-  position: absolute; top: 2px; inset-inline-start: 2px; width: 19px; height: 19px;
-  border-radius: 50%; background: var(--muted); display: block;
-  transition: inset-inline-start .18s, background .18s;
-}
-.sw[aria-checked="true"] .sw-knob { inset-inline-start: 21px; background: #2fd07a; }
-
-.svc-sends { margin-top: 16px; padding-top: 14px; border-top: 1px dashed rgba(233,196,106,0.32); }
-.svc-sends-k { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.09em; text-transform: uppercase; color: #e9c46a; }
-body[dir="rtl"] .svc-sends-k { font-family: var(--font-ar); letter-spacing: 0; text-transform: none; font-size: 12px; }
-.svc-sends p { font-size: 13px; color: var(--ink-soft); margin: 6px 0 0; line-height: 1.5; }
-.svc-sends .svc-to { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-top: 8px; }
-body[dir="rtl"] .svc-sends .svc-to { font-family: var(--font-ar); font-size: 12px; }
-
-/* ---------- Status ---------- */
-.status-row .dot.warn { background: #f2882f; }
+.enc-text { max-width: calc(74 * var(--ch)); }
+.enc-text p { color: var(--ink-soft); font-size: 16px; line-height: 1.65; margin-top: 14px; text-wrap: pretty; }
+.enc-text strong { color: var(--ink); }
+.enc-text a { color: var(--brand-2); }
 
 @media (prefers-reduced-motion: reduce) {
-  .sw, .sw-knob, .svc, .seg-btn { transition: none; }
+  .seg-btn { transition: none; }
 }
 
 @media (max-width: 980px) {
-  .plan-grid, .svc-grid { grid-template-columns: repeat(2, 1fr); }
+  .plan-grid { grid-template-columns: repeat(2, 1fr); }
   .plans-switches { align-items: flex-start; flex-direction: row; }
 }
 @media (max-width: 640px) {
   /* minmax(0, …): a long German word must not make the card wider than the phone. */
-  .plan-grid, .svc-grid { grid-template-columns: minmax(0, 1fr); }
-  .svc-text h3 { overflow-wrap: break-word; hyphens: auto; }
+  .plan-grid { grid-template-columns: minmax(0, 1fr); }
   .plan-tag { min-height: 0; }
-  .enc-list .k { flex: 0 1 auto; }
 }
 
 /* ============================================================================
@@ -1880,15 +1814,13 @@ body.page .plan-now.free { color: var(--live-ink); background: rgba(27,181,92,0.
 body.page .plan-badge.soon { color: #8a6100; background: rgba(233,196,106,0.18); border-color: rgba(233,196,106,0.5); }
 body.page .seg-btn { color: var(--ink-soft); }
 body.page .seg-btn.is-on { color: #fff; }
-body.page .svc-sends-k { color: #8a6100; }
-body.page .sw { background: var(--paper-3); }
 
 /* In Arabic pages the mono face keeps Latin digits and codes, and any Arabic
    inside a mono label falls through to the Arabic face instead of a system
    monospace that draws each letter on its own. Tracking is dropped: it pulls
    joined letters apart. */
 body[dir="rtl"] { --font-mono: "JetBrains Mono", "IBM Plex Sans Arabic", "Plex Arabic Fallback", ui-monospace, monospace; }
-body[dir="rtl"] :is(.post-back, .post-meta, .post-meta *, .tag, .meta-chip, .cl-date, .foot-col h2, .enc-list .k, .cmp.sends thead th, .theme-note, .stat-card .cap, .dl-os .note, .dl-link .b, .cl-head .clt, .lang-chip, .feat .num, .hero-pills span, .bt .tag) { letter-spacing: 0; text-transform: none; }
+body[dir="rtl"] :is(.post-back, .post-meta, .post-meta *, .tag, .meta-chip, .cl-date, .foot-col h2, .svc-t thead th, .svc-k, .theme-note, .stat-card .cap, .dl-os .note, .dl-link .b, .cl-head .clt, .lang-chip, .feat .num, .hero-pills span, .bt .tag) { letter-spacing: 0; text-transform: none; }
 
 /* FAQ — native <details>, so every answer is still found by Find in page and
    read by search engines while folded. One column; the chevron turns with the

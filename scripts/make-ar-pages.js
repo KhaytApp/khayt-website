@@ -275,7 +275,6 @@ function buildIn(code, file, en) {
     SERVICES.localise(code, map);
     const blocks = {
       planGrid: () => SERVICES.plans(DATA, code, SERVICES.INITIAL.cycle, SERVICES.INITIAL.cur),
-      svcGrid: () => SERVICES.services(DATA.cloud, code, {}),
       sendsBody: () => SERVICES.sends(DATA.cloud, code)
     };
     for (const m of html.matchAll(/<!-- PRERENDER:(\w+):START -->/g)) {
@@ -455,7 +454,6 @@ function build(file, en) {
   const S = key => ar(key);
   const blocks = {
     planGrid: () => SERVICES.plans(DATA, 'ar', SERVICES.INITIAL_AR.cycle, SERVICES.INITIAL_AR.cur),
-    svcGrid: () => SERVICES.services(DATA.cloud, 'ar', {}),
     sendsBody: () => SERVICES.sends(DATA.cloud, 'ar'),
     postList: () => RENDER.postCards(POSTS, 'ar', { more: S('bl.more'), latest: S('bl.latest') })
   };

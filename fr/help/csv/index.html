@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=112762637b">
+<link rel="stylesheet" href="/styles.css?v=2ed72da6c1">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">Vous quittez un tableur ? Enregistrez-le en fichier CSV et importez vos bobines et vos clients en une seule fois.</p>
     
-    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="when">· Mis à jour le 6 décembre 2026</span></div>
+    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="when">· Mis à jour le 25 décembre 2026</span></div>
   </div>
 </section>
 
@@ -91,7 +91,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#start-en">Lancez l’importation</a></li><li><a href="#spools-en">Colonnes pour les bobines</a></li><li><a href="#customers-en">Colonnes pour les clients</a></li><li><a href="#dupes-en">Les enregistrements existants ne sont jamais modifiés</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#start-en">Lancez l’importation</a></li><li><a href="#spools-en">Colonnes pour les bobines</a></li><li><a href="#customers-en">Colonnes pour les clients</a></li><li><a href="#dupes-en">Les enregistrements existants ne sont jamais modifiés</a></li><li><a href="#export-en">Exporter les factures et les dépenses pour votre comptable</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">Avant de commencer</h2><ul><li>Un fichier CSV enregistré en UTF-8, avec une ligne d’en-tête. Nommez les colonnes comme ci-dessous et Khayt les fait correspondre pour vous.</li><li>Des nombres écrits simplement, en chiffres occidentaux et sans séparateur de milliers : <code>1000</code>, et non <code>1,000</code>.</li></ul></div>
         <h2 id="start-en">Lancez l’importation</h2>
         <ol class="hc-steps">
@@ -106,10 +106,14 @@
         <h2 id="customers-en">Colonnes pour les clients</h2>
         <p>Utilisez ces noms d’en-tête : <code>nameEn</code>, <code>nameAr</code>, <code>phone</code>, <code>email</code>, <code>city</code>, <code>address</code>, <code>vatNumber</code>, <code>company</code>, <code>notes</code>. Seul <code>nameEn</code> est obligatoire.</p>
         <div class="hc-callout" role="note"><h2 id="dupes-en">Les enregistrements existants ne sont jamais modifiés</h2><p>Une ligne qui correspond à un élément déjà présent dans Khayt est ignorée, pas mise à jour. Cela vaut aussi à l’intérieur du fichier : deux lignes pour la même bobine n’en donnent qu’une, alors ajoutez les autres ensuite dans Khayt. Une bobine correspond quand son matériau, sa marque et sa couleur sont identiques ; un client correspond sur le nom anglais, le téléphone ou l’e-mail. Une ligne à laquelle il manque un champ obligatoire est écartée.</p></div>
+        <h2 id="export-en">Exporter les factures et les dépenses pour votre comptable</h2>
+        <p>Sous Windows et Linux, ouvrez <strong>Rapports</strong> et cliquez sur <strong>CSV comptable</strong> (visible dans l’expérience Professionnel). Choisissez les factures ou les dépenses, puis le format : CSV générique, QuickBooks, Xero, Zoho Books, Wafeq ou Daftra.</p>
+        <p>Sur le Mac, choisissez <strong>Livre ▸ Exporter pour le comptable</strong>, puis le format. Khayt écrit deux fichiers : un pour les factures et un pour les dépenses.</p>
+        <p>Xero et Zoho Books ont besoin d’un code du compte de ventes et d’un code de taxe sur chaque facture. Pour Wafeq et Daftra, les noms des taxes doivent être écrits exactement comme ils y sont configurés.</p>
         <div class="hc-foot"><p>Une erreur ou un oubli sur cette page ? Dites-le-nous sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou sur <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/fr/help/">← Tous les sujets d’aide</a></p></div>
       </div>
       <aside class="hc-side" aria-label="À propos de cette page">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#start-en">Lancez l’importation</a></li><li><a href="#spools-en">Colonnes pour les bobines</a></li><li><a href="#customers-en">Colonnes pour les clients</a></li><li><a href="#dupes-en">Les enregistrements existants ne sont jamais modifiés</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#start-en">Lancez l’importation</a></li><li><a href="#spools-en">Colonnes pour les bobines</a></li><li><a href="#customers-en">Colonnes pour les clients</a></li><li><a href="#dupes-en">Les enregistrements existants ne sont jamais modifiés</a></li><li><a href="#export-en">Exporter les factures et les dépenses pour votre comptable</a></li></ul></nav>
         <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/spools/">Suivre les bobines de filament</a></li><li><a href="/fr/help/spoolman/">Importer vos bobines depuis Spoolman</a></li><li><a href="/fr/help/csv/" aria-current="page">Importer des bobines et des clients depuis un fichier CSV</a></li></ul></nav>
         <div class="hc-stuck"><h2>Toujours bloqué ?</h2><p>Posez la question sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, ou ouvrez un ticket sur GitHub. Indiquez l’app et la version que vous utilisez.</p></div>
       </aside>
