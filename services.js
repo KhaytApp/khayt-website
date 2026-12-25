@@ -156,7 +156,7 @@
     'sv.enc.k4': { en: 'If you lose it', ar: 'إن فقدتها' },
     'sv.enc.v4': { en: 'No reset — by design', ar: 'لا إعادة تعيين — بحكم التصميم' },
     'sv.enc.k5': { en: 'Turn it off', ar: 'عند الإيقاف' },
-    'sv.enc.v5': { en: 'App returns to 100% offline', ar: 'يعود التطبيق دون اتصال تماماً' },
+    'sv.enc.v5': { en: 'App works offline again', ar: 'يعود التطبيق إلى العمل دون اتصال' },
 
     'sv.status.eyebrow': { en: 'Where this stands', ar: 'أين يقف هذا' },
     'sv.status.h2': { en: 'All of it is beta, and labelled that way in the app', ar: 'جميعها تجريبي، وموسومة كذلك داخل التطبيق' },

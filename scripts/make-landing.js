@@ -77,7 +77,7 @@ function page(slug, loc) {
     if (es.shot) {
       const f = ar ? es.shot.file + '-ar' : es.shot.file;
       const alt = ar ? (PAGES[slug].ar.sections[i].shot || {}).alt : (s.shotAlt || es.shot.alt);
-      h += `        <figure class="cx-shot hc-shot"><img src="${up}${f}.webp" alt="${esc(alt)}" width="${es.shot.w}" height="${es.shot.h}" loading="lazy" decoding="async"></figure>\n`;
+      h += `        <figure class="cx-shot hc-shot"><img src="${up}${f}.webp" alt="${esc(alt)}" width="${es.shot.w}" height="${(ar && es.shot.hAr) || es.shot.h}" loading="lazy" decoding="async"></figure>\n`;
     }
     if (es.links) {
       const texts = s.links ? s.links.map(x => typeof x === 'string' ? x : x.text) : es.links.map(x => x.text);
@@ -167,7 +167,7 @@ ${nav}
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="${home}#download">${esc(d.cta1)}</a> <a class="btn btn-ghost btn-lg" href="${to(en.cta2.href)}">${esc(cta2)}</a></p>
     <div class="hc-applies"><span class="k">${esc(c.worksOn)}</span><span class="meta-chip"><span class="dot"></span><span>${esc(c.mac)}</span></span><span class="meta-chip"><span class="dot"></span><span>${esc(c.winLinux)}</span></span>${PAGES[slug].noIphone ? '' : `<span class="meta-chip"><span class="dot"></span><span>${esc(c.iphone)}</span></span>`}</div>
     ${shot.single
-      ? `<figure class="cx-shot hc-shot"><img src="${up}${shot.file}${ar ? '-ar' : ''}.webp" width="${shot.w}" height="${shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></figure>`
+      ? `<figure class="cx-shot hc-shot"><img src="${up}${shot.file}${ar ? '-ar' : ''}.webp" width="${shot.w}" height="${(ar && shot.hAr) || shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></figure>`
       : `<figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="${srcset}" sizes="(max-width: 1000px) 92vw, 960px"><img src="${up}${sbase}.png" width="${shot.w}" height="${shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></picture></figure>`}
   </div>
 </section>

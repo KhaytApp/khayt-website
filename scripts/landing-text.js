@@ -31,7 +31,7 @@ const CHROME = {
     help: 'Help centre', thanks: 'Beta thank-you', cloud: 'Cloud', orca: 'OrcaSlicer plugin', menu: 'Menu', language: 'Language',
     product: 'Product', project: 'Project', releases: 'Releases', community: 'Community', sponsor: 'Sponsor',
     license: 'License', privacy: 'Privacy', terms: 'Terms', referral: '(referral link)', snowpod: 'real metal 3D printing',
-    footDesc: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.',
+    footDesc: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory. Works offline.',
     made: 'Made with ♥ for the 3D printing community · Built with the help of AI',
     themeDark: 'Switch to dark theme', themeLight: 'Switch to light theme',
     mac: 'Mac', winLinux: 'Windows and Linux', iphone: 'iPhone', worksOn: 'Works on',
@@ -234,7 +234,7 @@ PAGES['3d-print-pricing'] = {
 
 PAGES['3d-print-vat-invoices'] = {
   // The hero is a help screenshot: one size, no srcset.
-  shot: { file: 'screenshots/help/invoice-tax-qr', w: 1440, h: 831, single: true },
+  shot: { file: 'screenshots/help/invoice-tax-qr', w: 1440, h: 668, hAr: 831, single: true },
   en: {
     title: 'VAT invoices for a 3D print shop — Khayt',
     desc: 'Set your VAT once and every quote and invoice carries it. Credit notes, figures for your VAT return and, in Saudi Arabia, the QR code. Free.',
@@ -258,7 +258,7 @@ PAGES['3d-print-vat-invoices'] = {
       { h2: 'Credit notes',
         p: 'A credit note takes money off an invoiced job, in full or in part, and prints the document for the customer. It refers to the original invoice and shows the VAT it reverses.',
         list: ['It lowers what the customer owes on the job. What they have paid stays as it was.', 'For VAT, the credit falls in the original invoice’s period. If you have already marked that period filed, it appears in the next open period.'],
-        shot: { file: 'screenshots/help/credit-note', w: 1440, h: 718, alt: 'A credit note, showing the invoice it reverses' },
+        shot: { file: 'screenshots/help/credit-note', w: 1440, h: 614, hAr: 718, alt: 'A credit note, showing the invoice it reverses' },
         links: [{ text: 'Issue a credit note', href: 'help/credit-note/' }] },
       { h2: 'Figures for your VAT return',
         p: 'Khayt adds up the VAT on your sales and your expenses for each period, ready to copy into your return: output VAT on sales, input VAT on expenses and the net VAT payable.',
