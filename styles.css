@@ -2091,7 +2091,7 @@ body[dir="rtl"] .hc-main h2 { letter-spacing: 0; }
 .hc-foot { border-top: 1px solid var(--line); padding-top: 22px; font-size: 15px; color: var(--muted); }
 .hc-main .hc-foot p { font-size: 15px; color: var(--muted); }
 /* Underlined like every other link inside text: colour alone does not mark it. */
-.hc-foot a, .hc-main p a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
+.hc-foot a, .hc-main p a, .hc-main .hc-list a, .hc-before li a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
 .hc-side { position: sticky; top: 100px; display: grid; gap: 30px; }
 .hc-side h2 { font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 body[dir="rtl"] .hc-side h2 { font-family: var(--font-ar); letter-spacing: 0; font-size: 13px; }
