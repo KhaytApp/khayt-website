@@ -25,13 +25,13 @@
    500 is matched to Arial Regular), and the webfont's font box divided by
    that size-adjust. Where Arial is not installed (Android) local() finds
    nothing and the stack goes on to system-ui, as before. */
-@font-face { font-family: "Archivo Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 101.49%; ascent-override: 86.51%; descent-override: 20.69%; line-gap-override: 0%; }
-@font-face { font-family: "Archivo Fallback"; font-weight: 800; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 105.4%; ascent-override: 83.3%; descent-override: 19.92%; line-gap-override: 0%; }
-@font-face { font-family: "Archivo Fallback"; font-weight: 900; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 110.87%; ascent-override: 79.19%; descent-override: 18.94%; line-gap-override: 0%; }
-@font-face { font-family: "Hanken Fallback"; font-weight: 400; src: local("Arial"), local("ArialMT"); size-adjust: 100.95%; ascent-override: 99.06%; descent-override: 30.02%; line-gap-override: 0%; }
-@font-face { font-family: "Hanken Fallback"; font-weight: 500; src: local("Arial"), local("ArialMT"); size-adjust: 102.92%; ascent-override: 97.16%; descent-override: 29.44%; line-gap-override: 0%; }
-@font-face { font-family: "Hanken Fallback"; font-weight: 600; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 96.49%; ascent-override: 103.64%; descent-override: 31.4%; line-gap-override: 0%; }
-@font-face { font-family: "Hanken Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 96.93%; ascent-override: 103.17%; descent-override: 31.26%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 101.49%; ascent-override: 86.51%; descent-override: 20.69%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Fallback"; font-weight: 800; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 105.4%; ascent-override: 83.3%; descent-override: 19.92%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Fallback"; font-weight: 900; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 110.87%; ascent-override: 79.19%; descent-override: 18.94%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 400; src: local("Arial"), local("ArialMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 100.95%; ascent-override: 99.06%; descent-override: 30.02%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 500; src: local("Arial"), local("ArialMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 102.92%; ascent-override: 97.16%; descent-override: 29.44%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 600; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 96.49%; ascent-override: 103.64%; descent-override: 31.4%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 96.93%; ascent-override: 103.17%; descent-override: 31.26%; line-gap-override: 0%; }
 
 /* The same for the Arabic face, from Tahoma, which carries Arabic on both
    macOS and Windows. Only the Arabic ranges: Latin in an Arabic page goes on
@@ -62,6 +62,17 @@
 @font-face { font-family: "Plex Latin Fallback"; font-weight: 500; src: local("Arial"), local("ArialMT"); unicode-range: U+0021-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2027, U+2030-205E, U+20AC, U+2122, U+2212; size-adjust: 101.73%; ascent-override: 106.64%; descent-override: 40.78%; line-gap-override: 0%; }
 @font-face { font-family: "Plex Latin Fallback"; font-weight: 600; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0021-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2027, U+2030-205E, U+20AC, U+2122, U+2212; size-adjust: 98.23%; ascent-override: 110.43%; descent-override: 42.24%; line-gap-override: 0%; }
 @font-face { font-family: "Plex Latin Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0021-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2027, U+2030-205E, U+20AC, U+2122, U+2212; size-adjust: 102.50%; ascent-override: 105.83%; descent-override: 40.48%; line-gap-override: 0%; }
+/* Headings and buttons on an Arabic page. Short, large text: the sizes above,
+   taken over body copy, were 2 to 6% off here and a heading could re-wrap when
+   the font arrived. Measured on the Arabic and the Latin runs of every heading
+   and button of every Arabic page. */
+@font-face { font-family: "Plex Arabic Heading Fallback"; font-weight: 600; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 85.58%; ascent-override: 126.78%; descent-override: 48.49%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Arabic Heading Fallback"; font-weight: 700; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 82.01%; ascent-override: 132.29%; descent-override: 50.60%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Arabic Heading Fallback"; font-weight: 800; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 81.98%; ascent-override: 132.35%; descent-override: 50.62%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Arabic Heading Fallback"; font-weight: 900; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 81.20%; ascent-override: 133.62%; descent-override: 51.11%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Arabic-page Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 101.98%; ascent-override: 86.10%; descent-override: 20.59%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Arabic-page Fallback"; font-weight: 800; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 109.32%; ascent-override: 80.31%; descent-override: 19.21%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Arabic-page Fallback"; font-weight: 900; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 115.93%; ascent-override: 75.74%; descent-override: 18.11%; line-gap-override: 0%; }
 /* ── LIGHT AND DARK ─────────────────────────────────────────────────────
    The site follows the visitor's system scheme, and the moon/sun button in
    the nav (site.js) can pin the other one for this site. The pin lives in a
@@ -201,6 +212,17 @@ body {
   line-height: 1.55; overflow-x: hidden;
 }
 body[dir="rtl"] { font-family: var(--font-ar); --ch: 0.5562em; /* IBM Plex Sans Arabic's "0" */ }
+/* The Latin faces hold no Arabic. On an Arabic page every use of them goes on
+   to IBM Plex Sans Arabic instead of a system face: Latin names and numbers
+   keep Archivo and Hanken, the Arabic around them is Plex. The Arial stand-ins
+   above leave the Arabic range alone, or they would take it first. */
+body[dir="rtl"] {
+  --font-display: "Archivo", "Archivo Arabic-page Fallback", "IBM Plex Sans Arabic", "Plex Arabic Heading Fallback", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", "Hanken Fallback", "IBM Plex Sans Arabic", "Plex Arabic Heading Fallback", system-ui, sans-serif;
+}
+/* Arabic letters join, so no tracking; and they need more room below the line. */
+body[dir="rtl"] :is(h1, h2, h3, h4, summary, .btn, .post-note h2, .feed-link, .flip-head .lab, .docs-pager-k) { letter-spacing: 0; }
+body[dir="rtl"] :is(h1, h2) { line-height: 1.25; }
 a { color: inherit; text-decoration: none; }
 img, svg { display: block; max-width: 100%; }
 ::selection { background: var(--brand); color: var(--on-brand); }
@@ -219,7 +241,6 @@ body[dir="rtl"] .eyebrow { letter-spacing: 0; }
   letter-spacing: -0.028em; line-height: 1.02;
   font-size: clamp(31px, 4.6vw, 52px); text-wrap: balance;
 }
-body[dir="rtl"] .h2, body[dir="rtl"] .hero h1 { letter-spacing: -0.01em; }
 .lede { font-size: clamp(16.5px, 1.5vw, 19px); color: var(--muted); max-width: calc(56 * var(--ch)); text-wrap: pretty; }
 
 /* ===================== BUTTONS ===================== */
@@ -1306,10 +1327,6 @@ body[dir="rtl"] .plan-feats li { padding: 6px 18px 6px 0; }
 .cloud-page .section .h2 { margin-top: 16px; }
 .cloud-page .plans-head .lede { margin-top: 14px; }
 #status { margin-top: 28px; scroll-margin-top: 90px; }
-/* The Latin faces hold no Arabic, so in Arabic these would fall to a system face. */
-body[dir="rtl"] .cloud-page :is(h1, h2, h3, summary, .btn, .svc-t tbody th, .svc-d) { font-family: var(--font-ar); letter-spacing: 0; }
-body[dir="rtl"] .cloud-page :is(h1, h2, h3, summary) { font-weight: 700; }
-body[dir="rtl"] .cloud-page :is(h1, h2) { line-height: 1.25; }
 @media (max-width: 760px) {
   .svc-t, .svc-t tbody, .svc-t tr, .svc-t tbody th, .svc-t tbody td { display: block; width: auto; }
   .svc-t thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
