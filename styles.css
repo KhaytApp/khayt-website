@@ -1887,7 +1887,7 @@ body.page .sw { background: var(--paper-3); }
    inside a mono label falls through to the Arabic face instead of a system
    monospace that draws each letter on its own. Tracking is dropped: it pulls
    joined letters apart. */
-body[dir="rtl"] { --font-mono: "JetBrains Mono", "IBM Plex Sans Arabic", ui-monospace, monospace; }
+body[dir="rtl"] { --font-mono: "JetBrains Mono", "IBM Plex Sans Arabic", "Plex Arabic Fallback", ui-monospace, monospace; }
 body[dir="rtl"] :is(.post-back, .post-meta, .post-meta *, .tag, .meta-chip, .cl-date, .foot-col h2, .enc-list .k, .cmp.sends thead th, .theme-note, .stat-card .cap, .dl-os .note, .dl-link .b, .cl-head .clt, .lang-chip, .feat .num, .hero-pills span, .bt .tag) { letter-spacing: 0; text-transform: none; }
 
 /* FAQ — native <details>, so every answer is still found by Find in page and
@@ -2313,6 +2313,16 @@ body.home .ref-pause { inline-size: 26px; block-size: 26px; }
   body.home .ref-go { font-size: 13px; }
   body.home .ref-bar { align-items: center; padding-top: 0; min-block-size: 28px; }
   body.home .ref-disc { font-size: 12px; }
+}
+
+/* The smallest phones: both strips lower, so the longest headline (German) is whole on the first screen. */
+@media (max-width: 360px) {
+  .ty-link { gap: 8px; padding-block: 4px; }
+  .ty-text { font-size: 12px; line-height: 1.25; }
+  .ty-go { font-size: 12px; }
+  body.home .ref-link { padding-block: 3px; }
+  body.home .ref-text { gap: 0 10px; }
+  body.home .ref-head { gap: 0 8px; }
 }
 
 /* ---- hero ---- */

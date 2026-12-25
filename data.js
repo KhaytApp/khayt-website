@@ -24,7 +24,7 @@
      desktop app runs fully offline with all of it switched off, and that is
      the default and the fallback, not a degraded mode. ---------- */
   DATA.cloud = [
-    { t: { en: 'Encrypted cloud sync', ar: 'مزامنة سحابية مشفّرة' }, d: { en: 'Opt-in sync across your devices, end-to-end encrypted — the server only ever sees ciphertext. Your sync passphrase never leaves your machine. Turn it off and Khayt runs 100% offline as before.', ar: 'مزامنة اختيارية بين أجهزتك مشفّرة من طرف إلى طرف — لا يرى الخادم سوى نص مشفّر. لا تغادر عبارة المزامنة جهازك. أوقفها ويعمل تطبيق خيط دون اتصال بالكامل كالسابق.' },
+    { t: { en: 'Encrypted cloud sync', ar: 'مزامنة سحابية مشفّرة' }, d: { en: 'Opt-in sync across your devices, end-to-end encrypted — the server only ever sees ciphertext. Your sync passphrase never leaves your machine. Turn it off and Khayt works offline as before.', ar: 'مزامنة اختيارية بين أجهزتك مشفّرة من طرف إلى طرف — لا يرى الخادم سوى نص مشفّر. لا تغادر عبارة المزامنة جهازك. أوقفها ويعمل تطبيق خيط دون اتصال كالسابق.' },
       i: '<path d="M7 18a4 4 0 0 1 0-8 5 5 0 0 1 9.6-1.3A3.5 3.5 0 0 1 18 18z"/><path d="M12 12v5M12 17l-2-2M12 17l2-2"/>', p: ['mac', 'desk'] },
     { t: { en: 'Team accounts', ar: 'حسابات الفريق' }, d: { en: 'Invite staff to your shop with roles (manager / operator / viewer). Everyone works from the same shop data in the cloud; the app enforces what each role can do.', ar: 'ادعُ موظفيك إلى ورشتك بأدوار (مدير / مشغّل / مشاهد). يشارك الجميع البيانات السحابية نفسها، ويفرض التطبيق صلاحيات كل دور.' },
       i: '<circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 6.2a3 3 0 0 1 0 5.6M18.5 19a5.5 5.5 0 0 0-3-4.9"/>', p: ['mac', 'desk'] },
