@@ -1321,7 +1321,7 @@ body[dir="rtl"] :is(.plan-top h3, .promise h3) { font-weight: 700; }
 .enc-text { max-width: calc(74 * var(--ch)); }
 .enc-text p { color: var(--ink-soft); font-size: 16px; line-height: 1.65; margin-top: 14px; text-wrap: pretty; }
 .enc-text strong { color: var(--ink); }
-.enc-text a { color: var(--brand-2); }
+.enc-text a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) {
   .seg-btn { transition: none; }
