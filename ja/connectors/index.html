@@ -147,12 +147,13 @@
         </div>
         <p class="cx-p">OrcaSlicer 2.5.1以降と、同じネットワーク上のMac版・Windows版・Linux版Khaytが必要です。プラグインはMITライセンスのオープンソースです：<a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>。</p>
         <ol class="cx-install">
-            <li>下からプラグインのファイル（.whl）をダウンロードします。</li>
-            <li>OrcaSlicerで<strong>ファイル ▸ プラグイン</strong>を開き、<strong>ローカルプラグインをインストール</strong>でインストールして、<strong>アクティブ化</strong>でオンにします。Orcaは、プラグインがスレッド（バックグラウンドのタスク）を作成してよいかを一度だけ尋ねます：<strong>はい</strong>を選んでください。プラグインはバックグラウンドでファイルを送り、Khaytとやり取りするため、いいえを選ぶとオフのままになり、次にオンにするときOrcaが再び尋ねます。</li>
+            <li>下からプラグイン（.zip）をダウンロードして開きます。Windowsでは、先に展開してください。ブラウザーがすでに展開している場合は、フォルダー<strong><bdi dir="ltr">khayt-orca-0.2.4</bdi></strong>を開きます。</li>
+            <li>OrcaSlicerで<strong>ファイル ▸ プラグイン</strong>を開き、<strong>ローカルプラグインをインストール</strong>で<strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>を選びます。ファイル名は変えないでください。インストールには、このコンピューターのインターネット接続が必要です。OrcaSlicerが、プラグインの使うライブラリをダウンロードするためです。その後、<strong>アクティブ化</strong>でオンにします。Orcaは、プラグインがスレッド（バックグラウンドのタスク）を作成してよいかを一度だけ尋ねます：<strong>はい</strong>を選んでください。プラグインはバックグラウンドでファイルを送り、Khaytとやり取りするため、いいえを選ぶとオフのままになり、次にオンにするときOrcaが再び尋ねます。</li>
             <li>送信をオンにします：<strong>準備</strong>でプロセス設定を開き、<strong>高度な設定</strong>をオンにしてから、<strong>その他</strong>の<strong>スライスパイプラインプラグイン</strong>の横にある<strong>プラグインを追加</strong>を押し、<strong>Khayt: send to inbox</strong>を選びます。これをするまで、何も送信されません。G-codeを書き出すと、Khaytタブに工房の価格が表示されます。</li>
             <li>Khaytとペアリングします：上の3つの手順を、「スライサーからファイルを受け付ける」のスイッチから始めます。最初にPairを押したとき、OrcaはKhaytのコンピューターのアドレスへのネットワークアクセスを許可するかを一度だけ尋ねます。Full accessではなく<strong>Allow</strong>を選んでください：プラグインに必要なのはそのアドレス1つだけです。</li>
         </ol>
         <p class="cx-p">Khaytタブは、コンピューターの言語に合わせて英語またはアラビア語で表示されます。OrcaSlicer自身の言語リストにはアラビア語がないため、タブはそちらには合わせません。</p>
+        <p class="cx-p">0.2.3以前から更新する場合は、手順がいくつか増えます：<a href="/blog/khayt-for-orcaslicer-0-2-4.html">0.2.4の記事をご覧ください</a>。</p>
         <!-- DOWNLOAD:en:START -->
         <div class="cx-get">
           <p class="cx-get-row"><a class="cx-dl" href="/connectors/com.khaytapp.orca/khayt_orca-0.2.3-py3-none-any.whl" download>プラグインをダウンロード</a><span class="cx-get-meta">バージョン <bdi dir="ltr">0.2.3</bdi> · <bdi dir="ltr">43 KB</bdi></span></p>
@@ -162,6 +163,7 @@
           <p class="cx-get-k">OrcaSlicerは、プラグインのファイルそのものを検証しません。自分で確かめるには、この値とダウンロードしたファイルのSHA-256を比べてください。</p>
         </div>
         <!-- DOWNLOAD:en:END -->
+        <p class="cx-p cx-note">上のSHA-256は.zipファイルのものです。ブラウザーが展開した場合は、代わりに<strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>をGitHubの<a href="https://github.com/KhaytApp/khayt-orca/releases/tag/v0.2.4"><bdi dir="ltr">SHA256SUMS</bdi></a>と比べてください。</p>
       </div>
       <div class="cx-never">
         <span class="eyebrow">スライサーに決して届かないもの</span>

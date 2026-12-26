@@ -147,12 +147,13 @@
         </div>
         <p class="cx-p">OrcaSlicer 2.5.1 veya üzeri ve aynı ağda Mac, Windows veya Linux için Khayt gerekir. Eklenti, MIT lisansı altında açık kaynaklıdır: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
         <ol class="cx-install">
-            <li>Aşağıdan eklenti dosyasını (.whl) indirin.</li>
-            <li>OrcaSlicer’da <strong>Dosya ▸ Eklentiler</strong>’i açın, eklentiyi <strong>Yerel eklenti yükle</strong> ile yükleyin ve <strong>Etkinleştir</strong> ile açın. Orca, eklentinin iş parçacıkları (arka plan görevleri) oluşturup oluşturamayacağını bir kez sorar: <strong>Evet</strong>’i seçin. Eklenti dosyaları gönderir ve Khayt ile arka planda konuşur; bu yüzden Hayır’ı seçerseniz kapalı kalır ve Orca, onu bir sonraki açışınızda yeniden sorar.</li>
+            <li>Aşağıdan eklentiyi (.zip) indirip açın. Windows’ta önce ayıklayın. Tarayıcınız onu zaten açtıysa <strong><bdi dir="ltr">khayt-orca-0.2.4</bdi></strong> klasörünü açın.</li>
+            <li>OrcaSlicer’da <strong>Dosya ▸ Eklentiler</strong>’i açın, <strong>Yerel eklenti yükle</strong>’ye basın ve <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong> dosyasını seçin. Dosyanın adını değiştirmeyin. Kurulum için bu bilgisayarın internete bağlı olması gerekir: OrcaSlicer, eklentinin kullandığı bir kitaplığı indirir. Ardından eklentiyi <strong>Etkinleştir</strong> ile açın. Orca, eklentinin iş parçacıkları (arka plan görevleri) oluşturup oluşturamayacağını bir kez sorar: <strong>Evet</strong>’i seçin. Eklenti dosyaları gönderir ve Khayt ile arka planda konuşur; bu yüzden Hayır’ı seçerseniz kapalı kalır ve Orca, onu bir sonraki açışınızda yeniden sorar.</li>
             <li>Göndermeyi açın: <strong>Hazırlık</strong>’ta işlem ayarlarını açın, <strong>Gelişmiş</strong>’i açın, ardından <strong>Diğer</strong> altında <strong>Dilimleme Hattı Eklentisi</strong>’nin yanında <strong>Eklenti ekle</strong>’ye basın ve <strong>Khayt: send to inbox</strong>’u seçin. Bunu yapana kadar hiçbir şey gönderilmez. G-code’u dışa aktarın; Khayt sekmesi atölyenin fiyatını gösterir.</li>
             <li>Khayt ile eşleyin: Dilimleyicilerden dosya kabul et anahtarından başlayarak yukarıdaki üç adımı izleyin. İlk Pair’de Orca, Khayt bilgisayarınızın adresine ağ erişimine izin vermek için bir kez sorar. Full access’i değil, <strong>Allow</strong>’u seçin: eklentinin yalnızca o tek adrese ihtiyacı vardır.</li>
         </ol>
         <p class="cx-p">Khayt sekmesi, bilgisayarınızın diline göre İngilizce veya Arapçadır. OrcaSlicer’ın kendi dil listesinde Arapça yoktur, bu yüzden sekme onu izlemez.</p>
+        <p class="cx-p">0.2.3 veya daha eski bir sürümden güncellemek birkaç ek adım gerektirir: <a href="/blog/khayt-for-orcaslicer-0-2-4.html">0.2.4 yazısına bakın</a>.</p>
         <!-- DOWNLOAD:en:START -->
         <div class="cx-get">
           <p class="cx-get-row"><a class="cx-dl" href="/connectors/com.khaytapp.orca/khayt_orca-0.2.3-py3-none-any.whl" download>Eklentiyi indirin</a><span class="cx-get-meta">Sürüm <bdi dir="ltr">0.2.3</bdi> · <bdi dir="ltr">43 KB</bdi></span></p>
@@ -162,6 +163,7 @@
           <p class="cx-get-k">OrcaSlicer bir eklentinin dosyasını kendisi kontrol etmez. Kendi dosyanızı kontrol etmek için bu sayıyı indirdiğiniz dosyanın SHA-256 değeriyle karşılaştırın.</p>
         </div>
         <!-- DOWNLOAD:en:END -->
+        <p class="cx-p cx-note">Yukarıdaki SHA-256 .zip dosyası içindir. Tarayıcınız onu açtıysa, bunun yerine <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong> dosyasını GitHub’daki <a href="https://github.com/KhaytApp/khayt-orca/releases/tag/v0.2.4"><bdi dir="ltr">SHA256SUMS</bdi></a> ile karşılaştırın.</p>
       </div>
       <div class="cx-never">
         <span class="eyebrow">Dilimleyiciye asla ulaşmayanlar</span>
