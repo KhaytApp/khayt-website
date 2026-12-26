@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
+<link rel="stylesheet" href="/styles.css?v=3158aafc2d">
 </head>
 <body class="page">
 
@@ -101,7 +101,7 @@
           <li><span class="t">Fertig</span><p>Prüfen Sie die Zusammenfassung, dann <strong>Speichern und abschließen</strong> (oder <strong>Mein Geschäftsbuch starten</strong> auf einem neuen Mac).</p></li>
         </ol>
         <p>Um sie erneut auszuführen, wählen Sie im Menü „Buch“ <strong>Shop einrichten…</strong>. Die Einrichtung auf dem Mac fragt nicht nach dem Namen Ihrer Werkstatt oder einer Sprache: Legen Sie diese in den Einstellungen fest (siehe unten).</p>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-setup-mac.webp" alt="„Shop einrichten“, Schritt 1 von 4: Ihr Shop" width="556" height="395" loading="lazy" decoding="async"><figcaption>Der erste Schritt fragt nach der Währung, dem Strompreis und der MwSt.</figcaption></figure>
+        <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-setup-mac-top.webp" alt="„Shop einrichten“, Schritt 1 von 4: Ihr Shop" width="556" height="240" loading="lazy" decoding="async"><figcaption>Der obere Teil des ersten Schritts: Währung und Strompreis.</figcaption></figure>
         <h2 id="windows-en">Unter Windows und Linux</h2>
         <ol class="hc-steps">
           <li><span class="t">Sprache und Aussehen</span><p>Wählen Sie Ihre Sprache und wie die App aussieht.</p></li>
@@ -109,7 +109,7 @@
           <li><span class="t">Wie Sie Khayt nutzen</span><p>Einzelner Maker, kleine Werkstatt, Druckfarm, Unternehmen oder B2B. Ein einzelner Maker oder eine kleine Werkstatt beginnt im Modus Einfach, die anderen im Modus Professionell.</p></li>
           <li><span class="t">Ihre Geschäftsdaten</span><p>Der Firmenname, die Währung und Ihr erster Drucker (optional). Dann <strong>Khayt starten →</strong>. Ist Ihre Währung Riyal, gibt es außerdem ein Kästchen für die saudische MwSt.: Es schaltet saudische Steuerrechnungen und MwSt. von 15 % ein.</p></li>
         </ol>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/setup-business-details.webp" alt="Der Einrichtungsassistent: Geschäftsdaten" width="1440" height="940" loading="lazy" decoding="async"><figcaption>Bei Riyal schaltet das Kästchen für die saudische MwSt. saudische Steuerrechnungen und MwSt. von 15 % ein.</figcaption></figure>
+        <figure class="cx-shot hc-shot"><img src="/screenshots/help/setup-business-details-top.webp" alt="Der Einrichtungsassistent: Geschäftsdaten" width="560" height="424" loading="lazy" decoding="async"><figcaption>Name des Geschäfts, Währung und Ihr erster Drucker.</figcaption></figure>
         <h2 id="later-en">Später ändern</h2>
         <ul class="hc-list"><li><strong>Name der Werkstatt:</strong> Einstellungen ▸ Geschäft ▸ Identität.</li><li><strong>Währung:</strong> Einstellungen ▸ Preise &amp; Steuern ▸ Region &amp; Währung.</li><li><strong>MwSt.:</strong> siehe <a href="/de/help/vat/">MwSt. einschalten</a>.</li><li><strong>Sprache:</strong> Einstellungen ▸ Allgemein ▸ Sprache.</li><li><strong>Drucker:</strong> siehe <a href="/de/help/printer/">Einen Drucker verbinden</a>.</li></ul>
         <div class="hc-foot"><p>Stimmt auf dieser Seite etwas nicht oder fehlt etwas? Sagen Sie es uns in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> oder auf <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/de/help/">← Alle Hilfethemen</a></p></div>
@@ -144,7 +144,7 @@
           <a href="/de/filament-inventory/" data-i18n="foot.inv">Filament-Lager</a>
           <a href="/de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
           <a href="/de/3d-print-pricing/" data-i18n="foot.price">Preise und Angebote</a>
-          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
+          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">Rechnungen und Steuern</a>
           <a href="/de/help/" data-i18n="foot.help">Hilfe-Center</a>
           <a href="/de/beta-thanks/" data-i18n="foot.thanks">Beta-Dankeschön</a>
           <a href="/de/#download" data-i18n="nav.download">Download</a>
@@ -180,7 +180,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=a6872876fe"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

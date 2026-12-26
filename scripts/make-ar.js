@@ -176,6 +176,23 @@ function build(code) {
     return tag.replace(/\bsrc="[^"]*"/, `src="${base}-${sl}.png"`)
       .replace(/\balt="[^"]*"/, key ? `alt="${attr(tr(key))}"` : '$&');
   });
+  // The invoice preview: a neutral invoice in eight languages; the Arabic page
+  // shows the Saudi one, with 15% VAT, the riyal symbol and the QR code.
+  if (isAr) {
+    const sar = (n, name) => `<span class="money" dir="ltr"><span class="riyal" role="img" aria-label="${name}"></span>${n}</span>`;
+    const qr = text => `\n            <div class="r-qr"><span class="qr"></span><span class="qt">${text}</span></div>`;
+    for (const [from, to] of [
+      ['<span class="r-tag">INVOICE&nbsp;', '<span class="r-tag">TAX INVOICE&nbsp;'],
+      ['Tax (20%)</span><span class="v">6.42</span>', `VAT (15%)</span><span class="v">${sar('5.02', 'Saudi riyal')}</span>`],
+      ['<span class="k">Total</span><span class="v">38.50</span></div>', `<span class="k">Total</span><span class="v">${sar('38.50', 'Saudi riyal')}</span></div>` + qr('Simplified tax invoice<br>QR code')],
+      ['<span class="r-tag">فاتورة · ', '<span class="r-tag">فاتورة ضريبية · '],
+      ['الضريبة (20٪)</span><span class="v">6.42</span>', `ضريبة القيمة المضافة (15٪)</span><span class="v">${sar('5.02', 'ريال سعودي')}</span>`],
+      ['<span class="k">الإجمالي</span><span class="v">38.50</span></div>', `<span class="k">الإجمالي</span><span class="v">${sar('38.50', 'ريال سعودي')}</span></div>` + qr('فاتورة ضريبية مبسّطة<br>برمز QR')]
+    ]) {
+      if (html.split(from).length !== 2) throw new Error('make-ar: invoice preview: not found once: ' + from);
+      html = html.replace(from, () => to);
+    }
+  }
   if (isAr) {
     html = html.replace(/(<source\b[^>]*\bsrcset=")screenshots\/iphone\/([a-z]+)-([a-z]+)-en-/g, '$1screenshots/iphone/$2-$3-ar-')
       .replace(/screenshots\/iphone\/([a-z]+)-([a-z]+)-en(-\d+w)?\.(webp|png)/g, 'screenshots/iphone/$1-$2-ar$3.$4');

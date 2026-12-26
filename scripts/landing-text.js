@@ -314,6 +314,11 @@ PAGES['filament-inventory'].foot = 'inv';
 PAGES['3d-print-shop-software'].foot = 'soft';
 PAGES['3d-print-pricing'].foot = 'price';
 PAGES['3d-print-vat-invoices'].foot = 'vat';
+// The footer's label is wider than the page's own topic: not every country has VAT.
+PAGES['3d-print-vat-invoices'].footLabel = {
+  en: 'Invoices and tax', ar: 'الفواتير والضريبة', de: 'Rechnungen und Steuern', es: 'Facturas e impuestos', fr: 'Factures et taxes',
+  ja: '請求書と税', 'pt-br': 'Faturas e impostos', tr: 'Faturalar ve vergi', zh: '发票与税',
+};
 // help/cost, help/quote and the Invoices and VAT articles apply to the Mac,
 // Windows and Linux: no iPhone chip on these two.
 PAGES['3d-print-pricing'].noIphone = true;
