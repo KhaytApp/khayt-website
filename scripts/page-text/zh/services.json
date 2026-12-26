@@ -175,7 +175,7 @@
  "Every service here is off until you set it up, and you can turn each one off again. The app still checks for updates and sends one anonymous install count a day; “Make no internet calls”, in Settings ▸ General ▸ Internet use, stops those too. The Cloud is newer than the app itself and changes between versions, so start offline and switch on only what you want.": "这里的每项服务在你设置之前都是关闭的，之后也可以逐项再关闭。应用仍会检查更新，并每天发送一次匿名安装计数；设置 ▸ 通用 ▸ 互联网使用 中的“不进行任何联网请求”也会将其停止。云服务比应用本身更新，会在不同版本之间发生变化，所以请先离线使用，只开启你需要的。",
  "Your shop on all your devices.": "在你的所有设备上使用同一个店铺。",
  "Staff with roles, on the same shop.": "员工各有角色，共用同一个店铺。",
- "Your products with your prices on a public page: customers fill a cart and send it to you as an order request. If you ask for a deposit and add your payment link, they can pay it on your own payment page.": "把你的产品和价格放在公开页面上：客户把产品加入购物车，再作为订单请求发送给你。如果你要求定金并添加了付款链接，客户可以在你自己的付款页面支付。",
+ "Your products with your prices on a public page: customers fill a cart and send it to you as an order request. If you ask for a deposit and add your payment link, they can pay it on your own payment page.": "把你的产品和价格放在公开页面上：客户把产品加入购物车，再作为订单请求发送给你。如果你要求定金并添加了付款链接，客户可以在你自己的付款页面支付定金。",
  "A link where the customer follows the order.": "客户用来查看订单进度的链接。",
  "Stars and a comment after each order.": "每笔订单完成后的星级评分和评论。",
  "Order updates and campaigns.": "订单更新和营销活动。",
