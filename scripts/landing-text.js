@@ -164,7 +164,7 @@ PAGES['3d-print-shop-software'] = {
 
 // B and C (approved by Turki, Dec 11, to #223's outlines). Every money and tax
 // sentence restates help/cost, help/quote, help/vat, help/invoice,
-// help/credit-note or help/vat-return. No figures but the 115 = 100 + 15
+// help/credit-note or help/vat-return. No figures but the 120 = 100 + 20
 // example help/vat gives; no margin advice; nothing about e-invoicing Phase 2
 // but help/vat's own statement that Khayt does not do it. ZATCA is named in
 // the Arabic only (Turki, 12 Dec 2026).
@@ -237,7 +237,7 @@ PAGES['3d-print-vat-invoices'] = {
   shot: { file: 'screenshots/help/invoice-tax-qr', w: 1440, h: 668, hAr: 831, single: true },
   en: {
     title: 'VAT invoices for a 3D print shop — Khayt',
-    desc: 'Set your VAT once and every quote and invoice carries it. Credit notes, figures for your VAT return and, in Saudi Arabia, the QR code. Free.',
+    desc: 'Set your VAT once and every quote and invoice carries it. Credit notes, and the figures for your VAT return. Free for Mac, Windows and Linux.',
     eyebrow: 'VAT invoices',
     h1: 'VAT on every quote and invoice your shop sends',
     lede: 'Set your VAT once and every quote and invoice carries it. There is no separate step to make an invoice: every job has one.',
@@ -246,7 +246,7 @@ PAGES['3d-print-vat-invoices'] = {
     sections: [
       { h2: 'Turn VAT on once',
         p: 'In Tax rules for, pick your country: it sets the tax’s name, rate and whether prices include it. Turn on Enable VAT on invoices, and add your VAT number.',
-        list: ['Include tax: the VAT is taken out of the price, so 115 is invoiced as 100 plus 15 tax.', 'Exclude tax: the VAT is added on top, so 100 is invoiced as 115.', 'The figures always add up exactly.'],
+        list: ['Include tax: the VAT is taken out of the price, so 120 is invoiced as 100 plus 20 tax.', 'Exclude tax: the VAT is added on top, so 100 is invoiced as 120.', 'The figures always add up exactly.'],
         links: [{ text: 'Turn on VAT', href: 'help/vat/' }] },
       { h2: 'Every job has its invoice',
         p: 'A job gets its invoice number when it is created. A quote gets one when it is approved. Payment has nothing to do with it. Numbers look like INV-2026-0001 and start again at 1 each January.',
@@ -282,7 +282,7 @@ PAGES['3d-print-vat-invoices'] = {
     sections: [
       { h2: 'فعّل الضريبة مرة واحدة',
         p: 'في «قواعد الضريبة لـ»، اختر بلدك: فيضبط اسم الضريبة ونسبتها وهل الأسعار شاملة لها. فعّل «تفعيل ضريبة القيمة المضافة في الفواتير»، وأضف رقمك الضريبي.',
-        list: ['«شاملة الضريبة»: تُستخرج الضريبة من السعر، فيُفوتر 115 على أنه 100 وضريبة 15.', '«غير شاملة»: تُضاف الضريبة فوق السعر، فيُفوتر 100 على أنه 115.', 'وتتطابق الأرقام دائماً.'],
+        list: ['«شاملة الضريبة»: تُستخرج الضريبة من السعر، فيُفوتر 120 على أنه 100 وضريبة 20.', '«غير شاملة»: تُضاف الضريبة فوق السعر، فيُفوتر 100 على أنه 120.', 'وتتطابق الأرقام دائماً.'],
         links: [{ text: 'تفعيل ضريبة القيمة المضافة' }] },
       { h2: 'لكل طلب فاتورته',
         p: 'يحصل الطلب على رقم فاتورته حين يُنشأ. ويحصل عرض السعر على رقمه حين يُعتمد. ولا علاقة للدفع بذلك. وتبدو الأرقام مثل INV-2026-0001، وتبدأ من 1 من جديد كل يناير.',
