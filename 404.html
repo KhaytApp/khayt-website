@@ -6,7 +6,7 @@
 <html lang="en" data-lang-auto data-langs>
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-7v6T2meKoaCDAZ9Z1dfqtERWm3YhC8k5TTN62cNzxe4=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-Bg+7jK6DyDKtLUbhYS9kdBeF4vvBDr8QmYVTQ9uyvLE=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=ad8ee0d38c">
+<link rel="stylesheet" href="/styles.css?v=19a5110069">
 </head>
 <body class="page">
 
@@ -78,6 +78,11 @@
     <p class="lede" data-i18n="nf.lede">The link may be old, or the address may have a typo in it. Everything below is where it has always been.</p>
 
     <div class="nf-grid">
+      <a class="nf-card is-wide" href="/help/">
+        <span class="nf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1.1.8-1.1 1.6M12 16.6v.1"/></svg></span>
+        <span class="nf-t" data-i18n="nf.help">Help centre</span>
+        <span class="nf-d" data-i18n="nf.help.d">Short pages, step by step, in nine languages.</span>
+      </a>
       <a class="nf-card" href="/#download">
         <span class="nf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg></span>
         <span class="nf-t" data-i18n="nf.dl">Download Khayt</span>
@@ -148,6 +153,28 @@ window.PAGE_STRINGS = {
     'pt-br': 'O link pode ser antigo, ou o endereço pode ter um erro de digitação. Tudo abaixo está onde sempre esteve.',
     'tr': 'Bağlantı eski olabilir ya da adreste bir yazım hatası olabilir. Aşağıdaki her şey her zamanki yerinde.',
     'zh': '链接可能已过时，或者地址里有拼写错误。下面的内容都还在原来的位置。'
+  },
+  'nf.help': {
+    'en': 'Help centre',
+    'ar': 'مركز المساعدة',
+    'de': 'Hilfe-Center',
+    'es': 'Centro de ayuda',
+    'fr': 'Centre d’aide',
+    'ja': 'ヘルプセンター',
+    'pt-br': 'Central de ajuda',
+    'tr': 'Yardım merkezi',
+    'zh': '帮助中心'
+  },
+  'nf.help.d': {
+    'en': 'Short pages, step by step, in nine languages.',
+    'ar': 'صفحات قصيرة، خطوة بخطوة، بتسع لغات.',
+    'de': 'Kurze Seiten, Schritt für Schritt, in neun Sprachen.',
+    'es': 'Páginas cortas, paso a paso, en nueve idiomas.',
+    'fr': 'Des pages courtes, étape par étape, en neuf langues.',
+    'ja': '手順をステップごとに短く説明したページ。9言語に対応。',
+    'pt-br': 'Páginas curtas, passo a passo, em nove idiomas.',
+    'tr': 'Kısa sayfalar, adım adım, dokuz dilde.',
+    'zh': '简短的分步说明，提供九种语言版本。'
   },
   'nf.dl': {
     'en': 'Download Khayt',
