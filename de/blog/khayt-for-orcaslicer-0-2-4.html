@@ -7,9 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Khayt für OrcaSlicer 0.2.4: warum eine Datei fehlt — Khayt</title>
+<title>Khayt für OrcaSlicer 0.2.4: Dateien, die nicht ankamen — Khayt</title>
 <meta name="description" content="Khayt für OrcaSlicer 0.2.4 sagt, wenn eine Datei nicht gesendet wird, sendet sie erneut und folgt Khayt ohne neue Kopplung an eine neue Adresse.">
-<meta property="og:title" content="Khayt für OrcaSlicer 0.2.4: warum eine Datei fehlt — Khayt">
+<meta property="og:title" content="Khayt für OrcaSlicer 0.2.4: Dateien, die nicht ankamen — Khayt">
 <meta property="og:description" content="Khayt für OrcaSlicer 0.2.4 sagt, wenn eine Datei nicht gesendet wird, sendet sie erneut und folgt Khayt ohne neue Kopplung an eine neue Adresse.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -46,7 +46,7 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Khayt für OrcaSlicer 0.2.4: warum eine Datei fehlt",
+  "headline": "Khayt für OrcaSlicer 0.2.4: Dateien, die nicht ankamen",
   "description": "Der Khayt-Tab in OrcaSlicer sagt jetzt, wenn eine Datei nicht gesendet wird, lässt Sie sie erneut senden und folgt Khayt ohne neue Kopplung an eine neue Adresse.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
@@ -111,7 +111,7 @@
         <span class="tag">Version</span>
         <time datetime="2026-12-24">24. Dezember 2026</time>
       </div>
-      <h1>Khayt für OrcaSlicer 0.2.4: warum eine Datei fehlt</h1>
+      <h1>Khayt für OrcaSlicer 0.2.4: Dateien, die nicht ankamen</h1>
       
 
       <div class="post-body">
@@ -120,12 +120,12 @@
         <h2>Neu</h2>
         <p><strong>Es sagt, wenn nichts gesendet würde.</strong> Hat das verwendete Prozessprofil keinen Khayt-Schritt, zeigt der Khayt-Tab „Not sending: this process preset has no Khayt step“ (Wird nicht gesendet: Dieses Prozessprofil hat keinen Khayt-Schritt) und wo Sie ihn hinzufügen. Ihr Profil ändert er nie.</p>
         <p><strong>Erneut senden.</strong> Eine nicht gesendete Datei bekommt die Schaltfläche „Send again“ (Erneut senden), wenn ein neuer Versuch helfen kann. Hat Khayt die Datei vielleicht schon, fragt das Plugin zuerst dort nach.</p>
-        <p><strong>Adresse ändern.</strong> Bekommt der Computer mit Khayt eine neue Adresse, klicken Sie auf „Change address“ (Adresse ändern), geben sie ein und arbeiten weiter, ohne neu zu koppeln. Das Plugin prüft, ob dort wirklich das Khayt Ihrer Werkstatt antwortet, bevor es die Adresse behält oder eine Datei dorthin sendet.</p>
+        <p><strong>Adresse ändern.</strong> Bekommt der Computer mit Khayt eine neue Adresse, klicken Sie auf „Change address“ (Adresse ändern), geben Sie sie ein und arbeiten weiter, ohne neu zu koppeln. Das Plugin prüft, ob dort wirklich das Khayt Ihrer Werkstatt antwortet, bevor es die Adresse behält oder eine Datei dorthin sendet.</p>
         <p><strong>Ein anderes Khayt bekommt nichts.</strong> Antwortet an der alten Adresse Ihrer Werkstatt ein anderes Khayt, sendet das Plugin ihm keine Dateien. Ihre Kopplung und die wartenden Dateien bleiben erhalten.</p>
         <p><strong>Das Entkoppeln fragt zuerst nach.</strong> Warten noch Dateien, sagt der Tab vor dem Entkoppeln, wie viele nicht gesendet werden.</p>
 
         <h2>Was behoben ist</h2>
-        <p><strong>Dateien warten, solange Khayt keine annimmt.</strong> Ist die Annahme von Dateien aus Slicern in Khayt ausgeschaltet, warten Dateien jetzt und gehen hinaus, sobald sie wieder an ist. Bisher schlug das Senden fehl.</p>
+        <p><strong>Dateien warten, solange Khayt keine annimmt.</strong> Ist „Dateien von Slicern annehmen“ in Khayt ausgeschaltet, warten Dateien jetzt und gehen hinaus, sobald es wieder an ist. Bisher schlug das Senden fehl.</p>
         <p><strong>Eine unterbrochene Verbindung stoppt das Senden nicht mehr.</strong> Eine mitten abgebrochene Antwort konnte das Senden bis zum Neustart von OrcaSlicer anhalten. Jetzt versucht es das Plugin erneut.</p>
         <p><strong>Das Koppeln hält OrcaSlicer nicht mehr auf.</strong> Bisher reagierte das Fenster einige Sekunden lang nicht, wenn die Adresse nicht antwortete.</p>
         <p><strong>Klappt das Koppeln nicht, sagt der Tab, warum.</strong> Khayt wartet nicht auf einen Slicer, koppelt gerade einen anderen, die Anfrage wurde abgelehnt oder niemand hat sie rechtzeitig bestätigt.</p>
@@ -134,7 +134,7 @@
 
         <h2>Aktualisieren</h2>
         <p>Ihre Kopplung bleibt erhalten. Es gelten dieselben Mindestversionen wie bei 0.2.3: OrcaSlicer 2.5.1 oder neuer und Khayt für Mac 4.0.0-beta.44 oder neuer bzw. Khayt für Windows und Linux 4.13.0 oder neuer. Die erste Installation braucht das Internet, weil OrcaSlicer die Verschlüsselungsbibliothek herunterlädt, die das Plugin verwendet.</p>
-        <p>Öffnen Sie in OrcaSlicer Datei ▸ Plugins und entfernen Sie das Häkchen neben der alten Version. Beenden Sie OrcaSlicer und öffnen Sie es wieder. Klicken Sie dann mit der rechten Maustaste auf die alte Version, wählen Sie Löschen, öffnen Sie die heruntergeladene Zip-Datei, wählen Sie daraus über Lokales Plugin installieren <strong>khayt_orca.whl</strong> und aktivieren Sie das Plugin. Unter Windows entpacken Sie die Zip-Datei zuerst. Benennen Sie die Datei nicht um.</p>
+        <p>Öffnen Sie in OrcaSlicer Datei ▸ Plugins und entfernen Sie das Häkchen neben der alten Version. Beenden Sie OrcaSlicer und öffnen Sie es wieder. Klicken Sie dann mit der rechten Maustaste auf die alte Version, wählen Sie Löschen, öffnen Sie die heruntergeladene ZIP-Datei, wählen Sie daraus über Lokales Plugin installieren <strong>khayt_orca.whl</strong> und aktivieren Sie das Plugin. Unter Windows entpacken Sie die ZIP-Datei zuerst. Benennen Sie die Datei nicht um.</p>
         <p>Der Neustart ist nur dieses eine Mal nötig: Bis 0.2.3 arbeitet die alte Version im Hintergrund weiter, bis OrcaSlicer geschlossen wird, und würde eine Frage nach der anderen auslösen. Falls OrcaSlicer nach dem Neustart „Jetzt aktivieren“ anbietet, klicken Sie nicht darauf: Das würde die alte Version wieder starten.</p>
         <p>Beim Löschen vergisst OrcaSlicer die Berechtigungen der alten Version. Es fragt deshalb noch einmal, in einer einzigen Frage, ob das Plugin einen Thread erstellen und sich mit der Adresse Ihrer Werkstatt verbinden darf. Das ist normal: Antworten Sie mit Ja. Wenn Sie mit Nein antworten, schaltet OrcaSlicer das Plugin aus. Mit einem Profil, das den Khayt-Schritt enthält, sliced es erst wieder, wenn das Plugin aktiv ist. Aktivieren Sie es erneut, damit die Frage wieder erscheint.</p>
         <p>Fügen Sie danach den Khayt-Schritt in Ihrem Profil neu hinzu: Entfernen Sie unter Prozess ▸ Sonstiges ▸ Slicing-Pipeline-Plugin <strong>Khayt: send to inbox</strong>, fügen Sie es wieder hinzu und speichern Sie das Profil. OrcaSlicer merkt sich den Schritt zusammen mit dem Dateinamen der alten Version. Bis dahin meldet es, dass ein Plugin fehlt, und sliced nicht. Das ist nur dieses eine Mal nötig: Ab 0.2.4 heißt die Datei immer gleich. Machen Sie das in jedem Profil, das den Schritt enthält.</p>

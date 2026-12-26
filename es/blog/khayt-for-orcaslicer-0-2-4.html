@@ -7,9 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Khayt para OrcaSlicer 0.2.4: por qué no se envió — Khayt</title>
+<title>Khayt para OrcaSlicer 0.2.4: archivos no enviados — Khayt</title>
 <meta name="description" content="Khayt para OrcaSlicer 0.2.4 avisa si un archivo no se va a enviar, permite reenviarlo y sigue a Khayt a otra dirección sin volver a emparejar.">
-<meta property="og:title" content="Khayt para OrcaSlicer 0.2.4: por qué no se envió — Khayt">
+<meta property="og:title" content="Khayt para OrcaSlicer 0.2.4: archivos no enviados — Khayt">
 <meta property="og:description" content="Khayt para OrcaSlicer 0.2.4 avisa si un archivo no se va a enviar, permite reenviarlo y sigue a Khayt a otra dirección sin volver a emparejar.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -46,7 +46,7 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Khayt para OrcaSlicer 0.2.4: por qué no se envió",
+  "headline": "Khayt para OrcaSlicer 0.2.4: archivos no enviados",
   "description": "La pestaña de Khayt en OrcaSlicer ahora avisa cuando un archivo no se va a enviar, te deja enviarlo de nuevo y sigue a Khayt a una nueva dirección sin volver a emparejar.",
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
@@ -111,7 +111,7 @@
         <span class="tag">Versión</span>
         <time datetime="2026-12-24">24 de diciembre de 2026</time>
       </div>
-      <h1>Khayt para OrcaSlicer 0.2.4: por qué no se envió</h1>
+      <h1>Khayt para OrcaSlicer 0.2.4: archivos no enviados</h1>
       
 
       <div class="post-body">
@@ -125,17 +125,17 @@
         <p><strong>Desemparejar pregunta primero.</strong> Si aún hay archivos en espera, la pestaña te dice cuántos no se enviarán antes de desemparejar.</p>
 
         <h2>Qué se ha corregido</h2>
-        <p><strong>Los archivos esperan mientras Khayt no los acepta.</strong> Cuando en Khayt está desactivado aceptar archivos de los laminadores, los archivos ahora esperan y se envían cuando se vuelve a activar. Antes fallaban.</p>
+        <p><strong>Los archivos esperan mientras Khayt no los acepta.</strong> Cuando en Khayt está desactivado “Aceptar archivos de laminadores”, los archivos ahora esperan y se envían cuando se vuelve a activar. Antes fallaban.</p>
         <p><strong>Una conexión cortada ya no detiene el envío.</strong> Una respuesta cortada a medias podía detener los envíos hasta reiniciar OrcaSlicer. Ahora el plugin lo vuelve a intentar.</p>
         <p><strong>Emparejar ya no bloquea OrcaSlicer.</strong> Antes, la ventana dejaba de responder unos segundos cuando la dirección no contestaba.</p>
         <p><strong>Si el emparejamiento no funciona, la pestaña dice por qué.</strong> Khayt no está esperando un laminador, está emparejando otro, la solicitud se rechazó o nadie la aprobó a tiempo.</p>
         <p><strong>Desemparejar funciona al momento,</strong> aunque no se pueda contactar con Khayt. En ese caso, la pestaña te lo dice y te indica qué hacer en Khayt.</p>
         <p><strong>Las copias enviadas se limpian solas.</strong> El plugin borra su propia copia de un archivo enviado tres días después de que Khayt confirme que lo tiene. Nunca toca los archivos que exportaste.</p>
 
-        <h2>Actualizar</h2>
+        <h2>Actualización</h2>
         <p>Tu emparejamiento se conserva. Necesita las mismas versiones que la 0.2.3: OrcaSlicer 2.5.1 o posterior, y Khayt para Mac 4.0.0-beta.44 o posterior, o Khayt para Windows y Linux 4.13.0 o posterior. La primera instalación necesita internet, porque OrcaSlicer descarga la biblioteca de cifrado que usa el plugin.</p>
         <p>En OrcaSlicer, abre Archivo ▸ Plugins y desmarca la casilla junto a la versión anterior. Cierra OrcaSlicer y vuelve a abrirlo. Después haz clic derecho en la versión anterior y elige Borrar, abre el zip que has descargado, selecciona <strong>khayt_orca.whl</strong> con Instalar plugin local y actívalo. En Windows, extrae antes el zip. No cambies el nombre del archivo.</p>
-        <p>Solo hace falta reiniciar esta vez: hasta la 0.2.3, la versión anterior sigue trabajando en segundo plano hasta que se cierra OrcaSlicer, y haría aparecer una pregunta tras otra. Si después de reiniciar OrcaSlicer te ofrece «Activar ahora», no hagas clic: volvería a iniciar la versión anterior.</p>
+        <p>Solo hace falta reiniciar esta vez: hasta la 0.2.3, la versión anterior sigue trabajando en segundo plano hasta que se cierra OrcaSlicer, y haría aparecer una pregunta tras otra. Si después de reiniciar OrcaSlicer te ofrece “Activar ahora”, no hagas clic: volvería a iniciar la versión anterior.</p>
         <p>Al borrar la versión anterior, OrcaSlicer olvida sus permisos, así que vuelve a preguntar, en una sola pregunta, si el plugin puede crear un hilo y conectarse a la dirección de tu taller. Es lo esperado: responde Sí. Si respondes No, OrcaSlicer desactiva el plugin. No laminará con un perfil que tenga el paso de Khayt hasta que el plugin vuelva a estar activo. Actívalo de nuevo para que vuelva a aparecer la pregunta.</p>
         <p>Después vuelve a añadir el paso de Khayt a tu perfil: en Proceso ▸ Otros ▸ Plugin de la canalización de laminado, quita <strong>Khayt: send to inbox</strong>, añádelo de nuevo y guarda el perfil. OrcaSlicer recuerda el paso junto con el nombre de archivo de la versión anterior. Hasta que lo hagas, avisa de que falta un plugin y no lamina. Solo hace falta esta vez: desde la 0.2.4, el archivo se llama siempre igual. Haz lo mismo en cada perfil que tenga el paso.</p>
         <p>La descarga y los pasos están en la <a href="/es/connectors/">página de Apps conectadas</a>.</p>
