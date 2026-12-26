@@ -10,6 +10,26 @@
   <rights>FSL-1.1-Apache-2.0 · © 2026 Khayt</rights>
 
   <entry xml:lang="en">
+    <title>Khayt for OrcaSlicer 0.2.4: see why a file wasn’t sent</title>
+    <link href="https://khaytapp.com/blog/khayt-for-orcaslicer-0-2-4.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-for-orcaslicer-0-2-4/en</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="Release"/>
+    <summary type="text">The Khayt tab in OrcaSlicer now says when a file won’t be sent, lets you send it again, and can follow Khayt to a new address without pairing again.</summary>
+  </entry>
+
+  <entry xml:lang="ar">
+    <title>خيط لـ OrcaSlicer ‏0.2.4: اعرف لماذا لم يُرسَل الملف</title>
+    <link href="https://khaytapp.com/ar/blog/khayt-for-orcaslicer-0-2-4.html" rel="alternate" type="text/html"/>
+    <id>tag:khaytapp.com,2026-12-24:/blog/khayt-for-orcaslicer-0-2-4/ar</id>
+    <published>2026-12-24T12:00:00Z</published>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="إصدار"/>
+    <summary type="text">يخبرك تبويب خيط في OrcaSlicer الآن حين لن يُرسَل الملف، ويتيح لك إرساله مرة أخرى، ويتبع خيط إلى عنوانه الجديد من دون إقران جديد.</summary>
+  </entry>
+
+  <entry xml:lang="en">
     <title>Mac beta.50: check files that Khayt sliced</title>
     <link href="https://khaytapp.com/blog/mac-beta-50.html" rel="alternate" type="text/html"/>
     <id>tag:khaytapp.com,2026-12-24:/blog/mac-beta-50/en</id>
