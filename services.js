@@ -93,7 +93,7 @@
     'sv.faq.q7': { en: 'What happens if I turn it off?', ar: 'ماذا يحدث إن أوقفتها؟' },
     'sv.faq.a7': { en: 'Khayt goes back to working offline. Your book stays on your computer.', ar: 'يعود خيط إلى العمل دون اتصال، ويبقى دفترك على حاسوبك.' },
     'sv.faq.q8': { en: 'Which currency am I charged in?', ar: 'بأي عملة أدفع؟' },
-    'sv.faq.a8': { en: 'Saudi riyals. Dollar prices are the Saudi riyal price ÷ 3.75, rounded up, before VAT.', ar: 'بالريال السعودي. أسعار الدولار هي السعر بالريال السعودي مقسوماً على 3.75 ومقرّباً للأعلى، قبل ضريبة القيمة المضافة.' },
+    'sv.faq.a8': { en: 'Saudi riyals. Dollar prices are the Saudi riyal price ÷ 3.75, rounded up, before VAT.', ar: 'بالريال السعودي. أسعار الدولار هي السعر بالريال السعودي مقسوماً على 3.75 ومقرّباً إلى الأعلى، قبل ضريبة القيمة المضافة.' },
     'sv.plans.eyebrow': { en: 'Plans', ar: 'الخطط' },
     'sv.plans.h2': { en: 'Plans and prices', ar: 'الخطط والأسعار' },
     'sv.plans.sub': { en: 'Only the hosted Cloud has paid plans. The crossed-out prices are not charged during the beta.', ar: 'الخطط المدفوعة لسحابة خيط المستضافة وحدها. ولا تُحصَّل الأسعار المشطوبة أثناء التجربة.' },
