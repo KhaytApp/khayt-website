@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -106,7 +106,7 @@
         <h2 id="adjust-en">スプールを手で修正する</h2>
         <ul class="hc-list"><li><strong>Mac、Windows、Linux：</strong> WindowsとLinuxでは<strong>調整</strong>を押します。Macではスプールを右クリックして<strong>在庫調整…</strong>を選びます。理由を添えてグラム数を足したり引いたりできます。スプールを編集するときに、新しい残りの重さを入力することもできます。</li><li><strong>iPhone：</strong>スプールで−50 gと+50 gを使うか、数字をタップして設定します。</li><li><strong>失敗した印刷：</strong>廃棄として記録すると、そのグラム数をスプールから差し引けます。</li></ul>
         <h2 id="low-en">残りが少ないとき</h2>
-        <p>スプールは、発注点か、設定にある工房の<strong>在庫不足しきい値</strong>（変更しなければ200 g）に達すると、残り少ないと判断されます。Macは残り少ないスプールに印を付け、印刷できる<strong>買い物リスト</strong>があります。WindowsとLinuxでは<strong>在庫僅少アラート</strong>が表示されます。iPhoneには「在庫僅少」フィルターと、共有できる買い物リストがあります。</p>
+        <p>スプールは、発注点か、設定にある工房の<strong>在庫不足しきい値</strong>（変更しなければ200 g）に達すると、残り少ないと判断されます。Macは残り少ないスプールに印を付け、印刷できる<strong>買い物リスト</strong>があります。WindowsとLinuxでは<strong>在庫僅少アラート</strong>が表示されます。iPhoneには「在庫僅少」フィルターと、共有できる買い物リストがあります。WindowsとLinuxの4.17.2までは、「今日」の<strong>再注文</strong>を押しても何も起きません。代わりに「在庫」から注文してください。</p>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/spools-low-stock.webp" alt="在庫僅少アラートが表示された在庫" width="1440" height="940" loading="lazy" decoding="async"><figcaption>発注点を下回ったスプールがまとめて一覧表示されます。</figcaption></figure>
         <h2 id="labels-en">ラベル、タグ、プリンターのヘッド</h2>
         <ul class="hc-list"><li><strong>ラベル：</strong>スプールのQRラベルを印刷します（Macでは「棚ラベルを印刷…」、WindowsとLinuxでは「ラベル」または「ラベルを印刷」）。iPhoneでスキャンするとスプールが開きます。</li><li><strong>NFCタグ：</strong> iPhoneでは、スプールのページからスプールをNFCタグに書き込めます。</li><li><strong>プリンターのヘッド：</strong>スプールをマシンのヘッドに紐づけます。1本のスプールが入るのは一度にひとつのヘッドだけです。Snapmaker U1では、KhaytがスプールのRFIDタグを読み取ります。</li></ul>
@@ -129,7 +129,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/ja/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">3Dプリント工房のためのオールインワンの生産デスク。見積、キュー、請求、在庫を、すべてオフラインで。</p>
+        <p data-i18n="foot.desc">3Dプリント工房のためのオールインワンの生産デスク。見積、キュー、請求、在庫をひとつに。オフラインで使えます。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -178,7 +178,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

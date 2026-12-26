@@ -37,8 +37,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="../../khayt-favicon-16.png">
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/ibm-plex-sans-arabic-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../../styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="../../styles.css?v=8c5b2e76fa">
 </head>
 <body class="page" dir="rtl">
 
@@ -73,7 +74,7 @@
     <p class="lede">خيط تطبيق مجاني لورش الطباعة ثلاثية الأبعاد. يأخذ الطلب من أول عرض سعر إلى المال في البنك، على ماك وآيفون، أو ويندوز ولينكس، دون حساب وبياناتك على جهازك.</p>
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../ar/#download">نزّل خيط مجاناً</a> <a class="btn btn-ghost btn-lg" href="../../ar/help/sample/">جرّب الورشة التجريبية</a></p>
     <div class="hc-applies"><span class="k">يعمل على</span><span class="meta-chip"><span class="dot"></span><span>ماك</span></span><span class="meta-chip"><span class="dot"></span><span>ويندوز ولينكس</span></span><span class="meta-chip"><span class="dot"></span><span>آيفون</span></span></div>
-    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/demo-ar-640w.webp 640w, ../../screenshots/mac/demo-ar-1080w.webp 1080w, ../../screenshots/mac/demo-ar-1600w.webp 1600w, ../../screenshots/mac/demo-ar.webp 1920w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/demo-ar.png" width="1920" height="1172" alt="الورشة التجريبية في تطبيق خيط لماك: اليوم، ولوحة الإنتاج، وطلب، ومكتبة النماذج، والتقارير" fetchpriority="high"></picture></figure>
+    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/site/home-hero-ar-640w.webp 640w, ../../screenshots/site/home-hero-ar-1080w.webp 1080w, ../../screenshots/site/home-hero-ar.webp 1280w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/site/home-hero-ar.png" width="1280" height="677" alt="خيط على ماك: اليوم، في الورشة التجريبية" fetchpriority="high"></picture></figure>
   </div>
 </section>
 
@@ -81,7 +82,7 @@
   <div class="wrap">
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">عروض أسعار تصير طلبات</h2>
-        <p>أنشئ طلباً أو عرض سعر بأجزائه وسعره. أرسل العرض إلى عميلك ملفَّ PDF أو رابطاً، وحوّله إلى طلب حين يعتمده. وحين تنتهي الطباعة يقرأ خيط ما أبلغت عنه الطابعة، فيُحسب عرض السعر التالي من الاستخدام الفعلي.</p>
+        <p>أنشئ طلباً أو عرض سعر بأجزائه وسعره. أرسل العرض إلى عميلك ملفَّ PDF أو رابطاً، وحوّله إلى طلب حين يعتمده. والطابعات التي تعمل بـ Moonraker أو Duet تُبلغ بالغرامات التي استهلكتها، ويملؤها خيط.</p>
         <p class="hc-more"><a href="../../ar/help/quote/">إرسال عرض سعر واعتماده <span aria-hidden="true">←</span></a></p>
         <h2 id="s2">قائمة إنتاج تعرف طابعاتك</h2>
         <p>يمر الطلب بمراحل من عرض السعر إلى التسليم. ويتواصل خيط مع OctoPrint وKlipper (عبر Moonraker) وBambu Lab وPrusaLink وDuet وRepetier وElegoo، ويظهر تقدّمها في «الطلبات».</p>
@@ -118,7 +119,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../ar/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
+        <p>مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون. يعمل دون اتصال.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
@@ -164,7 +165,7 @@
   </div>
 </footer>
 
-<script src="../../site.js?v=df29845db5"></script>
+<script src="../../site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

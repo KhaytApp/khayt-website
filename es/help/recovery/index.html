@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">La clave de recuperación abre tus datos sincronizados. El código de recuperación abre el inicio de sesión del personal en un ordenador. Ninguno puede hacer la función del otro.</p>
     
-    <div class="hc-applies"><span class="k">Se aplica a</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span><span class="when">· Actualizado el 23 de diciembre de 2026</span></div>
+    <div class="hc-applies"><span class="k">Se aplica a</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span><span class="when">· Actualizado el 25 de diciembre de 2026</span></div>
   </div>
 </section>
 
@@ -107,7 +107,7 @@
         <ul class="hc-list"><li>Tiene la forma KHAYT-XXXX-XXXX-XXXX y permite a un propietario volver a entrar cuando se olvida un PIN.</li><li>No abre la sincronización.</li><li>Crear un código nuevo sustituye al anterior.</li></ul>
         <h2 id="make-en">Crear un código de recuperación</h2>
         <ol class="hc-steps">
-          <li><span class="t">En Windows y Linux</span><p>En Ajustes ▸ <strong>Avanzado</strong>, en <strong>Seguridad de la app</strong>, pulsa <strong>Activar PIN de administrador</strong>. El código aparece al guardar el PIN. Más tarde, <strong>Nuevo código de recuperación</strong> crea otro.</p></li>
+          <li><span class="t">En Windows y Linux</span><p>En Ajustes ▸ <strong>Avanzado</strong>, en <strong>Seguridad de la app</strong>, pulsa <strong>Activar PIN de administrador</strong>. El código aparece al guardar el PIN. Más tarde, <strong>Nuevo código de recuperación</strong> crea otro. <strong>Hasta la 4.17.2, activar el PIN puede quitar a las personas de tu lista «Operadores». Si tienes personas en esa lista, espera a la próxima versión.</strong></p></li>
           <li><span class="t">En el Mac</span><p>En Ajustes ▸ <strong>Equipo y acceso</strong> (aparece en la experiencia Profesional), en <strong>Inicio de sesión del personal</strong>, pulsa <strong>Crear un código de recuperación…</strong>. Solo puede hacerlo un propietario. Activar el inicio de sesión del personal no crea ningún código, así que créalo tú.</p></li>
         </ol>
         <h2 id="use-en">Si olvidaste un PIN</h2>
@@ -116,7 +116,7 @@
           <li><span class="t">En el Mac</span><p>En la pantalla de bloqueo elige a la persona, pulsa <strong>Código de recuperación</strong>, escribe el código y elige el PIN nuevo. El botón está desactivado si nunca se creó un código.</p></li>
         </ol>
         <h2 id="lost-en">Si los perdiste</h2>
-        <ul class="hc-list"><li><strong>Frase de sincronización y clave de recuperación:</strong> la copia en Khayt Cloud no se puede abrir; Khayt tampoco puede.</li><li><strong>PIN y código de recuperación en el Mac:</strong> otro propietario puede poner un PIN nuevo en Ajustes ▸ <strong>Equipo y acceso</strong>.</li><li><strong>PIN y código de recuperación en Windows y Linux:</strong> la única forma de volver a entrar es borrar todos los datos de Khayt en ese ordenador, así que guarda bien el código.</li></ul>
+        <ul class="hc-list"><li><strong>Frase de sincronización y clave de recuperación:</strong> la copia en Khayt Cloud no se puede abrir; Khayt tampoco puede. Si has perdido las dos, mira <a href="/es/help/lost-sync-keys/">qué hacer</a>.</li><li><strong>PIN y código de recuperación en el Mac:</strong> otro propietario puede poner un PIN nuevo en Ajustes ▸ <strong>Equipo y acceso</strong>.</li><li><strong>PIN y código de recuperación en Windows y Linux:</strong> la única forma de volver a entrar es borrar todos los datos de Khayt en ese ordenador, así que guarda bien el código.</li></ul>
         <div class="hc-foot"><p>¿Hay algo mal o falta algo en esta página? Cuéntanoslo en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o en <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/es/help/">← Todos los temas de ayuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Acerca de esta página">
@@ -136,7 +136,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario, totalmente sin conexión.</p>
+        <p data-i18n="foot.desc">El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario. Funciona sin conexión.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -185,7 +185,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

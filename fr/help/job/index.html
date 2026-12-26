@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">Une tâche et un devis se créent dans la même fenêtre. Enregistrez-la comme devis pour d’abord envoyer un prix au client, ou prenez la tâche directement dans la file.</p>
     
-    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Mis à jour le 24 décembre 2026</span></div>
+    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Mis à jour le 25 décembre 2026</span></div>
   </div>
 </section>
 
@@ -112,8 +112,8 @@
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/job-new-order-form.webp" alt="Le formulaire de nouvelle commande" width="1440" height="940" loading="lazy" decoding="async"><figcaption>Une nouvelle commande sous Windows et Linux.</figcaption></figure>
         <h2 id="file-en">Chiffrer une impression depuis un fichier tranché (Windows et Linux)</h2>
         <ol class="hc-steps">
-          <li><span class="t">Ouvrez le Calculateur et ajoutez le fichier</span><p>Déposez un fichier STL, OBJ, 3MF ou G-code sur le Calculateur, ou utilisez <strong>Analyser depuis le fichier</strong>. Un G-code ou un 3MF tranché renseigne le poids et le temps d’impression ; pour un projet à plusieurs plateaux, choisissez le plateau. Un STL ou un OBJ n’est qu’une estimation.</p></li>
-          <li><span class="t">Pour des chiffres exacts, tranchez-le</span><p><strong>Trancher pour un devis exact</strong> tranche un STL ou un OBJ pour vous. Votre trancheur doit être configuré dans Réglages. À partir de Khayt 4.17.2, il ne peut pas les trancher avec Bambu Studio ni pour une imprimante Bambu Lab : tranchez-les dans Bambu Studio. Pour les autres imprimantes, lisez d’abord les <a href="/fr/blog/khayt-4-17-2.html">problèmes connus</a>.</p></li>
+          <li><span class="t">Ouvrez le Calculateur et ajoutez le fichier</span><p>Déposez un fichier STL, OBJ, 3MF ou G-code sur le Calculateur, ou utilisez <strong>Analyser depuis le fichier</strong>. Un G-code ou un 3MF tranché renseigne le poids et le temps d’impression ; pour un projet à plusieurs plateaux, choisissez le plateau. Un fichier jamais tranché, comme un STL ou un OBJ, ne donne qu’une estimation. Jusqu’à Khayt 4.17.2, elle peut être très éloignée de la réalité : environ la moitié du poids et du temps réels pour les pièces petites ou fines, et trop élevée pour les grandes. Tranchez le fichier avant de faire un devis. L’estimation ne compte pas non plus la tour de purge ni les changements de couleur, qui peuvent consommer plus de filament qu’une petite pièce elle-même.</p></li>
+          <li><span class="t">Pour des chiffres exacts, tranchez-le</span><p><strong>Trancher pour un devis exact</strong> tranche un STL ou un OBJ pour vous. Votre trancheur doit être configuré dans Réglages. À partir de Khayt 4.17.2, il ne peut pas les trancher avec Bambu Studio ni pour une imprimante Bambu Lab : tranchez-les dans Bambu Studio. Pour les autres imprimantes, lisez d’abord les <a href="/fr/blog/khayt-4-17-2.html">problèmes connus</a>. Choisissez d’abord l’imprimante et le remplissage, et tranchez en dernier : jusqu’à Khayt 4.17.2, les changer ensuite rétablit l’estimation approximative.</p></li>
           <li><span class="t">Créez la tâche ou le devis</span><p>Ajoutez la pièce au panier, puis <strong>Créer la commande et l’ajouter aux Commandes</strong>, ou <strong>Enregistrer comme devis</strong>.</p></li>
         </ol>
         <h2 id="iphone-en">Sur l’iPhone</h2>
@@ -141,7 +141,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire, entièrement hors ligne.</p>
+        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire. Fonctionne hors ligne.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -190,7 +190,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

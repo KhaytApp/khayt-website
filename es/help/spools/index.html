@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -106,7 +106,7 @@
         <h2 id="adjust-en">Corrige una bobina a mano</h2>
         <ul class="hc-list"><li><strong>Mac, Windows y Linux:</strong> en Windows y Linux, pulsa <strong>Ajustar</strong>; en el Mac, haz clic derecho en la bobina y elige <strong>Ajuste de stock…</strong>. Añade o quita gramos, con un motivo. También puedes escribir un nuevo peso restante al editar la bobina.</li><li><strong>iPhone:</strong> en la bobina, −50 g y +50 g, o toca el número para fijarlo.</li><li><strong>Una impresión fallida:</strong> registrarla como fallo puede descontar sus gramos de la bobina.</li></ul>
         <h2 id="low-en">Cuando queda poco</h2>
-        <p>Una bobina tiene poco stock cuando llega a su punto de reposición, o al umbral <strong>Alerta de stock bajo (g)</strong> del taller en Ajustes, que es de 200 g salvo que lo cambies. El Mac marca las bobinas con poco stock y tiene una <strong>Lista de compras</strong> que puedes imprimir; Windows y Linux muestran una <strong>Alerta de stock bajo</strong>; el iPhone tiene un filtro Poco stock y una lista de compras que puedes compartir.</p>
+        <p>Una bobina tiene poco stock cuando llega a su punto de reposición, o al umbral <strong>Alerta de stock bajo (g)</strong> del taller en Ajustes, que es de 200 g salvo que lo cambies. El Mac marca las bobinas con poco stock y tiene una <strong>Lista de compras</strong> que puedes imprimir; Windows y Linux muestran una <strong>Alerta de stock bajo</strong>; el iPhone tiene un filtro Poco stock y una lista de compras que puedes compartir. En Windows y Linux, hasta la 4.17.2, <strong>Volver a pedir</strong> en Hoy no hace nada; haz el pedido desde Inventario.</p>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/spools-low-stock.webp" alt="Inventario con la Alerta de stock bajo" width="1440" height="940" loading="lazy" decoding="async"><figcaption>Las bobinas por debajo de su punto de reposición aparecen juntas.</figcaption></figure>
         <h2 id="labels-en">Etiquetas, tags y cabezales de impresora</h2>
         <ul class="hc-list"><li><strong>Etiquetas:</strong> imprime una etiqueta QR para una bobina (Imprimir etiquetas de estante… en el Mac; Etiquetas o Imprimir etiqueta en Windows y Linux). El iPhone la escanea para abrir la bobina.</li><li><strong>Tags NFC:</strong> el iPhone puede escribir una bobina en un tag NFC, desde la página de la bobina.</li><li><strong>Cabezales de impresora:</strong> vincula una bobina a un cabezal de la máquina. Una bobina está en un solo cabezal a la vez. En una Snapmaker U1, Khayt lee el tag RFID de la bobina.</li></ul>
@@ -129,7 +129,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario, totalmente sin conexión.</p>
+        <p data-i18n="foot.desc">El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario. Funciona sin conexión.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -178,7 +178,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

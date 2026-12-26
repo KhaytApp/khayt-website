@@ -43,8 +43,9 @@ const CSP = grab(/<meta http-equiv="Content-Security-Policy"[^>]*>/, 'the CSP');
 const SCHEME = grab(/<script>try\{var c=localStorage[^<]*<\/script>/, 'the colour-scheme script');
 const ASSETS = grab(/<link rel="icon" type="image\/x-icon"[\s\S]*?<link rel="stylesheet" href="\.\.\/\.\.\/styles\.css[^>]*>/, 'the asset links');
 const TAIL = grab(/<script src="\.\.\/\.\.\/site\.js[\s\S]*<\/html>\s*$/, 'the closing scripts');
-// An Arabic page preloads the Arabic face instead, as every ar/ page does.
-const ASSETS_AR = ASSETS.replace('fonts/archivo-latin.woff2', 'fonts/ibm-plex-sans-arabic-arabic-400.woff2');
+// An Arabic page preloads the two Arabic faces instead, as every ar/ page does.
+const ASSETS_AR = ASSETS.replace(/<link rel="preload"[^>]*fonts\/archivo-latin\.woff2[^>]*>/,
+  m => [400, 700].map(w => m.replace('archivo-latin', `ibm-plex-sans-arabic-arabic-${w}`)).join('\n'));
 const ARROW_DL = grab(/<svg width="15" height="15"[^>]*>[\s\S]*?<\/svg>/, 'the download icon');
 
 const SKIP = { en: 'Skip to content', ar: 'تخطّ إلى المحتوى', de: 'Zum Inhalt springen', es: 'Saltar al contenido', fr: 'Aller au contenu', ja: '本文へスキップ', 'pt-br': 'Pular para o conteúdo', tr: 'İçeriğe atla', zh: '跳到正文' };
@@ -77,7 +78,7 @@ function page(slug, loc) {
     if (es.shot) {
       const f = ar ? es.shot.file + '-ar' : es.shot.file;
       const alt = ar ? (PAGES[slug].ar.sections[i].shot || {}).alt : (s.shotAlt || es.shot.alt);
-      h += `        <figure class="cx-shot hc-shot"><img src="${up}${f}.webp" alt="${esc(alt)}" width="${es.shot.w}" height="${es.shot.h}" loading="lazy" decoding="async"></figure>\n`;
+      h += `        <figure class="cx-shot hc-shot"><img src="${up}${f}.webp" alt="${esc(alt)}" width="${es.shot.w}" height="${(ar && es.shot.hAr) || es.shot.h}" loading="lazy" decoding="async"></figure>\n`;
     }
     if (es.links) {
       const texts = s.links ? s.links.map(x => typeof x === 'string' ? x : x.text) : es.links.map(x => x.text);
@@ -88,7 +89,7 @@ function page(slug, loc) {
 
   const shot = PAGES[slug].shot;
   const sbase = shot.file + (ar ? '-ar' : '-en');
-  const srcset = [640, 1080, 1600].map(w => `${up}${sbase}-${w}w.webp ${w}w`).join(', ') + `, ${up}${sbase}.webp ${shot.w}w`;
+  const srcset = [640, 1080, 1600].filter(w => w < shot.w).map(w => `${up}${sbase}-${w}w.webp ${w}w`).join(', ') + `, ${up}${sbase}.webp ${shot.w}w`;
   const cta2 = d.cta2 && typeof d.cta2 === 'object' ? d.cta2.text : d.cta2;
   const alts = LOCALES.map(l => `<link rel="alternate" hreflang="${l.hreflang}" href="${urlOf(l.code, slug)}">`).join('\n')
     + `\n<link rel="alternate" hreflang="x-default" href="${urlOf('en', slug)}">`;
@@ -167,7 +168,7 @@ ${nav}
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="${home}#download">${esc(d.cta1)}</a> <a class="btn btn-ghost btn-lg" href="${to(en.cta2.href)}">${esc(cta2)}</a></p>
     <div class="hc-applies"><span class="k">${esc(c.worksOn)}</span><span class="meta-chip"><span class="dot"></span><span>${esc(c.mac)}</span></span><span class="meta-chip"><span class="dot"></span><span>${esc(c.winLinux)}</span></span>${PAGES[slug].noIphone ? '' : `<span class="meta-chip"><span class="dot"></span><span>${esc(c.iphone)}</span></span>`}</div>
     ${shot.single
-      ? `<figure class="cx-shot hc-shot"><img src="${up}${shot.file}${ar ? '-ar' : ''}.webp" width="${shot.w}" height="${shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></figure>`
+      ? `<figure class="cx-shot hc-shot"><img src="${up}${shot.file}${ar ? '-ar' : ''}.webp" width="${shot.w}" height="${(ar && shot.hAr) || shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></figure>`
       : `<figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="${srcset}" sizes="(max-width: 1000px) 92vw, 960px"><img src="${up}${sbase}.png" width="${shot.w}" height="${shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></picture></figure>`}
   </div>
 </section>

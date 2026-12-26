@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">O Khayt mantém um backup diário do livro da sua oficina no computador. Adicione um backup externo e uma cópia criptografada também sai do computador todas as noites.</p>
     
-    <div class="hc-applies"><span class="k">Vale para</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows e Linux</span></span><span class="when">· Atualizado em 6 de dezembro de 2026</span></div>
+    <div class="hc-applies"><span class="k">Vale para</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows e Linux</span></span><span class="when">· Atualizado em 25 de dezembro de 2026</span></div>
   </div>
 </section>
 
@@ -96,6 +96,7 @@
         <h2 id="daily-en">O backup diário</h2>
         <ul class="hc-list"><li><strong>Mac:</strong> um backup por dia, feito sozinho quando o livro abre; os 30 mais recentes são mantidos. <strong>Livro ▸ Fazer backup agora</strong> faz um a qualquer momento, e <strong>Livro ▸ Mostrar backups</strong> mostra a pasta.</li><li><strong>Windows e Linux:</strong> <strong>Backup automático uma vez por dia</strong> em Configurações ▸ Khayt Cloud, em <strong>Backups</strong>, ativado a menos que você o desative; os 30 mais recentes são mantidos. <strong>Mostrar pasta de backups</strong> os mostra.</li></ul>
         <h2 id="restore-mac-en">Restaurar um backup</h2>
+        <p><strong>Computador perdido ou com defeito:</strong> em uma oficina que sincroniza, você não precisa de um backup para isso. Entre no Khayt Cloud no computador novo com seu e-mail, sua senha e sua senha de sincronização, e baixe o livro da oficina. Tudo o que tinha sido sincronizado volta. Os passos estão em <a href="/pt-br/help/sync/">Sincronização entre computadores</a>.</p>
         <h3>No Mac</h3>
         <ol class="hc-steps">
           <li><span class="t">Escolha o backup</span><p>Escolha <strong>Livro ▸ Restaurar do backup…</strong> e escolha um dos backups mais recentes.</p></li>
@@ -108,7 +109,7 @@
         </ol>
         <p>O Windows e o Linux também têm <strong>Pontos de restauração…</strong>: uma cópia com nome que você mesmo faz antes de uma grande mudança, como uma importação, e restaura depois. Até 50 são mantidos.</p>
         <h2 id="restore-what-en">O que uma restauração faz</h2>
-        <ul class="hc-list"><li>O livro inteiro é substituído. Um arquivo que não é um livro do Khayt, ou que está danificado, é recusado, e o seu livro fica como estava.</li><li>Senhas e chaves que o backup não contém são tiradas do seu livro atual. As que não puderem ser ficam vazias, e o Windows e o Linux listam quais digitar de novo nas Configurações.</li><li>Enquanto o bloqueio da oficina está ativado, só o proprietário pode restaurar.</li></ul>
+        <ul class="hc-list"><li><strong>Em uma oficina que sincroniza, uma restauração não dura:</strong> na próxima sincronização, as alterações mais recentes e as exclusões voltam do Khayt Cloud. Isso vale para um backup, um ponto de restauração e um arquivo importado. Se você limpou ou redefiniu uma oficina assim, leia <a href="/pt-br/help/sync/">Sincronização entre computadores</a> antes de restaurar qualquer coisa.</li><li>O livro inteiro é substituído. Um arquivo que não é um livro do Khayt, ou que está danificado, é recusado, e o seu livro fica como estava.</li><li>Senhas e chaves que o backup não contém são tiradas do seu livro atual. As que não puderem ser ficam vazias, e o Windows e o Linux listam quais digitar de novo nas Configurações.</li><li>Enquanto o bloqueio da oficina está ativado, só o proprietário pode restaurar.</li></ul>
         <h2 id="offsite-en">Manter uma cópia fora do computador</h2>
         <p>O backup externo envia todas as noites uma cópia criptografada do livro para o Google Drive, uma pasta (como iCloud Drive, Dropbox ou OneDrive) ou um bucket de armazenamento. Ele só funciona com o Khayt aberto e o Khayt Cloud desbloqueado. No Windows e Linux, clique em <strong>Desbloquear</strong> em Configurações ▸ Khayt Cloud sempre que iniciar o Khayt; sem isso, nenhuma cópia é enviada. Ele mantém os últimos 30 dias e um por mês do ano anterior. Ele precisa de uma conta gratuita do Khayt Cloud: a cópia é criptografada com a sua chave do Khayt Cloud antes de sair do computador.</p>
         <ol class="hc-steps">
@@ -139,7 +140,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/pt-br/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque, totalmente offline.</p>
+        <p data-i18n="foot.desc">A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque. Funciona offline.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -188,7 +189,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

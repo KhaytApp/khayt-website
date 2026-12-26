@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -147,6 +147,16 @@
           <li>Bir işte farklı malzemelerden parçalar varsa Khayt, o iş için dilimlediği ayarsız modellerin hepsinde ilk parçanın malzemesini kullanır. Diğer malzemelerdeki parçaları kendi dilimleyicinizde dilimleyin.</li>
           <li>Khayt ayarsız bir modeli dilimlemeden önce işte malzemeyi belirleyin. Malzeme yoksa Khayt, filamentlerini bildiren bir yazıcıda PLA varsayar; diğer yazıcılarda dilimleyicinizde en son kullanılan filamenti kullanır ve adını söylemez. Model başka bir yazıcı için hazırlanmış bir projeyse ve işten farklı bir malzeme belirtiyorsa, filamentlerini bildirmeyen bir yazıcıda projenin malzemesi kullanılır ve Khayt bunu size söylemez.</li>
           <li>Dilimleyiciniz Bambu Studio ise veya müşteri teklifleri için seçtiğiniz makaraya uygun bir profil içermiyorsa teklif, modelin şeklinden yapılan tahmini kullanır ve Khayt bunu size söylemez.</li>
+          <li><strong>Çok renkli Bambu projelerinde temizleme kulesi yanlış çıkabilir.</strong> beta.25’ten beri: Khayt’taki dilimleyiciniz Bambu Studio ise, yazıcı Bambu Lab değilse ve projede bazı filament ayarları eksikse (eski Bambu Studio sürümlerinin dosyalarında olabilir), <strong>Dilimle ve yazdır</strong> çok renkli bir projeye yanlış boyutta bir temizleme kulesi verebilir. Böyle bir projeyi Bambu Studio’nun kendisinde, baskıyı yapacağınız yazıcı için dilimleyin. Temizleme kulesini orada kontrol edin, ardından dilimlenmiş dosyayı yazıcıya gönderin. Bu, sonraki sürümde düzeltilecek. Khayt o zaman böyle bir projeyi reddeder ve onu bir kez Bambu Studio’da açıp kaydetmenizi ister.</li>
+          <li><strong>1.000 mL olmayan bir şişeden reçine.</strong> Khayt, reçineyi her şişe 1.000 mL’ymiş gibi fiyatlandırır. 500 mL’lik bir şişede reçine, maliyetinin yarısıyla hesaplanır, bu yüzden fiyat fazla düşük çıkar; daha büyük bir şişede ise fazla yüksek. Reçine maliyetini elle hesaplayın ve fiyatı kendiniz belirleyin. Bu, sonraki sürümde düzeltilecek.</li>
+          <li><strong>Kısmen kullanılmış bir makaradan ek malzeme.</strong> Khayt, ek malzemeyi makaranın tam boyutuna göre değil, makarada kalana göre fiyatlandırır, bu yüzden maliyeti fazla yüksek çıkar. Bu, ek malzemesi başka bir uygulamada eklenen parçalar için geçerlidir. Bu maliyeti elle kontrol edin. Bu, sonraki sürümde düzeltilecek. Renk planlayıcısının kendi penceresi de kısmen kullanılmış bir makara için fazla yüksek bir maliyet gösterir. Bir plandan oluşturulan parçalar doğru fiyatlandırılır; yalnızca planlayıcıdaki rakamı fiyat olarak kullanmayın.</li>
+          <li><strong>Boyutu girilmemiş bir makaradan anında teklifler.</strong> Bir makaranın veya şişenin tam boyutu girilmemişse müşterinin talep sayfanızda gördüğü anlık fiyat ve yapay zekâyla hazırlanan bir teklif taslağı, kalan miktarı onun boyutu sayar. Fiyat bu durumda olması gerekenden çok daha yüksek çıkar; makara ne kadar boşsa fark o kadar büyür. Makarayı açın ve tam boyutunu girin. Bu, sonraki sürümde düzeltilecek.</li>
+          <li><strong>Silinen bir müşteri geri gelebilir.</strong> Bir müşterinin penceresi Mac’te açıkken o müşteri başka bir cihazda silinirse Kaydet, onu yeni müşteri olarak yeniden ekler. Müşteriyi başka bir yerde silmeden önce penceresini kapatın.</li>
+          <li><strong>İki cihazda değiştirilen parçalar.</strong> Bir işin parçaları aynı anda hem Mac’te hem de başka bir cihazda değiştirilirse diğer cihazda eklenen bir parça kaybolabilir. Bir işin parçalarını her seferinde yalnızca tek bir cihazda değiştirin. İkisi de sonraki betada düzeltilecek.</li>
+          <li><strong>Belgelerde uyarı işareti.</strong> Bir iş, Windows veya Linux için Khayt’ta azalan bir makarayla oluşturulduysa malzeme adıyla birlikte bir ⚠ kaydedilir. Mac de bunu faturalara, tekliflere, irsaliyelere ve etiketlere basar. Tutarlar doğrudur. Makaranın adını değiştirmek, işareti zaten taşıyan bir işi değiştirmez. Bunun üzerinde çalışıyoruz.</li>
+          <li><strong>Silinen bir işin sayfası yayında kalabilir.</strong> Bir işi Windows veya Linux için Khayt’ta silerseniz internetteki müşteri sayfası kaldırılmaz; Mac de kaldırmaz. Önce Mac’te işin ayrıntılarında <strong>Yayından kaldır</strong> düğmesine basın, sonra işi silin. İşi Mac’te silerseniz Khayt sayfayı kaldırır, ancak yalnızca Khayt Cloud’a bağlanabiliyorsa. İşi zaten sildiyseniz atölyenin sahibi sayfayı kaldırabilir: <a href="https://cloud.khaytapp.com/tr/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/tr/account</bdi></a> adresinde giriş yapıp <strong>Müşteri sayfaları</strong> bölümünü açın. Bunun üzerinde çalışıyoruz.</li>
+          <li><strong>Bir yedeği geri yükledikten sonra sonraki fatura numarasını kontrol edin.</strong> Geri yükleme; fatura, teklif ve iade dekontu sayaçlarını da yedekteki hâline döndürür. O yedekten sonra fatura kestiyseniz Khayt, bunlardan birinin numarasını uyarmadan yeniden verebilir. Yeni bir iş eklemeden önce <strong>Ayarlar ▸ Faturalar ve Ödemeler ▸ Fatura Numaralandırma</strong> bölümünü açın, <strong>Sonraki numara</strong> alanına son faturanızın numarasının bir fazlasını yazıp kaydedin. Teklif ve iade dekontu numaraları orada ayarlanamaz: yenilerini daha önce gönderdiklerinizle karşılaştırın. Bu, sonraki sürümde düzeltilecek.</li>
+          <li><strong>Atölyeniz Khayt Cloud kullanıyorsa bir yedeği yalnızca bir kez geri yükleyin.</strong> Aynı yedeği yeniden geri yüklemek, silinmiş bir işi ödemesiyle birlikte ikinci kez geri getirebilir. Bu, sonraki sürümde düzeltilecek.</li>
         </ul>
 
         <h2>Edinin</h2>
@@ -168,7 +178,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/tr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">3D baskı atölyeleri için hepsi bir arada üretim masası — teklif, kuyruk, faturalama ve envanter, tamamen çevrimdışı.</p>
+        <p data-i18n="foot.desc">3D baskı atölyeleri için hepsi bir arada üretim masası — teklif, kuyruk, faturalama ve envanter. Çevrimdışı çalışır.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -222,7 +232,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

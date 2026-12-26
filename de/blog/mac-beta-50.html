@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -147,6 +147,16 @@
           <li>Hat ein Auftrag Teile aus verschiedenen Materialien, verwendet Khayt für jedes Modell ohne Einstellungen, das es für diesen Auftrag slict, das Material des ersten Teils. Slicen Sie die Teile aus anderen Materialien in Ihrem Slicer.</li>
           <li>Legen Sie das Material im Auftrag fest, bevor Khayt ein Modell ohne Einstellungen slict. Fehlt es, nimmt Khayt bei einem Drucker, der seine Filamente meldet, PLA an; bei jedem anderen verwendet es das zuletzt in Ihrem Slicer benutzte Filament und nennt es nicht. Ist das Modell ein Projekt für einen anderen Drucker und nennt es ein anderes Material als der Auftrag, gilt bei einem Drucker, der seine Filamente nicht meldet, das Material des Projekts, und Khayt sagt es Ihnen nicht.</li>
           <li>Ist Ihr Slicer Bambu Studio oder hat er kein Profil für die Spule, die Sie für Kundenangebote gewählt haben, verwendet das Angebot die Schätzung aus der Form, und Khayt sagt es Ihnen nicht.</li>
+          <li><strong>Mehrfarbige Bambu-Projekte können einen falschen Reinigungsturm bekommen.</strong> Seit beta.25: Wenn Ihr Slicer in Khayt Bambu Studio ist und der Drucker nicht von Bambu Lab stammt, kann <strong>Slicen &amp; drucken</strong> einem mehrfarbigen Projekt einen Reinigungsturm in der falschen Größe geben, wenn dem Projekt einige Filamenteinstellungen fehlen, wie es bei Dateien aus älteren Versionen von Bambu Studio vorkommen kann. Slicen Sie ein solches Projekt in Bambu Studio selbst, und zwar für den Drucker, auf dem Sie drucken werden. Prüfen Sie dort den Reinigungsturm, und senden Sie dann die geslicte Datei an den Drucker. Das wird in der nächsten Version behoben. Khayt lehnt ein solches Projekt dann ab und bittet Sie, es einmal in Bambu Studio zu öffnen und zu speichern.</li>
+          <li><strong>Resin aus einer Flasche, die nicht 1.000 ml fasst.</strong> Khayt berechnet das Resin so, als fasste jede Flasche 1.000 ml. Aus einer 500-ml-Flasche wird das Resin nur zur Hälfte seiner Kosten berechnet, der Preis ist also zu niedrig; aus einer größeren Flasche ist er zu hoch. Rechnen Sie die Resinkosten von Hand aus und legen Sie den Preis selbst fest. Das wird in der nächsten Version behoben.</li>
+          <li><strong>Ein zusätzliches Material von einer angebrochenen Spule.</strong> Khayt berechnet ein zusätzliches Material nach dem Rest auf der Spule statt nach ihrer vollen Größe. Die Kosten sind deshalb zu hoch. Das betrifft Teile, die ihr zusätzliches Material in einer anderen App bekommen haben. Prüfen Sie diese Kosten von Hand. Das wird in der nächsten Version behoben. Auch das Fenster des Farbplaners zeigt für eine angebrochene Spule zu hohe Kosten. Teile, die aus einem Plan erstellt wurden, sind richtig berechnet; verwenden Sie nur die Zahl aus dem Planer nicht als Preis.</li>
+          <li><strong>Sofortangebote von einer Spule ohne Größe.</strong> Ist bei einer Spule oder Flasche keine volle Größe eingetragen, nehmen der Sofortpreis, den ein Kunde auf Ihrer Anfrageseite sieht, und ein mit KI entworfenes Angebot den Rest als ihre Größe. Der Preis ist dann viel zu hoch, und zwar umso mehr, je leerer die Spule ist. Öffnen Sie die Spule und tragen Sie ihre volle Größe ein. Das wird in der nächsten Version behoben.</li>
+          <li><strong>Ein gelöschter Kunde kann zurückkommen.</strong> Wird ein Kunde auf einem anderen Gerät gelöscht, während sein Fenster auf dem Mac offen ist, legt das Speichern ihn als neuen Kunden wieder an. Schließen Sie das Fenster des Kunden, bevor Sie ihn anderswo löschen.</li>
+          <li><strong>Teile, die auf zwei Geräten geändert werden.</strong> Werden die Teile eines Auftrags gleichzeitig auf dem Mac und auf einem anderen Gerät geändert, kann ein Teil verloren gehen, das auf dem anderen Gerät hinzugefügt wurde. Ändern Sie die Teile eines Auftrags immer nur auf einem Gerät. Beides wird in der nächsten Beta behoben.</li>
+          <li><strong>Ein Warnzeichen auf Dokumenten.</strong> Wurde ein Auftrag in Khayt für Windows oder Linux mit einer Spule angelegt, die zur Neige ging, wird ein ⚠ mit dem Materialnamen gespeichert. Auch der Mac druckt es dann auf Rechnungen, Angebote, Lieferscheine und Etiketten. Die Beträge stimmen. Die Spule umzubenennen ändert einen Auftrag nicht, der das Zeichen schon hat. Wir arbeiten daran.</li>
+          <li><strong>Die Seite eines gelöschten Auftrags kann online bleiben.</strong> Wenn Sie einen Auftrag in Khayt für Windows oder Linux löschen, wird seine Kundenseite im Internet nicht entfernt, und auch der Mac entfernt sie nicht. Drücken Sie zuerst auf dem Mac in den Details des Auftrags <strong>Veröffentlichung aufheben</strong> und löschen Sie dann den Auftrag. Löschen Sie den Auftrag auf dem Mac, entfernt Khayt die Seite, aber nur, wenn es Khayt Cloud erreicht. Haben Sie den Auftrag schon gelöscht, kann der Inhaber der Werkstatt die Seite vom Netz nehmen: unter <a href="https://cloud.khaytapp.com/de/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/de/account</bdi></a> anmelden und <strong>Kundenseiten</strong> öffnen. Wir arbeiten daran.</li>
+          <li><strong>Prüfen Sie nach dem Wiederherstellen einer Sicherung die nächste Rechnungsnummer.</strong> Das Wiederherstellen setzt auch die Zähler für Rechnungen, Angebote und Gutschriften auf den Stand der Sicherung zurück. Haben Sie nach dieser Sicherung Rechnungen ausgestellt, kann Khayt eine ihrer Nummern ohne Warnung noch einmal vergeben. Öffnen Sie, bevor Sie einen neuen Auftrag anlegen, <strong>Einstellungen ▸ Rechnungen &amp; Zahlungen ▸ Rechnungsnummerierung</strong>, setzen Sie <strong>Nächste Nummer</strong> um eins höher als die Nummer Ihrer letzten Rechnung und speichern Sie. Die Nummern von Angeboten und Gutschriften lassen sich dort nicht einstellen: Vergleichen Sie neue mit denen, die Sie schon verschickt haben. Das wird in der nächsten Version behoben.</li>
+          <li><strong>Wenn Ihre Werkstatt Khayt Cloud nutzt, stellen Sie eine Sicherung nur einmal wieder her.</strong> Wird dieselbe Sicherung noch einmal wiederhergestellt, kann ein gelöschter Auftrag ein zweites Mal zurückkommen, samt seiner Zahlung. Das wird in der nächsten Version behoben.</li>
         </ul>
 
         <h2>So bekommen Sie es</h2>
@@ -168,7 +178,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/de/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager, vollständig offline.</p>
+        <p data-i18n="foot.desc">Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager. Funktioniert offline.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -222,7 +232,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

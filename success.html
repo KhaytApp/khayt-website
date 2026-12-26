@@ -6,7 +6,7 @@
 <html lang="en" data-lang-auto data-langs>
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-54mb1TxzEvw2vF3IQJXWtdY30R2KdVUexzcEoSfde5I=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-e/gOo9Wl4dnqAV6Lx8ct9DOWoceKfYiPLt9DaHD0yYM=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -45,7 +45,7 @@
   data-page-title-tr="Ödeme tamamlandı — Khayt"
   data-page-desc-tr="Ödemeniz gerçekleşti. Size ödeme bağlantısını gönderen atölye, ödeme sağlayıcısının onayını görecek."
   data-page-title-zh="付款完成 — Khayt"
-  data-page-desc-zh="你的付款已完成。发送付款链接给你的工作室会看到支付服务商的确认。"></span>
+  data-page-desc-zh="你的付款已完成。发送付款链接给你的店铺会看到支付服务商的确认。"></span>
 
 <!-- Absolute paths, like 404.html: the payment provider may append its own
      path or query, and a relative href would follow it. -->
@@ -102,7 +102,7 @@ window.PAGE_STRINGS = {
     'ja': 'このページは、工房が注文の管理に使っているソフトウェアKhaytのものです。Khaytは支払いを受け取らず、預からず、見ることもありません。支払いそのものは、お客様、工房、決済事業者の間で行われます。',
     'pt-br': 'Esta página pertence ao Khayt, o software que a oficina usa para gerenciar os pedidos. O Khayt não recebe, não guarda e não vê pagamentos — o pagamento em si é entre você, a oficina e o provedor de pagamento.',
     'tr': 'Bu sayfa, atölyenin siparişlerini yönettiği yazılım olan Khayt’a aittir. Khayt ödemeleri almaz, tutmaz ve görmez — ödemenin kendisi sizinle atölye ve ödeme sağlayıcısı arasındadır.',
-    'zh': '本页面属于 Khayt，即工作室用来管理订单的软件。Khayt 不收取、不持有、也看不到付款——付款本身是你、工作室和支付服务商之间的事。'
+    'zh': '本页面属于 Khayt，即店铺用来管理订单的软件。Khayt 不收取、不持有、也看不到付款——付款本身是你、店铺和支付服务商之间的事。'
   },
   'pay.close': {
     'en': 'You can close this page.',
@@ -146,11 +146,11 @@ window.PAGE_STRINGS = {
     'ja': 'ありがとうございます。支払いリンクを送った工房には決済事業者からの確認が届き、ご注文について工房から連絡があります。',
     'pt-br': 'Obrigado. A oficina que enviou o link de pagamento verá a confirmação do provedor de pagamento e entrará em contato sobre seu pedido.',
     'tr': 'Teşekkürler. Size ödeme bağlantısını gönderen atölye, ödeme sağlayıcısının onayını görecek ve siparişiniz hakkında sizinle iletişime geçecek.',
-    'zh': '谢谢。发送付款链接给你的工作室会看到支付服务商的确认，并会就你的订单与你联系。'
+    'zh': '谢谢。发送付款链接给你的店铺会看到支付服务商的确认，并会就你的订单与你联系。'
   }
 };
 </script>
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

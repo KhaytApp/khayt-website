@@ -39,8 +39,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/khayt-favicon-16.png">
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page" dir="rtl">
 
@@ -83,7 +84,7 @@
     <h1 data-lang="ar">إنشاء طلب أو عرض سعر</h1>
     <p class="lede" data-lang="en" hidden>A job and a quote are made on the same sheet. Save it as a quote to send the customer a price first, or take the job straight into the queue.</p>
     <p class="lede" data-lang="ar">يُنشأ الطلب وعرض السعر في النافذة نفسها. احفظه كعرض سعر لترسل السعر إلى العميل أولاً، أو استلم الطلب مباشرة إلى الطابور.</p>
-    <div class="hc-applies"><span class="k" data-lang="en" hidden>Applies to</span><span class="k" data-lang="ar">ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>Mac</span><span data-lang="ar">ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>Windows and Linux</span><span data-lang="ar">ويندوز ولينكس</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>iPhone</span><span data-lang="ar">آيفون</span></span><span class="when" data-lang="en" hidden>· Updated 24 December 2026</span><span class="when" data-lang="ar">· آخر تحديث 24 ديسمبر 2026</span></div>
+    <div class="hc-applies"><span class="k" data-lang="en" hidden>Applies to</span><span class="k" data-lang="ar">ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>Mac</span><span data-lang="ar">ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>Windows and Linux</span><span data-lang="ar">ويندوز ولينكس</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>iPhone</span><span data-lang="ar">آيفون</span></span><span class="when" data-lang="en" hidden>· Updated 25 December 2026</span><span class="when" data-lang="ar">· آخر تحديث 25 ديسمبر 2026</span></div>
   </div>
 </section>
 
@@ -112,8 +113,8 @@
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/job-new-order-form.webp" alt="The new order form" width="1440" height="940" loading="lazy" decoding="async"><figcaption>A new job on Windows and Linux.</figcaption></figure>
         <h2 id="file-en">Price a print from a sliced file (Windows and Linux)</h2>
         <ol class="hc-steps">
-          <li><span class="t">Open the Calculator and add the file</span><p>Drop an STL, OBJ, 3MF or G-code file on the Calculator, or use <strong>Parse from file</strong>. A G-code or a sliced 3MF fills in the weight and the print time; for a project with several plates, pick the plate. An STL or OBJ is only an estimate.</p></li>
-          <li><span class="t">For exact figures, slice it</span><p><strong>Slice for exact quote</strong> slices an STL or OBJ for you. It needs your slicer set up in Settings. From Khayt 4.17.2 it can’t slice them with Bambu Studio or for a Bambu Lab printer: slice those in Bambu Studio. For other printers, read the <a href="/ar/blog/khayt-4-17-2.html">known issues</a> first.</p></li>
+          <li><span class="t">Open the Calculator and add the file</span><p>Drop an STL, OBJ, 3MF or G-code file on the Calculator, or use <strong>Parse from file</strong>. A G-code or a sliced 3MF fills in the weight and the print time; for a project with several plates, pick the plate. A file that was never sliced, such as an STL or OBJ, gives only an estimate. Up to Khayt 4.17.2 it can be far off: about half the real weight and time for small or thin parts, and too high for large ones. Slice the file before you quote. The estimate also leaves out the purge tower and colour changes, which can use more filament than a small part itself.</p></li>
+          <li><span class="t">For exact figures, slice it</span><p><strong>Slice for exact quote</strong> slices an STL or OBJ for you. It needs your slicer set up in Settings. From Khayt 4.17.2 it can’t slice them with Bambu Studio or for a Bambu Lab printer: slice those in Bambu Studio. For other printers, read the <a href="/ar/blog/khayt-4-17-2.html">known issues</a> first. Choose the printer and infill first and slice last: up to Khayt 4.17.2, changing them afterwards puts the rough estimate back.</p></li>
           <li><span class="t">Make the job or the quote</span><p>Add the part to the cart, then <strong>Create job &amp; add to Jobs</strong>, or <strong>Save as Quote</strong>.</p></li>
         </ol>
         <h2 id="iphone-en">On the iPhone</h2>
@@ -153,8 +154,8 @@
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/job-new-order-form-ar.webp" alt="نموذج الطلب الجديد" width="1440" height="940" loading="lazy" decoding="async"><figcaption>طلب جديد على ويندوز ولينكس.</figcaption></figure>
         <h2 id="file-ar">سعّر طباعة من ملف مقطَّع (ويندوز ولينكس)</h2>
         <ol class="hc-steps">
-          <li><span class="t">افتح الحاسبة وأضف الملف</span><p>أفلت ملف STL أو OBJ أو 3MF أو G-code على الحاسبة، أو استخدم <strong>«استخراج بيانات الملف»</strong>. وملف G-code أو 3MF المقطَّع يملأ الوزن ووقت الطباعة؛ ولمشروع فيه عدة ألواح، اختر اللوح. أمّا STL أو OBJ فتقدير فقط.</p></li>
-          <li><span class="t">للأرقام الدقيقة، قطّعه</span><p><strong>«قطّع لعرض سعر دقيق»</strong> يقطّع ملف STL أو OBJ لك. ويحتاج برنامج التقطيع مضبوطاً في الإعدادات. ومن خيط <span dir="ltr">4.17.2</span> لا يمكنه تقطيعها باستخدام Bambu Studio أو لطابعة Bambu Lab: قطّعها في Bambu Studio. وللطابعات الأخرى، اقرأ <a href="/ar/blog/khayt-4-17-2.html">المشكلات المعروفة</a> أولاً.</p></li>
+          <li><span class="t">افتح الحاسبة وأضف الملف</span><p>أفلت ملف STL أو OBJ أو 3MF أو G-code على الحاسبة، أو استخدم <strong>«استخراج بيانات الملف»</strong>. وملف G-code أو 3MF المقطَّع يملأ الوزن ووقت الطباعة؛ ولمشروع فيه عدة ألواح، اختر اللوح. أمّا الملف الذي لم يُقطَّع قط، مثل STL أو OBJ، فلا يعطي إلا تقديرًا. وحتى خيط <span dir="ltr">4.17.2</span> قد يبتعد هذا التقدير كثيرًا عن الصحيح: نحو نصف الوزن والوقت الحقيقيين للقطع الصغيرة أو الرقيقة، وأعلى مما ينبغي للكبيرة. قطّع الملف قبل أن تعطي سعرًا. ولا يشمل التقدير أيضًا برج التنظيف وتبديل الألوان، وقد يستهلكان من الخيوط أكثر من القطعة الصغيرة نفسها.</p></li>
+          <li><span class="t">للأرقام الدقيقة، قطّعه</span><p><strong>«قطّع لعرض سعر دقيق»</strong> يقطّع ملف STL أو OBJ لك. ويحتاج برنامج التقطيع مضبوطاً في الإعدادات. ومن خيط <span dir="ltr">4.17.2</span> لا يمكنه تقطيعها باستخدام Bambu Studio أو لطابعة Bambu Lab: قطّعها في Bambu Studio. وللطابعات الأخرى، اقرأ <a href="/ar/blog/khayt-4-17-2.html">المشكلات المعروفة</a> أولاً. اختر الطابعة ونسبة الملء أولاً وقطّع أخيراً: حتى خيط <span dir="ltr">4.17.2</span>، يعيد تغييرهما بعد ذلك التقدير التقريبي.</p></li>
           <li><span class="t">أنشئ الطلب أو عرض السعر</span><p>أضف القطعة إلى السلة، ثم <strong>«إنشاء طلب وإضافته إلى الطلبات»</strong>، أو <strong>«حفظ كعرض سعر»</strong>.</p></li>
         </ol>
         <h2 id="iphone-ar">على الآيفون</h2>
@@ -181,7 +182,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/ar/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
+        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون. يعمل دون اتصال.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -230,7 +231,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

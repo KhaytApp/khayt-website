@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../../styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="../../styles.css?v=8c5b2e76fa">
 </head>
 <body class="page" dir="ltr">
 
@@ -73,7 +73,7 @@
     <p class="lede">Khayt est une app gratuite pour les ateliers d’impression 3D. Elle mène une tâche du premier devis jusqu’au paiement encaissé, sur votre propre Mac et iPhone, ou sous Windows et Linux, sans compte et avec vos données sur votre ordinateur.</p>
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../fr/#download">Télécharger Khayt, gratuit</a> <a class="btn btn-ghost btn-lg" href="../../fr/help/sample/">Essayer l’atelier d’exemple</a></p>
     <div class="hc-applies"><span class="k">Fonctionne sur</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span></div>
-    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/demo-en-640w.webp 640w, ../../screenshots/mac/demo-en-1080w.webp 1080w, ../../screenshots/mac/demo-en-1600w.webp 1600w, ../../screenshots/mac/demo-en.webp 1920w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/demo-en.png" width="1920" height="1172" alt="L’atelier d’exemple de l’app Khayt pour Mac : Aujourd’hui, le tableau de production, une tâche, la bibliothèque de modèles et les rapports" fetchpriority="high"></picture></figure>
+    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/site/home-hero-en-640w.webp 640w, ../../screenshots/site/home-hero-en-1080w.webp 1080w, ../../screenshots/site/home-hero-en.webp 1280w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/site/home-hero-en.png" width="1280" height="677" alt="Khayt sur Mac : Aujourd’hui, dans l’atelier d’exemple" fetchpriority="high"></picture></figure>
   </div>
 </section>
 
@@ -81,7 +81,7 @@
   <div class="wrap">
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">Des devis qui deviennent des tâches</h2>
-        <p>Créez une tâche ou un devis avec ses pièces et son prix. Envoyez le devis à votre client en PDF ou par lien, et transformez-le en tâche quand il l’accepte. Quand une impression se termine, Khayt lit ce que l’imprimante a indiqué, pour que le devis suivant soit calculé à partir de l’usage réel.</p>
+        <p>Créez une tâche ou un devis avec ses pièces et son prix. Envoyez le devis à votre client en PDF ou par lien, et transformez-le en tâche quand il l’accepte. Les imprimantes sous Moonraker ou Duet indiquent les grammes utilisés, et Khayt les renseigne.</p>
         <p class="hc-more"><a href="../../fr/help/quote/">Envoyer un devis et le faire accepter <span aria-hidden="true">→</span></a></p>
         <h2 id="s2">Une file de production qui connaît vos imprimantes</h2>
         <p>Les tâches passent par des étapes, du devis à la remise. Khayt dialogue avec OctoPrint, Klipper (via Moonraker), Bambu Lab, PrusaLink, Duet, Repetier et Elegoo, et leur progression s’affiche dans la file.</p>
@@ -118,7 +118,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../fr/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire, entièrement hors ligne.</p>
+        <p>Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire. Fonctionne hors ligne.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
@@ -164,7 +164,7 @@
   </div>
 </footer>
 
-<script src="../../site.js?v=df29845db5"></script>
+<script src="../../site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

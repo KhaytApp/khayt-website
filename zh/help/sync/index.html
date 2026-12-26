@@ -8,13 +8,13 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>在电脑之间同步 — Khayt</title>
-<meta name="description" content="用 Khayt Cloud 让工作室账本在多台电脑间保持一致，先在你的电脑上加密：登录、同步哪些内容，以及要妥善保管什么。">
+<meta name="description" content="用 Khayt Cloud 让店铺账本在多台电脑间保持一致，先在你的电脑上加密：登录、同步哪些内容，以及要妥善保管什么。">
 <meta property="og:title" content="在电脑之间同步 — Khayt">
-<meta property="og:description" content="用 Khayt Cloud 让工作室账本在多台电脑间保持一致，先在你的电脑上加密：登录、同步哪些内容，以及要妥善保管什么。">
+<meta property="og:description" content="用 Khayt Cloud 让店铺账本在多台电脑间保持一致，先在你的电脑上加密：登录、同步哪些内容，以及要妥善保管什么。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个工作室”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
+<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个店铺”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
 <meta property="og:url" content="https://khaytapp.com/zh/help/sync/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -81,7 +81,7 @@
     
     <h1>电脑之间同步</h1>
     
-    <p class="lede">Khayt Cloud 会让你登录的每台电脑上的工作室账本保持一致。账本在离开你的电脑之前就已用只有你知道的密码短语加密。</p>
+    <p class="lede">Khayt Cloud 会让你登录的每台电脑上的店铺账本保持一致。账本在离开你的电脑之前就已用只有你知道的密码短语加密。</p>
     
     <div class="hc-applies"><span class="k">适用于</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows 和 Linux</span></span><span class="when">· 更新于 2026 年 12 月 25 日</span></div>
   </div>
@@ -91,15 +91,16 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#before-en">开始之前</a></li><li><a href="#passphrase-en">妥善保管你的同步密码短语</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#what-en">哪些内容会同步</a></li><li><a href="#when-en">何时同步</a></li><li><a href="#conflicts-en">当两台电脑更改了同一内容时</a></li><li><a href="#versions-en">早期版本和退出登录</a></li></ul></details>
+        <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#before-en">开始之前</a></li><li><a href="#passphrase-en">妥善保管你的同步密码短语</a></li><li><a href="#clear-en">开启同步的店铺中不要使用的两个按钮</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#what-en">哪些内容会同步</a></li><li><a href="#when-en">何时同步</a></li><li><a href="#conflicts-en">当两台电脑更改了同一内容时</a></li><li><a href="#versions-en">早期版本和退出登录</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">开始之前</h2><ul><li>一个 Khayt Cloud 账户。免费账户已包含同步；请参阅<a href="/zh/cloud/">价格</a>。账户需要在 Windows 或 Linux 应用中创建；Mac 应用登录已有的账户。</li></ul></div>
-        <div class="hc-callout" role="note"><h2 id="passphrase-en">妥善保管你的同步密码短语</h2><p>你的账本用同步密码短语加密，这个密码短语从不离开你的电脑。Khayt 看不到它，也无法重置它。如果忘了，打开 设置 ▸ <strong>Khayt Cloud</strong>（在 Mac 上是其中的登录窗口），点 <strong>忘记同步密码？使用恢复密钥</strong>：你注册时保存的恢复密钥会打开你的数据，然后你设置新的密码短语。Mac 可以使用这个密钥，但不会生成；用于员工 PIN 的恢复码也打不开同步。没有密码短语也没有恢复密钥时，Khayt Cloud 中的副本无法打开。你自己电脑上的账本不受影响。“忘记密码？”重置的是账户密码，而不是密码短语。</p></div>
+        <div class="hc-callout" role="note"><h2 id="passphrase-en">妥善保管你的同步密码短语</h2><p>你的账本用同步密码短语加密，这个密码短语从不离开你的电脑。Khayt 看不到它，也无法重置它。如果忘了，打开 设置 ▸ <strong>Khayt Cloud</strong>（在 Mac 上是其中的登录窗口），点 <strong>忘记同步密码？使用恢复密钥</strong>：你注册时保存的恢复密钥会打开你的数据，然后你设置新的密码短语。Mac 可以使用这个密钥，但不会生成；用于员工 PIN 的恢复码也打不开同步。没有密码短语也没有恢复密钥时，Khayt Cloud 中的副本无法打开。你自己电脑上的账本不受影响。“忘记密码？”重置的是账户密码，而不是密码短语。如果两者都丢失了，请看<a href="/zh/help/lost-sync-keys/">该怎么做</a>。</p></div>
+        <div class="hc-callout" role="note"><h2 id="clear-en">开启同步的店铺中不要使用的两个按钮</h2><p><strong>订单 ▸ 清除所有记录会删除所有设备上的订单。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：如果你的店铺开启了同步，这个按钮会删除每台设备上的所有订单，备份也无法把它们恢复到同步的店铺中。<strong>请不要在开启同步的店铺中使用它。</strong>下一个版本会在这类店铺中停用它。</p><p><strong>设置 ▸ 重置全部数据…也可能造成同样的结果。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：在开启同步的店铺中，删除也可能传到所有设备。<strong>在下一个版本之前，请不要在开启同步的店铺中使用它。</strong>如果只想重新设置一台电脑，请先等它同步完成，再使用设置中的<strong>完全清除…</strong>。它只删除那台电脑上的数据，包括其中的照片、发票和备份。</p><p><strong>如果你已经清除或重置了开启同步的店铺：</strong>如果有设备仍显示这些订单，请不要在上面打开 Khayt，或让它保持离线。请在其他所有电脑上退出 Khayt Cloud，并在恢复任何内容之前写信到 <a href="mailto:support@khaytapp.com">support@khaytapp.com</a> 联系我们。</p></div>
         <h2 id="windows-en">在 Windows 和 Linux 上</h2>
         <ol class="hc-steps">
           <li><span class="t">打开 Khayt Cloud</span><p>打开设置 ▸ <strong>Khayt Cloud</strong>。</p></li>
           <li><span class="t">创建账户或登录</span><p>输入你的电子邮件、一个账户密码和一个<strong>同步密码短语</strong>。在第一台电脑上点按<strong>创建账户</strong>；在其他电脑上，用相同的三项点按<strong>登录（已有账户）</strong>。</p></li>
-          <li><span class="t">把账本下载下来</span><p>在第二台电脑上，点按<strong>从云端恢复</strong>，把工作室的账本下载下来。</p></li>
-          <li><span class="t">每次都要解锁</span><p>Windows 和 Linux 从不保存密码短语。每次启动 Khayt 时，点按<strong>解锁</strong>并输入它。<strong>立即同步</strong>会拉取你其他电脑上的更改。</p></li>
+          <li><span class="t">把账本下载下来</span><p>在第二台电脑上，点按<strong>从云端恢复</strong>，把店铺的账本下载下来。</p></li>
+          <li><span class="t">每次都要解锁</span><p>Windows 和 Linux 从不保存密码短语。每次启动 Khayt 时，点按<strong>解锁</strong>并输入它。这也会取回你其他电脑上的更改。之后要取回，请关闭 Khayt 再重新打开（4.17.2 及之前的版本中，<strong>立即同步</strong>可能只会发送）。</p></li>
         </ol>
         <h2 id="mac-en">在 Mac 上</h2>
         <ol class="hc-steps">
@@ -109,16 +110,16 @@
         <h2 id="what-en">哪些内容会同步</h2>
         <ul class="hc-list"><li><strong>会同步：</strong>账本：作业、报价、发票、客户、库存等，在离开你的电脑之前就已加密。</li><li><strong>不会同步：</strong>每台电脑的设置，以及你的密钥和密码，它们会留在输入它们的那台电脑上。模型文件通过模型库的在线存储单独传输。</li></ul>
         <h2 id="when-en">何时同步</h2>
-        <p>更改会在你保存几秒后发送，如果连接中断会重试。在 Mac 上，从 beta.49 起，只要 Khayt 处于打开状态，且密码短语已输入或已保存，其他电脑的更改大约每五分钟会自动取到本机。要立即取回，请打开设置 ▸ Khayt Cloud，点按<strong>检查云端…</strong>，输入密码短语并点按<strong>检查</strong>，然后点按<strong>下载仅存在于云端的内容</strong>。在 Windows 和 Linux 上，使用“立即同步”。</p>
+        <p>更改会在你保存几秒后发送，如果连接中断会重试。在 Mac 上，从 beta.49 起，只要 Khayt 处于打开状态，且密码短语已输入或已保存，其他电脑的更改大约每五分钟会自动取到本机。要立即取回，请打开设置 ▸ Khayt Cloud，点按<strong>检查云端…</strong>，输入密码短语并点按<strong>检查</strong>，然后点按<strong>下载仅存在于云端的内容</strong>。在 Windows 和 Linux 上，请关闭 Khayt，重新打开并解锁（4.17.2 及之前的版本中，“立即同步”可能只会发送）。</p>
         <h2 id="conflicts-en">当两台电脑更改了同一内容时</h2>
         <p>Khayt 逐条记录做出判断：对同一作业或客户的更改，以较晚的为准。日志（例如废料和维护）只会追加，所以其中的内容不会丢失。删除优先于编辑。当你的更改被覆盖或搁置时，Khayt 会告诉你。在 Windows 和 Linux 上，从 Khayt 4.17.1 起，它还会将被覆盖的副本保留 60 天，并说明被覆盖的付款或退款的金额。重新录入之前，请先检查该作业。在 Mac 上，从 beta.49 起，它同样会保留被覆盖的副本，并将其中的任何付款或退款连同所属作业一起列出。</p>
         <h2 id="versions-en">早期版本和退出登录</h2>
-        <ul class="hc-list"><li>在 Windows 和 Linux 上，<strong>快照历史</strong>会列出保存在 Khayt Cloud 中的账本早期版本（最多 20 个）。恢复其中一个会替换这台电脑上的数据，并同步到其他电脑。它还会用该副本中的设置替换这台电脑的设置，<strong>从云端恢复</strong>也是如此。</li><li>退出登录（Windows 和 Linux 上为<strong>断开连接</strong>，Mac 上为<strong>退出云端登录…</strong>）会把账本留在电脑上，Khayt Cloud 中的副本也会保留。</li></ul>
+        <ul class="hc-list"><li>在 Windows 和 Linux 上，<strong>快照历史</strong>会列出保存在 Khayt Cloud 中的账本早期版本（最多 20 个）。恢复其中一个会替换这台电脑上的数据。<strong>在开启同步的店铺中，这不会持久：</strong>下一次同步时，较新的更改和删除会从 Khayt Cloud 再次同步回来。备份、还原点或导入的文件也是如此。它还会用该副本中的设置替换这台电脑的设置，<strong>从云端恢复</strong>也是如此。</li><li>退出登录（Windows 和 Linux 上为<strong>断开连接</strong>，Mac 上为<strong>退出云端登录…</strong>）会把账本留在电脑上，Khayt Cloud 中的副本也会保留。</li></ul>
         <div class="hc-foot"><p>这个页面有错误或遗漏吗？欢迎反馈至 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 或 <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>。</p><p><a href="/zh/help/">← 所有帮助主题</a></p></div>
       </div>
       <aside class="hc-side" aria-label="关于本页">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">本页内容</h2><ul><li><a href="#before-en">开始之前</a></li><li><a href="#passphrase-en">妥善保管你的同步密码短语</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#what-en">哪些内容会同步</a></li><li><a href="#when-en">何时同步</a></li><li><a href="#conflicts-en">当两台电脑更改了同一内容时</a></li><li><a href="#versions-en">早期版本和退出登录</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">本主题内容</h2><ul><li><a href="/zh/help/sync/" aria-current="page">在电脑之间同步</a></li><li><a href="/zh/help/team/">团队账户</a></li><li><a href="/zh/help/tracking/">给客户的订单跟踪链接</a></li><li><a href="/zh/help/vault/">Khayt Vault：保存和分享你的模型</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">本页内容</h2><ul><li><a href="#before-en">开始之前</a></li><li><a href="#passphrase-en">妥善保管你的同步密码短语</a></li><li><a href="#clear-en">开启同步的店铺中不要使用的两个按钮</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#what-en">哪些内容会同步</a></li><li><a href="#when-en">何时同步</a></li><li><a href="#conflicts-en">当两台电脑更改了同一内容时</a></li><li><a href="#versions-en">早期版本和退出登录</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">本主题内容</h2><ul><li><a href="/zh/help/sync/" aria-current="page">在电脑之间同步</a></li><li><a href="/zh/help/lost-sync-keys/">同步密码短语和恢复密钥都丢失了怎么办</a></li><li><a href="/zh/help/team/">团队账户</a></li><li><a href="/zh/help/tracking/">给客户的订单跟踪链接</a></li><li><a href="/zh/help/vault/">Khayt Vault：保存和分享你的模型</a></li></ul></nav>
         <div class="hc-stuck"><h2>仍然没有解决？</h2><p>可在 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 提问，或在 GitHub 上提交 issue。请说明你使用的应用和版本。</p></div>
       </aside>
     </div>
@@ -133,7 +134,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存，完全离线。</p>
+        <p data-i18n="foot.desc">面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -144,7 +145,7 @@
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室软件</a>
+          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
@@ -182,7 +183,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

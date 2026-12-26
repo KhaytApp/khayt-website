@@ -88,7 +88,6 @@ PAGES['blog/index.html'] = {
 // exposes it as pure functions; this renders the state the page loads in.
 PAGES['cloud/index.html'] = {
   planGrid: () => SERVICES.plans(DATA, 'en', SERVICES.INITIAL.cycle, SERVICES.INITIAL.cur),
-  svcGrid: () => SERVICES.services(DATA.cloud, 'en', {}),
   sendsBody: () => SERVICES.sends(DATA.cloud, 'en')
 };
 
