@@ -26,7 +26,7 @@
     },
     {
       what: { en: 'Only what you publish: the products, prices and promo codes you put on the page', ar: 'فقط ما تنشره: المنتجات والأسعار ورموز الخصم التي تضعها' },
-      to:   { en: 'Khayt Cloud, which hosts it readably, and anyone with the shop page link — it is a public page', ar: 'سحابة خيط التي تستضيفها بصيغة مقروءة، وأي شخص لديه رابط صفحة المنتجات — فهي صفحة عامة' }
+      to:   { en: 'Khayt Cloud, which hosts it readably, and anyone with the shop page link — it is a public page', ar: 'سحابة خيط التي تستضيفها بصيغة مقروءة، وأي شخص لديه رابط صفحة المتجر — فهي صفحة عامة' }
     },
     {
       what: { en: 'One order’s details and stage — received, printing, finishing, ready — with the customer’s email, the payment link and any messages', ar: 'تفاصيل طلب واحد ومرحلته — مُستلم، قيد الطباعة، التشطيب، جاهز — مع بريد العميل ورابط الدفع وأي رسائل' },
@@ -34,7 +34,7 @@
     },
     {
       what: { en: 'A star rating and a comment, written by the customer', ar: 'تقييم بالنجوم وتعليق، يكتبهما العميل' },
-      to:   { en: 'Back to you, and onto the product page as an average', ar: 'إليك، وإلى صفحة المنتجات كمتوسط' }
+      to:   { en: 'Back to you, and onto the storefront as an average', ar: 'إليك، وإلى واجهة المتجر كمتوسط' }
     },
     {
       what: { en: 'The order update, and the customer’s phone number', ar: 'تحديث الطلب، ورقم هاتف العميل' },
@@ -72,7 +72,7 @@
     'sv.c4.d': { en: 'An encrypted copy of your book leaves every night, to Google Drive, a folder or a storage bucket. Free with an account.', ar: 'نسخة مشفّرة من دفترك تغادر الحاسوب كل ليلة، إلى Google Drive أو مجلد أو حاوية تخزين. مجانية مع الحساب.' },
     'sv.c4.go': { en: 'Backups', ar: 'النسخ الاحتياطي' },
     'sv.c5.t': { en: 'Pages for your customers', ar: 'صفحات لعملائك' },
-    'sv.c5.d': { en: 'A public product page, a tracking link for each order, and reviews, so customers can see their order without calling you.', ar: 'صفحة منتجات عامة، ورابط تتبّع لكل طلب، وتقييمات، فيرى العميل طلبه دون أن يتصل بك.' },
+    'sv.c5.d': { en: 'A storefront, a tracking link for each order, and reviews, so customers can see their order without calling you.', ar: 'متجر، ورابط تتبّع لكل طلب، وتقييمات، فيرى العميل طلبه دون أن يتصل بك.' },
     'sv.c5.go': { en: 'Order tracking', ar: 'تتبّع الطلبات' },
     'sv.c6.t': { en: 'Your printers’ cameras, from anywhere', ar: 'كاميرات طابعاتك من أي مكان' },
     'sv.c6.d': { en: 'Watch a printer from your iPhone, through Khayt Cloud, while the shop’s computer is on. Khayt Cloud can’t see the picture.', ar: 'شاهد الطابعة من الآيفون عبر سحابة خيط، ما دام حاسوب الورشة يعمل. ولا تستطيع سحابة خيط رؤية الصورة.' },
