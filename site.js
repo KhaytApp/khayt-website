@@ -69,7 +69,7 @@
     'foot.inv':      { en: 'Filament inventory', ar: 'مخزون الخيط' },
     'foot.soft':     { en: '3D print shop software', ar: 'برنامج لورش الطباعة ثلاثية الأبعاد' },
     'foot.price':    { en: 'Pricing and quotes', ar: 'التسعير وعروض الأسعار' },
-    'foot.vat':      { en: 'VAT invoices', ar: 'الفواتير الضريبية' },
+    'foot.vat':      { en: 'Invoices and tax', ar: 'الفواتير والضريبة' },
     'foot.help':     { en: 'Help centre', ar: 'مركز المساعدة' },
     'foot.thanks':   { en: 'Beta thank-you', ar: 'شكرًا لمختبري خيط' },
     'foot.privacy':  { en: 'Privacy', ar: 'الخصوصية' },

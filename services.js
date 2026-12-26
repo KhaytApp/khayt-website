@@ -55,6 +55,7 @@
   ];
 
   window.PAGE_STRINGS = {
+    'sv.riyal': { en: 'Saudi riyal', ar: 'ريال سعودي' },
     'sv.free': { en: 'The app is free, and always will be. Nothing is charged today either: every Cloud plan is free while the Cloud is in beta.', ar: 'التطبيق مجاني، وسيبقى كذلك. ولا يُحصَّل شيء اليوم أيضاً: كل خطط السحابة مجانية ما دامت تجريبية.' },
     'sv.what.eyebrow': { en: 'What it does', ar: 'ما تقدّمه' },
     'sv.what.h2': { en: 'What you get when you switch it on', ar: 'ما تحصل عليه حين تشغّلها' },
@@ -157,12 +158,11 @@
      publishing it is that nobody meets it as a surprise later. */
   V.plans = function (D, L, cycle, cur) {
     var annual = cycle === 'annual';
-    // One way to write a riyal price in Arabic, the way the app and the
-    // invoice preview on the home page do: the figure, then «ر.س». English
-    // keeps "SAR 25".
+    // Riyals: the official symbol, left of the figure in every language
+    // (.riyal in styles.css).
     var money = function (n) {
       if (cur !== 'SAR') return esc('$' + n);
-      return L === 'ar' ? esc(n) + '<span class="cur">ر.س</span>' : esc('SAR ' + n);
+      return '<span class="money" dir="ltr"><span class="riyal" role="img" aria-label="' + esc(str('sv.riyal', L)) + '"></span>' + esc(n) + '</span>';
     };
     var html = '';
 

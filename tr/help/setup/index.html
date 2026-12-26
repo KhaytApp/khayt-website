@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
+<link rel="stylesheet" href="/styles.css?v=3158aafc2d">
 </head>
 <body class="page">
 
@@ -101,7 +101,7 @@
           <li><span class="t">Hazır</span><p>Özeti denetleyin, ardından <strong>Kaydet ve bitir</strong> (yeni bir Mac’te <strong>Defterimi başlat</strong>).</p></li>
         </ol>
         <p>Yeniden çalıştırmak için Defter menüsünden <strong>Dükkânınızı kurun…</strong>’u seçin. Mac kurulumu atölyenizin adını veya bir dil sormaz: bunları Ayarlar’da belirleyin (aşağıda).</p>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-setup-mac.webp" alt="“Dükkânınızı kurun”, 4 adımın 1.’si: Dükkânınız" width="556" height="395" loading="lazy" decoding="async"><figcaption>İlk adım para birimini, elektrik fiyatını ve KDV’yi sorar.</figcaption></figure>
+        <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-setup-mac-top.webp" alt="“Dükkânınızı kurun”, 4 adımın 1.’si: Dükkânınız" width="556" height="240" loading="lazy" decoding="async"><figcaption>İlk adımın üst kısmı: para birimi ve elektrik fiyatı.</figcaption></figure>
         <h2 id="windows-en">Windows ve Linux’ta</h2>
         <ol class="hc-steps">
           <li><span class="t">Dil ve görünüm</span><p>Dilinizi ve uygulamanın nasıl görüneceğini seçin.</p></li>
@@ -109,7 +109,7 @@
           <li><span class="t">Khayt’ı nasıl kullanıyorsunuz</span><p>Tek başına üretici, küçük atölye, baskı çiftliği, şirket veya B2B. Tek başına üretici veya küçük atölye Basit deneyimle başlar; diğerleri Profesyonel ile.</p></li>
           <li><span class="t">İşletme bilgileriniz</span><p>İşletme adı, para birimi ve ilk yazıcınız (isteğe bağlı). Ardından <strong>Khayt’ı kullanmaya başla →</strong>. Para biriminiz riyalse Suudi KDV’si için bir kutu da vardır: Suudi vergi faturalarını ve %15 KDV’yi açar.</p></li>
         </ol>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/setup-business-details.webp" alt="Kurulum sihirbazı: İşletme bilgileriniz" width="1440" height="940" loading="lazy" decoding="async"><figcaption>Riyal kullanıldığında Suudi KDV kutusu Suudi vergi faturalarını ve %15 KDV’yi açar.</figcaption></figure>
+        <figure class="cx-shot hc-shot"><img src="/screenshots/help/setup-business-details-top.webp" alt="Kurulum sihirbazı: İşletme bilgileriniz" width="560" height="424" loading="lazy" decoding="async"><figcaption>İşletme adı, para birimi ve ilk yazıcınız.</figcaption></figure>
         <h2 id="later-en">Daha sonra değiştirin</h2>
         <ul class="hc-list"><li><strong>Atölye adı:</strong> Ayarlar ▸ Mağaza ▸ Kimlik.</li><li><strong>Para birimi:</strong> Ayarlar ▸ Fiyatlandırma ve Vergi ▸ Bölge ve Para Birimi.</li><li><strong>KDV:</strong> bkz. <a href="/tr/help/vat/">KDV’yi açın</a>.</li><li><strong>Dil:</strong> Ayarlar ▸ Genel ▸ Varsayılan dil.</li><li><strong>Yazıcılar:</strong> bkz. <a href="/tr/help/printer/">Yazıcı bağlayın</a>.</li></ul>
         <div class="hc-foot"><p>Bu sayfada yanlış veya eksik bir şey mi var? <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>’ta ya da <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>’da bize bildirin.</p><p><a href="/tr/help/">← Tüm yardım konuları</a></p></div>
@@ -144,7 +144,7 @@
           <a href="/tr/filament-inventory/" data-i18n="foot.inv">Filament envanteri</a>
           <a href="/tr/3d-print-shop-software/" data-i18n="foot.soft">3D baskı atölyesi yazılımı</a>
           <a href="/tr/3d-print-pricing/" data-i18n="foot.price">Fiyatlandırma ve teklifler</a>
-          <a href="/tr/3d-print-vat-invoices/" data-i18n="foot.vat">KDV’li faturalar</a>
+          <a href="/tr/3d-print-vat-invoices/" data-i18n="foot.vat">Faturalar ve vergi</a>
           <a href="/tr/help/" data-i18n="foot.help">Yardım merkezi</a>
           <a href="/tr/beta-thanks/" data-i18n="foot.thanks">Beta teşekkürü</a>
           <a href="/tr/#download" data-i18n="nav.download">İndir</a>
@@ -180,7 +180,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=a6872876fe"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

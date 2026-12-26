@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
+<link rel="stylesheet" href="/styles.css?v=3158aafc2d">
 </head>
 <body class="page">
 
@@ -101,7 +101,7 @@
           <li><span class="t">就绪</span><p>检查摘要，然后点击<strong>保存并完成</strong>（在新的 Mac 上则点击<strong>开始我的账本</strong>）。</p></li>
         </ol>
         <p>要再次运行，请从“账本”菜单中选择<strong>设置你的店铺…</strong>。Mac 的设置流程不会询问你的店铺名称或语言：请在设置中设定（见下文）。</p>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-setup-mac.webp" alt="“设置你的店铺”，第 1 步（共 4 步）：你的店铺" width="556" height="395" loading="lazy" decoding="async"><figcaption>第一步会询问货币、电价和增值税。</figcaption></figure>
+        <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-setup-mac-top.webp" alt="“设置你的店铺”，第 1 步（共 4 步）：你的店铺" width="556" height="240" loading="lazy" decoding="async"><figcaption>第一步的上半部分：货币和电价。</figcaption></figure>
         <h2 id="windows-en">在 Windows 和 Linux 上</h2>
         <ol class="hc-steps">
           <li><span class="t">语言和外观</span><p>选择你的语言以及应用的外观。</p></li>
@@ -109,7 +109,7 @@
           <li><span class="t">你如何使用 Khayt</span><p>个人创客、小型工作室、打印农场、公司或 B2B。个人创客或小型工作室从简易版体验开始；其他则从专业版开始。</p></li>
           <li><span class="t">你的企业信息</span><p>企业名称、货币和你的第一台打印机（可选）。然后点击<strong>开始使用 Khayt →</strong>。如果你的货币是里亚尔，还会有一个沙特增值税复选框：勾选后会开启沙特税务发票和 15% 的增值税。</p></li>
         </ol>
-        <figure class="cx-shot hc-shot"><img src="/screenshots/help/setup-business-details.webp" alt="设置向导：你的企业信息" width="1440" height="940" loading="lazy" decoding="async"><figcaption>使用里亚尔时，沙特增值税复选框会开启沙特税务发票和 15% 的增值税。</figcaption></figure>
+        <figure class="cx-shot hc-shot"><img src="/screenshots/help/setup-business-details-top.webp" alt="设置向导：你的企业信息" width="560" height="424" loading="lazy" decoding="async"><figcaption>店铺名称、货币和你的第一台打印机。</figcaption></figure>
         <h2 id="later-en">以后再更改</h2>
         <ul class="hc-list"><li><strong>店铺名称：</strong>设置 ▸ 店铺 ▸ 标识。</li><li><strong>货币：</strong>设置 ▸ 定价与税务 ▸ 地区与货币。</li><li><strong>增值税：</strong>请参阅<a href="/zh/help/vat/">开启增值税</a>。</li><li><strong>语言：</strong>设置 ▸ 通用 ▸ 语言。</li><li><strong>打印机：</strong>请参阅<a href="/zh/help/printer/">连接打印机</a>。</li></ul>
         <div class="hc-foot"><p>这个页面有错误或遗漏吗？欢迎反馈至 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 或 <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>。</p><p><a href="/zh/help/">← 所有帮助主题</a></p></div>
@@ -144,7 +144,7 @@
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
           <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
-          <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
+          <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">发票与税</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
           <a href="/zh/beta-thanks/" data-i18n="foot.thanks">测试版致谢</a>
           <a href="/zh/#download" data-i18n="nav.download">下载</a>
@@ -180,7 +180,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=a6872876fe"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
