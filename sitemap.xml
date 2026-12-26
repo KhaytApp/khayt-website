@@ -541,7 +541,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -557,7 +557,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/orcaslicer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/help/claude-3d-builds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -573,7 +589,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/job/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/job/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/job/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -653,7 +669,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -909,7 +925,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/cost/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1133,7 +1149,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1149,7 +1165,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/orcaslicer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/claude-3d-builds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1165,7 +1197,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/job/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/job/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/job/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1245,7 +1277,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1501,7 +1533,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/cost/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2397,7 +2429,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/orcaslicer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/de/help/claude-3d-builds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2413,7 +2461,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/orcaslicer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/es/help/claude-3d-builds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2429,7 +2493,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/orcaslicer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/fr/help/claude-3d-builds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2445,7 +2525,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/orcaslicer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ja/help/claude-3d-builds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2461,7 +2557,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/orcaslicer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/pt-br/help/claude-3d-builds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2477,7 +2589,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/orcaslicer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/tr/help/claude-3d-builds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2493,7 +2621,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/orcaslicer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/orcaslicer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/zh/help/claude-3d-builds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/claude-3d-builds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/claude-3d-builds/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3405,7 +3549,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3421,7 +3565,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3437,7 +3581,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3453,7 +3597,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3469,7 +3613,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3485,7 +3629,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3501,7 +3645,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4301,7 +4445,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/cost/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4317,7 +4461,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/cost/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4333,7 +4477,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/cost/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4349,7 +4493,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/cost/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4365,7 +4509,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/cost/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4381,7 +4525,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/cost/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4397,7 +4541,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/cost/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/cost/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5309,7 +5453,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5325,7 +5469,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5341,7 +5485,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5357,7 +5501,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5373,7 +5517,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5389,7 +5533,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5405,7 +5549,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/printer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/printer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5869,7 +6013,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/job/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/job/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/job/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5885,7 +6029,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/job/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/job/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/job/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5901,7 +6045,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/job/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/job/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/job/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5917,7 +6061,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/job/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/job/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/job/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5933,7 +6077,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/job/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/job/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/job/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5949,7 +6093,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/job/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/job/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/job/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5965,7 +6109,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/job/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/job/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/job/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
