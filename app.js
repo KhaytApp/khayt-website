@@ -434,7 +434,7 @@
       var c = CHANGELOG[i];
       html += '<div class="cl-row">' +
         '<span class="cl-ver' + (c.beta ? ' beta' : '') + '">v' + c.v + '</span>' +
-        '<div class="cl-body"><div class="cd">' + (c.beta ? (t('cl.beta') + ' · ') : '') + c.d[lang] + '</div></div>' +
+        '<div class="cl-body"><div class="cd">' + (c.beta ? (t('cl.beta') + ' · ') : '') + (c.d[lang] || c.d.en) + '</div></div>' +
         '<span class="cl-date">' + c.date + '</span></div>';
     }
     list.innerHTML = html;
@@ -1007,6 +1007,10 @@
     box.classList.add('is-live');
   }
 
+  // Gliding to a section is for clicks on this page, not for arriving on it (styles.css).
+  window.addEventListener('load', function () {
+    setTimeout(function () { document.documentElement.classList.add('ready'); }, 300);
+  });
   document.addEventListener('DOMContentLoaded', function () {
     // An explicit ?lang= in the link beats whatever this browser last chose:
     // someone following an Arabic link wants the Arabic page, even if they

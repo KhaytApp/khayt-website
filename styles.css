@@ -207,7 +207,11 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+html { scroll-padding-top: 86px; }
+/* Only once the page has loaded (app.js, site.js): a link from another page,
+   such as /#download, lands on its section at once instead of showing the top
+   and gliding down the whole page. */
+html.ready { scroll-behavior: smooth; }
 body {
   font-family: var(--font-body);
   background: var(--paper); color: var(--ink);

@@ -288,6 +288,10 @@
     try { localStorage.setItem(KEY, l); } catch (err) {}
   });
 
+  // Gliding to a section is for clicks on this page, not for arriving on it (styles.css).
+  window.addEventListener('load', function () {
+    setTimeout(function () { document.documentElement.classList.add('ready'); }, 300);
+  });
   document.addEventListener('DOMContentLoaded', function () {
     // A page built in one language per URL (scripts/make-landing.js: the
     // landing pages, in all nine) is already in its language, with its own
