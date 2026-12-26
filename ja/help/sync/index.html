@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -91,15 +91,16 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#before-en">始める前に</a></li><li><a href="#passphrase-en">同期パスフレーズを大切に保管する</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#what-en">同期されるもの</a></li><li><a href="#when-en">同期のタイミング</a></li><li><a href="#conflicts-en">2台のコンピューターが同じものを変更したとき</a></li><li><a href="#versions-en">以前のバージョンとサインアウト</a></li></ul></details>
+        <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#before-en">始める前に</a></li><li><a href="#passphrase-en">同期パスフレーズを大切に保管する</a></li><li><a href="#clear-en">同期している工房で使わない2つのボタン</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#what-en">同期されるもの</a></li><li><a href="#when-en">同期のタイミング</a></li><li><a href="#conflicts-en">2台のコンピューターが同じものを変更したとき</a></li><li><a href="#versions-en">以前のバージョンとサインアウト</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">始める前に</h2><ul><li>Khayt Cloudのアカウント。同期は無料アカウントに含まれます。<a href="/ja/cloud/">料金</a>をご覧ください。アカウントはWindowsまたはLinuxのアプリで作成します。Macアプリは既存のアカウントにサインインします。</li></ul></div>
-        <div class="hc-callout" role="note"><h2 id="passphrase-en">同期パスフレーズを大切に保管する</h2><p>帳簿は同期パスフレーズで暗号化され、このパスフレーズがコンピューターから外に出ることはありません。Khaytはそれを見ることも、リセットすることもできません。忘れた場合は、設定 ▸ <strong>Khayt Cloud</strong>（Macではそのサインインウインドウ）を開き、<strong>同期パスフレーズを忘れた場合は、復元キーを使用</strong> を押します。登録時に保存したリカバリーキーでデータが開き、新しいパスフレーズを選べます。Macではこのキーを使えますが作成はされず、スタッフのPIN用のリカバリーコードでは同期は開けません。パスフレーズもリカバリーキーもなければ、Khayt Cloud上のコピーは開けません。自分のコンピューター上の帳簿には影響しません。「パスワードをお忘れですか？」でリセットされるのはアカウントのパスワードで、パスフレーズではありません。</p></div>
+        <div class="hc-callout" role="note"><h2 id="passphrase-en">同期パスフレーズを大切に保管する</h2><p>帳簿は同期パスフレーズで暗号化され、このパスフレーズがコンピューターから外に出ることはありません。Khaytはそれを見ることも、リセットすることもできません。忘れた場合は、設定 ▸ <strong>Khayt Cloud</strong>（Macではそのサインインウインドウ）を開き、<strong>同期パスフレーズを忘れた場合は、復元キーを使用</strong> を押します。登録時に保存したリカバリーキーでデータが開き、新しいパスフレーズを選べます。Macではこのキーを使えますが作成はせず、スタッフのPIN用のリカバリーコードでは同期は開けません。パスフレーズもリカバリーキーもなければ、Khayt Cloud上のコピーは開けません。自分のコンピューター上の帳簿には影響しません。「パスワードをお忘れですか？」でリセットされるのはアカウントのパスワードで、パスフレーズではありません。両方なくした場合は、<a href="/ja/help/lost-sync-keys/">その後の手順</a>をご覧ください。</p></div>
+        <div class="hc-callout" role="note"><h2 id="clear-en">同期している工房で使わない2つのボタン</h2><p><strong>ジョブ ▸ 全記録を削除は、すべてのデバイスのジョブを削除します。</strong>WindowsとLinux、4.17.2までのすべてのバージョン：工房が同期している場合、このボタンはすべてのデバイスのすべてのジョブを削除し、バックアップを使っても同期中の工房には戻せません。<strong>同期している工房では使わないでください。</strong>次のバージョンでは、同期している工房でこのボタンが無効になります。</p><p><strong>設定 ▸ 全データをリセット…でも同じことが起こる場合があります。</strong>WindowsとLinux、4.17.2までのすべてのバージョン：同期している工房では、この削除もすべてのデバイスに及ぶことがあります。<strong>次のバージョンまで、同期している工房では使わないでください。</strong>1台のコンピューターだけを最初から設定し直すには、同期が終わるのを待ってから、設定の<strong>完全消去…</strong>を使ってください。削除されるのはそのコンピューターのデータだけで、写真、請求書、バックアップも含まれます。</p><p><strong>同期している工房ですでに削除またはリセットしてしまった場合：</strong>ジョブがまだ表示されているデバイスがあれば、そのデバイスではKhaytを開かないか、オフラインのままにしてください。ほかのすべてのコンピューターでKhayt Cloudからサインアウトし、何かを復元する前に<a href="mailto:support@khaytapp.com">support@khaytapp.com</a>までご連絡ください。</p></div>
         <h2 id="windows-en">WindowsとLinuxの場合</h2>
         <ol class="hc-steps">
           <li><span class="t">Khayt Cloudを開く</span><p>設定 ▸ <strong>Khayt Cloud</strong>を開きます。</p></li>
           <li><span class="t">アカウントを作成する、またはログインする</span><p>メールアドレス、アカウントのパスワード、<strong>同期パスフレーズ</strong>を入力します。最初のコンピューターでは<strong>アカウントを作成</strong>を押します。ほかのコンピューターでは、同じ3つを入力して<strong>ログイン（既存アカウント）</strong>を押します。</p></li>
           <li><span class="t">帳簿をダウンロードする</span><p>2台目のコンピューターで<strong>クラウドから復元</strong>を押すと、工房の帳簿がダウンロードされます。</p></li>
-          <li><span class="t">毎回ロックを解除する</span><p>WindowsとLinuxはパスフレーズを保存しません。Khaytを起動するたびに<strong>ロック解除</strong>を押して入力してください。<strong>今すぐ同期</strong>を押すと、ほかのコンピューターでの変更が取り込まれます。</p></li>
+          <li><span class="t">毎回ロックを解除する</span><p>WindowsとLinuxはパスフレーズを保存しません。Khaytを起動するたびに<strong>ロック解除</strong>を押して入力してください。このとき、ほかのコンピューターでの変更も取り込まれます。あとから取り込むには、Khaytを閉じてもう一度開いてください（4.17.2までは、<strong>今すぐ同期</strong>を押しても送信しか行われないことがあります）。</p></li>
         </ol>
         <h2 id="mac-en">Macの場合</h2>
         <ol class="hc-steps">
@@ -109,17 +110,17 @@
         <h2 id="what-en">同期されるもの</h2>
         <ul class="hc-list"><li><strong>同期されるもの：</strong>帳簿。ジョブ、見積、請求書、顧客、在庫など。コンピューターから送られる前に暗号化されます。</li><li><strong>同期されないもの：</strong>各コンピューターの設定と、キーやパスワード。これらは入力したコンピューターに残ります。モデルファイルは別に、ライブラリのオンラインストレージを通じて移動します。</li></ul>
         <h2 id="when-en">同期のタイミング</h2>
-        <p>変更は保存の数秒後に送られ、接続が切れた場合は再試行されます。Macではbeta.49以降、Khaytが開いていて、パスフレーズを入力済みか保存済みであれば、ほかのコンピューターの変更が約5分ごとに自動で取り込まれます。すぐに取り込むには、設定 ▸ Khayt Cloudを開いて<strong>クラウドを確認…</strong>を押し、パスフレーズを入力して<strong>確認</strong>を押してから、<strong>クラウドにだけあるものを取り込む</strong>を押します。WindowsとLinuxでは「今すぐ同期」を使います。</p>
+        <p>変更は保存の数秒後に送られ、接続が切れた場合は再試行されます。Macではbeta.49以降、Khaytが開いていて、パスフレーズを入力済みか保存済みであれば、ほかのコンピューターの変更が約5分ごとに自動で取り込まれます。すぐに取り込むには、設定 ▸ Khayt Cloudを開いて<strong>クラウドを確認…</strong>を押し、パスフレーズを入力して<strong>確認</strong>を押してから、<strong>クラウドにだけあるものを取り込む</strong>を押します。WindowsとLinuxでは、Khaytを閉じてもう一度開き、ロックを解除します（4.17.2までは、「今すぐ同期」を押しても送信しか行われないことがあります）。</p>
         <h2 id="conflicts-en">2台のコンピューターが同じものを変更したとき</h2>
-        <p>Khaytは記録ごとに判断します。ジョブや顧客への変更は、後のものが優先されます。廃棄やメンテナンスなどのログは追加されるだけなので、何も失われません。削除は編集より優先されます。あなたの変更が上書きされたり脇に置かれたりしたときは、Khaytが知らせます。Windows と Linux では、Khayt 4.17.1 以降、置き換えられたコピーを 60 日間保管し、置き換えられた入金や返金の金額も示します。もう一度入力する前に、ジョブを確認してください。Mac でも beta.49 以降、置き換えられたコピーを保管し、その中の入金や返金をジョブとともに示します。</p>
+        <p>Khaytは記録ごとに判断します。ジョブや顧客への変更は、後のものが優先されます。廃棄やメンテナンスなどのログは追加されるだけなので、何も失われません。削除は編集より優先されます。あなたの変更が上書きされたり別に保管されたりしたときは、Khaytが知らせます。Windows と Linux では、Khayt 4.17.1 以降、置き換えられたコピーを 60 日間保管し、置き換えられた入金や返金の金額も示します。入金や返金を入力し直す前に、ジョブを確認してください。Mac でも beta.49 以降、置き換えられたコピーを保管し、その中の入金や返金をジョブとともに示します。</p>
         <h2 id="versions-en">以前のバージョンとサインアウト</h2>
-        <ul class="hc-list"><li>WindowsとLinuxでは、<strong>スナップショット履歴</strong>に、Khayt Cloudに保管されている以前のバージョンの帳簿（最大20件）が一覧表示されます。そのひとつを復元すると、このコンピューターのデータが置き換えられ、ほかのコンピューターにも同期されます。このコンピューターの設定も、そのコピーの設定に置き換わります。<strong>クラウドから復元</strong>でも同じです。</li><li>サインアウトしても（WindowsとLinuxでは<strong>切断</strong>、Macでは<strong>クラウドからサインアウト…</strong>）、帳簿はコンピューターに残り、Khayt Cloud上のコピーも保持されます。</li></ul>
+        <ul class="hc-list"><li>WindowsとLinuxでは、<strong>スナップショット履歴</strong>に、Khayt Cloudに保管されている以前のバージョンの帳簿（最大20件）が一覧表示されます。そのひとつを復元すると、このコンピューターのデータが置き換えられます。<strong>同期している工房では、その状態は続きません。</strong>次の同期で、より新しい変更と削除がKhayt Cloudから戻ってきます。バックアップ、復元ポイント、読み込んだファイルでも同じです。このコンピューターの設定も、そのコピーの設定に置き換わります。<strong>クラウドから復元</strong>でも同じです。</li><li>サインアウトしても（WindowsとLinuxでは<strong>切断</strong>、Macでは<strong>クラウドからサインアウト…</strong>）、帳簿はコンピューターに残り、Khayt Cloud上のコピーも保持されます。</li></ul>
         <div class="hc-foot"><p>このページに誤りや不足がありますか？<a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>または<a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>でお知らせください。</p><p><a href="/ja/help/">← すべてのヘルプトピック</a></p></div>
       </div>
       <aside class="hc-side" aria-label="このページについて">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">このページの内容</h2><ul><li><a href="#before-en">始める前に</a></li><li><a href="#passphrase-en">同期パスフレーズを大切に保管する</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#what-en">同期されるもの</a></li><li><a href="#when-en">同期のタイミング</a></li><li><a href="#conflicts-en">2台のコンピューターが同じものを変更したとき</a></li><li><a href="#versions-en">以前のバージョンとサインアウト</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">このトピックの記事</h2><ul><li><a href="/ja/help/sync/" aria-current="page">コンピューター間で同期する</a></li><li><a href="/ja/help/team/">チームアカウント</a></li><li><a href="/ja/help/tracking/">顧客向けの注文追跡リンク</a></li><li><a href="/ja/help/vault/">Khayt Vault：モデルを保管・共有する</a></li></ul></nav>
-        <div class="hc-stuck"><h2>まだ解決しませんか？</h2><p><a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>で質問するか、GitHubでissueを作成してください。使っているアプリとバージョンもお書きください。</p></div>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">このページの内容</h2><ul><li><a href="#before-en">始める前に</a></li><li><a href="#passphrase-en">同期パスフレーズを大切に保管する</a></li><li><a href="#clear-en">同期している工房で使わない2つのボタン</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#what-en">同期されるもの</a></li><li><a href="#when-en">同期のタイミング</a></li><li><a href="#conflicts-en">2台のコンピューターが同じものを変更したとき</a></li><li><a href="#versions-en">以前のバージョンとサインアウト</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">このトピックの記事</h2><ul><li><a href="/ja/help/sync/" aria-current="page">コンピューター間で同期する</a></li><li><a href="/ja/help/lost-sync-keys/">同期パスフレーズとリカバリーキーを両方なくした場合</a></li><li><a href="/ja/help/team/">チームアカウント</a></li><li><a href="/ja/help/tracking/">顧客向けの注文追跡リンク</a></li><li><a href="/ja/help/vault/">Khayt Vault：モデルを保管・共有する</a></li></ul></nav>
+        <div class="hc-stuck"><h2>まだお困りですか？</h2><p><a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>で質問するか、GitHubでissueを作成してください。使っているアプリとバージョンもお書きください。</p></div>
       </aside>
     </div>
   
@@ -133,7 +134,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/ja/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">3Dプリント工房のためのオールインワンの生産デスク。見積、キュー、請求、在庫を、すべてオフラインで。</p>
+        <p data-i18n="foot.desc">3Dプリント工房のためのオールインワンの生産デスク。見積、キュー、請求、在庫をひとつに。オフラインで使えます。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -182,7 +183,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个工作室”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
+<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个店铺”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
 <meta property="og:url" content="https://khaytapp.com/zh/privacy/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -80,7 +80,7 @@
     <span class="eyebrow">Khayt</span>
     <h1>隐私政策</h1>
     
-    <p class="lede">最后更新：2026 年 12 月 24 日</p>
+    <p class="lede">最后更新：2026 年 12 月 25 日</p>
     <p class="lede governs-note" role="note">本页为方便阅读而提供的译文。如与英文版本有任何不一致，以英文版本为准。 <a href="/privacy/" hreflang="en">阅读英文版本</a></p>
     
    </div>
@@ -161,6 +161,7 @@
       <p><strong>分享链接。</strong>分享链接的形式为 <code>https://cloud.khaytapp.com/s/&hellip;#&hellip;</code>。<code>#</code> 之后的部分是密钥，浏览器绝不会将其发送到服务器，因此 Khayt Cloud 无法打开链接所共享的内容。如果您添加密码，该密码会在您的设备上混入该密钥，也绝不会被发送。链接的密钥保存在创建该链接的电脑上（在 Mac 的钥匙串中；在 Windows 和 Linux 上，保存在用系统密钥存储加密封存的文件中），而不在您的同步数据中，因此只有该电脑才能再次复制该链接；您店铺的其他设备可以看到该链接、延长其有效期、更改其锁定的对象以及撤销它。对于每个链接，云端会记录其被打开的时间、文件被下载的时间以及下载被拒绝的时间，连同文件、访客所在的国家/地区以及其使用的是手机、平板电脑还是电脑。它为每个链接保存最近 500 条此类记录，您店铺的每位成员都可以看到。共享页面会为浏览器标签页生成一个随机数，并在下载文件时发送；云端会将其与链接一起保存，以便统计设备数量限制。它与访客的身份没有关联。</p>
       <p><strong>锁定到电子邮件地址的链接。</strong>如果您将链接锁定到特定电子邮件地址，Khayt Cloud 会以可读形式存储这些地址，因为它要通过我们的电子邮件服务商向每个地址发送代码。代码仅以加扰（哈希）形式存储，只能使用一次，并在 10 分钟后或五次错误尝试后过期。一旦有人证明了其地址，该地址就会记录在该链接的下载记录中，其浏览器会获得一个有效期为 24 小时、仅该链接的页面能接收的 Cookie；云端仅存储其加扰副本。您店铺的每位成员都可以看到链接所锁定的地址。</p>
       <p><strong>有关链接的举报。</strong>任何持有链接的人都可以向 Khayt 举报该链接。举报包含原因、举报人选择提供的任何详情和联系电子邮件地址，以及其所在的国家/地区，但不包含其 IP 地址。Khayt 会审核举报（举报也可能通过电子邮件送达），举报会随您的店铺一起被删除。Khayt 无法打开被举报的文件；它能做的是停用该链接，或停用一个店铺的所有链接（见<a href="/zh/terms/">条款</a>）。</p>
+      <p id="store-reports-en"><strong>有关商店页面的举报。</strong>如果您举报某个商店页面，我们会保存该页面、您选择的原因和您填写的内容，以便我们核查。我们不会询问您是谁，也无法回复您。该店铺看不到您的举报。我们会在举报结案一年后将其删除，最迟在您提交举报两年后删除。如果店铺被删除，其已结案的举报会随之删除。未结案的举报会保留到结案为止，之后适用相同的期限。</p>
       <p><strong>出售的文件。</strong>您选择出售的文件以 Khayt Cloud <em>能够</em>读取的方式存储，因为在夜间付款的买家必须在您的 Mac 休眠时获得文件。在您发布文件供出售之前，Mac 会准确列出 Khayt Cloud 将能够读取哪些文件和版本，并请您确认。您已发布的版本在其被存储期间，且仍在出售或可通过买家的链接访问时，始终可被 Khayt Cloud 读取。删除该文件会同时终止这两种情况。停止出售仅保护之后的版本，已付款的买家仍保留其访问权限，除非您将其撤销。您的其他保管库文件仍保持端到端加密。</p>
       <p id="vault-sales-en"><strong>销售和买家。</strong>买家在您自己的结账页面（Stripe、Lemon Squeezy 或 Gumroad）付款，该服务商的服务器会将此次销售告知 Khayt Cloud。对于每笔销售，Khayt Cloud 会保存服务商、其订单号和付款编号、产品、买家的电子邮件地址（以可读形式存储）、该销售是否已付款、已退款或已撤销、上述各项发生的时间，以及您添加的任何备注。服务商消息的其余部分既不存储也不记录，关于您店铺没有的产品的通知会被忽略，仅被计数。您店铺的成员可以看到其买家及其电子邮件地址。这些记录会保存到您的店铺被删除为止，对于这些记录，我们作为您的处理者行事，如<a href="#customers-en">第 10 节</a>所述。</p>
       <p>每位买家都会获得一个锁定到其电子邮件地址的保管库分享链接，通过我们的电子邮件服务商以电子邮件发送给他们。为了让买家能在“My files”页面上再次找到其文件，Khayt Cloud 会将每个买家链接的密钥用只有服务器持有的密钥加密封存，并在该链接被撤销时或在该链接过期后一小时内将其删除。由于持有该密钥，Khayt Cloud 自己可以打开买家链接；这些链接仅能访问其本已可以读取的已发布版本。买家链接与任何锁定到电子邮件的链接一样会记录打开和下载情况，因此您店铺的成员可以看到哪位买家在何时、从哪个国家/地区以及使用何种设备下载了什么。服务商报告的全额退款会自动终止该买家的链接，您败诉的 Stripe 争议也是如此；部分退款或未结争议不影响链接的使用。要登录“My files”，买家需输入发送到其地址的 8 位字符代码。该代码仅以哈希值形式存储，只能使用一次，并在 10 分钟后或 5 次尝试后过期，且一小时内向同一地址发送的代码不超过 5 个。登录会设置一个有效期为 30 天的 Cookie，它只能由 Khayt Cloud 自己的页面通过安全连接读取，且仅以哈希值形式存储；注销会将其删除。如果买家链接所指向的文件因您的店铺转为较小的套餐而将被删除，Khayt 会在删除前 30 天通过我们的电子邮件服务商向该买家发送一次电子邮件，其中包含您店铺的名称、日期以及“My files”的链接，如<a href="/zh/terms/#smaller-plan-en">条款（“转为较小的套餐”）</a>所述。它会记录该电子邮件的发送时间，并在保管库重新符合限额后或您的店铺被删除时清除该记录。</p>
@@ -273,7 +274,7 @@
         <li><strong>收集时的同意</strong>——由您自己的局域网服务器提供的接单表单要求客户在提交之前同意一份通俗易懂的告知，并记录该同意，连同时间戳和同意语句。Khayt Cloud 上的在线订单表单和报价表单会显示告知，但不记录同意。</li>
         <li><strong>访问和可携带性</strong>——“导出该客户的数据”会生成一个机器可读的文件，包含客户的联系方式、沟通记录、订单（摘要字段）、接单提交、礼品卡和积分历史。</li>
         <li><strong>更正</strong>——每个客户字段都可以编辑。</li>
-        <li><strong>删除</strong>——删除客户时会提供一个选择：取消关联，保留您可能需要保存的订单记录；或完全删除，这还会从这些订单中移除姓名，并清除接单提交和沟通记录。即便如此，带有发票或付款的订单仍会保留客户的姓名，因为税务发票必须按开具时的原样保存。仍有余额的礼品卡也是如此，因为该余额是店铺仍欠客户的钱；已用完的礼品卡会去除姓名，其积分会与其取消关联。完全删除还会将该客户的订单追踪页面从 Khayt Cloud 撤下，包括已开票和已付款订单的页面；如果当时无法连接 Khayt Cloud，应用会持续尝试，直到成功为止。</li>
+        <li><strong>删除</strong>——删除客户时会提供一个选择：取消关联，保留您可能需要保存的订单记录；或完全删除，这还会从这些订单中移除姓名，并清除接单提交和沟通记录。即便如此，带有发票或付款的订单仍会保留客户的姓名，因为税务发票必须按开具时的原样保存。仍有余额的礼品卡也是如此，因为该余额是店铺仍欠客户的钱；已用完的礼品卡会去除姓名，其积分会与其取消关联。完全删除还会将该客户的订单追踪页面从 Khayt Cloud 撤下，包括已开票和已付款订单的页面；如果当时无法连接 Khayt Cloud，应用会持续尝试，直到成功为止。目前有两点限制：订单的编辑历史仍可能显示该客户的姓名；如果另一台设备在同步之前编辑了其中某个订单，姓名可能会重新出现在该订单上。我们正在改进这两点。</li>
         <li><strong>存储限制</strong>——在 Windows 和 Linux 上，一个可选的保留期设置会对旧的接单提交中的联系方式进行匿名化处理，同时保留业务记录。</li>
       </ul>
       <p>这些是工程工具，而非法律建议。您保存记录的时长以及所依据的合法基础，由您作为控制者决定——请寻求合格的专业意见。</p>
@@ -313,7 +314,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存，完全离线。</p>
+        <p data-i18n="foot.desc">面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -324,7 +325,7 @@
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室软件</a>
+          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
@@ -362,7 +363,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -147,6 +147,16 @@
           <li>Se um trabalho tiver peças de materiais diferentes, o Khayt usa o material da primeira peça em todos os modelos sem configurações que ele fatia para esse trabalho. Fatie as peças de outros materiais no seu fatiador.</li>
           <li>Defina o material no trabalho antes que o Khayt fatie um modelo sem configurações. Se não houver nenhum, o Khayt supõe PLA em uma impressora que informa seus filamentos; em qualquer outra, usa o último filamento usado no seu fatiador e não diz qual é. Se o modelo for um projeto para outra impressora e indicar um material diferente do trabalho, uma impressora que não informa seus filamentos recebe o material do projeto, e o Khayt não avisa.</li>
           <li>Se o seu fatiador for o Bambu Studio, ou não tiver um perfil para o carretel escolhido para os orçamentos de clientes, o orçamento usa a estimativa pela forma, e o Khayt não avisa.</li>
+          <li><strong>Projetos Bambu de várias cores podem sair com a torre de purga errada.</strong> Desde a beta.25: se o seu fatiador no Khayt é o Bambu Studio e a impressora não é da Bambu Lab, <strong>Fatiar e imprimir</strong> pode dar a um projeto de várias cores uma torre de purga do tamanho errado quando faltam ao projeto algumas configurações de filamento, como pode ocorrer com arquivos de versões mais antigas do Bambu Studio. Fatie um projeto assim no próprio Bambu Studio, para a impressora em que você vai imprimir. Confira lá a torre de purga e depois envie o arquivo fatiado para a impressora. Isso será corrigido na próxima versão. O Khayt vai então recusar um projeto assim e pedir que você o abra e salve uma vez no Bambu Studio.</li>
+          <li><strong>Resina de um frasco que não é de 1.000 mL.</strong> O Khayt calcula a resina como se todo frasco tivesse 1.000 mL. Com um frasco de 500 mL, a resina é cobrada pela metade do custo, então o preço fica baixo demais; com um frasco maior, alto demais. Calcule o custo da resina à mão e defina você mesmo o preço. Isso será corrigido na próxima versão.</li>
+          <li><strong>Um material adicional de um carretel já usado em parte.</strong> O Khayt calcula um material adicional pelo que resta no carretel, não pelo tamanho completo dele, então o custo fica alto demais. Isso vale para peças que receberam um material adicional em outro app. Confira esse custo à mão. Isso será corrigido na próxima versão. A própria janela do planejador de cores também mostra um custo alto demais para um carretel já usado em parte. As peças criadas a partir de um plano são calculadas corretamente; só não use o valor do planejador como preço.</li>
+          <li><strong>Orçamentos instantâneos com um carretel sem tamanho.</strong> Se um carretel ou frasco não tiver o tamanho completo preenchido, o preço instantâneo que o cliente vê na sua página de solicitações, e um orçamento redigido com IA, usam o que resta nele como tamanho. O preço fica então muito mais alto do que deveria, e mais ainda quanto mais vazio estiver o carretel. Abra o carretel e preencha o tamanho completo. Isso será corrigido na próxima versão.</li>
+          <li><strong>Um cliente excluído pode voltar.</strong> Se um cliente for excluído em outro dispositivo enquanto a janela dele está aberta no Mac, salvar o adiciona de novo como cliente novo. Feche a janela do cliente antes de excluí-lo em outro lugar.</li>
+          <li><strong>Peças alteradas em dois dispositivos.</strong> Se as peças de um trabalho forem alteradas no Mac e em outro dispositivo ao mesmo tempo, uma peça adicionada no outro dispositivo pode sumir. Altere as peças de um trabalho em um dispositivo por vez. Os dois serão corrigidos na próxima beta.</li>
+          <li><strong>Um sinal de aviso nos documentos.</strong> Se um trabalho foi criado no Khayt para Windows ou Linux com um carretel que estava acabando, um ⚠ é salvo junto com o nome do material. O Mac então também o imprime em faturas, orçamentos, romaneios e etiquetas. Os valores estão certos. Mudar o nome do carretel não muda um trabalho que já tem o sinal. Estamos trabalhando nisso.</li>
+          <li><strong>A página de um trabalho excluído pode continuar no ar.</strong> Se você exclui um trabalho no Khayt para Windows ou Linux, a página do cliente na internet não é retirada, e o Mac também não a retira. Clique primeiro em <strong>Despublicar</strong> nos detalhes do trabalho no Mac e depois exclua o trabalho. Se você exclui o trabalho no Mac, o Khayt retira a página, mas só se conseguir se conectar ao Khayt Cloud. Se você já excluiu o trabalho, o proprietário da oficina pode retirar a página: entre em <a href="https://cloud.khaytapp.com/pt-br/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/pt-br/account</bdi></a> e abra <strong>Páginas de clientes</strong>. Estamos trabalhando nisso.</li>
+          <li><strong>Depois de restaurar um backup, confira o próximo número de fatura.</strong> A restauração também volta os contadores de faturas, orçamentos e notas de crédito para os do backup. Se você emitiu faturas depois desse backup, o Khayt pode dar de novo um dos números delas, sem avisar. Antes de adicionar um novo trabalho, abra <strong>Ajustes ▸ Faturas e pagamentos ▸ Numeração das notas</strong>, coloque em <strong>Próximo número</strong> um a mais que o número da sua última fatura e salve. Os números de orçamentos e notas de crédito não podem ser definidos ali: compare os novos com os que você já enviou. Isso será corrigido na próxima versão.</li>
+          <li><strong>Se a sua oficina usa o Khayt Cloud, restaure um backup só uma vez.</strong> Restaurar o mesmo backup de novo pode trazer de volta um trabalho excluído uma segunda vez, com o pagamento dele. Isso será corrigido na próxima versão.</li>
         </ul>
 
         <h2>Baixe</h2>
@@ -168,7 +178,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/pt-br/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque, totalmente offline.</p>
+        <p data-i18n="foot.desc">A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque. Funciona offline.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -222,7 +232,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

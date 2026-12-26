@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个工作室”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
+<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个店铺”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
 <meta property="og:url" content="https://khaytapp.com/zh/help/order-flow/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -111,7 +111,7 @@
         <h2 id="ship-en">发货</h2>
         <p>选择<strong>发货</strong>（在已完成的作业上），然后选择承运商、服务和跟踪号码。“已发货”和“已送达”是已完成作业上的日期。在 Mac 上，你也可以把已完成的作业拖到“已发货”列；在 Windows 和 Linux 上不能拖到这两列。如果承运商发送更新，“运输中”会把作业标记为已发货，“已送达”会把它标记为已送达。</p>
         <div class="hc-callout" role="note"><h2 id="printer-en">发送到打印机不会推进作业</h2><p><strong>发送到打印机…</strong>（Mac）和<strong>切片并打印</strong>（Windows 和 Linux）会记录由哪台机器打印该作业，但不会移动它。打印完成也不会移动它：请使用“开始打印”和“标记为已打印”。</p></div>
-        <div class="hc-foot"><p>这个页面有错误或遗漏？欢迎反馈至 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 或 <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>。</p><p><a href="/zh/help/">← 所有帮助主题</a></p></div>
+        <div class="hc-foot"><p>这个页面有错误或遗漏吗？欢迎反馈至 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 或 <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>。</p><p><a href="/zh/help/">← 所有帮助主题</a></p></div>
       </div>
       <aside class="hc-side" aria-label="关于本页">
         <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">本页内容</h2><ul><li><a href="#before-en">开始之前</a></li><li><a href="#stages-en">各个阶段，以及每个阶段的下一步</a></li><li><a href="#move-en">推进作业</a></li><li><a href="#complete-en">作业完成时</a></li><li><a href="#ship-en">发货</a></li><li><a href="#printer-en">发送到打印机不会推进作业</a></li></ul></nav>
@@ -130,7 +130,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存，完全离线。</p>
+        <p data-i18n="foot.desc">面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -141,7 +141,7 @@
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室软件</a>
+          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
@@ -179,7 +179,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

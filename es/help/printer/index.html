@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -115,7 +115,7 @@
         <p>Se guardan cifrados en tu libro, y se ocultan antes de que el libro vaya a un teléfono o a cualquier otro sitio. Khayt envía el código de acceso de una impresora solo a la dirección con la que se guardó.</p>
         <h2 id="problems-en">Si no se conecta</h2>
         <ul class="hc-list"><li><strong>Nada respondió</strong> (o la búsqueda no encuentra nada): comprueba que la impresora está encendida y en esta red. En un Mac, comprueba que Khayt puede usar la red local: Ajustes del Sistema ▸ Privacidad y seguridad ▸ Red local.</li><li><strong>No es una dirección de esta red:</strong> Khayt solo se comunica con impresoras en direcciones privadas, las que da tu router (como 192.168.…).</li><li><strong>Bambu Lab rechazó el código de acceso:</strong> escribe el código que aparece en la propia pantalla de la impresora, en la zona del Modo solo LAN.</li><li><strong>Bambu Lab se conecta y luego no dice nada:</strong> el Modo desarrollador está desactivado. El Modo solo LAN por sí solo no abre la conexión; los dos están en el mismo menú de la impresora.</li></ul>
-        <div class="hc-foot"><p>¿Algo está mal o falta en esta página? Cuéntanoslo en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o en <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/es/help/">← Todos los temas de ayuda</a></p></div>
+        <div class="hc-foot"><p>¿Hay algo mal o falta algo en esta página? Cuéntanoslo en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o en <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/es/help/">← Todos los temas de ayuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Acerca de esta página">
         <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">En esta página</h2><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#mac-en">En el Mac</a></li><li><a href="#bambu-mac-en">Una impresora Bambu Lab encontrada en el Mac necesita un paso más</a></li><li><a href="#windows-en">En Windows y Linux</a></li><li><a href="#kinds-en">Qué necesita cada tipo de impresora</a></li><li><a href="#keys-en">Dónde se guardan la clave y el código de acceso</a></li><li><a href="#problems-en">Si no se conecta</a></li></ul></nav>
@@ -134,7 +134,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario, totalmente sin conexión.</p>
+        <p data-i18n="foot.desc">El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario. Funciona sin conexión.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -183,7 +183,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

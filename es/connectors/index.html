@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -114,7 +114,7 @@
     <ol class="cx-grid cx-3 cx-steps">
       <li class="cx-card"><h3>En Khayt</h3><p>Abre <strong>Apps conectadas</strong> en la barra lateral (en el Mac, en el grupo Taller). Activa <strong>Aceptar archivos de laminadores</strong> y haz clic en <strong>Emparejar un laminador</strong>. Khayt queda a la escucha durante dos minutos.</p></li>
       <li class="cx-card"><h3>En OrcaSlicer</h3><p>Abre la pestaña Khayt en Orca, escribe la dirección que muestra Khayt y haz clic en Pair.</p></li>
-      <li class="cx-card"><h3>Comprueba el número</h3><p>Las dos pantallas muestran el mismo número de 6 dígitos. Si coinciden, aprueba en Khayt. Si no, deniega.</p></li>
+      <li class="cx-card"><h3>Comprueba el número</h3><p>Las dos pantallas muestran el mismo número de 6 dígitos. Si coinciden, aprueba en Khayt. Si no, rechaza.</p></li>
     </ol>
     </div>
 
@@ -129,7 +129,7 @@
         <figcaption>Apps conectadas, con Aceptar archivos de laminadores activado y un laminador emparejado.</figcaption>
       </figure>
       <figure class="cx-card cx-shot">
-        <picture><source type="image/webp" srcset="/screenshots/connectors/approve-en-640w.webp 640w, /screenshots/connectors/approve-en.webp 1040w" sizes="(max-width: 680px) 90vw, 560px"><img src="/screenshots/connectors/approve-en.png" width="1040" height="445" alt="Khayt pide aprobar un laminador: un número de 6 dígitos, «¿El laminador muestra este número? Si no, deniega.», y los botones Denegar y Los números coinciden — aprobar" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/webp" srcset="/screenshots/connectors/approve-en-640w.webp 640w, /screenshots/connectors/approve-en.webp 1040w" sizes="(max-width: 680px) 90vw, 560px"><img src="/screenshots/connectors/approve-en.png" width="1040" height="445" alt="Khayt pide aprobar un laminador: un número de 6 dígitos, «¿El laminador muestra este número? Si no, rechaza.», y los botones Denegar y Los números coinciden — aprobar" loading="lazy" decoding="async"></picture>
         <figcaption>Emparejamiento: el mismo número de 6 dígitos en las dos pantallas y, después, aprobar.</figcaption>
       </figure>
       <figure class="cx-card cx-shot">
@@ -150,7 +150,7 @@
             <li>Descarga el archivo del plugin (.whl) de abajo.</li>
             <li>En OrcaSlicer, abre <strong>Archivo ▸ Plugins</strong>, instálalo con <strong>Instalar plugin local</strong> y actívalo con <strong>Activar</strong>. Orca pregunta una vez si el plugin puede crear hilos (tareas en segundo plano): elige <strong>Sí</strong>. El plugin envía archivos y se comunica con Khayt en segundo plano, así que si eliges No, se queda desactivado, y Orca vuelve a preguntar la próxima vez que lo actives.</li>
             <li>Activa el envío: en <strong>Preparar</strong>, abre los ajustes del proceso, activa <strong>Avanzado</strong> y, en <strong>Otros</strong>, junto a <strong>Plugin de la canalización de laminado</strong>, pulsa <strong>Añadir plugin</strong> y elige <strong>Khayt: send to inbox</strong>. Hasta que lo hagas, no se envía nada. Exporta el G-code y la pestaña de Khayt muestra el precio del taller.</li>
-            <li>Emparéjalo con Khayt: los tres pasos de arriba, empezando por el interruptor Aceptar archivos de laminadores. En el primer Pair, Orca pide una vez permiso para acceder por red a la dirección de tu ordenador con Khayt. Elige <strong>Allow</strong>, no Full access: el plugin solo necesita esa dirección.</li>
+            <li>Emparéjalo con Khayt: los tres pasos de arriba, empezando por el interruptor Aceptar archivos de laminadores. En el primer emparejamiento, Orca pide una vez permiso para acceder por red a la dirección de tu ordenador con Khayt. Elige <strong>Allow</strong>, no Full access: el plugin solo necesita esa dirección.</li>
         </ol>
         <p class="cx-p">La pestaña Khayt está en inglés o en árabe, según el idioma de tu ordenador. La propia lista de idiomas de OrcaSlicer no tiene árabe, así que la pestaña no la sigue.</p>
         <!-- DOWNLOAD:en:START -->
@@ -186,7 +186,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario, totalmente sin conexión.</p>
+        <p data-i18n="foot.desc">El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario. Funciona sin conexión.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -235,7 +235,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

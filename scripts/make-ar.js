@@ -210,9 +210,10 @@ function build(code) {
   html = one(html, /  "description": "[^"]*",\n  "license"/g, () => '  "description": ' + JSON.stringify(tr('meta.ld')).replace(/[\u0080-￿]/g, c => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0')) + ',\n  "license"', 'ld description');
   if (isAr) {
     // Fonts: the Arabic page's first paint is Arabic text, so preload that face
-    // (the body weight: the largest first paint is the hero paragraph) instead of the Latin one.
+    // (the body weight: the largest first paint is the hero paragraph) instead of the Latin one,
+    // and the bold one, so the heading doesn't re-wrap when it arrives.
     html = one(html, /<link rel="preload" href="\/?fonts\/archivo-latin.woff2" as="font" type="font\/woff2" crossorigin>/g,
-      () => '<link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>', 'font preload');
+      () => [400, 700].map(w => `<link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-${w}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n'), 'font preload');
   }
   const ogLocale = loc.hreflang === 'pt-BR' ? 'pt_BR' : loc.hreflang === 'zh-Hans' ? 'zh_CN' : loc.hreflang;
   html = one(html, /<meta property="og:locale" content="en">\n<meta property="og:locale:alternate" content="ar">/g,

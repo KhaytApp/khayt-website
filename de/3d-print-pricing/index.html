@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../../styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="../../styles.css?v=8c5b2e76fa">
 </head>
 <body class="page" dir="ltr">
 
@@ -81,15 +81,15 @@
   <div class="wrap">
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">Was in die Kosten eines Drucks einfließt</h2>
-        <p>Unter Windows und Linux ziehen Sie eine STL-, 3MF- oder g-code-Datei hinein: Khayt schätzt sie oder slict sie für ein genaues Angebot mit Ihrem eigenen Slicer, etwa OrcaSlicer, Snapmaker Orca oder PrusaSlicer. Auf dem Mac wählen Sie ein Modell aus Ihrer Bibliothek: Khayt nutzt seine Slicer-Werte oder schätzt nach seiner Form.</p>
-        <ul class="hc-list"><li>Filament: die Gramm, die das Teil verbraucht, zum Preis der Spule.</li><li>Verschleiß: Druckstunden × Verschleißsatz des Druckers pro Stunde.</li><li>Strom: Druckstunden × Leistung des Druckers × Ihr Preis pro kWh.</li><li>Arbeit: Vorbereitung einmal pro Position, dazu Nachbearbeitung pro Stück, × Ihr Stundensatz.</li><li>Extras: weitere Materialien, Verpackung und Verbrauchsmaterial.</li><li>Fehldrucke: Die Summe wird um Ihren Fehlerpuffer erhöht.</li></ul>
+        <p>Unter Windows und Linux ziehen Sie eine STL-, 3MF- oder G-Code-Datei hinein: Khayt schätzt sie oder slict sie für ein genaues Angebot mit Ihrem eigenen Slicer, etwa OrcaSlicer, Snapmaker Orca oder PrusaSlicer. Auf dem Mac wählen Sie ein Modell aus Ihrer Bibliothek: Khayt nutzt seine Slicer-Werte oder schätzt nach seiner Form.</p>
+        <ul class="hc-list"><li>Filament: die Filamentmenge in Gramm, die das Teil verbraucht, zum Preis der Spule.</li><li>Verschleiß: Druckstunden × Verschleißsatz des Druckers pro Stunde.</li><li>Strom: Druckstunden × Leistung des Druckers × Ihr Preis pro kWh.</li><li>Arbeit: Vorbereitung einmal pro Position, dazu Nachbearbeitung pro Stück, × Ihr Stundensatz.</li><li>Extras: weitere Materialien, Verpackung und Verbrauchsmaterial.</li><li>Fehldrucke: Die Summe wird um Ihren Fehlerpuffer erhöht.</li></ul>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-cost-where.webp" alt="Die Kostensätze des Rechners, mit einem Druckerpreset" width="1024" height="674" loading="lazy" decoding="async"></figure>
         <h2 id="s2">Ihre eigenen Sätze</h2>
         <p>Ihren Strompreis legen Sie unter Einstellungen ▸ Preise &amp; Steuern fest. Leistung und Verschleiß eines Druckers kommen aus seinem Maschinenblatt, Arbeit, Vorbereitung, Nachbearbeitung und Fehldrucke aus dem Rechner; speichern Sie sie als Druckerpreset, um sie wiederzuverwenden. Ein an einem Teil eingegebener Wert hat Vorrang vor der Maschine, die Maschine vor einem Preset und ein Preset vor den Standardwerten.</p>
-        <ul class="hc-list"><li>Bis Sie eigene festlegen, sind die Standardwerte einfache Zahlen in der Währung Ihrer Werkstatt, nicht umgerechnet. Legen Sie also eigene fest.</li><li>Um Miete und andere monatliche Kosten auf Ihre Drucke zu verteilen, schalten Sie „Meine Fixkosten pro Druckstunde in Angebote einrechnen“ ein. Es ist aus, solange Sie es nicht einschalten, und fügt dem Angebot eine Zeile hinzu statt den Kosten des Teils.</li></ul>
+        <ul class="hc-list"><li>Bis Sie eigene festlegen, sind die Standardwerte einfache Zahlen in der Währung Ihrer Werkstatt, nicht umgerechnet. Legen Sie also eigene fest.</li><li>Um Miete und andere monatliche Kosten auf Ihre Drucke zu verteilen, schalten Sie „Meine Fixkosten pro Druckstunde in Angebote einrechnen“ ein. Es ist aus, bis Sie es einschalten, und fügt dem Angebot eine Zeile hinzu statt den Kosten des Teils.</li></ul>
         <p class="hc-more"><a href="../../de/help/cost/">Wie die Druckernutzung zu Ihren Kosten wird <span aria-hidden="true">→</span></a></p>
         <h2 id="s3">Nach dem Druck</h2>
-        <p>Drucker mit Moonraker oder Duet melden die verbrauchten Gramm, und Khayt trägt sie ein. Die tatsächliche Zeit und die tatsächlichen Gramm ändern, wie viel Filament von den Spulen abgebucht wird, und die Stunden der Maschine und damit den Verschleißsatz in späteren Angeboten. Die Kosten des Auftrags selbst bleiben, wie sie geschätzt wurden.</p>
+        <p>Drucker mit Moonraker oder Duet melden die verbrauchten Gramm, und Khayt trägt sie ein. Die tatsächliche Zeit und die tatsächlich verbrauchten Gramm ändern, wie viel Filament von den Spulen abgebucht wird, und die Stunden der Maschine und damit den Verschleißsatz in späteren Angeboten. Die Kosten des Auftrags selbst bleiben, wie sie geschätzt wurden.</p>
         <h2 id="s4">Das Angebot senden und bestätigen lassen</h2>
         <p>Senden Sie dem Kunden Ihren Preis als PDF oder Link. Bestätigt er, wird das Angebot zu einem Auftrag mit Rechnungsnummer in der Warteschlange.</p>
         <ul class="hc-list"><li>Als PDF, verschickt, wie Sie möchten.</li><li>Als Link in Ihrem WLAN, ohne Khayt Cloud.</li><li>Als Link, der überall funktioniert, mit Khayt Cloud. Sie können eine Anzahlung verlangen und einen Zahlungslink hinzufügen.</li><li>Ein Angebot gilt 7 Tage, sofern Sie in den Einstellungen keine andere Gültigkeit festlegen.</li><li>Ein Angebotsformular für Ihre eigene Website kalkuliert die Datei eines Kunden und sendet Ihnen die Anfrage, die Khayt automatisch in ein Angebot umwandeln kann, wenn Sie das einschalten.</li></ul>
@@ -105,7 +105,7 @@
 <section class="section" style="background:var(--paper-2);border-block:1px solid var(--line);text-align:center">
   <div class="wrap">
     <h2 class="h2">Kalkulieren Sie Ihren nächsten Druck in Khayt</h2>
-    <p class="lede" style="margin-inline:auto">Kostenlos für Mac, Windows und Linux. Die iPhone-App ist als Beta auf TestFlight.</p>
+    <p class="lede" style="margin-inline:auto">Kostenlos für Mac, Windows und Linux. Die iPhone-App ist als Beta auf TestFlight verfügbar.</p>
     <p><a class="btn btn-accent btn-lg" href="../../de/#download">Khayt kostenlos laden</a></p>
   </div>
 </section>
@@ -117,7 +117,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../de/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager, vollständig offline.</p>
+        <p>Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager. Funktioniert offline.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
@@ -163,7 +163,7 @@
   </div>
 </footer>
 
-<script src="../../site.js?v=df29845db5"></script>
+<script src="../../site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

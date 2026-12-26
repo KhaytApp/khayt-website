@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个工作室”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
+<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个店铺”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
 <meta property="og:url" content="https://khaytapp.com/zh/blog/khayt-4-17-2.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="zh_CN">
@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -123,16 +123,39 @@
 
         <h2>4.17.2 的变化</h2>
         <ul>
-          <li><strong>在下一个版本之前，Khayt 自身为 Bambu Lab 打印机切片的功能已关闭，无论使用哪种切片软件。</strong>这适用于没有自带设置的文件（例如 STL），包括<strong>切片并打印</strong>和报价。如果你的切片软件是 Bambu Studio，则对任何打印机都适用。Khayt 会请你在 Bambu Studio 中切片。你可以从那里发送，或保存切片后的文件，再从 Khayt 发送。你在 Bambu Studio 中保存的项目仍照常切片。</li>
+          <li><strong>Khayt 自身为 Bambu Lab 打印机切片的功能已关闭，无论使用哪种切片软件。</strong>这适用于没有自带设置的文件（例如 STL），包括<strong>切片并打印</strong>和报价。如果你的切片软件是 Bambu Studio，则对任何打印机都适用。Khayt 会请你在 Bambu Studio 中切片。你可以从那里发送，或保存切片后的文件，再从 Khayt 发送。你在 Bambu Studio 中保存的项目仍照常切片。对于来自 2.4 之前的 Bambu Studio 的多色项目，请先阅读已知问题。</li>
           <li>Khayt 不再用 Bambu Studio 切片由其他软件保存的项目，因为 Bambu Studio 会忽略其中的设置。起始代码为空的 Bambu Lab 打印机项目也不会切片。Khayt 会在切片之前说明。</li>
           <li>为报价切片时，如果切片软件没有给出重量，Khayt 不会更改任何内容，并会告诉你。</li>
         </ul>
 
         <h2>下一个版本之前的已知问题</h2>
         <ul>
+          <li><strong>订单 ▸ 清除所有记录会删除所有设备上的订单。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：如果你的店铺开启了同步，这个按钮会删除每台设备上的所有订单，备份也无法把它们恢复到同步的店铺中。<strong>请不要在开启同步的店铺中使用它。</strong>下一个版本会在这类店铺中停用它。</li>
+          <li><strong>设置 ▸ 重置全部数据…也可能造成同样的结果。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：在开启同步的店铺中，删除也可能传到所有设备。<strong>在下一个版本之前，请不要在开启同步的店铺中使用它。</strong>如果只想重新设置一台电脑，请先等它同步完成，再使用设置中的<strong>完全清除…</strong>。它只删除那台电脑上的数据，包括其中的照片、发票和备份。</li>
+          <li><strong>如果你已经清除或重置了开启同步的店铺：</strong>如果有设备仍显示这些订单，请不要在上面打开 Khayt，或让它保持离线。请在其他所有电脑上退出 Khayt Cloud，并在恢复任何内容之前写信到 <a href="mailto:support@khaytapp.com">support@khaytapp.com</a> 联系我们。</li>
+          <li><strong>从未切片的文件估算有误。</strong>Windows 和 Linux，3.6.0 至 4.17.2：把从未切片的 STL、OBJ 或 3MF 添加到计算器时，小零件或薄零件的重量和打印时间可能只有实际的一半左右，而大零件的数值会偏高。Khayt 会说明这些数据是估算值，但不会提示可能相差这么多。请在报价前先切片，然后添加 G-code 或已切片的 3MF。如果你用未切片的文件定过价，请检查其中仍未成交的报价。已经谈定的价格保持不变。添加时就已经切片的文件不受影响。下一版本会修复。</li>
+          <li><strong>设置 ▸ 应用安全可能会移除“操作员”列表中的人员。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：开启或关闭应用安全可能会移除该列表中的人员；如果你的店铺开启了同步，所有设备上都会移除。在下一个版本之前，请保持该设置不变。如果有人员缺失，可以重新添加，但过去的订单不会显示他们的名字。</li>
+          <li><strong>“立即同步”可能没有获取数据就显示“已同步”。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：该按钮会发送这台电脑上的更改，但不一定会获取其他设备上的更改。要确保数据是最新的，请关闭 Khayt 再重新打开：这样会获取全部内容。下一版本会修复。</li>
+          <li><strong>两台电脑处理同一条记录时，更改可能会丢失。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：如果某个订单、客户或线轴处于打开状态时，另一台电脑传来了更新的更改，Khayt 可能会提示已保存，但你输入的内容并没有保留。如果你在多台电脑上使用 Khayt，请在保存后重新打开该记录，确认你的更改还在。如果没有，请再输入一次。下一版本会修复。</li>
+          <li><strong>已彻底删除的客户，其姓名可能会重新出现。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：如果另一台设备在得知删除之前编辑了该客户的某个订单，该订单可能会再次显示姓名。删除客户之前，请让所有设备完成同步（在 Windows 和 Linux 上，关闭并重新打开 Khayt）。删除之后再做一次，然后在每台电脑上打开该客户的订单。如果某个订单中姓名又出现了，请打开<strong>编辑订单</strong>，将<strong>客户</strong>设为<strong>无客户</strong>并保存，然后让所有设备再次同步。这样会从订单中移除姓名，但该订单的<strong>编辑历史</strong>仍会显示原来的姓名。我们正在为所有应用准备修复。</li>
           <li><strong>其他厂商的起始代码或速度限制。</strong>Khayt 为你切片软件列表中的打印机转换的文件，可能带有这些内容。以下打印机的起始代码是错误的：Voron、Vzbot、Blocks、DeltaMaker、Peopoly、CoLiDo、SecKit、Vivedino、FlyingBear、InfiMech TX、Orca Arena、MyKlipper、WonderMaker；RatRig 等其他厂商的速度限制也可能有误。打印这类文件之前，请在切片软件中重新选择你自己打印机的配置，并检查热床和起始代码。Khayt 自身为这类打印机切片时（<strong>切片并打印</strong>或报价），也可能出现同样的问题。请在你的切片软件中切片这些模型。</li>
           <li><strong>两款打印机的尺寸错误。</strong>对于 Kingroon KP3S PRO S1，转换后的文件标注的热床和高度大于打印机的实际尺寸。对于 WonderMaker ZR，则缺少左前角的禁打区域。</li>
           <li><strong>使用其他材料的设置，以及热床温度过低。</strong>Khayt 切片没有自带设置的模型（例如 STL）时，即使订单或已装料的打印头是其他材料，也可能使用 PLA 设置；我们在 Snapmaker U1 上见过这种情况。它也没有指定打印板，因此热床温度可能过低；使用 PETG、ABS 或 ASA 设置时，甚至可能完全不加热。我们在 Snapmaker U1、Kobra S1、Sovol SV08、K1 Max、Voron 2.4 和 Prusa MK4S 上见过这种情况，其他打印机也可能受影响。打印件可能会从打印板上脱落。对于部分厂商（例如 Voron、FlyingBear 和 Peopoly），文件还可能包含其他厂商的起始和结束命令。<strong>如果你有这样的文件，请在打印之前用切片软件重新切片该模型，</strong>并在下一个版本之前都在切片软件中切片。自带设置的项目不受影响。</li>
+          <li><strong>发票上的增值税为 0。</strong>Windows 和 Linux，Khayt 4.14.0 至 4.17.2：如果你在设置中把货币改为 SAR，并回答已进行增值税登记，新发票上的增值税可能显示为 0。请打开设置，确认增值税已开启且税率正确，然后保存一次。之后检查更改以来开具的发票。这个问题将在下一个版本中修复。在首次设置时回答该问题的新店铺不受影响。如果你在 Mac 上使用这样的店铺账本：在设置中关闭增值税并保存，然后按你的税率重新开启并保存。</li>
+          <li><strong>切片得到的数据可能变回估算值。</strong>Windows 和 Linux，3.6.0 至 4.17.2：如果你点击<strong>切片以获得精确报价</strong>之后再更改打印机或填充率，切片软件给出的重量和时间会被粗略的估算值取代，报价也会按估算值保存。价格可能偏低或偏高。请先选好打印机和填充率，最后再切片，并在保存前核对重量和时间。拖入时就已经切片的文件不受影响。下一版本会修复。</li>
+          <li><strong>多色 Bambu 项目的擦拭塔、重量和价格可能出错。</strong>Windows 和 Linux，3.11.7 至 4.17.2：当 Khayt 使用 Bambu Studio 为多色项目切片，而项目缺少某些耗材设置时，擦拭塔的大小可能不正确。这时重量、时间和价格都会出错，你打印的文件也一样。最后由 2.4 之前的 Bambu Studio 保存的项目以及转换过的文件可能出现这种情况。请直接在 Bambu Studio 中为这类项目切片。如果想在 Khayt 中切片，请先用最新的 Bambu Studio 打开并保存，然后在发送报价或打印之前，与 Bambu Studio 核对重量和擦拭塔。下一版本会修复。届时 Khayt 会拒绝这类项目，并提示你先在 Bambu Studio 中打开并保存一次。</li>
+          <li><strong>添加零件之前，屏幕上的价格偏高。</strong>Windows 和 Linux，4.11.0 至 4.17.2：数量大于 1 时，在你点击<strong>将零件添加到购物车</strong>之前，报价计算器会为每一件都计入准备时间。订单和报价保存时的价格是正确的。请先点击<strong>将零件添加到购物车</strong>，再把价格告诉客户。下一版本会修复。</li>
+          <li><strong>容量不是 1,000 mL 的瓶装树脂。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：Khayt 按每瓶 1,000 mL 计算树脂价格。使用 500 mL 的瓶子时，树脂只按一半成本计算，因此价格偏低；使用更大的瓶子时，价格偏高。请手动算出树脂成本，并自行设定价格。下一版本会修复。Mac 测试版（截至 beta.50）和 12 月 25 日的 iPhone 测试版也有同样的问题。</li>
+          <li><strong>复制的订单可能会多出一个零件。</strong>Windows 和 Linux，3.11.5 至 4.17.2：刚启动 Khayt 时，计算器的表单中带有示例数值（150 克、5.5 小时）。如果你复制或重新打印订单、从产品目录添加产品、使用已保存的报价模板或<strong>规划颜色</strong>，或继续使用 Khayt 启动时恢复的购物车，这些数值可能会被保存为一个多余的零件，导致价格过高。产品目录中自带价格的产品也可能丢失该价格。保存之前，请清空表单中的<strong>打印重量</strong>和<strong>打印时间</strong>，并核对总计。保存之后，零件列表中才会显示这个多余的零件。如果订单或报价已经连同它一起保存，请打开<strong>编辑订单</strong>，点按你没有添加的那个 150 克零件旁边的<strong>移除</strong>，然后保存。如果 Khayt 提示客户已看到此价格，请选择新的价格。下一版本会修复。</li>
+          <li><strong>来自已用过一部分的线轴的附加材料或颜色。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：Khayt 可能会按线轴上的余量而不是线轴的完整容量，计算附加材料或通过<strong>+ 添加耗材 / 颜色</strong>添加的耗材的价格，因此成本偏高。在通过<strong>规划颜色</strong>创建的零件中，来自已用过一部分的线轴的每种颜色都是如此。如果线轴已用过一部分，请手动核对这些成本。除此之外，零件的第一种材料不受影响。下一版本会修复。Mac 测试版（截至 beta.50）也有同样的问题，但仅限附加材料；12 月 25 日的 iPhone 测试版同样仅限附加材料，在复制订单和收费重印时出现。</li>
+          <li><strong>使用未填写容量的线轴进行即时报价。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：如果耗材库存中的线轴或瓶子没有填写完整容量，请求页面上的即时报价会把余量当作其容量，因此客户看到的价格会高出很多，线轴越空，偏差越大。这主要涉及导入的或很久以前添加的线轴。请打开即时报价所用的线轴，填写其完整容量（<strong>购买时容量</strong>）。下一版本会修复。</li>
+          <li><strong>“今天”页面上有几个按钮不起作用或打开的内容不对。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：<strong>谁欠我钱</strong>和<strong>催款</strong>会打开全部订单的列表。请在该列表的付款筛选中选择<strong>有欠款</strong>。快用完的线轴旁边的<strong>补货</strong>按下后没有任何反应，请改从<strong>耗材库存</strong>下单。两处都将在下一个版本中修复。</li>
+          <li><strong>排期只计算一件。</strong>Windows 和 Linux，4.17.2：如果零件的数量大于 1，Khayt 只按一件的打印时间排期。<strong>未来 48 小时</strong>中的完成时间、空闲产能以及网店显示的交付日期可能会过早。价格会计算所有件数。出于同样的原因，按打印小时数计算的维护提醒可能会过晚出现。对于包含多件的订单，请先自行计算时间，再承诺日期。我们正在处理这个问题。Mac 测试版 beta.50 也有同样的问题。在 12 月 25 日的 iPhone 测试版中，如果复制订单时没有设置截止日期，Khayt 建议的日期会受到影响：请自行设置日期。</li>
+          <li><strong>单据上出现警告符号。</strong>Windows 和 Linux，4.17.2：如果从余量不多的线轴添加零件，Khayt 会把线轴列表中的 ⚠ 连同材料名称一起保存，并打印在发票、报价单、装箱单和标签上。金额是正确的。添加零件之前，请在耗材库存中打开该线轴，将<strong>低于此重量时补货（克）</strong>设为 0 并保存。这也会关闭该线轴的库存不足提醒，所以之后请改回原值。已经带有该符号的订单在更新之前会一直保留它；更新后，单据上不再显示。下一版本会修复。</li>
+          <li><strong>已删除订单的页面可能仍然在线。</strong>Windows 和 Linux，4.17.2：删除订单时，你为它在网上发布的客户页面不会被撤下。删除订单之前，请在该订单的菜单中打开<strong>订单追踪链接</strong>，点击<strong>发布公开链接（Khayt Cloud）</strong>，然后点击<strong>取消发布</strong>。如果你已经删除了订单，店铺所有者可以撤下页面：登录 <a href="https://cloud.khaytapp.com/zh/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/zh/account</bdi></a>，打开<strong>客户页面</strong>。我们正在处理这个问题。</li>
+          <li><strong>如果使用多台电脑，恢复备份后同一编号可能会被使用两次。</strong>Windows 和 Linux，4.15.0 至 4.17.2：如果你有多台电脑分配编号，并在其中一台上恢复或导入较早的账本，这台电脑可能会使用其他电脑已经用过的发票、报价单或贷记单编号。恢复后，如果 Khayt Cloud 处于锁定状态，请用同步密码短语解锁；在添加订单、批准报价单或创建贷记单之前，请确认其他电脑的最新订单都已出现。如果较早的账本来自店铺关联 Khayt Cloud 之前，这台电脑将不再同步：在重新关联之前，请在另一台电脑上添加订单。只使用一台电脑时，这些版本不会出现此问题。下一版本会修复。</li>
+<li><strong>关于你没有做过的修改的提示。</strong>Windows 和 Linux，4.17.2 及更早版本：对于来自商店或手机的订单，即使没有人修改过，Khayt 也可能在每次启动时提示你的修改已被另一台设备上更新的版本替换。如果没有人改过该订单，可以忽略这条提示。如果你刚从那台电脑给客户发过链接，请打开订单检查链接。如果你确实在两台设备上改过该订单，请检查一下。下一版本会修复。</li>
+          <li><strong>保存订单可能会去掉它的“非业务”标记。</strong>Windows 和 Linux，3.7.0 至 4.17.2：如果你在完整编辑器（订单窗口中的<strong>更多：加急费、付款（完整编辑器）</strong>）中保存已标记的订单，标记会丢失，而 Khayt 不会提示。该订单会重新计入收入、报表和增值税数字，已开票的订单也一样。在那里保存之前，请每次都重新勾选<strong>非业务 — 不计入收入和报表</strong>。要恢复丢失的标记，请打开<strong>订单</strong>，选择<strong>表格</strong>，选中该订单，然后点按<strong>非业务</strong>。只选中丢失标记的订单：如果选中的订单都还有标记，该按钮会将标记去掉。没有价格的已完成订单很容易找到：在同一表格上方，Khayt 会显示有多少订单未收费，点按<strong>显示</strong>即可列出没有标记的订单。Khayt 没有列出丢失标记的有价订单，因此请检查你标记过的测试件、赠品和本店自用的零件，尤其是在申报增值税之前。如果你已提交的申报中包含这样的订单，请咨询你的会计师。下一版本会修复。更新不会恢复已经丢失的标记。</li>
         </ul>
 
         <h2>在 Mac 上</h2>
@@ -163,7 +186,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存，完全离线。</p>
+        <p data-i18n="foot.desc">面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -174,7 +197,7 @@
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室软件</a>
+          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
@@ -217,7 +240,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

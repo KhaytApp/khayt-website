@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../../styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="../../styles.css?v=8c5b2e76fa">
 </head>
 <body class="page" dir="ltr">
 
@@ -73,7 +73,7 @@
     <p class="lede">O Khayt guarda o peso de cada carretel e desconta o filamento quando um trabalho é concluído, para você saber o que tem antes de prometer uma cor.</p>
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../pt-br/#download">Baixe o Khayt grátis</a> <a class="btn btn-ghost btn-lg" href="../../pt-br/help/spools/">Como funciona o controle de carretéis</a></p>
     <div class="hc-applies"><span class="k">Funciona em</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows e Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span></div>
-    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/inventory-en-640w.webp 640w, ../../screenshots/mac/inventory-en-1080w.webp 1080w, ../../screenshots/mac/inventory-en-1600w.webp 1600w, ../../screenshots/mac/inventory-en.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/inventory-en.png" width="2160" height="1319" alt="O estoque do Khayt no Mac: carretéis com material, cor e peso restante" fetchpriority="high"></picture></figure>
+    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/inventory-en-640w.webp 640w, ../../screenshots/mac/inventory-en-1080w.webp 1080w, ../../screenshots/mac/inventory-en-1600w.webp 1600w, ../../screenshots/mac/inventory-en.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/inventory-en.png" width="2160" height="1319" alt="O estoque do Khayt no Mac: o que pedir, outros consumíveis e o preço de cada material" fetchpriority="high"></picture></figure>
   </div>
 </section>
 
@@ -86,8 +86,8 @@
         <h2 id="s2">Saiba o que está acabando</h2>
         <p>Defina um ponto de reposição para um carretel, ou use o limite de estoque baixo da oficina, que é 200 g a menos que você o mude. Os carretéis abaixo do ponto de reposição aparecem juntos.</p>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/spools-low-stock.webp" alt="O estoque com o alerta de estoque baixo" width="1440" height="940" loading="lazy" decoding="async"></figure>
-        <h2 id="s3">Traga a prateleira que você já tem</h2>
-        <ul class="hc-list"><li>Do Spoolman: o Khayt copia seus carretéis de uma vez. O Spoolman é apenas lido, nunca alterado.</li><li>De uma planilha: salve como arquivo CSV e importe seus carretéis. Só a coluna do material é obrigatória.</li><li>À mão, no Mac, Windows, Linux ou iPhone. No iPhone você também pode escanear um código de barras ou uma etiqueta.</li></ul>
+        <h2 id="s3">Traga o estoque que você já tem</h2>
+        <ul class="hc-list"><li>Do Spoolman: o Khayt copia seus carretéis de uma vez. O Khayt apenas lê o Spoolman, nunca o altera.</li><li>De uma planilha: salve como arquivo CSV e importe seus carretéis. Só a coluna do material é obrigatória.</li><li>À mão, no Mac, Windows, Linux ou iPhone. No iPhone você também pode escanear um código de barras ou uma etiqueta.</li></ul>
         <p class="hc-more"><a href="../../pt-br/help/spoolman/">Importar do Spoolman <span aria-hidden="true">→</span></a> &nbsp; <a href="../../pt-br/help/csv/">Importar de um arquivo CSV <span aria-hidden="true">→</span></a></p>
         <h2 id="s4">Etiquetas, tags NFC e cabeçotes</h2>
         <ul class="hc-list"><li>Imprima uma etiqueta QR para um carretel. O iPhone a escaneia para abrir o carretel.</li><li>O iPhone pode gravar um carretel em uma tag NFC.</li><li>Vincule um carretel a um cabeçote da máquina; um carretel fica em um cabeçote por vez. Em uma Snapmaker U1, o Khayt lê a tag RFID do carretel.</li></ul>
@@ -113,7 +113,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../pt-br/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque, totalmente offline.</p>
+        <p>A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque. Funciona offline.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
@@ -159,7 +159,7 @@
   </div>
 </footer>
 
-<script src="../../site.js?v=df29845db5"></script>
+<script src="../../site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../../styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="../../styles.css?v=8c5b2e76fa">
 </head>
 <body class="page" dir="ltr">
 
@@ -70,7 +70,7 @@
   <div class="wrap">
     <span class="eyebrow">Precios y presupuestos</span>
     <h1>Pon precio a cada impresión 3D según lo que te cuesta</h1>
-    <p class="lede">El coste de una pieza es más que su filamento. Khayt suma el desgaste de la impresora, su electricidad y tu tiempo, luego cubre las impresiones fallidas, y el precio sale como un presupuesto que tu cliente puede aprobar.</p>
+    <p class="lede">El coste de una pieza es más que su filamento. Khayt suma el desgaste de la impresora, su electricidad y tu tiempo, luego tiene en cuenta las impresiones fallidas, y el precio se envía como presupuesto que tu cliente puede aprobar.</p>
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../es/#download">Descarga Khayt gratis</a> <a class="btn btn-ghost btn-lg" href="../../es/help/cost/">Cómo el uso de la impresora se convierte en tu coste</a></p>
     <div class="hc-applies"><span class="k">Funciona en</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span></div>
     <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/calculator-en-640w.webp 640w, ../../screenshots/mac/calculator-en-1080w.webp 1080w, ../../screenshots/mac/calculator-en-1600w.webp 1600w, ../../screenshots/mac/calculator-en.webp 2160w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/calculator-en.png" width="2160" height="1319" alt="La calculadora de Khayt en el Mac: el peso y el tiempo de impresión de una pieza, y cuánto cobrar" fetchpriority="high"></picture></figure>
@@ -89,7 +89,7 @@
         <ul class="hc-list"><li>Hasta que fijes los tuyos, los valores predeterminados son números sin más en la moneda de tu taller, sin convertir, así que fija los tuyos.</li><li>Para repartir el alquiler y otros costes mensuales entre tus impresiones, activa «Añadir mis costes fijos a los presupuestos, por hora de impresión». Está desactivado salvo que lo actives, y añade una línea al presupuesto en lugar de al coste de la pieza.</li></ul>
         <p class="hc-more"><a href="../../es/help/cost/">Cómo el uso de la impresora se convierte en tu coste <span aria-hidden="true">→</span></a></p>
         <h2 id="s3">Después de la impresión</h2>
-        <p>Las impresoras con Moonraker o Duet informan de los gramos que usaron, y Khayt los rellena. El tiempo y los gramos reales cambian cuánto filamento se descuenta de las bobinas y las horas de la máquina, y con ello la tasa de desgaste en los presupuestos posteriores. El coste del propio trabajo se queda como se estimó.</p>
+        <p>Las impresoras con Moonraker o Duet informan de los gramos que usaron, y Khayt los rellena. El tiempo y los gramos reales cambian cuánto filamento se descuenta de las bobinas y las horas de la máquina, y con ello la tasa de desgaste en los presupuestos posteriores. El coste del propio trabajo se mantiene tal como se estimó.</p>
         <h2 id="s4">Envía el presupuesto y consigue su aprobación</h2>
         <p>Envía tu precio al cliente como PDF o como enlace. Cuando lo aprueba, el presupuesto se convierte en un trabajo, con número de factura, en la cola.</p>
         <ul class="hc-list"><li>Como PDF, enviado como quieras.</li><li>Como enlace en tu Wi-Fi, sin Khayt Cloud.</li><li>Como enlace que funciona en cualquier lugar, con Khayt Cloud. Puedes pedir un anticipo y añadir un enlace de pago.</li><li>Un presupuesto es válido 7 días salvo que fijes otra validez en Ajustes.</li><li>Un formulario de presupuesto para tu propio sitio web calcula el precio del archivo de un cliente y te envía la solicitud, que Khayt puede convertir en presupuesto automáticamente si lo activas.</li></ul>
@@ -117,7 +117,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../es/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario, totalmente sin conexión.</p>
+        <p>El escritorio de producción todo en uno para talleres de impresión 3D: presupuestos, cola, facturación e inventario. Funciona sin conexión.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
@@ -163,7 +163,7 @@
   </div>
 </footer>
 
-<script src="../../site.js?v=df29845db5"></script>
+<script src="../../site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

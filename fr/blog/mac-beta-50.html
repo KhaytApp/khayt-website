@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -147,6 +147,16 @@
           <li>Si une commande contient des pièces de matériaux différents, Khayt utilise le matériau de la première pièce pour chaque modèle sans réglages qu’il tranche pour cette commande. Tranchez les pièces des autres matériaux dans votre slicer.</li>
           <li>Indiquez le matériau dans la commande avant que Khayt ne tranche un modèle sans réglages. S’il n’y en a pas, Khayt suppose du PLA sur une imprimante qui signale ses filaments ; sur toute autre, il utilise le dernier filament utilisé dans votre slicer, sans le nommer. Si le modèle est un projet pour une autre imprimante et indique un autre matériau que la commande, une imprimante qui ne signale pas ses filaments reçoit celui du projet, et Khayt ne vous le dit pas.</li>
           <li>Si votre slicer est Bambu Studio, ou s’il n’a pas de profil pour la bobine choisie pour les devis clients, le devis utilise l’estimation d’après la forme, et Khayt ne vous le dit pas.</li>
+          <li><strong>Les projets Bambu multicolores peuvent avoir une mauvaise tour de purge.</strong> Depuis la beta.25 : si votre slicer dans Khayt est Bambu Studio et que l’imprimante n’est pas une Bambu Lab, <strong>Trancher et imprimer</strong> peut donner à un projet multicolore une tour de purge de mauvaise taille quand il manque au projet certains réglages de filament, comme cela peut arriver avec des fichiers d’anciennes versions de Bambu Studio. Tranchez un tel projet dans Bambu Studio lui-même, pour l’imprimante que vous allez utiliser. Vérifiez-y la tour de purge, puis envoyez le fichier tranché à l’imprimante. Ce sera corrigé dans la prochaine version. Khayt refusera alors un tel projet et vous demandera de l’ouvrir et de l’enregistrer une fois dans Bambu Studio.</li>
+          <li><strong>Résine d’une bouteille qui ne contient pas 1 000 ml.</strong> Khayt calcule la résine comme si chaque bouteille contenait 1 000 ml. Avec une bouteille de 500 ml, la résine est comptée à la moitié de son coût, le prix est donc trop bas ; avec une bouteille plus grande, il est trop élevé. Calculez le coût de la résine à la main et fixez le prix vous-même. Ce sera corrigé dans la prochaine version.</li>
+          <li><strong>Une matière supplémentaire d’une bobine entamée.</strong> Khayt calcule une matière supplémentaire d’après ce qui reste sur la bobine, et non d’après sa taille complète : son coût est donc trop élevé. Cela concerne les pièces auxquelles une matière supplémentaire a été ajoutée dans une autre app. Vérifiez ce coût à la main. Ce sera corrigé dans la prochaine version. La fenêtre du planificateur de couleurs affiche elle aussi un coût trop élevé pour une bobine entamée. Les pièces créées à partir d’un plan sont calculées correctement ; n’utilisez simplement pas le chiffre du planificateur comme prix.</li>
+          <li><strong>Devis instantanés à partir d’une bobine sans taille.</strong> Si la taille complète d’une bobine ou d’une bouteille n’est pas renseignée, le prix instantané que voit un client sur votre page de demande, ainsi qu’un devis rédigé avec l’IA, prennent ce qu’il en reste comme taille. Le prix est alors beaucoup trop élevé, d’autant plus que la bobine est vide. Ouvrez la bobine et renseignez sa taille complète. Ce sera corrigé dans la prochaine version.</li>
+          <li><strong>Un client supprimé peut revenir.</strong> Si un client est supprimé sur un autre appareil alors que sa fenêtre est ouverte sur le Mac, l’enregistrement l’ajoute de nouveau comme nouveau client. Fermez la fenêtre du client avant de le supprimer ailleurs.</li>
+          <li><strong>Pièces modifiées sur deux appareils.</strong> Si les pièces d’une commande sont modifiées en même temps sur le Mac et sur un autre appareil, une pièce ajoutée sur l’autre appareil peut disparaître. Modifiez les pièces d’une commande sur un seul appareil à la fois. Les deux seront corrigés dans la prochaine bêta.</li>
+          <li><strong>Un signe d’avertissement sur les documents.</strong> Si une commande a été créée dans Khayt pour Windows ou Linux à partir d’une bobine presque vide, un ⚠ est enregistré avec le nom du matériau. Le Mac l’imprime alors aussi sur les factures, devis, bons de livraison et étiquettes. Les montants sont justes. Renommer la bobine ne change pas une commande qui a déjà le signe. Nous y travaillons.</li>
+          <li><strong>La page d’une commande supprimée peut rester en ligne.</strong> Si vous supprimez une commande dans Khayt pour Windows ou Linux, sa page client en ligne n’est pas retirée, et le Mac ne la retire pas non plus. Appuyez d’abord sur <strong>Dépublier</strong> dans les détails de la commande sur le Mac, puis supprimez la commande. Si vous supprimez la commande sur le Mac, Khayt retire la page, mais seulement s’il peut joindre Khayt Cloud. Si vous avez déjà supprimé la commande, le propriétaire de l’atelier peut retirer la page : connectez-vous sur <a href="https://cloud.khaytapp.com/fr/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/fr/account</bdi></a> et ouvrez <strong>Pages clients</strong>. Nous y travaillons.</li>
+          <li><strong>Après la restauration d’une sauvegarde, vérifiez le prochain numéro de facture.</strong> La restauration ramène aussi les compteurs de factures, de devis et d’avoirs à ceux de la sauvegarde. Si vous avez émis des factures après cette sauvegarde, Khayt peut redonner l’un de leurs numéros, sans avertissement. Avant d’ajouter une nouvelle commande, ouvrez <strong>Réglages ▸ Factures et paiements ▸ Numérotation des factures</strong>, mettez dans <strong>Prochain numéro</strong> un de plus que le numéro de votre dernière facture, puis enregistrez. Les numéros des devis et des avoirs ne peuvent pas y être réglés : comparez les nouveaux avec ceux que vous avez déjà envoyés. Ce sera corrigé dans la prochaine version.</li>
+          <li><strong>Si votre atelier utilise Khayt Cloud, ne restaurez une sauvegarde qu’une seule fois.</strong> Restaurer de nouveau la même sauvegarde peut faire revenir une commande supprimée une deuxième fois, avec son paiement. Ce sera corrigé dans la prochaine version.</li>
         </ul>
 
         <h2>L’obtenir</h2>
@@ -168,7 +178,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire, entièrement hors ligne.</p>
+        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire. Fonctionne hors ligne.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -222,7 +232,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

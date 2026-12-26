@@ -11,14 +11,14 @@
 <script>/* A reader who chose another language goes to its home page before anything else loads, not after the
    whole English page has painted (app.js keeps the same rule as a fallback). */
 try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(\/|$)/.test(location.pathname)){var q=new URLSearchParams(location.search).get('lang'),l=q||localStorage.getItem('khayt-lang');if(L.test(l)){localStorage.setItem('khayt-lang',l);location.replace('/'+l+'/'+location.hash)}}}catch(e){}</script>
-<title>Khayt — 免费的 3D 打印工作室管理软件</title>
-<meta name="description" content="Khayt 在你自己的 Mac 和 iPhone 上，或在 Windows 和 Linux 上运营 3D 打印工作室：报价、生产队列、耗材库存、税务发票。免费，离线优先。">
-<meta property="og:title" content="Khayt — 免费的 3D 打印工作室管理软件">
-<meta property="og:description" content="Khayt 在你自己的 Mac 和 iPhone 上，或在 Windows 和 Linux 上运营 3D 打印工作室：报价、生产队列、耗材库存、税务发票。免费，离线优先。">
+<title>Khayt — 免费的 3D 打印店铺管理软件</title>
+<meta name="description" content="Khayt 在你自己的 Mac 和 iPhone 上，或在 Windows 和 Linux 上运营 3D 打印店铺：报价、生产队列、耗材库存、税务发票。免费，离线优先。">
+<meta property="og:title" content="Khayt — 免费的 3D 打印店铺管理软件">
+<meta property="og:description" content="Khayt 在你自己的 Mac 和 iPhone 上，或在 Windows 和 Linux 上运营 3D 打印店铺：报价、生产队列、耗材库存、税务发票。免费，离线优先。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个工作室”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
+<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个店铺”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://khaytapp.com/zh/">
 <meta property="og:type" content="website">
@@ -52,7 +52,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   "downloadUrl": "https://khaytapp.com/#download",
   "image": "https://khaytapp.com/og-image.png",
   "inLanguage": ["en", "ar", "de", "es", "fr", "pt", "tr", "zh", "ja"],
-  "description": "\u514d\u8d39\u5e94\u7528\uff0c\u7528\u4f60\u81ea\u5df1\u7684 Mac\u3001PC \u548c iPhone \u8fd0\u8425 3D \u6253\u5370\u5de5\u4f5c\u5ba4\uff1a\u6309\u6253\u5370\u673a\u5b9e\u9645\u7528\u91cf\u8ba1\u4ef7\u7684\u62a5\u4ef7\u3001\u751f\u4ea7\u961f\u5217\u3001\u8017\u6750\u5e93\u5b58\u3001\u5b9e\u65f6\u6253\u5370\u673a\u63a7\u5236\u548c\u542b\u589e\u503c\u7a0e\u4e0e QR \u7801\u7684\u7a0e\u52a1\u53d1\u7968\u3002\u6570\u636e\u7559\u5728\u672c\u673a\uff0c\u65e0\u9700\u8d26\u6237\u3002",
+  "description": "\u514d\u8d39\u5e94\u7528\uff0c\u7528\u4f60\u81ea\u5df1\u7684 Mac\u3001PC \u548c iPhone \u8fd0\u8425 3D \u6253\u5370\u5e97\u94fa\uff1a\u6309\u6253\u5370\u673a\u5b9e\u9645\u7528\u91cf\u8ba1\u4ef7\u7684\u62a5\u4ef7\u3001\u751f\u4ea7\u961f\u5217\u3001\u8017\u6750\u5e93\u5b58\u3001\u5b9e\u65f6\u6253\u5370\u673a\u63a7\u5236\u548c\u542b\u589e\u503c\u7a0e\u4e0e QR \u7801\u7684\u7a0e\u52a1\u53d1\u7968\u3002\u6570\u636e\u7559\u5728\u672c\u673a\uff0c\u65e0\u9700\u8d26\u6237\u3002",
   "license": "https://github.com/KhaytApp/Khayt/blob/main/LICENSE",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -93,8 +93,8 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
-<!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"Khayt 免费吗？","acceptedAnswer":{"@type":"Answer","text":"是的。应用免费使用，无需账户。Khayt Cloud 是可选的，套餐见 Khayt Cloud 页面。"}},{"@type":"Question","name":"我工作室的数据存在哪里？","acceptedAnswer":{"@type":"Answer","text":"在你自己的电脑上。除非你开启需要它们的服务（如 Khayt Cloud），否则你工作室的记录不会发送到任何地方。应用会检查更新，并每天发送一次匿名安装计数；崩溃报告和使用统计只有在你允许时才会发送。设置 ▸ 通用 ▸ 互联网使用列出每一次联网，“不进行任何联网请求”可将其全部停止。隐私政策说明了每项服务保存什么。"}},{"@type":"Question","name":"它支持哪些语言？","acceptedAnswer":{"@type":"Answer","text":"九种：英语、阿拉伯语、德语、西班牙语、法语、日语、葡萄牙语（巴西）、土耳其语和中文。"}}]}</script><!-- PRERENDER:faqLd:END -->
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
+<!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"Khayt 免费吗？","acceptedAnswer":{"@type":"Answer","text":"是的。应用免费使用，无需账户。Khayt Cloud 是可选的，套餐见 Khayt Cloud 页面。"}},{"@type":"Question","name":"我店铺的数据存在哪里？","acceptedAnswer":{"@type":"Answer","text":"在你自己的电脑上。除非你开启需要它们的服务（如 Khayt Cloud），否则你店铺的记录不会发送到任何地方。应用会检查更新，并每天发送一次匿名安装计数；崩溃报告和使用统计只有在你允许时才会发送。设置 ▸ 通用 ▸ 互联网使用列出每一次联网，“不进行任何联网请求”可将其全部停止。隐私政策说明了每项服务保存什么。"}},{"@type":"Question","name":"它支持哪些语言？","acceptedAnswer":{"@type":"Answer","text":"九种：英语、阿拉伯语、德语、西班牙语、法语、日语、葡萄牙语（巴西）、土耳其语和中文。"}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
 
@@ -165,8 +165,8 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   <div class="wrap hero-in">
     <div class="hero-l">
       <span class="hero-tag" data-i18n="hero.eye">免费 · 源代码公开 · 无需账户</span>
-      <h1 data-i18n-html="hero.h1">一张办公桌运营<span class="hl">整个工作室</span>。</h1>
-      <p class="sub" data-i18n="hero.lede">为3D打印工作室提供报价、任务、发票和耗材管理。在你的Mac上，iPhone就在手边。</p>
+      <h1 data-i18n-html="hero.h1">一张办公桌运营<span class="hl">整个店铺</span>。</h1>
+      <p class="sub" data-i18n="hero.lede">为3D打印店铺提供报价、任务、发票和耗材管理。在你的Mac上，iPhone就在手边。</p>
       <div class="hero-cta">
         <a href="/zh/#download" class="btn btn-primary btn-lg" id="heroDl"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 21h14"/></svg><span data-i18n="hero.dl" id="heroDlText">下载 Mac 版</span></a>
       </div>
@@ -182,7 +182,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
           <div class="frame-img-wrap">
             <picture>
               <source id="heroSrc" type="image/webp" srcset="/screenshots/site/home-hero-en-640w.webp 640w, /screenshots/site/home-hero-en-1080w.webp 1080w, /screenshots/site/home-hero-en.webp 1280w" sizes="(max-width: 1000px) 92vw, 611px">
-              <img class="shot" id="heroShot" src="/screenshots/site/home-hero-en.png" width="1280" height="677" alt="Mac 上的 Khayt：示例工作室的今天" loading="eager" fetchpriority="high">
+              <img class="shot" id="heroShot" src="/screenshots/site/home-hero-en.png" width="1280" height="677" alt="Mac 上的 Khayt：示例店铺的今天" loading="eager" fetchpriority="high">
             </picture>
           </div>
         </div>
@@ -198,7 +198,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <section class="section proof" id="features">
   <div class="wrap">
     <span class="eyebrow" data-i18n="proof.eyebrow">它能做什么</span>
-    <h2 class="h2" data-i18n="proof.h2">每家打印工作室都离不开这三件事。</h2>
+    <h2 class="h2" data-i18n="proof.h2">每家打印店铺都离不开这三件事。</h2>
 
     <div class="proof-row">
       <div class="proof-text">
@@ -215,7 +215,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <p class="proof-k"><span class="proof-n" aria-hidden="true">02</span><span data-i18n="proof.k2">任务</span></p>
         <h3 data-i18n="proof.t2">每个任务，从报价到完成</h3>
         <p data-i18n="proof.d2">客户批准的报价会变成任务，看板带它走过每个阶段，从等待到打印再到完成。</p>
-        <a class="proof-go" href="/zh/3d-print-shop-software/"><span data-i18n="proof.go2">了解更多工作室管理</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
+        <a class="proof-go" href="/zh/3d-print-shop-software/"><span data-i18n="proof.go2">了解更多店铺管理</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
       <div class="proof-pic frame"><div class="frame-img-wrap"><picture><source type="image/webp" srcset="/screenshots/site/board-en-640w.webp 640w, /screenshots/site/board-en-1080w.webp 1080w, /screenshots/site/board-en.webp 1280w" sizes="(max-width: 900px) 92vw, 640px"><img class="shot" src="/screenshots/site/board-en.png" width="1280" height="677" alt="Mac 上的 Khayt：生产看板" data-shot="screenshots/site/board" data-alt="proof.alt2" loading="lazy" decoding="async"></picture></div></div>
     </div>
@@ -239,25 +239,25 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
           <div class="flip-face front">
             <div class="receipt-top">
               <div class="r-brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt</div>
-              <span class="r-tag">TAX INVOICE · #INV-1042</span>
+              <span class="r-tag">TAX INVOICE&nbsp;· INV-2026-0042</span>
             </div>
             <div class="r-row"><span class="k">Material</span><span class="v"><span class="sw"></span>PLA Black</span></div>
             <div class="r-row"><span class="k">Weight</span><span class="v">148 g</span></div>
             <div class="r-row"><span class="k">Print time</span><span class="v">4h 22m</span></div>
             <div class="r-row"><span class="k">VAT (15%)</span><span class="v">SAR 5.02</span></div>
-            <div class="r-total"><span class="k">Total cost</span><span class="v">SAR 38.50</span></div>
+            <div class="r-total"><span class="k">Total</span><span class="v">SAR 38.50</span></div>
             <div class="r-qr"><span class="qr"></span><span class="qt">Simplified tax invoice<br>QR code</span></div>
           </div>
           <div class="flip-face back" dir="rtl" lang="ar" aria-hidden="true">
             <div class="receipt-top">
               <div class="r-brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true"><span class="ar" lang="ar">خيط</span></div>
-              <span class="r-tag">فاتورة ضريبية · 1042#</span>
+              <span class="r-tag">فاتورة ضريبية · <bdi dir="ltr">INV-2026-0042</bdi></span>
             </div>
             <div class="r-row"><span class="k">المادة</span><span class="v"><span class="sw"></span>PLA أسود</span></div>
             <div class="r-row"><span class="k">الوزن</span><span class="v">148 غ</span></div>
             <div class="r-row"><span class="k">وقت الطباعة</span><span class="v">4س 22د</span></div>
             <div class="r-row"><span class="k">ضريبة القيمة المضافة (15٪)</span><span class="v">5.02 ر.س</span></div>
-            <div class="r-total"><span class="k">التكلفة الإجمالية</span><span class="v">38.50 ر.س</span></div>
+            <div class="r-total"><span class="k">الإجمالي</span><span class="v">38.50 ر.س</span></div>
             <div class="r-qr"><span class="qr"></span><span class="qt">فاتورة ضريبية مبسّطة<br>برمز QR</span></div>
           </div>
         </div>
@@ -281,13 +281,13 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <a class="plat-card" href="/zh/#iphone">
         <span class="plat-top"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
         <span class="plat-t" data-i18n="ip.h">iPhone 版 Khayt</span>
-        <span class="plat-d" data-i18n="plat.ip.d">口袋里的工作室：任务、库存、设备和客户，与你的 Mac 或 PC 配对。</span>
+        <span class="plat-d" data-i18n="plat.ip.d">口袋里的店铺：任务、库存、设备和客户，与你的 Mac 或 PC 配对。</span>
         <span class="plat-m" data-i18n="hero.meta.ios">TestFlight 测试版 · iOS 27 或更高版本</span>
       </a>
       <a class="plat-card" href="/zh/#windows">
         <span class="plat-top"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
         <span class="plat-t" data-i18n="plat.pc">Windows 和 Linux</span>
-        <span class="plat-d" data-i18n="plat.pc.d">桌面应用，适合在 PC 上运作的工作室。</span>
+        <span class="plat-d" data-i18n="plat.pc.d">桌面应用，适合在 PC 上运作的店铺。</span>
         <span class="plat-m" data-i18n="plat.pc.m">Windows 10 或 11 · Linux · x64</span>
       </a>
     </div>
@@ -328,8 +328,8 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
         <p data-i18n="fq.a1">是的。应用免费使用，无需账户。Khayt Cloud 是可选的，套餐见 Khayt Cloud 页面。</p>
       </details>
       <details class="faq-item" open>
-        <summary data-i18n="fq.q2">我工作室的数据存在哪里？</summary>
-        <p data-i18n="fq.a2">在你自己的电脑上。除非你开启需要它们的服务（如 Khayt Cloud），否则你工作室的记录不会发送到任何地方。应用会检查更新，并每天发送一次匿名安装计数；崩溃报告和使用统计只有在你允许时才会发送。设置 ▸ 通用 ▸ 互联网使用列出每一次联网，“不进行任何联网请求”可将其全部停止。隐私政策说明了每项服务保存什么。</p>
+        <summary data-i18n="fq.q2">我店铺的数据存在哪里？</summary>
+        <p data-i18n="fq.a2">在你自己的电脑上。除非你开启需要它们的服务（如 Khayt Cloud），否则你店铺的记录不会发送到任何地方。应用会检查更新，并每天发送一次匿名安装计数；崩溃报告和使用统计只有在你允许时才会发送。设置 ▸ 通用 ▸ 互联网使用列出每一次联网，“不进行任何联网请求”可将其全部停止。隐私政策说明了每项服务保存什么。</p>
       </details>
       <details class="faq-item" open>
         <summary data-i18n="fq.q3">它支持哪些语言？</summary>
@@ -424,7 +424,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/zh/#top" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存，完全离线。</p>
+        <p data-i18n="foot.desc">面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -436,7 +436,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室软件</a>
+          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
@@ -474,10 +474,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/zh/home-text.js?v=f86b8805cd"></script>
-<script src="/data.js?v=1cc4488e30"></script>
+<script src="/zh/home-text.js?v=5298290930"></script>
+<script src="/data.js?v=2b39d93683"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=0a14628552"></script>
+<script src="/app.js?v=a54ddee08a"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

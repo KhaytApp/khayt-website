@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个工作室”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
+<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个店铺”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
 <meta property="og:url" content="https://khaytapp.com/zh/blog/mac-beta-50.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="zh_CN">
@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -147,6 +147,16 @@
           <li>如果一个订单中的零件使用不同材料，Khayt 为该订单切片没有设置的模型时，都会使用第一个零件的材料。其他材料的零件请在切片软件中切片。</li>
           <li>在 Khayt 切片没有设置的模型之前，请先在订单中设定材料。如果没有设定，对于会报告耗材的打印机，Khayt 会按 PLA 处理；对于其他打印机，会使用切片软件中上次使用的耗材，并且不会说明是哪一种。如果模型是为其他打印机制作的项目，且其中的材料与订单不同，在不报告耗材的打印机上会使用项目中的材料，而 Khayt 不会告诉你。</li>
           <li>如果你的切片软件是 Bambu Studio，或没有你为客户报价所选线盘的配置文件，报价会使用根据形状得出的估算，而 Khayt 不会告诉你。</li>
+          <li><strong>多色 Bambu 项目的擦拭塔可能出错。</strong>自 beta.25 起：如果你在 Khayt 中使用的切片软件是 Bambu Studio，打印机不是 Bambu Lab 的，而项目缺少某些耗材设置（旧版 Bambu Studio 的文件可能如此），<strong>切片并打印</strong>可能会让多色项目的擦拭塔大小不正确。请直接在 Bambu Studio 中，按你要使用的打印机为这类项目切片。在那里检查擦拭塔，然后把切片后的文件发送到打印机。下一版本会修复。届时 Khayt 会拒绝这类项目，并提示你先在 Bambu Studio 中打开并保存一次。</li>
+          <li><strong>容量不是 1,000 mL 的瓶装树脂。</strong>Khayt 按每瓶 1,000 mL 计算树脂价格。使用 500 mL 的瓶子时，树脂只按一半成本计算，因此价格偏低；使用更大的瓶子时，价格偏高。请手动算出树脂成本，并自行设定价格。下一版本会修复。</li>
+          <li><strong>来自已用过一部分的线轴的附加材料。</strong>Khayt 按线轴上的余量而不是线轴的完整容量计算附加材料的价格，因此成本偏高。这涉及在其他应用中添加了附加材料的零件。请手动核对该成本。下一版本会修复。对于已用过一部分的线轴，颜色规划窗口中显示的成本同样偏高。根据规划创建的零件计价是正确的，只是请不要把规划窗口中的数字当作价格。</li>
+          <li><strong>使用未填写容量的线轴进行即时报价。</strong>如果线轴或瓶子没有填写完整容量，客户在请求页面上看到的即时价格，以及用 AI 起草的报价，都会把余量当作其容量。因此价格会高出很多，线轴越空，偏差越大。请打开该线轴，填写其完整容量。下一版本会修复。</li>
+          <li><strong>已删除的客户可能会重新出现。</strong>如果某位客户的窗口在 Mac 上处于打开状态时，该客户在另一台设备上被删除，那么点按“保存”会将其作为新客户重新添加。在其他设备上删除客户之前，请先关闭该客户的窗口。</li>
+          <li><strong>在两台设备上更改的零件。</strong>如果同时在 Mac 和另一台设备上更改某个订单的零件，在另一台设备上添加的零件可能会丢失。请每次只在一台设备上更改订单的零件。两处都将在下一个测试版中修复。</li>
+          <li><strong>单据上出现警告符号。</strong>如果订单是在 Windows 或 Linux 版 Khayt 中用余量不多的线轴创建的，⚠ 会连同材料名称一起保存。Mac 也会把它打印在发票、报价单、装箱单和标签上。金额是正确的。更改线轴名称不会改变已经带有该符号的订单。我们正在处理这个问题。</li>
+          <li><strong>已删除订单的页面可能仍然在线。</strong>如果在 Windows 或 Linux 版 Khayt 中删除订单，它在网上的客户页面不会被撤下，Mac 也不会撤下它。请先在 Mac 上的订单详情中点按<strong>取消发布</strong>，再删除订单。如果在 Mac 上删除订单，Khayt 会撤下页面，但前提是能连接到 Khayt Cloud。如果你已经删除了订单，店铺所有者可以撤下页面：登录 <a href="https://cloud.khaytapp.com/zh/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/zh/account</bdi></a>，打开<strong>客户页面</strong>。我们正在处理这个问题。</li>
+          <li><strong>恢复备份后，请检查下一个发票编号。</strong>恢复备份时，发票、报价单和贷记单的计数器也会回到备份时的状态。如果你在该备份之后开过发票，Khayt 可能会再次使用其中的编号，而且不会提醒。添加新订单之前，请打开<strong>设置 ▸ 发票与付款 ▸ 发票编号</strong>，将<strong>下一个编号</strong>设为最后一张发票的编号加一，然后保存。报价单和贷记单的编号无法在那里设置：请将新编号与已发送的单据核对。下一版本会修复。</li>
+          <li><strong>如果你的店铺使用 Khayt Cloud，同一个备份只恢复一次。</strong>再次恢复同一个备份，可能会让已删除的订单连同其付款第二次出现。下一版本会修复。</li>
         </ul>
 
         <h2>获取</h2>
@@ -168,7 +178,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存，完全离线。</p>
+        <p data-i18n="foot.desc">面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -179,7 +189,7 @@
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室软件</a>
+          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
           <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
@@ -222,7 +232,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

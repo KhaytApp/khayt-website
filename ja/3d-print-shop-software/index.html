@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../../styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="../../styles.css?v=8c5b2e76fa">
 </head>
 <body class="page" dir="ltr">
 
@@ -69,11 +69,11 @@
 <section class="hc-head">
   <div class="wrap">
     <span class="eyebrow">3Dプリント工房向けソフトウェア</span>
-    <h1>3Dプリント工房を、ひとつのデスクから</h1>
-    <p class="lede">Khaytは3Dプリント工房のための無料アプリです。最初の見積から入金まで、ジョブを一貫して扱います。自分のMacとiPhone、またはWindowsとLinuxで、アカウントなしで、データは自分のコンピューターに。</p>
+    <h1>3Dプリント工房の運営を、ひとつのデスクから</h1>
+    <p class="lede">Khaytは3Dプリント工房のための無料アプリです。最初の見積から入金まで、ジョブを一貫して管理します。自分のMacとiPhone、またはWindowsとLinuxで、アカウントなしで、データは自分のコンピューターに。</p>
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="../../ja/#download">Khaytを無料でダウンロード</a> <a class="btn btn-ghost btn-lg" href="../../ja/help/sample/">サンプル工房を試す</a></p>
     <div class="hc-applies"><span class="k">対応</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows と Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span></div>
-    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/mac/demo-en-640w.webp 640w, ../../screenshots/mac/demo-en-1080w.webp 1080w, ../../screenshots/mac/demo-en-1600w.webp 1600w, ../../screenshots/mac/demo-en.webp 1920w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/mac/demo-en.png" width="1920" height="1172" alt="Mac版Khaytのサンプル工房：今日、生産ボード、ジョブ、モデルライブラリ、レポート" fetchpriority="high"></picture></figure>
+    <figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="../../screenshots/site/home-hero-en-640w.webp 640w, ../../screenshots/site/home-hero-en-1080w.webp 1080w, ../../screenshots/site/home-hero-en.webp 1280w" sizes="(max-width: 1000px) 92vw, 960px"><img src="../../screenshots/site/home-hero-en.png" width="1280" height="677" alt="Mac版Khayt：サンプル工房の今日" fetchpriority="high"></picture></figure>
   </div>
 </section>
 
@@ -81,23 +81,23 @@
   <div class="wrap">
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">ジョブになる見積</h2>
-        <p>パーツと価格を入れてジョブや見積を作成します。見積をPDFまたはリンクで顧客に送り、承認されたらジョブに変えます。プリントが終わるとKhaytはプリンターの報告を読み取るので、次の見積は実際の使用量から計算されます。</p>
+        <p>パーツと価格を入れてジョブや見積を作成します。見積をPDFまたはリンクで顧客に送り、承認されたらジョブに変えます。MoonrakerやDuetで動くプリンターは使ったグラム数を報告し、Khaytがそれを入力します。</p>
         <p class="hc-more"><a href="../../ja/help/quote/">見積を送って承認をもらう <span aria-hidden="true">→</span></a></p>
         <h2 id="s2">プリンターを把握している生産キュー</h2>
         <p>ジョブは見積から引き渡しまでの段階を進みます。KhaytはOctoPrint、Klipper（Moonraker経由）、Bambu Lab、PrusaLink、Duet、Repetier、Elegooと通信し、進捗がキューに表示されます。</p>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/order-flow-production-board.webp" alt="段階ごとにジョブが並ぶ生産ボード" width="1440" height="940" loading="lazy" decoding="async"></figure>
         <p class="hc-more"><a href="../../ja/help/order-flow/">注文からキュー、そして納品まで <span aria-hidden="true">→</span></a> &nbsp; <a href="../../ja/help/printer/">3Dプリンターを接続する <span aria-hidden="true">→</span></a></p>
-        <h2 id="s3">数え続けるフィラメント在庫</h2>
-        <p>すべてのスプールが重さを記録し、ジョブが完了するとフィラメントが差し引かれます。残り少ないスプールは、色を約束する前にまとめて表示されます。</p>
+        <h2 id="s3">残量を数え続けるフィラメント在庫</h2>
+        <p>すべてのスプールの重さが記録され、ジョブが完了するとフィラメントが差し引かれます。残り少ないスプールは、お客様に色を約束する前にまとめて表示されます。</p>
         <p class="hc-more"><a href="../../ja/filament-inventory/">フィラメント在庫 <span aria-hidden="true">→</span></a></p>
         <h2 id="s4">請求書と支払い</h2>
         <p>ジョブの請求書に番号を付け、印刷、保存、送信します。顧客が支払った額を、前払い金も含めて記録します。請求書と経費は会計担当者向けにCSVで書き出せます。</p>
         <p class="hc-more"><a href="../../ja/help/invoice/">請求書 <span aria-hidden="true">→</span></a> &nbsp; <a href="../../ja/help/payment/">支払いや前払い金を記録する <span aria-hidden="true">→</span></a></p>
-        <h2 id="s5">iPhoneに工房を</h2>
+        <h2 id="s5">iPhoneで工房を</h2>
         <p>iPhoneアプリはTestFlightでベータ版です。キューとプリンターを表示し、プリントを一時停止、再開、停止できます。</p>
         <p class="hc-more"><a href="../../ja/help/iphone/">iPhoneをMacとペアリングする <span aria-hidden="true">→</span></a></p>
         <h2 id="s6">あなたのもの、オフライン、無料</h2>
-        <p>工房のデータは自分のコンピューター上のファイルに保存されます。Khaytはオフラインで動き、アカウントは不要です。Khayt Cloudは任意で、デバイス間の同期、チームメンバー、顧客向けページに使えます。</p>
+        <p>工房のデータは自分のコンピューター上のファイルに保存されます。Khaytはオフラインで動き、アカウントは不要です。Khayt Cloudは任意で、デバイス間の同期、チームメンバーとの共有、顧客向けページに使えます。</p>
         <p class="hc-more"><a href="../../ja/cloud/">Khayt Cloud <span aria-hidden="true">→</span></a></p>
       </div>
   </div>
@@ -105,7 +105,7 @@
 
 <section class="section" style="background:var(--paper-2);border-block:1px solid var(--line);text-align:center">
   <div class="wrap">
-    <h2 class="h2">2分で工房の準備を</h2>
+    <h2 class="h2">2分で工房の準備が完了</h2>
     <p class="lede" style="margin-inline:auto">Mac、Windows、Linux向けのKhaytをダウンロードするか、まずサンプル工房を見てみましょう。</p>
     <p><a class="btn btn-accent btn-lg" href="../../ja/#download">Khaytを無料でダウンロード</a></p>
   </div>
@@ -118,7 +118,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../ja/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>3Dプリント工房のためのオールインワンの生産デスク。見積、キュー、請求、在庫を、すべてオフラインで。</p>
+        <p>3Dプリント工房のためのオールインワンの生産デスク。見積、キュー、請求、在庫をひとつに。オフラインで使えます。</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
@@ -164,7 +164,7 @@
   </div>
 </footer>
 
-<script src="../../site.js?v=df29845db5"></script>
+<script src="../../site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

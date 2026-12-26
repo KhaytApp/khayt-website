@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../../styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="../../styles.css?v=8c5b2e76fa">
 </head>
 <body class="page" dir="ltr">
 
@@ -82,7 +82,7 @@
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">プリントの原価に入るもの</h2>
         <p>WindowsとLinuxでは、STL、3MF、g-codeをドロップすると、Khaytが概算するか、OrcaSlicer、Snapmaker Orca、PrusaSlicerなどお使いのスライサーでスライスして正確な見積を出します。Macでは、ライブラリからモデルを選ぶと、Khaytがスライス済みの数値を使うか、形状から概算します。</p>
-        <ul class="hc-list"><li>フィラメント：パーツが使うグラム数を、スプールの価格で。</li><li>消耗：プリント時間 × プリンターの1時間あたりの消耗単価。</li><li>電気代：プリント時間 × プリンターの消費電力 × あなたのkWh単価。</li><li>作業：明細行ごとに1回の準備と、1個ごとの仕上げ × あなたの作業単価。</li><li>その他：ほかの材料、梱包、消耗品。</li><li>失敗：合計があなたの失敗バッファの分だけ上乗せされます。</li></ul>
+        <ul class="hc-list"><li>フィラメント：パーツが使うグラム数を、スプールの価格で。</li><li>消耗：プリント時間 × プリンターの1時間あたりの消耗単価。</li><li>電気代：プリント時間 × プリンターの消費電力 × あなたのkWh単価。</li><li>作業：（明細行ごとに1回の準備 ＋ 1個ごとの仕上げ）× あなたの作業単価。</li><li>その他：ほかの材料、梱包、消耗品。</li><li>失敗：合計があなたの失敗バッファの分だけ上乗せされます。</li></ul>
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-cost-where.webp" alt="計算機の原価単価とプリンタープリセット" width="1024" height="674" loading="lazy" decoding="async"></figure>
         <h2 id="s2">自分の単価</h2>
         <p>電気料金は 設定 ▸ 価格と税 で設定します。プリンターの消費電力と消耗はマシンのシートから、作業、準備、仕上げ、失敗は計算機から取られます。プリンタープリセットとして保存すれば再利用できます。パーツに入力した値はマシンより、マシンはプリセットより、プリセットはデフォルト値より優先されます。</p>
@@ -96,7 +96,7 @@
         <figure class="cx-shot hc-shot"><img src="../../screenshots/help/mac-quote-ways.webp" alt="見積のページ。「会計」の下に「見積書」と「見積リンクをコピー」" width="1024" height="674" loading="lazy" decoding="async"></figure>
         <p class="hc-more"><a href="../../ja/help/quote/">見積を送って承認をもらう <span aria-hidden="true">→</span></a></p>
         <h2 id="s5">工房全体の一部として</h2>
-        <p>価格設定はKhaytの一部です。Khaytは3Dプリント工房を回す無料のアプリで、見積、ジョブ、請求書、支払いを、自分のMacとiPhone、またはWindowsとLinuxで扱えます。</p>
+        <p>価格設定はKhaytの一部です。Khaytは3Dプリント工房を運営する無料のアプリで、見積、ジョブ、請求書、支払いを、自分のMacとiPhone、またはWindowsとLinuxで扱えます。</p>
         <p class="hc-more"><a href="../../ja/3d-print-shop-software/">Khaytがプリント工房のためにできること <span aria-hidden="true">→</span></a></p>
       </div>
   </div>
@@ -117,7 +117,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../../ja/" class="brand"><img src="../../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p>3Dプリント工房のためのオールインワンの生産デスク。見積、キュー、請求、在庫を、すべてオフラインで。</p>
+        <p>3Dプリント工房のためのオールインワンの生産デスク。見積、キュー、請求、在庫をひとつに。オフラインで使えます。</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
@@ -163,7 +163,7 @@
   </div>
 </footer>
 
-<script src="../../site.js?v=df29845db5"></script>
+<script src="../../site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

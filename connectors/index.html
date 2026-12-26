@@ -37,7 +37,7 @@
 <link rel="apple-touch-icon" href="../khayt-apple-icon.png">
 <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../styles.css?v=d5af283bb3">
+<link rel="stylesheet" href="../styles.css?v=8c5b2e76fa">
 </head>
 <body class="page">
 
@@ -79,7 +79,7 @@
     <h1 data-lang="en">Khayt, inside your slicer</h1>
     <h1 data-lang="ar" hidden>خيط، داخل برنامج التقطيع</h1>
     <p class="lede" data-lang="en">Slice in OrcaSlicer and send the plate straight to your shop. See your queue without leaving the slicer. Pair it once, on your shop’s network, and it never sees your customers.</p>
-    <p class="lede" data-lang="ar" hidden>قطّع في OrcaSlicer وأرسل اللوح مباشرة إلى ورشتك، واطّلع على قائمة طلباتك دون مغادرة برنامج التقطيع. اقرنه مرة واحدة عبر شبكة ورشتك، ولن يرى عملاءك أبدًا.</p>
+    <p class="lede" data-lang="ar" hidden>قطّع في OrcaSlicer وأرسل الصينية مباشرة إلى ورشتك، واطّلع على قائمة طلباتك دون مغادرة برنامج التقطيع. اقرنه مرة واحدة عبر شبكة ورشتك، ولن يرى عملاءك أبدًا.</p>
    </div>
   </div>
 </section>
@@ -184,7 +184,7 @@
     <div class="cx-grid cx-2">
       <div class="cx-card">
         <h3>أرسل الملف المقطّع إلى خيط</h3>
-        <p>أرسل الصينية التي قطّعتها للتو إلى صندوق <strong>«من برنامج التقطيع»</strong> على حاسوب ورشتك، مع مدة الطباعة والغرامات. يقرأ خيط الاثنين من ملف G-code نفسه. ولا يصبح شيء طلبًا ولا تبدأ طباعة حتى تفتح الصندوق وتقرر ما هو.</p>
+        <p>أرسل الصينية التي قطّعتها للتو إلى صندوق <strong>«من برنامج التقطيع»</strong> على حاسوب ورشتك، مع مدة الطباعة والوزن بالغرام. يقرأ خيط الاثنين من ملف G-code نفسه. ولا يصبح شيء طلبًا ولا تبدأ طباعة حتى تفتح الصندوق وتقرر ما هو.</p>
       </div>
       <div class="cx-card">
         <h3>قائمة طلباتك في تبويب Khayt</h3>
@@ -254,7 +254,7 @@
         <span class="eyebrow">ما لا يصل إلى برنامج التقطيع أبدًا</span>
         <p class="cx-never-t">مفتاحه يفتح مسارات برنامج التقطيع وحدها، ولا شيء غيرها.</p>
         <ul>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>العملاء: الأسماء والهواتف والبريد والعناوين</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>العملاء: الأسماء والهواتف والبريد الإلكتروني والعناوين</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>عناوين الطلبات وأسعارها وتكاليفها، والملاحظات</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>دفترك، ورمز الشبكة المحلية</span></li>
         </ul>
@@ -271,7 +271,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="../" class="brand"><img src="../khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.</p>
+        <p data-i18n="foot.desc">The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory. Works offline.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
@@ -320,7 +320,7 @@
   </div>
 </footer>
 
-<script src="../site.js?v=df29845db5"></script>
+<script src="../site.js?v=5af6c8c0aa"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
