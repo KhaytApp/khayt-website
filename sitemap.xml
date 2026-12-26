@@ -898,6 +898,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/help/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/country/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/help/updates/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/updates/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/updates/"/>
@@ -1501,6 +1517,22 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/setup/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/country/"/>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4562,6 +4594,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/de/help/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/country/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/es/help/setup/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/setup/"/>
@@ -4573,6 +4621,22 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/setup/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/es/help/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/country/"/>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4594,6 +4658,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/fr/help/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/country/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/ja/help/setup/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/setup/"/>
@@ -4605,6 +4685,22 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/setup/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ja/help/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/country/"/>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4626,6 +4722,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/pt-br/help/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/country/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/tr/help/setup/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/setup/"/>
@@ -4642,6 +4754,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/tr/help/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/country/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/zh/help/setup/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/setup/"/>
@@ -4653,6 +4781,22 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/setup/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/setup/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/zh/help/country/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/country/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/country/"/>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
