@@ -26,7 +26,7 @@
   DATA.cloud = [
     { t: { en: 'Encrypted cloud sync', ar: 'مزامنة سحابية مشفّرة' }, d: { en: 'Your shop on all your devices.', ar: 'ورشتك على كل أجهزتك.' } },
     { t: { en: 'Team accounts', ar: 'حسابات الفريق' }, d: { en: 'Staff with roles, on the same shop.', ar: 'موظفون بأدوار، على الورشة نفسها.' } },
-    { t: { en: 'Online storefront', ar: 'متجر إلكتروني' }, d: { en: 'A public page with prices, a cart and deposits.', ar: 'صفحة عامة فيها أسعار وسلة وعربون.' } },
+    { t: { en: 'Public product page (Storefront in the app)', ar: 'صفحة منتجات عامة («المتجر» في التطبيق)' }, d: { en: 'Your products on a public page, where customers send you an order request.', ar: 'منتجاتك على صفحة عامة يرسل منها العملاء طلباتهم إليك.' } },
     { t: { en: 'Customer order tracking', ar: 'تتبّع طلبات العملاء' }, d: { en: 'A link where the customer follows the order.', ar: 'رابط يتابع به العميل طلبه.' } },
     { t: { en: 'Reviews & ratings', ar: 'التقييمات' }, d: { en: 'Stars and a comment after each order.', ar: 'نجوم وتعليق بعد كل طلب.' } },
     { t: { en: 'WhatsApp & SMS', ar: 'واتساب ورسائل نصية' }, d: { en: 'Order updates and campaigns.', ar: 'تحديثات الطلبات والحملات.' } },
@@ -76,10 +76,10 @@
       label: { en: 'Maker', ar: 'الصانع' },
       price: { USD: 7, SAR: 25 },
       annual: { USD: 70, SAR: 250 },
-      tagline: { en: 'Your shop visible to your customers, and room for your files.', ar: 'متجرك ظاهر لعملائك، ومساحة لملفاتك.' },
+      tagline: { en: 'Your shop visible to your customers, and room for your files.', ar: 'ورشتك ظاهرة لعملائك، ومساحة لملفاتك.' },
       features: [
         { en: 'Everything in Free', ar: 'كل ما في المجانية' },
-        { en: 'Customer portal and online storefront, with no time limit', ar: 'بوابة العملاء والمتجر الإلكتروني، بلا حدّ زمني' },
+        { en: 'Customer portal and a public product page for order requests, with no time limit', ar: 'بوابة العملاء وصفحة منتجات عامة لاستقبال الطلبات، بلا حدّ زمني' },
         { en: 'Team accounts — up to 3 people', ar: 'حسابات الفريق — حتى 3 أشخاص' },
         { en: 'Khayt Vault — 150 GB, 50 share links', ar: 'خزنة خيط — 150 غيغابايت، 50 رابط مشاركة' }
       ],
@@ -94,7 +94,7 @@
       tagline: { en: 'Everything in Maker, and sell your files.', ar: 'كل ما في الصانع، وبِع ملفاتك.' },
       features: [
         { en: 'Everything in Maker', ar: 'كل ما في الصانع' },
-        { en: 'Sell files through makerrun.com, paid at your own checkout', ar: 'بيع الملفات عبر makerrun.com، والدفع عبر صفحة الدفع الخاصة بك' },
+        { en: 'Sell files through makerrun.com (Mac app)', ar: 'بيع الملفات عبر makerrun.com (تطبيق ماك)' },
         { en: 'Khayt Vault — 400 GB, 200 share links', ar: 'خزنة خيط — 400 غيغابايت، 200 رابط مشاركة' }
       ],
       cta: { en: 'Turn it on in the app', ar: 'شغّلها داخل التطبيق' },
