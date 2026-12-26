@@ -38,6 +38,18 @@ jobs:
       - name: A new post goes through all nine languages
         run: node scripts/test-new-post.js
 
+      # What only shows once the scripts have run: "undefined" on a page, and a
+      # link to a section that shows the top of the page first. The runner has
+      # Chrome; Node 22 brings the WebSocket the check speaks to it with.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Look at the pages in a browser
+        run: |
+          node .github/scripts/assemble-site.js "$RUNNER_TEMP/site"
+          node scripts/check-in-browser.js "$RUNNER_TEMP/site"
+
       - name: Check the connector list and manifests
         run: node .github/scripts/check-connectors.js
 
