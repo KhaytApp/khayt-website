@@ -26,7 +26,7 @@
   DATA.cloud = [
     { t: { en: 'Encrypted cloud sync', ar: 'مزامنة سحابية مشفّرة' }, d: { en: 'Your shop on all your devices.', ar: 'ورشتك على كل أجهزتك.' } },
     { t: { en: 'Team accounts', ar: 'حسابات الفريق' }, d: { en: 'Staff with roles, on the same shop.', ar: 'موظفون بأدوار، على الورشة نفسها.' } },
-    { t: { en: 'Public product page (Storefront in the app)', ar: 'صفحة منتجات عامة («المتجر» في التطبيق)' }, d: { en: 'Your products on a public page, where customers send you an order request.', ar: 'منتجاتك على صفحة عامة يرسل منها العملاء طلباتهم إليك.' } },
+    { t: { en: 'Public product page (Storefront in the app)', ar: 'صفحة منتجات عامة («المتجر» في التطبيق)' }, d: { en: 'Your products with your prices on a public page: customers fill a cart and send it to you as an order request. If you ask for a deposit, they pay it on your own payment page.', ar: 'منتجاتك بأسعارك على صفحة عامة: يملأ العملاء السلة ويرسلونها إليك طلبًا. وإن طلبت عربونًا، يدفعونه في صفحة الدفع الخاصة بك.' } },
     { t: { en: 'Customer order tracking', ar: 'تتبّع طلبات العملاء' }, d: { en: 'A link where the customer follows the order.', ar: 'رابط يتابع به العميل طلبه.' } },
     { t: { en: 'Reviews & ratings', ar: 'التقييمات' }, d: { en: 'Stars and a comment after each order.', ar: 'نجوم وتعليق بعد كل طلب.' } },
     { t: { en: 'WhatsApp & SMS', ar: 'واتساب ورسائل نصية' }, d: { en: 'Order updates and campaigns.', ar: 'تحديثات الطلبات والحملات.' } },

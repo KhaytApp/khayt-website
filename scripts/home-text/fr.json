@@ -215,7 +215,7 @@
  "Team accounts": "Comptes d’équipe",
  "Staff with roles, on the same shop.": "Votre personnel, avec des rôles, dans le même atelier.",
  "Public product page (Storefront in the app)": "Page produits publique (« Boutique » dans l’application)",
- "Your products on a public page, where customers send you an order request.": "Vos produits sur une page publique, d’où vos clients vous envoient une demande de commande.",
+ "Your products with your prices on a public page: customers fill a cart and send it to you as an order request. If you ask for a deposit, they pay it on your own payment page.": "Vos produits avec vos prix sur une page publique : vos clients remplissent un panier et vous l’envoient comme demande de commande. Si vous demandez un acompte, ils le paient sur votre propre page de paiement.",
  "Customer order tracking": "Suivi de commande client",
  "A link where the customer follows the order.": "Un lien où le client suit sa commande.",
  "Reviews & ratings": "Avis et notes",

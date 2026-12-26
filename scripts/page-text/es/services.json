@@ -175,7 +175,7 @@
  "Every service here is off until you set it up, and you can turn each one off again. The app still checks for updates and sends one anonymous install count a day; “Make no internet calls”, in Settings ▸ General ▸ Internet use, stops those too. The Cloud is newer than the app itself and changes between versions, so start offline and switch on only what you want.": "Todos estos servicios están desactivados hasta que los configuras, y puedes volver a desactivar cada uno. La app sigue buscando actualizaciones y envía un recuento anónimo de instalaciones al día; «No hacer conexiones a internet», en Ajustes ▸ General ▸ Uso de internet, también detiene ambas cosas. La nube es más reciente que la propia app y cambia de una versión a otra, así que empieza sin conexión y activa solo lo que quieras.",
  "Your shop on all your devices.": "Tu taller en todos tus dispositivos.",
  "Staff with roles, on the same shop.": "Personal con roles, en el mismo taller.",
- "Your products on a public page, where customers send you an order request.": "Tus productos en una página pública desde la que los clientes te envían una solicitud de pedido.",
+ "Your products with your prices on a public page: customers fill a cart and send it to you as an order request. If you ask for a deposit, they pay it on your own payment page.": "Tus productos con tus precios en una página pública: los clientes llenan un carrito y te lo envían como solicitud de pedido. Si pides un anticipo, lo pagan en tu propia página de pago.",
  "A link where the customer follows the order.": "Un enlace donde el cliente sigue su pedido.",
  "Stars and a comment after each order.": "Estrellas y un comentario tras cada pedido.",
  "Order updates and campaigns.": "Avisos de pedidos y campañas.",

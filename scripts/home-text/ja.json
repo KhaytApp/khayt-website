@@ -215,7 +215,7 @@
  "Team accounts": "チームアカウント",
  "Staff with roles, on the same shop.": "役割を持つスタッフが、同じ工房で。",
  "Public product page (Storefront in the app)": "公開商品ページ（アプリでは「ストア」）",
- "Your products on a public page, where customers send you an order request.": "商品を公開ページに掲載し、お客様はそこから注文リクエストを送れます。",
+ "Your products with your prices on a public page: customers fill a cart and send it to you as an order request. If you ask for a deposit, they pay it on your own payment page.": "商品と価格を公開ページに掲載します。お客様はカートに入れて、注文リクエストとして送信します。内金を求める場合は、あなた自身の決済ページで支払われます。",
  "Customer order tracking": "顧客の注文追跡",
  "A link where the customer follows the order.": "顧客が注文の進み具合を確認できるリンク。",
  "Reviews & ratings": "レビューと評価",

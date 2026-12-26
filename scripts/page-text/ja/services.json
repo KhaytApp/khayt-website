@@ -175,7 +175,7 @@
  "Every service here is off until you set it up, and you can turn each one off again. The app still checks for updates and sends one anonymous install count a day; “Make no internet calls”, in Settings ▸ General ▸ Internet use, stops those too. The Cloud is newer than the app itself and changes between versions, so start offline and switch on only what you want.": "ここにあるサービスは、設定するまですべてオフです。それぞれ、あとからオフに戻せます。それでもアプリはアップデートを確認し、匿名のインストール数を1日1回送信します。設定 ▸ 一般 ▸ インターネット利用の「インターネット通信をしない」で、これらも止められます。クラウドはアプリ本体より新しく、バージョンごとに変わります。まずオフラインで使い始め、必要なものだけをオンにしてください。",
  "Your shop on all your devices.": "すべての端末で同じ工房のデータを。",
  "Staff with roles, on the same shop.": "役割を持つスタッフが、同じ工房で。",
- "Your products on a public page, where customers send you an order request.": "商品を公開ページに掲載し、お客様はそこから注文リクエストを送れます。",
+ "Your products with your prices on a public page: customers fill a cart and send it to you as an order request. If you ask for a deposit, they pay it on your own payment page.": "商品と価格を公開ページに掲載します。お客様はカートに入れて、注文リクエストとして送信します。内金を求める場合は、あなた自身の決済ページで支払われます。",
  "A link where the customer follows the order.": "顧客が注文の進み具合を確認できるリンク。",
  "Stars and a comment after each order.": "注文ごとに、星とコメントを。",
  "Order updates and campaigns.": "注文の進捗のお知らせとキャンペーン。",
