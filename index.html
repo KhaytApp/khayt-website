@@ -50,7 +50,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   "downloadUrl": "https://khaytapp.com/#download",
   "image": "https://khaytapp.com/og-image.png",
   "inLanguage": ["en", "ar", "de", "es", "fr", "pt", "tr", "zh", "ja"],
-  "description": "Free app that runs a 3D print shop from your own Mac, PC and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, live printer control and tax invoices with VAT and a QR code. Your data stays on your machine; no account needed.",
+  "description": "Free app that runs a 3D print shop from your own Mac, PC and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, live printer control and invoices with your tax worked out. Your data stays on your machine; no account needed.",
   "license": "https://github.com/KhaytApp/Khayt/blob/main/LICENSE",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -222,7 +222,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="proof-text">
         <p class="proof-k"><span class="proof-n" aria-hidden="true">03</span><span data-i18n="proof.k3">Invoices</span></p>
         <h3 data-i18n="proof.t3">Invoices ready to send</h3>
-        <p data-i18n="proof.d3">Tax invoices with VAT and a QR code, credit notes, and a VAT return for each month or quarter.</p>
+        <p data-i18n="proof.d3">Invoices with the tax you set for your country, credit notes, and the figures for your VAT return, monthly or quarterly.</p>
         <a class="proof-go" href="3d-print-vat-invoices/"><span data-i18n="proof.go3">Invoices and VAT</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
       <div class="proof-pic flip-wrap">
@@ -474,7 +474,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 
 <script src="data.js?v=2b39d93683"></script>
 <script src="render.js?v=44b68a9040"></script>
-<script src="app.js?v=a54ddee08a"></script>
+<script src="app.js?v=7e16a5b8ce"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -52,7 +52,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   "downloadUrl": "https://khaytapp.com/#download",
   "image": "https://khaytapp.com/og-image.png",
   "inLanguage": ["en", "ar", "de", "es", "fr", "pt", "tr", "zh", "ja"],
-  "description": "App gratuite qui fait tourner un atelier d\u2019impression 3D depuis votre propre Mac, PC et iPhone : des devis calcul\u00e9s d\u2019apr\u00e8s ce que vos imprimantes ont r\u00e9ellement utilis\u00e9, une file de production, le stock de filament, le contr\u00f4le des imprimantes en direct et des factures fiscales avec TVA et QR code. Vos donn\u00e9es restent sur votre machine ; aucun compte n\u00e9cessaire.",
+  "description": "App gratuite qui fait tourner un atelier d\u2019impression 3D depuis votre propre Mac, PC et iPhone : des devis calcul\u00e9s d\u2019apr\u00e8s ce que vos imprimantes ont r\u00e9ellement utilis\u00e9, une file de production, le stock de filament, le contr\u00f4le des imprimantes en direct et des factures avec la taxe calcul\u00e9e. Vos donn\u00e9es restent sur votre machine ; aucun compte n\u00e9cessaire.",
   "license": "https://github.com/KhaytApp/Khayt/blob/main/LICENSE",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -224,7 +224,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="proof-text">
         <p class="proof-k"><span class="proof-n" aria-hidden="true">03</span><span data-i18n="proof.k3">Factures</span></p>
         <h3 data-i18n="proof.t3">Des factures prêtes à envoyer</h3>
-        <p data-i18n="proof.d3">Factures fiscales avec TVA et code QR, avoirs, et une déclaration de TVA par mois ou par trimestre.</p>
+        <p data-i18n="proof.d3">Des factures avec la taxe que vous réglez pour votre pays, des avoirs et les chiffres de votre déclaration de TVA, chaque mois ou chaque trimestre.</p>
         <a class="proof-go" href="/fr/3d-print-vat-invoices/"><span data-i18n="proof.go3">Factures et TVA</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
       <div class="proof-pic flip-wrap">
@@ -474,10 +474,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/fr/home-text.js?v=506608a75f"></script>
+<script src="/fr/home-text.js?v=ae314fa851"></script>
 <script src="/data.js?v=2b39d93683"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=a54ddee08a"></script>
+<script src="/app.js?v=7e16a5b8ce"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

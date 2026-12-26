@@ -564,10 +564,13 @@ const WS = require(path.join(ROOT, 'developers', 'vendor', 'webhook-send.js'));
 const SAMPLE_SECRET = 'example-signing-key';
 const SAMPLE_MS = Date.parse('2026-11-08T09:00:00Z');
 const sampleCtx = {
-  order: { id: 'ORD-1042', invoiceNumber: 'INV-2026-0107', project: 'Bracket set', status: 'completed', price: 180, currency: 'SAR',
+  order: { id: 'ORD-1042', invoiceNumber: 'INV-2026-0107', project: 'Bracket set', status: 'completed', price: 180, currency: 'EUR',
     trackingNumber: '290012345678', plugins: { [example.id]: { service: 'express', tracking: 'CX-88412' } } },
-  customer: { name: 'Sara A.', company: 'Najd Robotics', phone: '+966500000000', address: 'King Fahd Rd, Riyadh' },
+  customer: { name: 'Sam A.', company: 'Example Robotics', phone: '+10000000000', address: '1 Example Street' },
 };
+// Lamha books couriers in Saudi Arabia, so its sample order is a Saudi one.
+const saudiCtx = Object.assign({}, sampleCtx, { order: Object.assign({}, sampleCtx.order, { currency: 'SAR' }),
+  customer: { name: 'Sara A.', company: 'Najd Robotics', phone: '+966500000000', address: 'King Fahd Rd, Riyadh' } });
 function request(trigger, label) {
   const r = P.payloadFor(example, trigger, sampleCtx);
   if (!r.ok) { console.error(`make-dev-docs: payloadFor(${JSON.stringify(trigger)}) failed: ${r.error}`); process.exit(1); }
@@ -831,7 +834,7 @@ function sampleSetting(st) {
 }
 function sampleSection({ f, m, key }, lang = 'en') {
   const t = tFor(lang), D = DOC_FOR[lang];
-  const ctx = Object.assign({}, sampleCtx, { secrets: Object.fromEntries((m.secrets || []).map(x => [x.name, 'YOUR-' + x.name.toUpperCase()])),
+  const ctx = Object.assign({}, f.startsWith('lamha') ? saudiCtx : sampleCtx, { secrets: Object.fromEntries((m.secrets || []).map(x => [x.name, 'YOUR-' + x.name.toUpperCase()])),
     config: Object.fromEntries((m.settings || []).map(st => [st.key, sampleSetting(st)])) });
   const first = (m.events || [])[0] ? { event: m.events[0].event } : { action: m.actions[0].id };
   const r = P.payloadFor(m, first, ctx);

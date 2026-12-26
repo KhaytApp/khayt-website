@@ -54,7 +54,7 @@
     'proof.alt2': { en: 'Khayt on Mac: the production board', ar: 'خيط على ماك: لوحة الطلبات' },
     'proof.k3': { en: 'Invoices', ar: 'الفواتير' },
     'proof.t3': { en: 'Invoices ready to send', ar: 'فواتير جاهزة للإرسال' },
-    'proof.d3': { en: 'Tax invoices with VAT and a QR code, credit notes, and a VAT return for each month or quarter.', ar: 'فواتير ضريبية بضريبة القيمة المضافة ورمز QR، وإشعارات دائنة، وإقرار ضريبي لكل شهر أو ربع سنة.' },
+    'proof.d3': { en: 'Invoices with the tax you set for your country, credit notes, and the figures for your VAT return, monthly or quarterly.', ar: 'فواتير بالضريبة التي تضبطها لبلدك، وإشعارات دائنة، وأرقام إقرارك الضريبي لكل شهر أو ربع سنة. وللورش السعودية فاتورة ضريبية برمز QR.' },
     'proof.go3': { en: 'Invoices and VAT', ar: 'الفواتير والضريبة' },
     'plat.eyebrow': { en: 'One book, every device', ar: 'دفتر واحد، كل الأجهزة' },
     'plat.h2': { en: 'Runs on your Mac, your iPhone, your PC.', ar: 'يعمل على ماك وآيفون وحاسوبك الشخصي.' },
@@ -306,7 +306,7 @@
     // Head-only strings: make-ar.js puts these in /ar/'s share card and its
     // schema.org description. The English stays inline in index.html.
     'meta.ogalt': { en: 'Khayt, “One desk runs the whole shop”: the Jobs window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.', ar: 'خيط، «مكتب واحد يُدير الورشة كاملة»: نافذة «الطلبات» بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.' },
-    'meta.ld':    { en: 'Free app that runs a 3D print shop from your own Mac, PC and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, live printer control and tax invoices with VAT and a QR code. Your data stays on your machine; no account needed.', ar: 'تطبيق مجاني يدير ورشة الطباعة ثلاثية الأبعاد من جهاز ماك أو الحاسوب أو الآيفون: عروض أسعار محسوبة مما استهلكته طابعاتك فعلاً، وقائمة إنتاج، ومخزون الخيوط، وتحكّم مباشر بالطابعات، وفواتير ضريبية بضريبة القيمة المضافة ورمز QR. تبقى بياناتك على جهازك، ولا حاجة إلى حساب.' },
+    'meta.ld':    { en: 'Free app that runs a 3D print shop from your own Mac, PC and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, live printer control and invoices with your tax worked out. Your data stays on your machine; no account needed.', ar: 'تطبيق مجاني يدير ورشة الطباعة ثلاثية الأبعاد من جهاز ماك أو الحاسوب أو الآيفون: عروض أسعار محسوبة مما استهلكته طابعاتك فعلاً، وقائمة إنتاج، ومخزون الخيوط، وتحكّم مباشر بالطابعات، وفواتير تُحسب ضريبتها، مع رمز QR للفواتير الضريبية السعودية. تبقى بياناتك على جهازك، ولا حاجة إلى حساب.' },
     'cl.all':    { en: 'View all →', ar: 'عرض الكل ←' },
     'cl.beta':   { en: 'beta', ar: 'تجريبي' },
 
