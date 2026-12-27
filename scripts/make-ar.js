@@ -153,6 +153,7 @@ function build(code) {
 
   // The prerendered blocks, in this language.
   const blocks = {
+    everything: () => require('./make-features.js').grid(code),
     faqLd: () => RENDER.faqLd([1, 2, 3].map(n => [tr('fq.q' + n), tr('fq.a' + n)]), loc.hreflang === 'ar' ? 'ar' : loc.hreflang)
   };
   for (const [id, fn] of Object.entries(blocks)) {
@@ -249,6 +250,7 @@ function build(code) {
   html = html.replace(prefix, (m, a, url) => a + pages.hrefIn(code, url) + '"');
   // The language menu, after the link rewriting: its links are already final.
   html = one(html, MENU_RE, () => langMenu(code), 'language menu');
+  html = require('./make-features.js').useMenu(html, code);
   // The strings app.js and render.js need for this language, before data.js.
   if (!isAr) {
     html = one(html, /<script src="\/data\.js\?v=/g, m => `<script src="${homeUrl(code)}home-text.js?v=${stampOf(textJs(code))}"></script>\n` + m, 'data.js');

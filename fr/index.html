@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=19a5110069">
+<link rel="stylesheet" href="/styles.css?v=dca7edc3d5">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Khayt est-il gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les apps sont gratuites, sans compte. Khayt Cloud est facultatif, et ses formules sont sur la page Khayt Cloud."}},{"@type":"Question","name":"Où sont stockées les données de mon atelier ?","acceptedAnswer":{"@type":"Answer","text":"Sur votre propre ordinateur. Les données de votre atelier ne partent nulle part, sauf si vous activez un service qui en a besoin, comme Khayt Cloud. L’app vérifie les mises à jour et envoie un comptage anonyme d’installation par jour ; les rapports de plantage et les statistiques d’utilisation, seulement si vous l’autorisez. Réglages ▸ Général ▸ Utilisation d’Internet liste chaque connexion, et « Aucune connexion Internet » les arrête. La politique de confidentialité indique ce que conserve chaque service."}},{"@type":"Question","name":"Quelles langues parle-t-il ?","acceptedAnswer":{"@type":"Answer","text":"Neuf : anglais, arabe, allemand, espagnol, français, japonais, portugais (Brésil), turc et chinois."}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -105,12 +105,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   <div class="nav-in">
     <a href="/fr/#top" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="/fr/features/" class="nav-feats" data-i18n="nav.features">Fonctionnalités</a>
       <a href="/fr/#platforms" data-i18n="nav.platforms">Plateformes</a>
       <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Aide</summary><div class="nav-menu-list"><a href="/fr/help/" data-i18n="nav.center">Centre d’aide</a><a href="/fr/beta-thanks/" data-i18n="nav.thanks">Merci aux testeurs</a></div></details>
       <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Passer au thème sombre</span><span class="sr-only when-dark">Passer au thème clair</span></button>
@@ -190,6 +189,26 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
     </div>
   </div>
 </section>
+
+<!-- ============ Everything Khayt does: written by scripts/make-features.js ============ -->
+<!-- PRERENDER:everything:START -->
+<section class="section everything" id="everything">
+  <div class="wrap">
+    <h2 class="h2">Tout ce que fait Khayt</h2>
+    <p class="lede">Choisissez ce que vous voulez faire.</p>
+    <ul class="ev-grid">
+      <li><a class="ev-card" href="/fr/features/#quotes"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg><span class="ev-t">Devis et prix</span><span class="ev-d">Calculateur · devis · catalogue de produits</span></a></li>
+      <li><a class="ev-card" href="/fr/features/#jobs"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="9.5" y="4" width="5" height="11" rx="1"/><rect x="16" y="4" width="5" height="14" rx="1"/></svg><span class="ev-t">Commandes et imprimantes</span><span class="ev-d">Tableau de production · imprimantes en direct · planning</span></a></li>
+      <li><a class="ev-card" href="/fr/features/#stock"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v6.5M12 14.5V21"/></svg><span class="ev-t">Bobines et stock</span><span class="ev-d">Bobines de filament · stock bas · bons de commande</span></a></li>
+      <li><a class="ev-card" href="/fr/features/#invoices"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-2.5-1.7L14 21l-2-1.7L10 21l-2.5-1.7L5 21z"/><path d="M9 8h6M9 12h6"/></svg><span class="ev-t">Factures et paiements</span><span class="ev-d">Factures · paiements · déclaration de taxes · dépenses</span></a></li>
+      <li><a class="ev-card" href="/fr/features/#files"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span class="ev-t">Fichiers et trancheurs</span><span class="ev-d">Plugin OrcaSlicer · bibliothèque de modèles · convertisseur 3MF</span></a></li>
+      <li><a class="ev-card" href="/fr/features/#customers"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span class="ev-t">Clients et pages</span><span class="ev-d">Clients · suivi de commande · page produits</span></a></li>
+      <li><a class="ev-card" href="/fr/features/#team"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.95 6 6 0 0 1 11.4 1.2A3.5 3.5 0 0 1 17.5 18z"/></svg><span class="ev-t">Équipe, synchronisation et rapports</span><span class="ev-d">Comptes d’équipe · synchronisation · rapports · application iPhone</span></a></li>
+      <li><a class="ev-card ev-all" href="/fr/features/"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="ev-t">Voir toutes les fonctions <span aria-hidden="true">→</span></span><span class="ev-d">La liste complète, application par application</span></a></li>
+    </ul>
+  </div>
+</section>
+<!-- PRERENDER:everything:END -->
 
 <!-- ============ PROOF: money, jobs, invoices ============
      The pictures are the closest current captures until the CI retakes land
@@ -428,7 +447,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produit</h2>
-          <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+          <a href="/fr/features/" data-i18n="nav.features">Fonctionnalités</a>
           <a href="/fr/#platforms" data-i18n="nav.platforms">Plateformes</a>
           <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
@@ -476,6 +495,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <script src="/data.js?v=0940fbe6a9"></script>
 <script src="/render.js?v=44b68a9040"></script>
 <script src="/app.js?v=a7f56938fd"></script>
+<script defer src="/menu/fr.js?v=75de9e1c3d"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
