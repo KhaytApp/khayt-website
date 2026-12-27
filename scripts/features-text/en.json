@@ -14,7 +14,7 @@
  "jump": "Go to a group",
  "cloud": "Needs Khayt Cloud",
  "cloud.part": "Part needs Khayt Cloud",
- "plans": "Lines marked Khayt Cloud need an account, and a free one is enough for most of them. Team accounts, Vault share links, selling files, the public product page and the customer portal with its quote and tracking links belong to the paid plans. All of it is free during the beta.",
+ "plans": "Lines marked Khayt Cloud need an account, and a free one is enough for most of them. Team accounts, Vault share links, selling files, the public product page and the customer portal with its quote and tracking links belong to the paid plans. None of the paid plans is charged while Khayt Cloud is in beta.",
  "plans.go": "See the plans",
  "pro": "Some lines show only in Professional mode, a free choice in the app’s settings.",
  "soon": "Being built now",

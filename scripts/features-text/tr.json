@@ -14,7 +14,7 @@
  "jump": "Bir gruba gidin",
  "cloud": "Khayt Cloud gerekir",
  "cloud.part": "Bir kısmı için Khayt Cloud gerekir",
- "plans": "Khayt Cloud işareti olan satırlar için hesap gerekir; çoğu için ücretsiz hesap yeterlidir. Ekip hesapları, Vault paylaşım bağlantıları, dosya satışı, herkese açık ürün sayfası ve teklif ile takip bağlantılarını içeren müşteri portalı ücretli planlara aittir. Beta süresince hepsi ücretsizdir.",
+ "plans": "Khayt Cloud işareti olan satırlar için hesap gerekir; çoğu için ücretsiz hesap yeterlidir. Ekip hesapları, Vault paylaşım bağlantıları, dosya satışı, herkese açık ürün sayfası ve teklif ile takip bağlantılarını içeren müşteri portalı ücretli planlara aittir. Khayt Cloud beta aşamasındayken ücretli planların hiçbiri için ücret alınmaz.",
  "plans.go": "Planlara bakın",
  "pro": "Bazı satırlar yalnızca Profesyonel modda görünür; bu, uygulamanın ayarlarındaki ücretsiz bir seçenektir.",
  "soon": "Şu anda yapılıyor",
