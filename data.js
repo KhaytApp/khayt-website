@@ -84,7 +84,7 @@
         { en: 'Khayt Vault — 150 GB, 50 share links', ar: 'خزنة خيط — 150 غيغابايت، 50 رابط مشاركة' }
       ],
       cta: { en: 'Turn it on in the app', ar: 'شغّلها داخل التطبيق' },
-      href: '../#download'
+      href: '../help/sync/#start'
     },
     {
       id: 'creator',
@@ -98,7 +98,7 @@
         { en: 'Khayt Vault — 400 GB, 200 share links', ar: 'خزنة خيط — 400 غيغابايت، 200 رابط مشاركة' }
       ],
       cta: { en: 'Turn it on in the app', ar: 'شغّلها داخل التطبيق' },
-      href: '../#download'
+      href: '../help/sync/#start'
     },
     {
       id: 'studio',
@@ -113,7 +113,7 @@
         { en: 'Your quote form without Khayt branding', ar: 'نموذج عروض الأسعار بدون علامة خيط' }
       ],
       cta: { en: 'Turn it on in the app', ar: 'شغّلها داخل التطبيق' },
-      href: '../#download'
+      href: '../help/sync/#start'
     }
   ];
 

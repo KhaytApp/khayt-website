@@ -198,7 +198,7 @@
         '<ul class="plan-feats">' + feats + '</ul>' +
         (p.soon
           ? '<span class="btn btn-ghost plan-cta is-dead" aria-disabled="true">' + esc(p.cta[L]) + '</span>'
-          : '<a class="btn ' + (p.featured ? 'btn-accent' : 'btn-ghost') + ' plan-cta" href="' + esc(p.href) + '">' + esc(p.cta[L]) + '</a>') +
+          : '<a class="btn ' + (p.featured ? 'btn-accent' : 'btn-ghost') + ' plan-cta" href="' + esc(p.href.replace(/#start$/, L === 'ar' ? '#start-ar' : '#start-en')) + '">' + esc(p.cta[L]) + '</a>') +
         '</article>';
     }
     return html;
