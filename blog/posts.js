@@ -21,7 +21,7 @@
   root.KHAYT_POSTS = [
   {
     slug: 'khayt-for-orcaslicer-0-2-4',
-    date: '2026-12-24',
+    date: '2026-12-27',
     tag: { en: 'Release', ar: 'إصدار' },
     t: {
       en: 'Khayt for OrcaSlicer 0.2.4: see why a file wasn’t sent',
