@@ -2070,6 +2070,8 @@ body[dir="rtl"] .hc-main h2 { letter-spacing: 0; }
 .hc-main .hc-t thead > tr > :first-child { width: 20%; }
 .hc-main .hc-t thead th { width: 40%; }
 .hc-main .hc-t tbody th { font-weight: 600; color: var(--ink); }
+.hc-main .hc-t3 thead > tr > :first-child { width: 34%; }
+.hc-main .hc-t3 thead th { width: 33%; }
 @media (max-width: 760px) {
   .hc-main .hc-t th, .hc-main .hc-t td { padding: 0; }
   .hc-main .hc-t tbody tr { padding: 16px 0; }
