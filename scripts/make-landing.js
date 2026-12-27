@@ -204,7 +204,7 @@ ${sections}      </div>
           <a href="${svc}">${esc(c.pricing)}</a>
           <a href="${blog}">${esc(c.blog)}</a>
           <a href="${to('connectors/')}" data-i18n="foot.orca">${esc(c.orca)}</a>
-${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s2].foot}">${esc(PAGES[s2][L].eyebrow)}</a>`).join('\n')}
+${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s2].foot}">${esc((PAGES[s2].footLabel || {})[L] || PAGES[s2][L].eyebrow)}</a>`).join('\n')}
           <a href="${to('help/')}">${esc(c.help)}</a>
           <a href="${thanks0}" data-i18n="foot.thanks">${esc(c.thanks)}</a>
           <a href="${home}#download">${esc(c.download)}</a>

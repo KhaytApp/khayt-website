@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
+<link rel="stylesheet" href="/styles.css?v=19a5110069">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">Enregistrez ce qu’un client a payé sur une tâche. Khayt tient un seul total cumulé par tâche, calcule ce qui reste dû, et marque la tâche comme impayée, partiellement payée ou payée.</p>
     
-    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Mis à jour le 24 décembre 2026</span></div>
+    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Mis à jour le 26 décembre 2026</span></div>
   </div>
 </section>
 
@@ -110,7 +110,7 @@
         <p>Ouvrez la tâche et appuyez sur <strong>Enregistrer un paiement</strong> dans sa carte <strong>Argent</strong>, choisissez le moyen et appuyez sur <strong>Enregistrer le paiement</strong>. C’est disponible pour le propriétaire et pour les personnes autorisées à facturer, tant que la tâche n’est pas entièrement payée. Il n’y a pas de date : le téléphone enregistre la date du jour.</p>
         <p>Dans <strong>Ce paiement</strong>, saisissez l’argent encaissé aujourd’hui, ou touchez <strong>Payé en totalité</strong>. Khayt l’ajoute à ce qui a déjà été payé. Sur le téléphone du propriétaire, <strong>Corriger le total payé</strong> modifie plutôt le total. Si un paiement devait envoyer un e-mail ou un webhook, le téléphone le refuse et vous demande de l’enregistrer sur le Mac.</p>
         <h2 id="methods-en">Moyens de paiement</h2>
-        <p>Les trois apps proposent les sept mêmes moyens : Espèces, Mada, Virement bancaire, STC Pay, Apple Pay, Carte de crédit et Autre.</p>
+        <p>Les trois apps proposent les sept mêmes moyens : Espèces, Virement bancaire, Carte de crédit, Apple Pay, Mada et STC Pay (tous deux utilisés en Arabie saoudite) et Autre.</p>
         <h2 id="deposit-en">Acomptes</h2>
         <p>Un acompte est simplement un paiement partiel. Quand vous créez une tâche sur le Mac, ou dans le calculateur sous Windows et Linux, saisissez-le dans <strong>Acompte / avance reçu</strong>. La fenêtre de nouvelle tâche sous Windows et Linux n’a pas de champ pour cela : enregistrez la tâche, puis enregistrez le paiement. Sur une tâche existante, enregistrez-le avec Enregistrer un paiement comme tout autre paiement, et enregistrez chaque paiement suivant de la même façon dès sa réception.</p>
         <h2 id="after-en">Ce qui change après l’enregistrement</h2>
@@ -152,7 +152,7 @@
           <a href="/fr/filament-inventory/" data-i18n="foot.inv">Inventaire de filament</a>
           <a href="/fr/3d-print-shop-software/" data-i18n="foot.soft">Logiciel d’atelier d’impression 3D</a>
           <a href="/fr/3d-print-pricing/" data-i18n="foot.price">Prix et devis</a>
-          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures avec TVA</a>
+          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures et taxes</a>
           <a href="/fr/help/" data-i18n="foot.help">Centre d’aide</a>
           <a href="/fr/beta-thanks/" data-i18n="foot.thanks">Merci aux testeurs</a>
           <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
@@ -188,7 +188,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

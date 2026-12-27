@@ -7,9 +7,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>MwSt.-Rechnungen für eine 3D-Druckwerkstatt — Khayt</title>
-<meta name="description" content="MwSt. einmal festlegen, und jedes Angebot und jede Rechnung enthält sie. Gutschriften, Zahlen für die Voranmeldung und in Saudi-Arabien der QR-Code. Kostenlos.">
+<meta name="description" content="MwSt. einmal festlegen, und jedes Angebot und jede Rechnung enthält sie. Gutschriften und die Zahlen für die Voranmeldung. Kostenlos für Mac, Windows und Linux.">
 <meta property="og:title" content="MwSt.-Rechnungen für eine 3D-Druckwerkstatt — Khayt">
-<meta property="og:description" content="MwSt. einmal festlegen, und jedes Angebot und jede Rechnung enthält sie. Gutschriften, Zahlen für die Voranmeldung und in Saudi-Arabien der QR-Code. Kostenlos.">
+<meta property="og:description" content="MwSt. einmal festlegen, und jedes Angebot und jede Rechnung enthält sie. Gutschriften und die Zahlen für die Voranmeldung. Kostenlos für Mac, Windows und Linux.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../../styles.css?v=8c5b2e76fa">
+<link rel="stylesheet" href="../../styles.css?v=19a5110069">
 </head>
 <body class="page" dir="ltr">
 
@@ -82,7 +82,7 @@
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">MwSt. einmal einschalten</h2>
         <p>Wählen Sie unter „Steuerregeln für“ Ihr Land: Es legt Namen und Satz der Steuer fest und ob die Preise sie enthalten. Schalten Sie „MwSt. auf Rechnungen aktivieren“ ein und tragen Sie Ihre Steuernummer ein.</p>
-        <ul class="hc-list"><li>„Inklusive Steuer“: Die MwSt. wird aus dem Preis herausgerechnet, 115 wird also als 100 plus 15 Steuer in Rechnung gestellt.</li><li>„Zzgl. Steuer“: Die MwSt. wird aufgeschlagen, 100 wird also als 115 in Rechnung gestellt.</li><li>Die Zahlen gehen immer genau auf.</li></ul>
+        <ul class="hc-list"><li>„Inklusive Steuer“: Die MwSt. wird aus dem Preis herausgerechnet, 120 wird also als 100 plus 20 Steuer in Rechnung gestellt.</li><li>„Zzgl. Steuer“: Die MwSt. wird aufgeschlagen, 100 wird also als 120 in Rechnung gestellt.</li><li>Die Zahlen gehen immer genau auf.</li></ul>
         <p class="hc-more"><a href="../../de/help/vat/">MwSt. einschalten <span aria-hidden="true">→</span></a></p>
         <h2 id="s2">Jeder Auftrag hat seine Rechnung</h2>
         <p>Ein Auftrag erhält seine Rechnungsnummer, wenn er angelegt wird. Ein Angebot erhält eine, wenn es bestätigt wird. Mit der Zahlung hat das nichts zu tun. Die Nummern sehen aus wie INV-2026-0001 und beginnen jeden Januar wieder bei 1.</p>
@@ -135,7 +135,7 @@
           <a href="../../de/filament-inventory/" data-i18n="foot.inv">Filament-Lager</a>
           <a href="../../de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
           <a href="../../de/3d-print-pricing/" data-i18n="foot.price">Kalkulation und Angebote</a>
-          <a href="../../de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
+          <a href="../../de/3d-print-vat-invoices/" data-i18n="foot.vat">Rechnungen und Steuern</a>
           <a href="../../de/help/">Hilfe-Center</a>
           <a href="../../de/beta-thanks/" data-i18n="foot.thanks">Beta-Dankeschön</a>
           <a href="../../de/#download">Download</a>
@@ -169,7 +169,7 @@
   </div>
 </footer>
 
-<script src="../../site.js?v=5af6c8c0aa"></script>
+<script src="../../site.js?v=434ca6d2d7"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

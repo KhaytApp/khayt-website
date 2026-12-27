@@ -7,9 +7,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>3D 打印店铺的增值税发票 — Khayt</title>
-<meta name="description" content="增值税只需设置一次，每份报价和发票都会带上它。贷记单、增值税申报数字，以及在沙特阿拉伯的QR 码。免费。">
+<meta name="description" content="增值税只需设置一次，每份报价和发票都会带上它。还有贷记单和增值税申报数字。支持 Mac、Windows 和 Linux，免费。">
 <meta property="og:title" content="3D 打印店铺的增值税发票 — Khayt">
-<meta property="og:description" content="增值税只需设置一次，每份报价和发票都会带上它。贷记单、增值税申报数字，以及在沙特阿拉伯的QR 码。免费。">
+<meta property="og:description" content="增值税只需设置一次，每份报价和发票都会带上它。还有贷记单和增值税申报数字。支持 Mac、Windows 和 Linux，免费。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="../../khayt-apple-icon.png">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="../../styles.css?v=8c5b2e76fa">
+<link rel="stylesheet" href="../../styles.css?v=19a5110069">
 </head>
 <body class="page" dir="ltr">
 
@@ -82,7 +82,7 @@
       <div class="hc-main" style="max-width:820px;margin-inline:auto">
         <h2 id="s1">一次开启增值税</h2>
         <p>在“税务规则适用于”中选择你的国家：它会设定税的名称、税率以及价格是否含税。打开“在发票上启用 VAT”，并填写你的税号。</p>
-        <ul class="hc-list"><li>“含税”：增值税从价格中扣出，所以 115 开票为 100 加 15 税。</li><li>“不含税”：增值税加在价格之上，所以 100 开票为 115。</li><li>数字总是精确相符。</li></ul>
+        <ul class="hc-list"><li>“含税”：增值税从价格中扣出，所以 120 开票为 100 加 20 税。</li><li>“不含税”：增值税加在价格之上，所以 100 开票为 120。</li><li>数字总是精确相符。</li></ul>
         <p class="hc-more"><a href="../../zh/help/vat/">开启增值税 <span aria-hidden="true">→</span></a></p>
         <h2 id="s2">每个作业都有发票</h2>
         <p>作业在创建时获得发票号。报价在获批时获得发票号。这与付款无关。编号形如 INV-2026-0001，每年一月从 1 重新开始。</p>
@@ -135,7 +135,7 @@
           <a href="../../zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
           <a href="../../zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺管理软件</a>
           <a href="../../zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
-          <a href="../../zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
+          <a href="../../zh/3d-print-vat-invoices/" data-i18n="foot.vat">发票与税</a>
           <a href="../../zh/help/">帮助中心</a>
           <a href="../../zh/beta-thanks/" data-i18n="foot.thanks">测试版致谢</a>
           <a href="../../zh/#download">下载</a>
@@ -169,7 +169,7 @@
   </div>
 </footer>
 
-<script src="../../site.js?v=5af6c8c0aa"></script>
+<script src="../../site.js?v=434ca6d2d7"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

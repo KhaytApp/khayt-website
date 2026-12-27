@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
+<link rel="stylesheet" href="/styles.css?v=19a5110069">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -144,6 +144,13 @@
 
         <h2>Problemas conhecidos</h2>
         <ul>
+          <li><strong>Preços e valores: uma vírgula pode mudar o número.</strong> Em muitos campos, como pagamentos, despesas, preços de carretéis e configurações, a vírgula não é lida como decimal: 12,50 vira 1250 e 0,18 vira 18. Até isso ser corrigido, use ponto para os decimais e nenhum separador para os milhares: 12.50 e 1250. Depois de digitar, confira o número que aparece no campo. Se você já usou vírgula, revise seus pagamentos, despesas, preços de carretéis, a alíquota do imposto e o preço da eletricidade. Isso será corrigido na próxima versão.</li>
+          <li><strong>Escolher um país liga o imposto.</strong> Quando você escolhe nas Configurações um país com alíquota conhecida, o Khayt também liga o imposto nas suas faturas. Se você não cobra imposto, desligue <strong>Ativar imposto nas notas</strong> antes de salvar. Na próxima versão, escolher um país não liga mais o imposto.</li>
+          <li><strong>Oficinas na Índia: 9% de imposto em vez de 18%.</strong> Se o imposto foi desligado, salvo e ligado de novo, o Khayt cobra só 9% em vez de 18%. Confira uma fatura recente: a linha do imposto deve dizer 18%. Se disser 9%, escolha outro país em <strong>Regras fiscais de</strong> e salve. Depois escolha a Índia (India) de novo e salve mais uma vez. Não emita nenhuma fatura entre as duas vezes que salvar. Sua próxima fatura deve dizer 18%. O campo da alíquota e o exemplo abaixo de <strong>Seus preços</strong> contam só 9% mesmo quando está tudo certo. Isso será corrigido na próxima versão.</li>
+          <li><strong>Informe suas próprias taxas antes de orçar.</strong> Até lá, a calculadora do Khayt usa taxas de exemplo como simples números na sua moeda, por exemplo 90 por hora de mão de obra e 0,18 por kWh. Isso serve para riais sauditas; em outras moedas o preço pode ficar alto demais ou baixo demais. Abra a calculadora, depois <strong>Taxas de custo</strong>, e altere-as. Depois salve-as como predefinição de impressora para usá-las de novo.</li>
+          <li><strong>Importar carretéis de um arquivo CSV: 1.000 g pode virar 1 g.</strong> Com <strong>Arquivo ▸ Importar CSV</strong>, um peso escrito 1.000 para mil gramas é lido como 1 g, e 12,50 vira 0. Antes de importar, escreva os números sem separador de milhar e com ponto para os decimais: 1000 e 12.50. Depois confira os primeiros carretéis. A próxima versão pergunta quando um número pode ser lido de duas maneiras. Ela também lê arquivos com ponto e vírgula entre as colunas; hoje, nada é importado de um arquivo assim.</li>
+          <li><strong>Ao mudar a moeda da oficina, as taxas de câmbio antigas permanecem.</strong> Depois disso, valores em outras moedas podem sair errados. Trabalhos sem moeda própria passam a ser contabilizados na nova moeda, com os mesmos números. As faturas deles também mostram a nova moeda quando você as imprime de novo, mesmo as já emitidas. O Khayt não pergunta antes de fazer a mudança. Por enquanto, não mude a moeda da sua oficina. Se você já mudou, abra <strong>Ajustes ▸ Preços e impostos ▸ Taxas de câmbio</strong>, clique em <strong>Buscar taxas atuais</strong> e confira as taxas. Isso substitui todas as taxas, inclusive as que você digitou. Voltar à moeda anterior corrige as faturas; depois, busque as taxas de novo. Guarde os PDFs que você já enviou. A próxima versão recalcula as taxas de câmbio, ou as apaga, e pergunta antes de mudar a moeda de uma oficina com trabalhos.</li>
+          <li><strong>Produtos com taxas próprias.</strong> Mac, da beta.42 à beta.50: isso afeta produtos que têm suas próprias taxas e cobram a mão de obra por peça (<strong>Cobrar a mão de obra por peça</strong>, uma caixa de seleção no produto). Um trabalho criado a partir de um deles usa as taxas padrão do Khayt (mão de obra, desgaste, eletricidade etc.) em vez das taxas do produto. O custo, e o preço se o produto não tiver um digitado, podem sair altos ou baixos demais. Até a próxima versão, digite o preço no produto ou compare o trabalho com o catálogo antes de salvar. Os trabalhos já salvos não mudam. Corrigido na próxima versão.</li>
           <li>Se um trabalho tiver peças de materiais diferentes, o Khayt usa o material da primeira peça em todos os modelos sem configurações que ele fatia para esse trabalho. Fatie as peças de outros materiais no seu fatiador.</li>
           <li>Defina o material no trabalho antes que o Khayt fatie um modelo sem configurações. Se não houver nenhum, o Khayt supõe PLA em uma impressora que informa seus filamentos; em qualquer outra, usa o último filamento usado no seu fatiador e não diz qual é. Se o modelo for um projeto para outra impressora e indicar um material diferente do trabalho, uma impressora que não informa seus filamentos recebe o material do projeto, e o Khayt não avisa.</li>
           <li>Se o seu fatiador for o Bambu Studio, ou não tiver um perfil para o carretel escolhido para os orçamentos de clientes, o orçamento usa a estimativa pela forma, e o Khayt não avisa.</li>
@@ -157,7 +164,10 @@
           <li><strong>A página de um trabalho excluído pode continuar no ar.</strong> Se você exclui um trabalho no Khayt para Windows ou Linux, a página do cliente na internet não é retirada, e o Mac também não a retira. Clique primeiro em <strong>Despublicar</strong> nos detalhes do trabalho no Mac e depois exclua o trabalho. Se você exclui o trabalho no Mac, o Khayt retira a página, mas só se conseguir se conectar ao Khayt Cloud. Se você já excluiu o trabalho, o proprietário da oficina pode retirar a página: entre em <a href="https://cloud.khaytapp.com/pt-br/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/pt-br/account</bdi></a> e abra <strong>Páginas de clientes</strong>. Estamos trabalhando nisso.</li>
           <li><strong>Depois de restaurar um backup, confira o próximo número de fatura.</strong> A restauração também volta os contadores de faturas, orçamentos e notas de crédito para os do backup. Se você emitiu faturas depois desse backup, o Khayt pode dar de novo um dos números delas, sem avisar. Antes de adicionar um novo trabalho, abra <strong>Ajustes ▸ Faturas e pagamentos ▸ Numeração das notas</strong>, coloque em <strong>Próximo número</strong> um a mais que o número da sua última fatura e salve. Os números de orçamentos e notas de crédito não podem ser definidos ali: compare os novos com os que você já enviou. Isso será corrigido na próxima versão.</li>
           <li><strong>Se a sua oficina usa o Khayt Cloud, restaure um backup só uma vez.</strong> Restaurar o mesmo backup de novo pode trazer de volta um trabalho excluído uma segunda vez, com o pagamento dele. Isso será corrigido na próxima versão.</li>
+          <li><strong>Uma mensagem de WhatsApp pode ir para a pessoa errada.</strong> Um número de telefone salvo sem o código do país pode ser lido como um número saudita, por exemplo um número francês que começa com 06. O WhatsApp abre então uma conversa com a pessoa errada e, se você usa os avisos automáticos pelo WhatsApp Business, o aviso pode ir para ela. Até isso ser corrigido, salve os números dos clientes com + e o código do país, por exemplo +33 6 12 34 56 78. Números escritos assim não são afetados.</li>
+          <li><strong>Mensagens de WhatsApp salvas podem indicar a moeda errada.</strong> Mensagens salvas que usam <code>{{currency}}</code> indicam a moeda da sua oficina, mesmo quando o trabalho está em outra. Confira a moeda antes de enviar.</li>
         </ul>
+        <p>Antes da primeira fatura, <a href="/pt-br/help/country/">escolha seu país</a>.</p>
 
         <h2>Baixe</h2>
         <p>A beta para Mac se atualiza sozinha. Os downloads estão na <a href="/pt-br/#download">seção de downloads</a>. As notas completas: <a href="https://github.com/KhaytApp/khayt-mac/releases/tag/v4.0.0-beta.50">Khayt para Mac 4.0.0-beta.50</a>.</p>
@@ -191,7 +201,7 @@
           <a href="/pt-br/filament-inventory/" data-i18n="foot.inv">Estoque de filamento</a>
           <a href="/pt-br/3d-print-shop-software/" data-i18n="foot.soft">Software para oficina de impressão 3D</a>
           <a href="/pt-br/3d-print-pricing/" data-i18n="foot.price">Preços e orçamentos</a>
-          <a href="/pt-br/3d-print-vat-invoices/" data-i18n="foot.vat">Faturas com imposto</a>
+          <a href="/pt-br/3d-print-vat-invoices/" data-i18n="foot.vat">Faturas e impostos</a>
           <a href="/pt-br/help/" data-i18n="foot.help">Central de ajuda</a>
           <a href="/pt-br/beta-thanks/" data-i18n="foot.thanks">Agradecimento beta</a>
           <a href="/pt-br/#download" data-i18n="nav.download">Baixar</a>
@@ -232,7 +242,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

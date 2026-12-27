@@ -551,7 +551,7 @@ B.de = {
 
 C.de = {
   title: 'MwSt.-Rechnungen für eine 3D-Druckwerkstatt — Khayt',
-  desc: 'MwSt. einmal festlegen, und jedes Angebot und jede Rechnung enthält sie. Gutschriften, Zahlen für die Voranmeldung und in Saudi-Arabien der QR-Code. Kostenlos.',
+  desc: 'MwSt. einmal festlegen, und jedes Angebot und jede Rechnung enthält sie. Gutschriften und die Zahlen für die Voranmeldung. Kostenlos für Mac, Windows und Linux.',
   eyebrow: 'MwSt.-Rechnungen',
   h1: 'MwSt. auf jedem Angebot und jeder Rechnung Ihrer Werkstatt',
   lede: 'Legen Sie Ihre MwSt. einmal fest, und jedes Angebot und jede Rechnung enthält sie. Für eine Rechnung gibt es keinen eigenen Schritt: Jeder Auftrag hat eine.',
@@ -560,7 +560,7 @@ C.de = {
   sections: [
     { h2: 'MwSt. einmal einschalten',
       p: 'Wählen Sie unter „Steuerregeln für“ Ihr Land: Es legt Namen und Satz der Steuer fest und ob die Preise sie enthalten. Schalten Sie „MwSt. auf Rechnungen aktivieren“ ein und tragen Sie Ihre Steuernummer ein.',
-      list: ['„Inklusive Steuer“: Die MwSt. wird aus dem Preis herausgerechnet, 115 wird also als 100 plus 15 Steuer in Rechnung gestellt.', '„Zzgl. Steuer“: Die MwSt. wird aufgeschlagen, 100 wird also als 115 in Rechnung gestellt.', 'Die Zahlen gehen immer genau auf.'],
+      list: ['„Inklusive Steuer“: Die MwSt. wird aus dem Preis herausgerechnet, 120 wird also als 100 plus 20 Steuer in Rechnung gestellt.', '„Zzgl. Steuer“: Die MwSt. wird aufgeschlagen, 100 wird also als 120 in Rechnung gestellt.', 'Die Zahlen gehen immer genau auf.'],
       links: ['MwSt. einschalten'] },
     { h2: 'Jeder Auftrag hat seine Rechnung',
       p: 'Ein Auftrag erhält seine Rechnungsnummer, wenn er angelegt wird. Ein Angebot erhält eine, wenn es bestätigt wird. Mit der Zahlung hat das nichts zu tun. Die Nummern sehen aus wie INV-2026-0001 und beginnen jeden Januar wieder bei 1.',
@@ -620,7 +620,7 @@ B.es = {
 
 C.es = {
   title: 'Facturas con IVA para un taller de impresión 3D — Khayt',
-  desc: 'Configura tu IVA una vez y cada presupuesto y factura lo lleva. Notas de crédito, cifras para tu declaración de IVA y, en Arabia Saudita, el código QR. Gratis.',
+  desc: 'Configura tu IVA una vez y cada presupuesto y factura lo lleva. Notas de crédito y cifras para tu declaración de IVA. Gratis para Mac, Windows y Linux.',
   eyebrow: 'Facturas con IVA',
   h1: 'IVA en cada presupuesto y factura que envía tu taller',
   lede: 'Configura tu IVA una vez y cada presupuesto y factura lo lleva. No hay un paso aparte para hacer una factura: cada trabajo tiene la suya.',
@@ -629,7 +629,7 @@ C.es = {
   sections: [
     { h2: 'Activa el IVA una vez',
       p: 'En «Reglas fiscales de», elige tu país: fija el nombre del impuesto, su tasa y si los precios lo incluyen. Activa «Activar VAT en facturas» y añade tu número de IVA.',
-      list: ['«Impuesto incluido»: el IVA se extrae del precio, así que 115 se factura como 100 más 15 de impuesto.', '«Sin impuesto»: el IVA se suma encima, así que 100 se factura como 115.', 'Las cifras siempre cuadran exactamente.'],
+      list: ['«Impuesto incluido»: el IVA se extrae del precio, así que 120 se factura como 100 más 20 de impuesto.', '«Sin impuesto»: el IVA se suma encima, así que 100 se factura como 120.', 'Las cifras siempre cuadran exactamente.'],
       links: ['Activar el IVA'] },
     { h2: 'Cada trabajo tiene su factura',
       p: 'Un trabajo recibe su número de factura cuando se crea. Un presupuesto lo recibe cuando se aprueba. El pago no tiene nada que ver. Los números tienen la forma INV-2026-0001 y vuelven a empezar en 1 cada enero.',
@@ -689,7 +689,7 @@ B.fr = {
 
 C.fr = {
   title: 'Factures avec TVA pour un atelier d’impression 3D — Khayt',
-  desc: 'Réglez votre TVA une fois et chaque devis et facture la porte. Avoirs, chiffres pour votre déclaration de TVA et, en Arabie saoudite, le QR code. Gratuit.',
+  desc: 'Réglez votre TVA une fois et chaque devis et facture la porte. Avoirs et chiffres pour votre déclaration de TVA. Gratuit pour Mac, Windows et Linux.',
   eyebrow: 'Factures avec TVA',
   h1: 'La TVA sur chaque devis et chaque facture de votre atelier',
   lede: 'Réglez votre TVA une fois et chaque devis et facture la porte. Il n’y a pas d’étape à part pour faire une facture : chaque tâche a la sienne.',
@@ -698,7 +698,7 @@ C.fr = {
   sections: [
     { h2: 'Activez la TVA une fois',
       p: 'Dans « Règles fiscales de », choisissez votre pays : il fixe le nom de la taxe, son taux et si les prix l’incluent. Activez « Activer la TVA sur les factures » et ajoutez votre numéro de TVA.',
-      list: ['« Taxe incluse » : la TVA est retirée du prix, donc 115 est facturé 100 plus 15 de taxe.', '« Hors taxe » : la TVA est ajoutée au prix, donc 100 est facturé 115.', 'Les chiffres tombent toujours juste.'],
+      list: ['« Taxe incluse » : la TVA est retirée du prix, donc 120 est facturé 100 plus 20 de taxe.', '« Hors taxe » : la TVA est ajoutée au prix, donc 100 est facturé 120.', 'Les chiffres tombent toujours juste.'],
       links: ['Activer la TVA'] },
     { h2: 'Chaque tâche a sa facture',
       p: 'Une tâche reçoit son numéro de facture à sa création. Un devis le reçoit quand il est accepté. Le paiement n’y est pour rien. Les numéros ont la forme INV-2026-0001 et repartent de 1 chaque mois de janvier.',
@@ -758,7 +758,7 @@ B.ja = {
 
 C.ja = {
   title: '3Dプリント工房のためのVAT請求書 — Khayt',
-  desc: 'VATを一度設定すれば、すべての見積と請求書に反映。クレジットノート、消費税申告の数字、サウジアラビアではQRコードも。無料。',
+  desc: 'VATを一度設定すれば、すべての見積と請求書に反映。クレジットノートと消費税申告の数字も。Mac、Windows、Linuxで無料。',
   eyebrow: 'VAT請求書',
   h1: '工房が送るすべての見積と請求書にVATを',
   lede: 'VATを一度設定すれば、すべての見積と請求書に反映されます。請求書を作るための別の手順はありません。すべてのジョブに請求書があります。',
@@ -767,7 +767,7 @@ C.ja = {
   sections: [
     { h2: 'VATを一度だけ有効にする',
       p: '「税ルールの国」で国を選びます。税の名称、税率、価格が税込かどうかが決まります。「請求書にVATを有効にする」をオンにし、VAT登録番号を入力します。',
-      list: ['「税込」：VATは価格から取り出されるので、115は100と税15として請求されます。', '「税抜」：VATは上乗せされるので、100は115として請求されます。', '数字は常にぴったり合います。'],
+      list: ['「税込」：VATは価格から取り出されるので、120は100と税20として請求されます。', '「税抜」：VATは上乗せされるので、100は120として請求されます。', '数字は常にぴったり合います。'],
       links: ['VATを有効にする'] },
     { h2: 'すべてのジョブに請求書がある',
       p: 'ジョブは作成されたときに請求書番号を受け取ります。見積は承認されたときに受け取ります。支払いとは関係ありません。番号はINV-2026-0001のような形で、毎年1月に1からやり直します。',
@@ -827,7 +827,7 @@ B['pt-br'] = {
 
 C['pt-br'] = {
   title: 'Faturas com imposto para oficinas de impressão 3D — Khayt',
-  desc: 'Defina o imposto uma vez e todo orçamento e fatura o inclui. Notas de crédito, números para a sua declaração e, na Arábia Saudita, o código QR. Grátis.',
+  desc: 'Defina o imposto uma vez e todo orçamento e fatura o inclui. Notas de crédito e números para a sua declaração. Grátis para Mac, Windows e Linux.',
   eyebrow: 'Faturas com imposto',
   h1: 'Imposto em todo orçamento e fatura que a sua oficina envia',
   lede: 'Defina o imposto uma vez e todo orçamento e fatura o inclui. Não há uma etapa separada para fazer uma fatura: todo trabalho tem a sua.',
@@ -836,7 +836,7 @@ C['pt-br'] = {
   sections: [
     { h2: 'Ative o imposto uma vez',
       p: 'Em “Regras fiscais de”, escolha o seu país: ele define o nome do imposto, a alíquota e se os preços o incluem. Ative “Ativar imposto nas notas” e adicione o seu número de inscrição fiscal.',
-      list: ['“Imposto incluso”: o imposto é retirado do preço, então 115 é faturado como 100 mais 15 de imposto.', '“Sem imposto”: o imposto é somado por cima, então 100 é faturado como 115.', 'Os números sempre fecham exatamente.'],
+      list: ['“Imposto incluso”: o imposto é retirado do preço, então 120 é faturado como 100 mais 20 de imposto.', '“Sem imposto”: o imposto é somado por cima, então 100 é faturado como 120.', 'Os números sempre fecham exatamente.'],
       links: ['Ativar o imposto'] },
     { h2: 'Todo trabalho tem a sua fatura',
       p: 'Um trabalho recebe o número da fatura quando é criado. Um orçamento recebe o seu quando é aprovado. O pagamento não tem nada a ver com isso. Os números têm a forma INV-2026-0001 e recomeçam em 1 a cada janeiro.',
@@ -896,7 +896,7 @@ B.tr = {
 
 C.tr = {
   title: '3D baskı atölyesi için KDV’li faturalar — Khayt',
-  desc: 'KDV’nizi bir kez ayarlayın, her teklif ve fatura onu taşısın. İade dekontları, KDV beyannameniz için rakamlar ve Suudi Arabistan’da QR kod. Ücretsiz.',
+  desc: 'KDV’nizi bir kez ayarlayın, her teklif ve fatura onu taşısın. İade dekontları ve KDV beyannameniz için rakamlar. Mac, Windows ve Linux için ücretsiz.',
   eyebrow: 'KDV’li faturalar',
   h1: 'Atölyenizin gönderdiği her teklif ve faturada KDV',
   lede: 'KDV’nizi bir kez ayarlayın, her teklif ve fatura onu taşır. Fatura oluşturmak için ayrı bir adım yoktur: her işin bir faturası vardır.',
@@ -905,7 +905,7 @@ C.tr = {
   sections: [
     { h2: 'KDV’yi bir kez açın',
       p: '“Vergi kuralları” bölümünde ülkenizi seçin: verginin adını, oranını ve fiyatların vergiyi içerip içermediğini belirler. “Faturalarda KDV\'yi etkinleştir” seçeneğini açın ve KDV numaranızı ekleyin.',
-      list: ['“Vergi dahil”: KDV fiyatın içinden çıkarılır, yani 115, 100 artı 15 vergi olarak faturalanır.', '“Vergi hariç”: KDV fiyatın üstüne eklenir, yani 100, 115 olarak faturalanır.', 'Rakamlar her zaman tam olarak tutar.'],
+      list: ['“Vergi dahil”: KDV fiyatın içinden çıkarılır, yani 120, 100 artı 20 vergi olarak faturalanır.', '“Vergi hariç”: KDV fiyatın üstüne eklenir, yani 100, 120 olarak faturalanır.', 'Rakamlar her zaman tam olarak tutar.'],
       links: ['KDV’yi açın'] },
     { h2: 'Her işin faturası vardır',
       p: 'Bir iş, oluşturulduğunda fatura numarasını alır. Bir teklif, onaylandığında alır. Ödemenin bununla ilgisi yoktur. Numaralar INV-2026-0001 gibi görünür ve her ocak ayında yeniden 1’den başlar.',
@@ -965,7 +965,7 @@ B.zh = {
 
 C.zh = {
   title: '3D 打印店铺的增值税发票 — Khayt',
-  desc: '增值税只需设置一次，每份报价和发票都会带上它。贷记单、增值税申报数字，以及在沙特阿拉伯的QR 码。免费。',
+  desc: '增值税只需设置一次，每份报价和发票都会带上它。还有贷记单和增值税申报数字。支持 Mac、Windows 和 Linux，免费。',
   eyebrow: '增值税发票',
   h1: '店铺发出的每份报价和发票都带增值税',
   lede: '增值税只需设置一次，每份报价和发票都会带上它。开发票没有单独的步骤：每个作业都有自己的发票。',
@@ -974,7 +974,7 @@ C.zh = {
   sections: [
     { h2: '一次开启增值税',
       p: '在“税务规则适用于”中选择你的国家：它会设定税的名称、税率以及价格是否含税。打开“在发票上启用 VAT”，并填写你的税号。',
-      list: ['“含税”：增值税从价格中扣出，所以 115 开票为 100 加 15 税。', '“不含税”：增值税加在价格之上，所以 100 开票为 115。', '数字总是精确相符。'],
+      list: ['“含税”：增值税从价格中扣出，所以 120 开票为 100 加 20 税。', '“不含税”：增值税加在价格之上，所以 100 开票为 120。', '数字总是精确相符。'],
       links: ['开启增值税'] },
     { h2: '每个作业都有发票',
       p: '作业在创建时获得发票号。报价在获批时获得发票号。这与付款无关。编号形如 INV-2026-0001，每年一月从 1 重新开始。',
