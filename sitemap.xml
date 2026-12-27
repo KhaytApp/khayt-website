@@ -1042,6 +1042,38 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://khaytapp.com/help/quote-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/quote-form/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/help/staff-sign-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://khaytapp.com/help/team/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/team/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/team/"/>
@@ -10944,5 +10976,261 @@
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/staff-sign-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/de/help/staff-sign-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/es/help/staff-sign-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/fr/help/staff-sign-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ja/help/staff-sign-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/pt-br/help/staff-sign-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/tr/help/staff-sign-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/zh/help/staff-sign-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/staff-sign-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/staff-sign-in/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ar/help/quote-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/quote-form/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/de/help/quote-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/quote-form/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/es/help/quote-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/quote-form/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/fr/help/quote-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/quote-form/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/ja/help/quote-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/quote-form/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/pt-br/help/quote-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/quote-form/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/tr/help/quote-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/quote-form/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khaytapp.com/zh/help/quote-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khaytapp.com/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khaytapp.com/ar/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khaytapp.com/de/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khaytapp.com/es/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khaytapp.com/fr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://khaytapp.com/ja/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://khaytapp.com/pt-br/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khaytapp.com/tr/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://khaytapp.com/zh/help/quote-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khaytapp.com/help/quote-form/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
