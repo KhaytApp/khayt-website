@@ -114,7 +114,8 @@ async function main() {
           await send('Page.navigate', { url: u }, s); await loaded; clearTimeout(timer);
         }
       };
-      return { run, open };
+      const size = (width, height) => send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false }, s);
+      return { run, open, size };
     }
 
     const bad = [];
@@ -148,6 +149,40 @@ async function main() {
         if (!(r.top >= -2 && r.top <= 200) && !(r.end && r.top >= 0 && r.top < 860)) bad.push(`${p}#${hash}: the section is ${r.top} px from the top when the page has loaded`);
       }),
     ];
+    // The Features menu (menu/<code>.js) on a laptop and on a phone, in every
+    // language: it opens, shows every line, and nothing is wider than the screen.
+    let menus = 0;
+    for (const l of LANGS) for (const [w, h] of [[1280, 860], [920, 700], [390, 800], [320, 640]]) jobs.push(async t => {
+      await t.size(w, h);
+      try {
+        for (const p of [`/${l}`, `/${l}features/`]) {
+          await t.open(base + p);
+          const r = await t.run(`(async () => {
+            const nav = document.getElementById('nav'), phone = innerWidth <= 900, out = { wide: document.documentElement.scrollWidth - innerWidth };
+            if (phone) document.getElementById('burger').click();
+            const m = nav.querySelector('details.nav-feats');
+            if (!m) return { none: true };
+            m.querySelector('summary').click();
+            if (phone) m.querySelector('details.fm-g > summary').click();
+            await new Promise(ok => setTimeout(ok, 100));
+            const seen = [...m.querySelectorAll('.fm-panel a')].filter(a => a.checkVisibility());
+            out.lines = seen.length;
+            out.off = seen.filter(a => { const b = a.getBoundingClientRect(); return b.left < -1 || b.right > innerWidth + 1 || a.scrollWidth > a.clientWidth + 1; }).map(a => a.textContent.slice(0, 40));
+            out.wideOpen = document.documentElement.scrollWidth - innerWidth;
+            document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+            out.closed = !m.open && document.activeElement === m.querySelector('summary');
+            return out;
+          })()`);
+          const at = `${p} at ${w} px: `;
+          if (r.none) { bad.push(at + 'no Features menu'); continue; }
+          menus++;
+          if (r.wide > 0 || r.wideOpen > 0) bad.push(at + `wider than the screen by ${Math.max(r.wide, r.wideOpen)} px`);
+          if (r.lines < (w <= 900 ? 5 : 26)) bad.push(at + `the open menu shows ${r.lines} lines`);
+          if (r.off.length) bad.push(at + 'menu lines cut off: ' + r.off.join(' | '));
+          if (!r.closed) bad.push(at + 'Escape does not close the menu and give the focus back');
+        }
+      } finally { await t.size(1280, 860); }
+    });
     await Promise.all(Array.from({ length: TABS }, async () => {
       const t = await tab();
       while (next < jobs.length) await jobs[next++](t);
@@ -155,7 +190,7 @@ async function main() {
     ws.close();
     for (const b of bad) console.error('✗ ' + b);
     if (!all.length || landed < LANGS.length) { console.error('✗ too little was checked'); return 1; }
-    if (!bad.length) console.log(`✓ ${all.length} pages without "undefined", "null" or "NaN"; ${landed} links to a section land on it at once`);
+    if (!bad.length) console.log(`✓ ${all.length} pages without "undefined", "null" or "NaN"; ${landed} links to a section land on it at once; the Features menu opens ${menus} times out of ${menus}`);
     return bad.length ? 1 : 0;
   } finally { stop(); }
 }

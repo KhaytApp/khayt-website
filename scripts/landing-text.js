@@ -324,4 +324,12 @@ PAGES['3d-print-vat-invoices'].footLabel = {
 PAGES['3d-print-pricing'].noIphone = true;
 PAGES['3d-print-vat-invoices'].noIphone = true;
 
+// Everything Khayt does: /features/. Its words are features-text/<code>.json
+// and its page make-features.js's; here are the title and description only.
+PAGES.features = {};
+for (const l of LOCALES) {
+  const T = require('./features-text/' + l.code + '.json');
+  PAGES.features[l.code] = { title: T.title, desc: T.desc };
+}
+
 module.exports = { LOCALES, CHROME, PAGES };
