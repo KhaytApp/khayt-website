@@ -41,7 +41,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
+<link rel="stylesheet" href="/styles.css?v=19a5110069">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -130,6 +130,14 @@
 
         <h2>下一个版本之前的已知问题</h2>
         <ul>
+          <li><strong>价格和金额：逗号可能改变数字。</strong>Windows 和 Linux，截至 4.17.2：在数字输入框中，小数请用点号：12.50，而不是 12,50。在设置为英语或阿拉伯语的电脑上，Khayt 会去掉逗号，读成 1250。不要输入千位分隔符，请使用数字 0-9，并在保存或发布前核对输入框中的数字。如果你以前输入过逗号，请检查你的价格、付款、支出和网店价格。下一版本会修复。</li>
+          <li><strong>选择国家/地区会开启税。</strong>Windows 和 Linux，截至 4.17.2：在设置中选择税率已知的国家/地区时，Khayt 还会在你的发票上开启税。如果你不收税，请在保存前关闭<strong>在发票上启用 VAT</strong>。在下一版本中，选择国家/地区不会再开启税。</li>
+          <li><strong>印度的店铺：税率是 9% 而不是 18%。</strong>Windows 和 Linux，截至 4.17.2：如果关闭税并保存后又重新开启，Khayt 只按 9% 而不是 18% 收税。请检查一张最近的发票：税额一行应写 18%。如果写的是 9%，请在<strong>税务规则适用于</strong>中选择另一个国家/地区，然后重新选择印度（India）。这时<strong>您的价格</strong>下方的示例应显示 100 的价格开票为 118。然后保存。即使一切正确，税率框也显示 9。下一版本会修复。</li>
+          <li><strong>报价前，请先输入你自己的费率。</strong>Windows 和 Linux，截至 4.17.2：在此之前，Khayt 的计算器会使用示例费率，并把它们当作你所用货币的数字，例如人工每小时 90、每千瓦时 0.18。这适合沙特里亚尔；用其他货币时，价格可能过高或过低很多。打开计算器，在<strong>2. 设备与电力</strong>和<strong>3. 人工与间接费用</strong>中修改。然后把它们保存为打印机预设，以便再次使用。</li>
+          <li><strong>从 CSV 文件导入线轴：1.000 克可能变成 1 克。</strong>Windows 和 Linux，截至 4.17.2：使用“库存”标签页中的<strong>导入 CSV</strong>时，写成 1.000、本意为 1000 克的重量会被读成 1 克，12,50 会变成 0。导入前，请去掉千位分隔符，并用小数点书写小数：1000 和 12.50。导入后请检查最前面的几个线轴。在下一版本中，如果一个数字有两种读法，Khayt 会询问你。下一版本也能读取以分号分隔各列的文件；目前这样的文件什么也导入不了。</li>
+          <li><strong>质检之后，线轴按估算重量扣减。</strong>Windows 和 Linux，4.17.2 及更早的所有版本：点击<strong>质检通过</strong>后再填写<strong>实际用料</strong>时，订单会保留你填写的数值，但线轴仍按估算重量扣减。如果两者不同，请在库存中对该线轴点击<strong>调整</strong>，加上或减去差额。从 3.7.0 起，未经质检就完成的订单是正确的。价格、发票和付款不受影响。下一版本会按你填写的重量扣减。</li>
+          <li><strong>更改店铺货币后，旧汇率会保留下来。</strong>Windows 和 Linux，4.17.2 及更早的所有版本：之后，用其他货币付款的客户的价格可能会出错。没有单独设置货币的订单会按新货币计算，数字不变。已经开具的发票在重新打印时也会显示新货币。把货币改回去就会恢复正常。因此，请在添加订单之前选好货币。如果以后要更改，请先保存，然后马上打开<strong>设置 ▸ 定价与税务 ▸ 汇率</strong>，点击<strong>获取实时汇率</strong>并检查汇率。这会替换所有汇率，包括你手动输入的。没有网络时，请自己输入每个汇率，或清空对应的输入框。也请检查你的成本和每小时费率。如果你已经有订单，请等 Khayt 的下一版本再更改货币。下一版本会重新计算汇率或将其清除，并在更改已有订单的店铺的货币之前先询问你。</li>
+          <li><strong>有自己费率的产品。</strong>Windows 和 Linux，4.11.0 至 4.17.2：这涉及有自己的费率、并按每个零件计人工的产品（Mac 应用中产品上的复选框<strong>改为按每个零件计人工</strong>）。用这样的产品创建的订单会使用 Khayt 的标准费率（人工、磨损、电费等），而不是产品自己的费率。订单的成本可能偏高或偏低；如果产品没有填写价格，订单的价格也会如此。在下一版本之前，请在产品上填写价格，或在保存订单之前与产品目录对照。已经保存的订单不会改变。将在下一版本中修复。</li>
           <li><strong>订单 ▸ 清除所有记录会删除所有设备上的订单。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：如果你的店铺开启了同步，这个按钮会删除每台设备上的所有订单，备份也无法把它们恢复到同步的店铺中。<strong>请不要在开启同步的店铺中使用它。</strong>下一个版本会在这类店铺中停用它。</li>
           <li><strong>设置 ▸ 重置全部数据…也可能造成同样的结果。</strong>Windows 和 Linux，4.17.2 及之前的所有版本：在开启同步的店铺中，删除也可能传到所有设备。<strong>在下一个版本之前，请不要在开启同步的店铺中使用它。</strong>如果只想重新设置一台电脑，请先等它同步完成，再使用设置中的<strong>完全清除…</strong>。它只删除那台电脑上的数据，包括其中的照片、发票和备份。</li>
           <li><strong>如果你已经清除或重置了开启同步的店铺：</strong>如果有设备仍显示这些订单，请不要在上面打开 Khayt，或让它保持离线。请在其他所有电脑上退出 Khayt Cloud，并在恢复任何内容之前写信到 <a href="mailto:support@khaytapp.com">support@khaytapp.com</a> 联系我们。</li>
@@ -156,6 +164,9 @@
           <li><strong>如果使用多台电脑，恢复备份后同一编号可能会被使用两次。</strong>Windows 和 Linux，4.15.0 至 4.17.2：如果你有多台电脑分配编号，并在其中一台上恢复或导入较早的账本，这台电脑可能会使用其他电脑已经用过的发票、报价单或贷记单编号。恢复后，如果 Khayt Cloud 处于锁定状态，请用同步密码短语解锁；在添加订单、批准报价单或创建贷记单之前，请确认其他电脑的最新订单都已出现。如果较早的账本来自店铺关联 Khayt Cloud 之前，这台电脑将不再同步：在重新关联之前，请在另一台电脑上添加订单。只使用一台电脑时，这些版本不会出现此问题。下一版本会修复。</li>
 <li><strong>关于你没有做过的修改的提示。</strong>Windows 和 Linux，4.17.2 及更早版本：对于来自商店或手机的订单，即使没有人修改过，Khayt 也可能在每次启动时提示你的修改已被另一台设备上更新的版本替换。如果没有人改过该订单，可以忽略这条提示。如果你刚从那台电脑给客户发过链接，请打开订单检查链接。如果你确实在两台设备上改过该订单，请检查一下。下一版本会修复。</li>
           <li><strong>保存订单可能会去掉它的“非业务”标记。</strong>Windows 和 Linux，3.7.0 至 4.17.2：如果你在完整编辑器（订单窗口中的<strong>更多：加急费、付款（完整编辑器）</strong>）中保存已标记的订单，标记会丢失，而 Khayt 不会提示。该订单会重新计入收入、报表和增值税数字，已开票的订单也一样。在那里保存之前，请每次都重新勾选<strong>非业务 — 不计入收入和报表</strong>。要恢复丢失的标记，请打开<strong>订单</strong>，选择<strong>表格</strong>，选中该订单，然后点按<strong>非业务</strong>。只选中丢失标记的订单：如果选中的订单都还有标记，该按钮会将标记去掉。没有价格的已完成订单很容易找到：在同一表格上方，Khayt 会显示有多少订单未收费，点按<strong>显示</strong>即可列出没有标记的订单。Khayt 没有列出丢失标记的有价订单，因此请检查你标记过的测试件、赠品和本店自用的零件，尤其是在申报增值税之前。如果你已提交的申报中包含这样的订单，请咨询你的会计师。下一版本会修复。更新不会恢复已经丢失的标记。</li>
+          <li><strong>发票的 WhatsApp 消息总是写 SAR。</strong>Windows 和 Linux，截至 4.17.2：无论你使用哪种货币，消息都写 SAR。发送前请在 WhatsApp 中改正货币；如果你在价格之上加税，请将金额与发票核对。下一版本会修复。</li>
+          <li><strong>WhatsApp 消息可能发给错误的人。</strong>Windows 和 Linux，截至 4.17.2：保存时没有国家代码的电话号码可能被当作沙特号码。如果你在 Khayt 中使用 WhatsApp Business，订单更新或群发活动消息就可能发给错误的人。保存客户号码时请加上 + 和国家代码，例如 +49 或 +1。下一版本会修复。</li>
+          <li><strong>银行应用可能无法读取“扫码付款”二维码。</strong>Windows 和 Linux，截至 4.17.2：带有 IBAN 的发票会印有“扫码付款”二维码。它不符合欧洲银行通用的格式，因此银行应用可能无法读取。如果不想显示它，请在设置中清空 <strong>IBAN</strong> 栏，并把银行信息写在<strong>条款与备注</strong>中。</li>
         </ul>
 
         <h2>在 Mac 上</h2>
@@ -199,7 +210,7 @@
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
           <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
-          <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
+          <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">发票与税</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
           <a href="/zh/beta-thanks/" data-i18n="foot.thanks">测试版致谢</a>
           <a href="/zh/#download" data-i18n="nav.download">下载</a>
@@ -240,7 +251,7 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8c5b2e76fa">
+<link rel="stylesheet" href="/styles.css?v=19a5110069">
 </head>
 <body class="page">
 
@@ -83,7 +83,7 @@
     
     <p class="lede">Ein Auftrag und ein Angebot entstehen im selben Fenster. Speichern Sie es als Angebot, um dem Kunden zuerst einen Preis zu senden, oder nehmen Sie den Auftrag direkt in die Warteschlange.</p>
     
-    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Aktualisiert am 25. Dezember 2026</span></div>
+    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Aktualisiert am 26. Dezember 2026</span></div>
   </div>
 </section>
 
@@ -116,6 +116,7 @@
           <li><span class="t">Für genaue Werte slicen</span><p><strong>Für genaues Angebot slicen</strong> slict eine STL- oder OBJ-Datei für Sie. Dafür muss Ihr Slicer in den Einstellungen eingerichtet sein. Ab Khayt 4.17.2 geht das nicht mit Bambu Studio und nicht für einen Drucker von Bambu Lab: Slicen Sie diese Dateien in Bambu Studio. Für andere Drucker lesen Sie zuerst die <a href="/de/blog/khayt-4-17-2.html">bekannten Probleme</a>. Wählen Sie zuerst Drucker und Füllung und slicen Sie zuletzt: Bis Khayt 4.17.2 bringt eine spätere Änderung die grobe Schätzung zurück.</p></li>
           <li><span class="t">Den Auftrag oder das Angebot erstellen</span><p>Legen Sie das Teil in den Warenkorb, dann <strong>Auftrag erstellen und zu den Aufträgen hinzufügen</strong> oder <strong>Als Angebot speichern</strong>.</p></li>
         </ol>
+        <p>Eine Datei aus Claude 3D Builds enthält Slicer-Einstellungen, ist aber noch nicht gesliced: siehe <a href="/de/help/claude-3d-builds/">Von der Claude-3D-Builds-Datei zum fertigen Druck</a>.</p>
         <h2 id="iphone-en">Auf dem iPhone</h2>
         <p>Tippen Sie auf „Neu“, dann auf <strong>Neuer Auftrag</strong> oder <strong>Datei bepreisen</strong>, und speichern Sie mit <strong>Zur Warteschlange hinzufügen</strong> oder <strong>Angebot erstellen</strong>. Das Telefon sendet es an den Mac. Ist der Mac nicht erreichbar, behält das Telefon des Inhabers es, bis der Mac wieder da ist; ein anderes Telefon kann es noch nicht speichern. „Datei bepreisen“ braucht den Mac im WLAN der Werkstatt. Um einen Auftrag zu kopieren, öffnen Sie ihn und tippen auf <strong>Auftrag duplizieren</strong>: Die Kopie wird nach den Regeln der Werkstatt neu bepreist und übernimmt Teile, Extras und Notizen, aber keine Zahlungen oder Termine.</p>
         <h2 id="price-en">Wie Khayt den Preis berechnet</h2>
@@ -154,7 +155,7 @@
           <a href="/de/filament-inventory/" data-i18n="foot.inv">Filament-Lager</a>
           <a href="/de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
           <a href="/de/3d-print-pricing/" data-i18n="foot.price">Preise und Angebote</a>
-          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
+          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">Rechnungen und Steuern</a>
           <a href="/de/help/" data-i18n="foot.help">Hilfe-Center</a>
           <a href="/de/beta-thanks/" data-i18n="foot.thanks">Beta-Dankeschön</a>
           <a href="/de/#download" data-i18n="nav.download">Download</a>
@@ -190,7 +191,7 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>
