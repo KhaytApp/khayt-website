@@ -178,7 +178,7 @@
     'ban.cta':{ en: 'See it on Kickstarter', ar: 'شاهده على Kickstarter' },
     'ban.arrow':{ en: '→', ar: '←' },
     'ty.tag':   { en: 'Beta thank-you', ar: 'شكرًا لمختبري خيط' },
-    'ty.text':  { en: 'The top 5 helpers get Khayt Cloud Creator for life.', ar: 'يحصل أفضل 5 مساعدين على خطة المبدع في سحابة خيط مدى الحياة.' },
+    'ty.text':  { en: 'Help us test Khayt: the top 5 helpers get Khayt Cloud Creator for life.', ar: 'ساعدنا في تجربة خيط: يحصل أفضل 5 مساعدين على خطة المبدع في سحابة خيط مدى الحياة.' },
     'ty.cta':   { en: 'Send a report', ar: 'أرسل بلاغًا' },
     'ban.d_sp':{ en: 'Metal 3D printing on your desktop — prints real stainless-steel parts.', ar: 'طباعة ثلاثية الأبعاد بالمعدن على مكتبك، تطبع قطعًا حقيقية من الفولاذ المقاوم للصدأ.' },
     'ban.d_rv':{ en: 'Standalone 3D scanner — scan without a computer.', ar: 'ماسح ضوئي ثلاثي الأبعاد مستقل، يمسح دون حاجة إلى حاسوب.' },
