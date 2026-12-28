@@ -94,14 +94,14 @@
       <ul>
         <li>Khayt para Mac 4.0.0-beta.44 o posterior, o Khayt para Windows o Linux 4.13.0 o posterior.</li>
         <li>Los precios en el laminador necesitan Khayt para Mac 4.0.0-beta.46 o posterior, o Khayt para Windows o Linux 4.15.0 o posterior.</li>
-        <li>OrcaSlicer 2.5.1 o posterior, en un ordenador de la misma red que el que ejecuta Khayt.</li>
+        <li>OrcaSlicer 2.5.1 o posterior, en un Mac o PC de la misma red que el que ejecuta Khayt.</li>
         <li>Si tu taller usa el inicio de sesión del personal, el propietario activa <strong>Aceptar archivos de laminadores</strong>. En el Mac, solo el propietario puede emparejar o quitar un laminador. En Windows y Linux, un gerente también puede.</li>
       </ul>
 
       <h2>Configúralo paso a paso</h2>
       <ol>
         <li>En Khayt, abre <strong>Apps conectadas</strong> en la barra lateral (en el Mac está en el grupo Taller).</li>
-        <li>Activa <strong>Aceptar archivos de laminadores</strong>. Khayt pone en marcha su servidor de red para que un laminador pueda llegar a él, crea un PIN de LAN de 8 dígitos si tu taller no tiene ninguno y muestra la dirección de este ordenador. Ese PIN nunca lo escribes en el laminador.</li>
+        <li>Activa <strong>Aceptar archivos de laminadores</strong>. Khayt pone en marcha su servidor de red para que un laminador pueda llegar a él, crea un PIN de LAN de 8 dígitos si tu taller no tiene ninguno y muestra la dirección de este Mac o PC. Ese PIN nunca lo escribes en el laminador.</li>
         <li>En OrcaSlicer, <a href="/es/connectors/#get-en">instala el plugin y activa el envío</a>.</li>
         <li>En Khayt, haz clic en <strong>Emparejar un laminador</strong>. Durante los dos minutos siguientes, un laminador de tu red puede pedir emparejarse.</li>
         <li>En OrcaSlicer, abre la pestaña <strong>Khayt</strong>. Escribe exactamente la dirección que muestra Khayt y haz clic en <strong>Pair</strong>. En Windows y Linux es como <span dir="ltr">http://&lt;IP&gt;:3219</span>. En el Mac es el nombre del Mac, como <span dir="ltr">http://Workshop-Mac.local:3219</span>; si no funciona, usa la que está junto a <strong>O, por IP</strong>.</li>
@@ -116,11 +116,11 @@
       <p>Activarlo pone en marcha el servidor de red de Khayt si no estaba funcionando. Desactivarlo impide que los laminadores envíen archivos, y nada más: Khayt mantiene su servidor de red en marcha si lo usan tus teléfonos emparejados, las solicitudes de presupuesto en línea, los webhooks de tiendas o de transportistas, o los tokens de API. El servidor solo se detiene si lo puso en marcha este interruptor y nada más lo usa.</p>
 
       <h2 id="accept-files-en">Envía archivos sin el plugin</h2>
-      <p>Un laminador que pueda subir archivos a un host de impresión OctoPrint puede enviar a la misma bandeja sin el plugin. Solo envía archivos: no muestra ninguna cola. Con <strong>Aceptar archivos de laminadores</strong> activado, Khayt muestra la dirección de este ordenador y una clave de OctoPrint: los dos datos que pide un laminador cuando le indicas un host OctoPrint.</p>
+      <p>Un laminador que pueda subir archivos a un host de impresión OctoPrint puede enviar a la misma bandeja sin el plugin. Solo envía archivos: no muestra ninguna cola. Con <strong>Aceptar archivos de laminadores</strong> activado, Khayt muestra la dirección de este Mac o PC y una clave de OctoPrint: los dos datos que pide un laminador cuando le indicas un host OctoPrint.</p>
       <p>Khayt solo acepta archivos laminados (G-code, G-code binario y una placa laminada .gcode.3mf), de 1 GB como máximo, y nunca inicia una impresión, aunque el laminador pida imprimir después de la subida.</p>
 
       <h2>Qué puede ver y qué no un laminador emparejado</h2>
-      <p>Puede enviar placas laminadas a la bandeja Desde el laminador y ver la cola de trabajos: solo los números de trabajo, las etapas y las máquinas, nunca los títulos ni los clientes. Junto a los trabajos ve tus máquinas y si cada una está activa o en mantenimiento, el nombre del taller y cuántos archivos esperan en la bandeja. Nunca puede leer tu libro, tus clientes, los precios de tus trabajos ni tus ajustes, y nunca ve tu PIN de LAN. Si activas los precios en Apps conectadas y permites este laminador, también recibe el precio que Khayt calcula para una placa que exportes, y el coste y el margen de esa placa solo si eliges «Precio y coste». Su clave abre las rutas propias del laminador y nada más. Khayt guarda esa clave en este ordenador, en el almacenamiento protegido del sistema (el Llavero en el Mac), no en tu libro.</p>
+      <p>Puede enviar placas laminadas a la bandeja Desde el laminador y ver la cola de trabajos: solo los números de trabajo, las etapas y las máquinas, nunca los títulos ni los clientes. Junto a los trabajos ve tus máquinas y si cada una está activa o en mantenimiento, el nombre del taller y cuántos archivos esperan en la bandeja. Nunca puede leer tu libro, tus clientes, los precios de tus trabajos ni tus ajustes, y nunca ve tu PIN de LAN. Si activas los precios en Apps conectadas y permites este laminador, también recibe el precio que Khayt calcula para una placa que exportes, y el coste y el margen de esa placa solo si eliges «Precio y coste». Su clave abre las rutas propias del laminador y nada más. Khayt guarda esa clave en este Mac o PC, en el almacenamiento protegido del sistema (el Llavero en el Mac), no en tu libro.</p>
 
       <h2>La bandeja Desde el laminador</h2>
       <p>Lo que envía un laminador espera en la bandeja Desde el laminador de la pantalla Apps conectadas, con el peso y el tiempo de impresión del propio laminador, qué laminador lo envió y qué pidió el laminador (un presupuesto, un trabajo, una impresión). Para cada archivo eliges:</p>
@@ -129,19 +129,19 @@
         <li><strong>Descartar</strong>, para tirarlo.</li>
       </ul>
       <p>En los dos casos el archivo sale de la bandeja. Nada se convierte en un trabajo y no empieza ninguna impresión hasta que eliges: lo que pidió un laminador es solo una sugerencia. El mismo archivo enviado dos veces se guarda una sola vez: lo indica la pestaña Khayt de OrcaSlicer, y también Khayt en el Mac. En Windows y Linux, un archivo G-code binario (.bgcode) todavía no se puede aceptar desde la bandeja, solo descartar: envía G-code normal en su lugar. No hay límite de tiempo: un archivo espera hasta que lo aceptas o lo descartas. Pueden esperar hasta 100 archivos; a partir de ahí, al laminador se le dice que la bandeja está llena hasta que quites algunos. Un archivo puede ocupar hasta 1 GB.</p>
-      <p>La bandeja es una carpeta de este ordenador, fuera de tu libro: junto al libro en el Mac, y en la propia carpeta de datos de Khayt en Windows y Linux. Khayt no la sincroniza ni la envía a ningún sitio.</p>
+      <p>La bandeja es una carpeta de este Mac o PC, fuera de tu libro: junto al libro en el Mac, y en la propia carpeta de datos de Khayt en Windows y Linux. Khayt no la sincroniza ni la envía a ningún sitio.</p>
 
       <h2>Quita un laminador emparejado</h2>
-      <p>En la pantalla Apps conectadas, haz clic en <strong>Cerrar sesión…</strong> junto al laminador y confirma. Deja de enviar a este ordenador al instante. Para volver a usarlo, emparéjalo de nuevo. Los archivos que ya envió se quedan en tu bandeja. Cambiar el PIN de LAN no cierra la sesión de un laminador; cierra la de los teléfonos que se emparejaron con el PIN.</p>
+      <p>En la pantalla Apps conectadas, haz clic en <strong>Cerrar sesión…</strong> junto al laminador y confirma. Deja de enviar a este Mac o PC al instante. Para volver a usarlo, emparéjalo de nuevo. Los archivos que ya envió se quedan en tu bandeja. Cambiar el PIN de LAN no cierra la sesión de un laminador; cierra la de los teléfonos que se emparejaron con el PIN.</p>
 
       <h2>Solución de problemas</h2>
       <h3>Emparejar un laminador aparece atenuado</h3>
       <p>Activa <strong>Aceptar archivos de laminadores</strong> en la parte superior de Apps conectadas. Si ya está activado, puede que tu rol no permita emparejar: pídeselo al propietario.</p>
       <h3>El laminador dice que Khayt está desactivado</h3>
-      <p>Aceptar archivos de laminadores está desactivado en el ordenador que ejecuta Khayt, o ese Khayt es anterior a las versiones de arriba. Activa el interruptor o actualiza Khayt.</p>
+      <p>Aceptar archivos de laminadores está desactivado en el Mac o PC que ejecuta Khayt, o ese Khayt es anterior a las versiones de arriba. Activa el interruptor o actualiza Khayt.</p>
       <h3>El laminador no llega a Khayt</h3>
       <ul>
-        <li>Pon los dos ordenadores en la misma Wi‑Fi o red. Una red de invitados suele mantener los dispositivos separados.</li>
+        <li>Pon los dos dispositivos en la misma Wi‑Fi o red. Una red de invitados suele mantener los dispositivos separados.</li>
         <li>Escribe la dirección exactamente como la muestra Khayt, puerto incluido.</li>
         <li>Si hay un cortafuegos activado, permite que Khayt acepte conexiones entrantes: en el Mac, Ajustes del Sistema → Red → Firewall.</li>
       </ul>
