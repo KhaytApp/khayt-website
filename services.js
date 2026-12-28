@@ -72,7 +72,7 @@
     'sv.c4.d': { en: 'An encrypted copy of your book leaves every night, to Google Drive, a folder or a storage bucket. Free with an account.', ar: 'نسخة مشفّرة من دفترك تغادر الحاسوب كل ليلة، إلى Google Drive أو مجلد أو حاوية تخزين. مجانية مع الحساب.' },
     'sv.c4.go': { en: 'Backups', ar: 'النسخ الاحتياطي' },
     'sv.c5.t': { en: 'Pages for your customers', ar: 'صفحات لعملائك' },
-    'sv.c5.d': { en: 'A public product page, a tracking link for each order, and reviews, so customers can see their order without calling you.', ar: 'صفحة منتجات عامة، ورابط تتبّع لكل طلب، وتقييمات، فيرى العميل طلبه دون أن يتصل بك.' },
+    'sv.c5.d': { en: 'A public product page, a tracking link for each order, quotes your customer can approve or ask to change, and reviews, so customers can see their order without calling you.', ar: 'صفحة منتجات عامة، ورابط تتبّع لكل طلب، وعروض أسعار يستطيع عميلك الموافقة عليها أو طلب تعديلها، وتقييمات، فيرى العميل طلبه دون أن يتصل بك.' },
     'sv.c5.go': { en: 'Order tracking', ar: 'تتبّع الطلبات' },
     'sv.c6.t': { en: 'Your printers’ cameras, from anywhere', ar: 'كاميرات طابعاتك من أي مكان' },
     'sv.c6.d': { en: 'Watch a printer from your iPhone, through Khayt Cloud, while the shop’s computer is on. Khayt Cloud can’t see the picture.', ar: 'شاهد الطابعة من الآيفون عبر سحابة خيط، ما دام حاسوب الورشة يعمل. ولا تستطيع سحابة خيط رؤية الصورة.' },
