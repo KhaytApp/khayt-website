@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/de/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+      <a href="/de/features/" class="nav-feats" data-i18n="nav.features">Funktionen</a>
       <a href="/de/#platforms" data-i18n="nav.platforms">Plattformen</a>
       <a href="/de/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Hilfe</summary><div class="nav-menu-list"><a href="/de/help/" data-i18n="nav.center">Hilfe-Center</a><a href="/de/beta-thanks/" data-i18n="nav.thanks">Beta-Dankeschön</a></div></details>
       <a href="/de/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/de/#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Zum dunklen Design wechseln</span><span class="sr-only when-dark">Zum hellen Design wechseln</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">Senden Sie dem Kunden Ihren Preis als PDF oder Link. Bestätigt er, wird das Angebot zu einem Auftrag mit Rechnungsnummer in der Warteschlange.</p>
     
-    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="when">· Aktualisiert am 24. Dezember 2026</span></div>
+    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="when">· Aktualisiert am 28. Dezember 2026</span></div>
   </div>
 </section>
 
@@ -91,26 +90,32 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Auf dieser Seite</summary><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#ways-en">Drei Wege, es zu senden</a></li><li><a href="#approve-en">Wenn der Kunde bestätigt</a></li><li><a href="#byhand-en">Selbst bestätigen</a></li><li><a href="#expiry-en">Angebote laufen ab</a></li><li><a href="#other-en">Nachfassen, überarbeiten oder ablehnen</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Auf dieser Seite</summary><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#ways-en">Drei Wege, es zu senden</a></li><li><a href="#approve-en">Wenn der Kunde bestätigt</a></li><li><a href="#change-en">Wenn der Kunde eine Änderung möchte</a></li><li><a href="#byhand-en">Selbst bestätigen</a></li><li><a href="#expiry-en">Angebote laufen ab</a></li><li><a href="#other-en">Nachfassen, überarbeiten oder ablehnen</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">Bevor Sie beginnen</h2><ul><li>Ein in Khayt gespeichertes Angebot: siehe <a href="/de/help/job/">Einen Auftrag oder ein Angebot anlegen</a>.</li></ul></div>
         <h2 id="ways-en">Drei Wege, es zu senden</h2>
         <ul class="hc-list"><li><strong>Als PDF.</strong> Auf dem Mac <strong>Angebot</strong>; unter Windows und Linux <strong>PDF teilen</strong>. Verschicken Sie es, wie Sie möchten, und bestätigen Sie das Angebot dann selbst, wenn der Kunde zusagt.</li><li><strong>Als Link in Ihrem WLAN</strong> (ohne Khayt Cloud). Auf dem Mac <strong>Angebotslink kopieren</strong>; unter Windows und Linux der <strong>Genehmigungslink</strong>, mit einer Schaltfläche, um ihn über WhatsApp zu teilen. Der Kunde muss im selben WLAN sein, und der Netzwerkserver von Khayt muss eingeschaltet sein. Die Seite des Kunden ist auf Englisch, mit einer Schaltfläche „Approve“.</li><li><strong>Als Link, der überall funktioniert</strong>, mit Khayt Cloud. Auf dem Mac <strong>Angebotslink veröffentlichen …</strong>; senden Sie ihn dann von derselben Stelle per WhatsApp oder E-Mail. Unter Windows und Linux <strong>Öffentlichen Link veröffentlichen (Khayt Cloud)</strong>. In beiden Fällen können Sie eine Anzahlung verlangen und einen Zahlungslink hinzufügen.</li></ul>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-quote-ways.webp" alt="Die Seite eines Angebots, mit „Angebot“ und „Angebotslink kopieren“ unter „Geld“" width="1024" height="674" loading="lazy" decoding="async"><figcaption>Senden Sie ein Angebot als Link, den der Kunde bestätigen kann.</figcaption></figure>
         <h2 id="approve-en">Wenn der Kunde bestätigt</h2>
         <p>Bei einem Khayt-Cloud-Link prüft Khayt selbst auf eine Antwort, alle 15 Minuten und jedes Mal, wenn Sie es in den Vordergrund holen. Unter Windows und Linux können Sie auch <strong>Antwort prüfen</strong> drücken. In beiden Fällen kommt ein bestätigtes Angebot als ausstehender Auftrag in die Warteschlange und erhält eine Rechnungsnummer, und eine über den Link bezahlte Anzahlung wird erfasst.</p>
+        <h2 id="change-en">Wenn der Kunde eine Änderung möchte</h2>
+        <p>Bei einem Angebot, das Sie als Khayt-Cloud-Link gesendet haben, kann der Kunde <strong>Request changes</strong> (Änderung anfragen) drücken und schreiben, was sich ändern soll. Das Angebot bleibt offen: Er kann es weiterhin unverändert bestätigen oder ablehnen. Die Kundenseite gibt es auf Englisch und Arabisch.</p>
+        <p>Der Wunsch erreicht Sie als Nachricht, die mit „Change requested:“ beginnt, und der Inhaber der Werkstatt erhält eine E-Mail. Auf dem Mac öffnen Sie im Angebot <strong>Nachrichten vom Kunden</strong>. Unter Windows und Linux öffnen Sie ⋯ <strong>Weitere Aktionen</strong> ▸ Verfolgung ▸ <strong>Portalnachrichten</strong>. Auf dem iPhone sehen Sie im Auftrag unter <strong>Kundenseite</strong> nach.</p>
+        <p>So geben Sie dem Kunden einen neuen Preis:</p>
+        <ul class="hc-list"><li>Auf dem Mac ändern Sie den Preis und speichern. Solange Khayt Cloud verbunden ist, zeigt die Kundenseite ihn unter demselben Link.</li><li>Unter Windows und Linux ändern Sie den Preis und speichern, öffnen dann ⋯ <strong>Weitere Aktionen</strong> ▸ Verfolgung ▸ <strong>Bestellverfolgungslink</strong>, klicken auf <strong>☁ Öffentlichen Link veröffentlichen (Khayt Cloud)</strong> und dann auf <strong>Link veröffentlichen</strong>. Der Link bleibt derselbe.</li></ul>
+        <p>Die Seite zeigt den Gesamtbetrag, nicht die Teile, Farben oder Mengen. Wenn Sie daran etwas ändern, antworten Sie auf die Nachricht des Kunden und schreiben Sie, was jetzt enthalten ist. Eine Bestätigung gilt für die Fassung, die auf der Seite steht.</p>
         <h2 id="byhand-en">Selbst bestätigen</h2>
         <ol class="hc-steps">
           <li><span class="t">Auf dem Mac</span><p>Verwenden Sie <strong>Angebot annehmen</strong> oder auf der Seite des Angebots <strong>Auftrag annehmen</strong>.</p></li>
           <li><span class="t">Unter Windows und Linux</span><p>Suchen Sie das Angebot unter <strong>Aufträge</strong> in der Spalte <strong>Angebot</strong> (in der Listenansicht <strong>Warten auf Genehmigung</strong>) und klicken Sie auf <strong>Genehmigen</strong>. Khayt verschiebt es in die Warteschlange „Ausstehend“.</p></li>
         </ol>
-        <div class="hc-callout" role="note"><h2 id="expiry-en">Angebote laufen ab</h2><p>Ein Angebot gilt 7 Tage, sofern Sie in den Einstellungen keine andere Gültigkeit festlegen. Danach kann der Kunde es nicht mehr über den Link bestätigen: Überarbeiten Sie es und senden Sie es erneut.</p></div>
+        <div class="hc-callout" role="note"><h2 id="expiry-en">Angebote laufen ab</h2><p>Ein Angebot gilt 7 Tage, sofern Sie in den Einstellungen keine andere Gültigkeit festlegen. Danach kann der Kunde es nicht mehr über den Link bestätigen. Wenn Sie das Angebot überarbeiten, ändert sich sein letzter Gültigkeitstag nicht.</p><p>Wenn der Kunde zugesagt hat, <a href="#byhand-en">bestätigen Sie es selbst</a>. Senden Sie andernfalls ein neues Angebot: Wählen Sie beim alten <strong>Duplizieren</strong>, prüfen Sie die Kopie, klicken Sie auf <strong>Als Angebot speichern</strong> und senden Sie dem Kunden den neuen Link. Prüfen Sie zuerst den Preis: Khayt berechnet ihn neu, und ein von Hand eingegebener Preis wird nicht übernommen. Prüfen Sie dann den Rabatt und geben Sie das Fälligkeitsdatum und die Anzahlung erneut ein, bevor Sie den Link senden. Angehängte Dateien werden nicht mitkopiert.</p></div>
         <h2 id="other-en">Nachfassen, überarbeiten oder ablehnen</h2>
         <p>Vom Angebot aus können Sie auch den Preis überarbeiten oder es ablehnen. Zum Nachfassen per WhatsApp nutzen Sie auf dem Mac das Angebot selbst, unter Windows und Linux <strong>Nachfassen</strong> auf „Heute“. Dafür braucht es die Telefonnummer des Kunden.</p>
         <div class="hc-foot"><p>Stimmt auf dieser Seite etwas nicht oder fehlt etwas? Sagen Sie es uns in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> oder auf <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/de/help/">← Alle Hilfethemen</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Über diese Seite">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Auf dieser Seite</h2><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#ways-en">Drei Wege, es zu senden</a></li><li><a href="#approve-en">Wenn der Kunde bestätigt</a></li><li><a href="#byhand-en">Selbst bestätigen</a></li><li><a href="#expiry-en">Angebote laufen ab</a></li><li><a href="#other-en">Nachfassen, überarbeiten oder ablehnen</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">In diesem Thema</h2><ul><li><a href="/de/help/job/">Einen Auftrag oder ein Angebot anlegen</a></li><li><a href="/de/help/quote/" aria-current="page">Ein Angebot senden und bestätigen lassen</a></li><li><a href="/de/help/payment/">Eine Zahlung oder Anzahlung erfassen</a></li><li><a href="/de/help/order-flow/">Von der Bestellung über die Warteschlange bis zur Auslieferung</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Auf dieser Seite</h2><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#ways-en">Drei Wege, es zu senden</a></li><li><a href="#approve-en">Wenn der Kunde bestätigt</a></li><li><a href="#change-en">Wenn der Kunde eine Änderung möchte</a></li><li><a href="#byhand-en">Selbst bestätigen</a></li><li><a href="#expiry-en">Angebote laufen ab</a></li><li><a href="#other-en">Nachfassen, überarbeiten oder ablehnen</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">In diesem Thema</h2><ul><li><a href="/de/help/job/">Einen Auftrag oder ein Angebot anlegen</a></li><li><a href="/de/help/quote/" aria-current="page">Ein Angebot senden und bestätigen lassen</a></li><li><a href="/de/help/quote-form/">Ein Angebotsformular für Ihre Website</a></li><li><a href="/de/help/payment/">Eine Zahlung oder Anzahlung erfassen</a></li><li><a href="/de/help/order-flow/">Von der Bestellung über die Warteschlange bis zur Auslieferung</a></li></ul></nav>
         <div class="hc-stuck"><h2>Kommen Sie nicht weiter?</h2><p>Fragen Sie in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> oder eröffnen Sie ein Issue auf GitHub. Nennen Sie die App und die Version, die Sie nutzen.</p></div>
       </aside>
     </div>
@@ -125,20 +130,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/de/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager, vollständig offline.</p>
+        <p data-i18n="foot.desc">Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager. Funktioniert offline.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produkt</h2>
-          <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+          <a href="/de/features/" data-i18n="nav.features">Funktionen</a>
           <a href="/de/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/de/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/de/connectors/" data-i18n="foot.orca">OrcaSlicer-Plugin</a>
           <a href="/de/filament-inventory/" data-i18n="foot.inv">Filament-Lager</a>
           <a href="/de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
           <a href="/de/3d-print-pricing/" data-i18n="foot.price">Preise und Angebote</a>
-          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
+          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">Rechnungen und Steuern</a>
           <a href="/de/help/" data-i18n="foot.help">Hilfe-Center</a>
           <a href="/de/beta-thanks/" data-i18n="foot.thanks">Beta-Dankeschön</a>
           <a href="/de/#download" data-i18n="nav.download">Download</a>
@@ -174,7 +179,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/de.js?v=2688e1bbeb"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

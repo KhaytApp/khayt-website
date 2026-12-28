@@ -6,7 +6,7 @@
 <html lang="en" data-lang-auto data-langs>
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-mtxAeWs02AL1xDKI2fAN8K8mzipi4TgRhzfMWV573XM=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-C9dblnjrUQC6aF0+ksufH5pO0ge4z84maiRCaLlLbXg=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -54,12 +54,11 @@
   <div class="nav-in">
     <a href="/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/#features" data-i18n="nav.features">Features</a>
+      <a href="/features/" class="nav-feats" data-i18n="nav.features">Features</a>
       <a href="/#platforms" data-i18n="nav.platforms">Platforms</a>
       <a href="/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Help</summary><div class="nav-menu-list"><a href="/help/" data-i18n="nav.center">Help centre</a><a href="/beta-thanks/" data-i18n="nav.thanks">Beta thank-you</a></div></details>
       <a href="/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
@@ -125,7 +124,7 @@ window.PAGE_STRINGS = {
     'ja': 'iPhoneのKhaytで開いてください。アプリをインストールして工房とペアリングしたら、もう一度iPhoneをラベルにかざすと、Khaytがそのスプールを開きます。',
     'pt-br': 'Abra com o Khayt no seu iPhone. Depois que o app estiver instalado e pareado com a oficina, aproxime o celular da etiqueta de novo e o Khayt abre o carretel.',
     'tr': 'iPhone’unuzdaki Khayt ile açın. Uygulama yüklenip atölyeyle eşleştirildikten sonra telefonu etikete yeniden yaklaştırın, Khayt makarayı açar.',
-    'zh': '用 iPhone 上的 Khayt 打开它。安装应用并与工作室配对后，再把手机靠近标签，Khayt 就会打开这个线轴。'
+    'zh': '用 iPhone 上的 Khayt 打开它。安装应用并与店铺配对后，再把手机靠近标签，Khayt 就会打开这个线轴。'
   },
   'sp.get': {
     'en': 'Get Khayt for iPhone (beta, on TestFlight)',
@@ -147,11 +146,12 @@ window.PAGE_STRINGS = {
     'ja': 'ラベルにはスプールの番号しか入っていません。このページは何も照会せず、スプールについて何も表示しません。中身の情報は工房自身のKhaytにあります。',
     'pt-br': 'A etiqueta guarda só o número do carretel. Esta página não consulta nada nem mostra nada sobre o carretel: os dados dele ficam na cópia do Khayt da própria oficina.',
     'tr': 'Etikette yalnızca makaranın numarası var. Bu sayfa hiçbir şey sorgulamaz ve makara hakkında hiçbir şey göstermez: içindekiler atölyenin kendi Khayt kopyasındadır.',
-    'zh': '标签上只有线轴的编号。本页面不查询任何内容，也不显示线轴的任何信息：这些信息保存在工作室自己的 Khayt 里。'
+    'zh': '标签上只有线轴的编号。本页面不查询任何内容，也不显示线轴的任何信息：这些信息保存在店铺自己的 Khayt 里。'
   }
 };
 </script>
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/en.js?v=2a444c6726"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

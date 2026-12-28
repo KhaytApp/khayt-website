@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="/fr/features/" class="nav-feats" data-i18n="nav.features">Fonctionnalités</a>
       <a href="/fr/#platforms" data-i18n="nav.platforms">Plateformes</a>
       <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Aide</summary><div class="nav-menu-list"><a href="/fr/help/" data-i18n="nav.center">Centre d’aide</a><a href="/fr/beta-thanks/" data-i18n="nav.thanks">Merci aux testeurs</a></div></details>
       <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Passer au thème sombre</span><span class="sr-only when-dark">Passer au thème clair</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">Une tâche et un devis se créent dans la même fenêtre. Enregistrez-la comme devis pour d’abord envoyer un prix au client, ou prenez la tâche directement dans la file.</p>
     
-    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Mis à jour le 24 décembre 2026</span></div>
+    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Mis à jour le 28 décembre 2026</span></div>
   </div>
 </section>
 
@@ -91,7 +90,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#file-en">Chiffrer une impression depuis un fichier tranché (Windows et Linux)</a></li><li><a href="#iphone-en">Sur l’iPhone</a></li><li><a href="#price-en">Comment Khayt calcule le prix</a></li><li><a href="#next-en">Ensuite</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#file-en">Chiffrer une impression depuis un fichier tranché (Windows et Linux)</a></li><li><a href="#iphone-en">Sur l’iPhone</a></li><li><a href="#notes-en">Notes d’une tâche : ce que votre client peut lire</a></li><li><a href="#price-en">Comment Khayt calcule le prix</a></li><li><a href="#next-en">Ensuite</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">Avant de commencer</h2><ul><li>Vos bobines ont un coût et un poids : le coût matière en découle.</li><li>Vos propres taux, si vous en avez (usure machine, électricité, main-d’œuvre, échecs). Tant que vous ne les avez pas fixés, Khayt utilise ses valeurs par défaut.</li></ul></div>
         <h2 id="mac-en">Sur le Mac</h2>
         <ol class="hc-steps">
@@ -112,13 +111,17 @@
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/job-new-order-form.webp" alt="Le formulaire de nouvelle commande" width="1440" height="940" loading="lazy" decoding="async"><figcaption>Une nouvelle commande sous Windows et Linux.</figcaption></figure>
         <h2 id="file-en">Chiffrer une impression depuis un fichier tranché (Windows et Linux)</h2>
         <ol class="hc-steps">
-          <li><span class="t">Ouvrez le Calculateur et ajoutez le fichier</span><p>Déposez un fichier STL, OBJ, 3MF ou G-code sur le Calculateur, ou utilisez <strong>Analyser depuis le fichier</strong>. Un G-code ou un 3MF tranché renseigne le poids et le temps d’impression ; pour un projet à plusieurs plateaux, choisissez le plateau. Un STL ou un OBJ n’est qu’une estimation.</p></li>
-          <li><span class="t">Pour des chiffres exacts, tranchez-le</span><p><strong>Trancher pour un devis exact</strong> tranche un STL ou un OBJ pour vous. Votre trancheur doit être configuré dans Réglages. À partir de Khayt 4.17.2, il ne peut pas les trancher avec Bambu Studio ni pour une imprimante Bambu Lab : tranchez-les dans Bambu Studio. Pour les autres imprimantes, lisez d’abord les <a href="/fr/blog/khayt-4-17-2.html">problèmes connus</a>.</p></li>
+          <li><span class="t">Ouvrez le Calculateur et ajoutez le fichier</span><p>Déposez un fichier STL, OBJ, 3MF ou G-code sur le Calculateur, ou utilisez <strong>Analyser depuis le fichier</strong>. Un G-code ou un 3MF tranché renseigne le poids et le temps d’impression ; pour un projet à plusieurs plateaux, choisissez le plateau. Un fichier jamais tranché, comme un STL ou un OBJ, ne donne qu’une estimation. Jusqu’à Khayt 4.17.2, elle peut être très éloignée de la réalité : environ la moitié du poids et du temps réels pour les pièces petites ou fines, et trop élevée pour les grandes. Tranchez le fichier avant de faire un devis. L’estimation ne compte pas non plus la tour de purge ni les changements de couleur, qui peuvent consommer plus de filament qu’une petite pièce elle-même.</p></li>
+          <li><span class="t">Pour des chiffres exacts, tranchez-le</span><p><strong>Trancher pour un devis exact</strong> tranche un STL ou un OBJ pour vous. Votre trancheur doit être configuré dans Réglages. À partir de Khayt 4.17.2, il ne peut pas les trancher avec Bambu Studio ni pour une imprimante Bambu Lab : tranchez-les dans Bambu Studio. Pour les autres imprimantes, lisez d’abord les <a href="/fr/blog/khayt-4-17-2.html">problèmes connus</a>. Choisissez d’abord l’imprimante et le remplissage, et tranchez en dernier : jusqu’à Khayt 4.17.2, les changer ensuite rétablit l’estimation approximative.</p></li>
           <li><span class="t">Créez la tâche ou le devis</span><p>Ajoutez la pièce au panier, puis <strong>Créer la commande et l’ajouter aux Commandes</strong>, ou <strong>Enregistrer comme devis</strong>.</p></li>
         </ol>
+        <p>Un fichier de Claude 3D Builds contient des réglages de trancheur, mais n’est pas encore tranché : voir <a href="/fr/help/claude-3d-builds/">D’un fichier Claude 3D Builds à l’impression finie</a>.</p>
         <h2 id="iphone-en">Sur l’iPhone</h2>
         <p>Touchez Nouveau, puis <strong>Nouvelle commande</strong> ou <strong>Chiffrer un fichier</strong>, et enregistrez avec <strong>Ajouter à la file</strong> ou <strong>Créer le devis</strong>. Le téléphone l’envoie au Mac. Si le Mac n’est pas joignable, le téléphone du propriétaire la garde jusqu’au retour du Mac ; un autre téléphone ne peut pas encore l’enregistrer. « Chiffrer un fichier » a besoin du Mac sur le Wi-Fi de l’atelier. Pour copier une commande, ouvrez-la et touchez <strong>Dupliquer la commande</strong> : la copie est chiffrée de nouveau selon les règles de l’atelier et reprend les pièces, les extras et les notes, mais pas les paiements ni les dates.</p>
         <p>Une commande enregistrée sans prix indique <strong>prix à définir</strong>. Tant que vous n’en saisissez pas un, ou 0 si elle est gratuite, le téléphone ne fait pas de facture et ne partage pas de lien client.</p>
+        <h2 id="notes-en">Notes d’une tâche : ce que votre client peut lire</h2>
+        <p><strong>Avant de mettre un bon de livraison dans un colis, lisez ses notes.</strong> Voici comment fonctionnent les notes sur le Mac (beta.50) et sous Windows et Linux (version 4.17.2 et précédentes). Une version ultérieure vous demandera confirmation avant d’imprimer des notes.</p>
+        <ul class="hc-list"><li><strong>Bon de livraison :</strong> les <strong>Notes</strong> de la tâche y sont imprimées, c’est-à-dire le champ nommé simplement <strong>Notes</strong>. N’écrivez pas dans ce champ ce que votre client ne doit pas lire.</li><li><strong>Étiquette de la tâche sous Windows et Linux</strong> (⋯ <strong>Plus d’actions</strong> ▸ Impression et étiquettes ▸ <strong>Imprimer l’étiquette</strong>) : les 120 premiers caractères de <strong>Notes internes (non visibles par le client)</strong> y sont imprimés. Si ce champ contient du texte, utilisez l’étiquette à l’atelier, pas sur le colis du client.</li><li><strong>Pour votre client :</strong> écrivez-le dans <strong>Notes de facture</strong>. Elles apparaissent sur la facture.</li><li><strong>Pour vous seulement,</strong> par exemple de l’argent que vous avez rendu : écrivez-le dans <strong>Notes internes (non visibles par le client)</strong>, le champ avec les mots entre parenthèses.</li><li><strong>Quand un client demande ses données :</strong> le fichier que vous créez avec <strong>Exporter les données de ce client</strong> contient aussi les <strong>Notes</strong>. Lisez-le avant de le remettre.</li></ul>
         <h2 id="price-en">Comment Khayt calcule le prix</h2>
         <ul class="hc-list"><li><strong>Matière :</strong> le coût de la bobine divisé par son poids, multiplié par les grammes utilisés par la pièce.</li><li><strong>Temps et travail :</strong> usure machine, électricité et main-d’œuvre pour les heures, plus la préparation, la finition et une marge pour les impressions ratées. Vos propres taux remplacent les valeurs par défaut de Khayt.</li><li><strong>Prix :</strong> le coût plus votre majoration. La majoration est un pourcentage du coût.</li></ul>
         <h2 id="next-en">Ensuite</h2>
@@ -126,8 +129,8 @@
         <div class="hc-foot"><p>Une erreur ou un oubli sur cette page ? Dites-le-nous sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou sur <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/fr/help/">← Tous les sujets d’aide</a></p></div>
       </div>
       <aside class="hc-side" aria-label="À propos de cette page">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#file-en">Chiffrer une impression depuis un fichier tranché (Windows et Linux)</a></li><li><a href="#iphone-en">Sur l’iPhone</a></li><li><a href="#price-en">Comment Khayt calcule le prix</a></li><li><a href="#next-en">Ensuite</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/job/" aria-current="page">Créer une tâche ou un devis</a></li><li><a href="/fr/help/quote/">Envoyer un devis et le faire approuver</a></li><li><a href="/fr/help/payment/">Enregistrer un paiement ou un acompte</a></li><li><a href="/fr/help/order-flow/">De la commande à la file, puis à la livraison</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#file-en">Chiffrer une impression depuis un fichier tranché (Windows et Linux)</a></li><li><a href="#iphone-en">Sur l’iPhone</a></li><li><a href="#notes-en">Notes d’une tâche : ce que votre client peut lire</a></li><li><a href="#price-en">Comment Khayt calcule le prix</a></li><li><a href="#next-en">Ensuite</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/job/" aria-current="page">Créer une tâche ou un devis</a></li><li><a href="/fr/help/quote/">Envoyer un devis et le faire approuver</a></li><li><a href="/fr/help/quote-form/">Un formulaire de devis pour votre site web</a></li><li><a href="/fr/help/payment/">Enregistrer un paiement ou un acompte</a></li><li><a href="/fr/help/order-flow/">De la commande à la file, puis à la livraison</a></li></ul></nav>
         <div class="hc-stuck"><h2>Toujours bloqué ?</h2><p>Posez la question sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, ou ouvrez un ticket sur GitHub. Indiquez l’app et la version que vous utilisez.</p></div>
       </aside>
     </div>
@@ -142,20 +145,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire, entièrement hors ligne.</p>
+        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire. Fonctionne hors ligne.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produit</h2>
-          <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+          <a href="/fr/features/" data-i18n="nav.features">Fonctionnalités</a>
           <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/fr/connectors/" data-i18n="foot.orca">Plugin OrcaSlicer</a>
           <a href="/fr/filament-inventory/" data-i18n="foot.inv">Inventaire de filament</a>
           <a href="/fr/3d-print-shop-software/" data-i18n="foot.soft">Logiciel d’atelier d’impression 3D</a>
           <a href="/fr/3d-print-pricing/" data-i18n="foot.price">Prix et devis</a>
-          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures avec TVA</a>
+          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures et taxes</a>
           <a href="/fr/help/" data-i18n="foot.help">Centre d’aide</a>
           <a href="/fr/beta-thanks/" data-i18n="foot.thanks">Merci aux testeurs</a>
           <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
@@ -191,7 +194,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/fr.js?v=01e30bff7c"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

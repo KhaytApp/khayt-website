@@ -31,7 +31,7 @@ const CHROME = {
     help: 'Help centre', thanks: 'Beta thank-you', cloud: 'Cloud', orca: 'OrcaSlicer plugin', menu: 'Menu', language: 'Language',
     product: 'Product', project: 'Project', releases: 'Releases', community: 'Community', sponsor: 'Sponsor',
     license: 'License', privacy: 'Privacy', terms: 'Terms', referral: '(referral link)', snowpod: 'real metal 3D printing',
-    footDesc: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.',
+    footDesc: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory. Works offline.',
     made: 'Made with ♥ for the 3D printing community · Built with the help of AI',
     themeDark: 'Switch to dark theme', themeLight: 'Switch to light theme',
     mac: 'Mac', winLinux: 'Windows and Linux', iphone: 'iPhone', worksOn: 'Works on',
@@ -49,7 +49,7 @@ PAGES['filament-inventory'] = {
     h1: 'A filament inventory that keeps up with your printers',
     lede: 'Khayt keeps a weight on every spool and takes the filament off when a job is completed, so you know what you have before you promise a colour.',
     cta1: 'Download Khayt, free', cta2: { text: 'How spool tracking works', href: 'help/spools/' },
-    shotAlt: 'Khayt’s inventory on the Mac: spools with their material, colour and weight left',
+    shotAlt: 'Khayt’s inventory on the Mac: what to order, other consumables and the price of each material',
     sections: [
       { h2: 'Filament comes off as jobs complete',
         p: 'When a job is completed, Khayt takes each part’s grams, support included, off the spool chosen for that part. If you enter the filament actually used, it takes that instead. Printers running Moonraker or Duet report the grams they used, and Khayt fills them in.',
@@ -75,7 +75,7 @@ PAGES['filament-inventory'] = {
     h1: 'مخزون خيط يواكب طابعاتك',
     lede: 'يتتبّع خيط وزن كل بكرة ويخصم الخيط حين يكتمل الطلب، فتعرف ما لديك قبل أن تَعِد عميلاً بلون.',
     cta1: 'نزّل خيط مجاناً', cta2: { text: 'كيف يعمل تتبّع البكرات', href: 'help/spools/' },
-    shotAlt: 'مخزون خيط على ماك: البكرات بمادتها ولونها والوزن المتبقي',
+    shotAlt: 'مخزون خيط على ماك: ما يلزم طلبه، والمواد الاستهلاكية الأخرى، وسعر كل خامة',
     sections: [
       { h2: 'يُخصم الخيط حين تكتمل الطلبات',
         p: 'حين يكتمل الطلب، يخصم خيط غرامات كل جزء، شاملةً الدعامات، من البكرة المختارة لذلك الجزء. وإن أدخلت الخيط المستخدم فعلاً خصمه بدلاً من ذلك. والطابعات التي تعمل بـ Moonraker أو Duet تُبلغ عن الغرامات التي استخدمتها، فيملؤها خيط.',
@@ -97,7 +97,7 @@ PAGES['filament-inventory'] = {
 };
 
 PAGES['3d-print-shop-software'] = {
-  shot: { file: 'screenshots/mac/demo', w: 1920, h: 1172 },
+  shot: { file: 'screenshots/site/home-hero', w: 1280, h: 677 },
   en: {
     title: '3D Print Shop Software: Orders, Queue, Stock, Invoices — Khayt',
     desc: 'Run a 3D print shop in one free app: quotes, a production queue with live printers, filament stock, invoices and payments. Mac, Windows, Linux, iPhone.',
@@ -105,10 +105,10 @@ PAGES['3d-print-shop-software'] = {
     h1: 'Run your 3D print shop from one desk',
     lede: 'Khayt is a free app for 3D print shops. It takes a job from the first quote to the money in the bank, on your own Mac and iPhone, or Windows and Linux, with no account and your data on your computer.',
     cta1: 'Download Khayt, free', cta2: { text: 'Try the sample shop', href: 'help/sample/' },
-    shotAlt: 'The Khayt Mac app’s sample shop: Today, the production board, a job, the model library and the reports',
+    shotAlt: 'Khayt on Mac: Today, in the sample shop',
     sections: [
       { h2: 'Quotes that turn into jobs',
-        p: 'Create a job or a quote with its parts and its price. Send the quote to your customer as a PDF or a link, and turn it into a job when they approve it. When a print finishes, Khayt reads what the printer reported, so the next quote is costed from real use.',
+        p: 'Create a job or a quote with its parts and its price. Send the quote to your customer as a PDF or a link, and turn it into a job when they approve it. Printers running Moonraker or Duet report the grams they used, and Khayt fills them in.',
         links: [{ text: 'Send a quote and get it approved', href: 'help/quote/' }] },
       { h2: 'A production queue that knows your printers',
         p: 'Jobs move through stages from quote to handed over. Khayt talks to OctoPrint, Klipper (through Moonraker), Bambu Lab, PrusaLink, Duet, Repetier and Elegoo, and their progress shows in the queue.',
@@ -121,7 +121,7 @@ PAGES['3d-print-shop-software'] = {
         p: 'Number a job’s invoice, then print it, save it or send it. Record what the customer has paid, deposits included. Invoices and expenses export as CSV for your accountant.',
         links: [{ text: 'The invoice', href: 'help/invoice/' }, { text: 'Record a payment or a deposit', href: 'help/payment/' }] },
       { h2: 'The shop on your iPhone',
-        p: 'The iPhone app is in beta on TestFlight. It shows your queue and your printers, and it can pause, resume or stop a print.',
+        p: 'The iPhone app is in beta on TestFlight. It shows your queue and your printers, and it can pause, resume or stop a print. On the iPhone you can also record a payment and, at the shop, handle purchase orders and send a file to a printer.',
         links: [{ text: 'Pair your iPhone with the Mac', href: 'help/iphone/' }] },
       { h2: 'Yours, offline and free',
         p: 'Your shop is kept in a file on your own computer. Khayt works offline and needs no account. Khayt Cloud is optional, for sync between devices, team members and customer pages.',
@@ -136,10 +136,10 @@ PAGES['3d-print-shop-software'] = {
     h1: 'أدِر ورشة الطباعة من مكتب واحد',
     lede: 'خيط تطبيق مجاني لورش الطباعة ثلاثية الأبعاد. يأخذ الطلب من أول عرض سعر إلى المال في البنك، على ماك وآيفون، أو ويندوز ولينكس، دون حساب وبياناتك على جهازك.',
     cta1: 'نزّل خيط مجاناً', cta2: { text: 'جرّب الورشة التجريبية', href: 'help/sample/' },
-    shotAlt: 'الورشة التجريبية في تطبيق خيط لماك: اليوم، ولوحة الإنتاج، وطلب، ومكتبة النماذج، والتقارير',
+    shotAlt: 'خيط على ماك: اليوم، في الورشة التجريبية',
     sections: [
       { h2: 'عروض أسعار تصير طلبات',
-        p: 'أنشئ طلباً أو عرض سعر بأجزائه وسعره. أرسل العرض إلى عميلك ملفَّ PDF أو رابطاً، وحوّله إلى طلب حين يعتمده. وحين تنتهي الطباعة يقرأ خيط ما أبلغت عنه الطابعة، فيُحسب عرض السعر التالي من الاستخدام الفعلي.',
+        p: 'أنشئ طلباً أو عرض سعر بأجزائه وسعره. أرسل العرض إلى عميلك ملفَّ PDF أو رابطاً، وحوّله إلى طلب حين يعتمده. والطابعات التي تعمل بـ Moonraker أو Duet تُبلغ بالغرامات التي استهلكتها، ويملؤها خيط.',
         links: [{ text: 'إرسال عرض سعر واعتماده', href: 'help/quote/' }] },
       { h2: 'قائمة إنتاج تعرف طابعاتك',
         p: 'يمر الطلب بمراحل من عرض السعر إلى التسليم. ويتواصل خيط مع OctoPrint وKlipper (عبر Moonraker) وBambu Lab وPrusaLink وDuet وRepetier وElegoo، ويظهر تقدّمها في «الطلبات».',
@@ -152,7 +152,7 @@ PAGES['3d-print-shop-software'] = {
         p: 'رقّم فاتورة الطلب، ثم اطبعها أو احفظها أو أرسلها. وسجّل ما دفعه العميل، والعربون معه. وتُصدَّر الفواتير والمصروفات بصيغة CSV لمحاسبك.',
         links: [{ text: 'الفاتورة', href: 'help/invoice/' }, { text: 'تسجيل دفعة أو عربون', href: 'help/payment/' }] },
       { h2: 'الورشة على آيفونك',
-        p: 'تطبيق الآيفون تجريبي على TestFlight. يعرض قائمة الإنتاج وطابعاتك، ويستطيع إيقاف الطباعة مؤقتاً أو استئنافها أو إيقافها.',
+        p: 'تطبيق الآيفون تجريبي على TestFlight. يعرض قائمة الإنتاج وطابعاتك، ويستطيع إيقاف الطباعة مؤقتاً أو استئنافها أو إيقافها. وعلى الآيفون يمكنك أيضًا تسجيل دفعة، وفي الورشة متابعة أوامر الشراء وإرسال ملف إلى طابعة.',
         links: [{ text: 'اقتران الآيفون بالماك', href: 'help/iphone/' }] },
       { h2: 'لك، ودون اتصال، ومجاناً',
         p: 'تُحفظ ورشتك في ملف على جهازك أنت. يعمل خيط دون اتصال ولا يحتاج إلى حساب. وسحابة خيط اختيارية، للمزامنة بين الأجهزة وأعضاء الفريق وصفحات العملاء.',
@@ -164,7 +164,7 @@ PAGES['3d-print-shop-software'] = {
 
 // B and C (approved by Turki, Dec 11, to #223's outlines). Every money and tax
 // sentence restates help/cost, help/quote, help/vat, help/invoice,
-// help/credit-note or help/vat-return. No figures but the 115 = 100 + 15
+// help/credit-note or help/vat-return. No figures but the 120 = 100 + 20
 // example help/vat gives; no margin advice; nothing about e-invoicing Phase 2
 // but help/vat's own statement that Khayt does not do it. ZATCA is named in
 // the Arabic only (Turki, 12 Dec 2026).
@@ -191,7 +191,7 @@ PAGES['3d-print-pricing'] = {
         p: 'Printers running Moonraker or Duet report the grams they used, and Khayt fills them in. The actual time and grams change how much filament comes off the spools and the machine’s hours, and so the wear rate on later quotes. The job’s own cost stays as it was estimated.' },
       { h2: 'Send the quote and get it approved',
         p: 'Send the customer your price as a PDF or a link. When they approve, the quote becomes a job, with an invoice number, in the queue.',
-        list: ['As a PDF, sent however you like.', 'As a link on your Wi-Fi, with no Khayt Cloud.', 'As a link that works anywhere, with Khayt Cloud. You can ask for a deposit and add a payment link.', 'A quote is valid for 7 days unless you set another validity in Settings.', 'A quote form for your own website prices a customer’s file and sends you the request, which Khayt can turn into a quote automatically, if you switch that on.'],
+        list: ['As a PDF, sent however you like.', 'As a link on your Wi-Fi, with no Khayt Cloud.', 'As a link that works anywhere, with Khayt Cloud. You can ask for a deposit and add a payment link. The customer can also ask for a change.', 'A quote is valid for 7 days unless you set another validity in Settings.', 'A quote form for your own website prices a customer’s file and sends you the request, which Khayt can turn into a quote automatically, if you switch that on.'],
         shot: { file: 'screenshots/help/mac-quote-ways', w: 1024, h: 674, alt: 'A quote’s page, with Quotation and Copy quote link under Money' },
         links: [{ text: 'Send a quote and get it approved', href: 'help/quote/' }] },
       { h2: 'One part of the whole shop',
@@ -221,7 +221,7 @@ PAGES['3d-print-pricing'] = {
         p: 'الطابعات التي تعمل بـ Moonraker أو Duet تُبلغ بالغرامات التي استهلكتها، ويملؤها خيط. والوقت والغرامات الفعلية تغيّر مقدار الخيط المخصوم من البكرات وساعات الآلة، ومن ثَمّ معدل الاهتلاك في عروض الأسعار اللاحقة. أمّا تكلفة الطلب نفسه فتبقى كما قُدّرت.' },
       { h2: 'أرسل عرض السعر واحصل على اعتماده',
         p: 'أرسل سعرك إلى العميل ملفَّ PDF أو رابطاً. وحين يعتمده، يصبح عرض السعر طلباً برقم فاتورة في «الطلبات».',
-        list: ['ملفَّ PDF، ترسله كما تشاء.', 'رابطاً على شبكة Wi-Fi لديك، دون سحابة خيط.', 'رابطاً يعمل من أي مكان، بسحابة خيط. ويمكنك طلب عربون وإضافة رابط دفع.', 'عرض السعر صالح لمدة 7 أيام ما لم تضبط مدة أخرى في الإعدادات.', 'نموذج لطلب عروض الأسعار على موقعك يسعّر ملف العميل ويرسل إليك الطلب، ويستطيع خيط تحويله إلى عرض سعر تلقائياً إذا فعّلت ذلك.'],
+        list: ['ملفَّ PDF، ترسله كما تشاء.', 'رابطاً على شبكة Wi-Fi لديك، دون سحابة خيط.', 'رابطاً يعمل من أي مكان، بسحابة خيط. ويمكنك طلب عربون وإضافة رابط دفع. ويستطيع العميل أيضاً طلب تعديل.', 'عرض السعر صالح لمدة 7 أيام ما لم تضبط مدة أخرى في الإعدادات.', 'نموذج لطلب عروض الأسعار على موقعك يسعّر ملف العميل ويرسل إليك الطلب، ويستطيع خيط تحويله إلى عرض سعر تلقائياً إذا فعّلت ذلك.'],
         shot: { alt: 'صفحة عرض سعر، وفيها «عرض سعر» و«نسخ رابط عرض السعر» تحت المال' },
         links: [{ text: 'إرسال عرض سعر واعتماده' }] },
       { h2: 'جزء من الورشة كلها',
@@ -234,10 +234,10 @@ PAGES['3d-print-pricing'] = {
 
 PAGES['3d-print-vat-invoices'] = {
   // The hero is a help screenshot: one size, no srcset.
-  shot: { file: 'screenshots/help/invoice-tax-qr', w: 1440, h: 831, single: true },
+  shot: { file: 'screenshots/help/invoice-tax-qr', w: 1440, h: 668, hAr: 831, single: true },
   en: {
     title: 'VAT invoices for a 3D print shop — Khayt',
-    desc: 'Set your VAT once and every quote and invoice carries it. Credit notes, figures for your VAT return and, in Saudi Arabia, the QR code. Free.',
+    desc: 'Set your VAT once and every quote and invoice carries it. Credit notes, and the figures for your VAT return. Free for Mac, Windows and Linux.',
     eyebrow: 'VAT invoices',
     h1: 'VAT on every quote and invoice your shop sends',
     lede: 'Set your VAT once and every quote and invoice carries it. There is no separate step to make an invoice: every job has one.',
@@ -246,7 +246,7 @@ PAGES['3d-print-vat-invoices'] = {
     sections: [
       { h2: 'Turn VAT on once',
         p: 'In Tax rules for, pick your country: it sets the tax’s name, rate and whether prices include it. Turn on Enable VAT on invoices, and add your VAT number.',
-        list: ['Include tax: the VAT is taken out of the price, so 115 is invoiced as 100 plus 15 tax.', 'Exclude tax: the VAT is added on top, so 100 is invoiced as 115.', 'The figures always add up exactly.'],
+        list: ['Include tax: the VAT is taken out of the price, so 120 is invoiced as 100 plus 20 tax.', 'Exclude tax: the VAT is added on top, so 100 is invoiced as 120.', 'The figures always add up exactly.'],
         links: [{ text: 'Turn on VAT', href: 'help/vat/' }] },
       { h2: 'Every job has its invoice',
         p: 'A job gets its invoice number when it is created. A quote gets one when it is approved. Payment has nothing to do with it. Numbers look like INV-2026-0001 and start again at 1 each January.',
@@ -258,7 +258,7 @@ PAGES['3d-print-vat-invoices'] = {
       { h2: 'Credit notes',
         p: 'A credit note takes money off an invoiced job, in full or in part, and prints the document for the customer. It refers to the original invoice and shows the VAT it reverses.',
         list: ['It lowers what the customer owes on the job. What they have paid stays as it was.', 'For VAT, the credit falls in the original invoice’s period. If you have already marked that period filed, it appears in the next open period.'],
-        shot: { file: 'screenshots/help/credit-note', w: 1440, h: 718, alt: 'A credit note, showing the invoice it reverses' },
+        shot: { file: 'screenshots/help/credit-note', w: 1440, h: 614, hAr: 718, alt: 'A credit note, showing the invoice it reverses' },
         links: [{ text: 'Issue a credit note', href: 'help/credit-note/' }] },
       { h2: 'Figures for your VAT return',
         p: 'Khayt adds up the VAT on your sales and your expenses for each period, ready to copy into your return: output VAT on sales, input VAT on expenses and the net VAT payable.',
@@ -282,7 +282,7 @@ PAGES['3d-print-vat-invoices'] = {
     sections: [
       { h2: 'فعّل الضريبة مرة واحدة',
         p: 'في «قواعد الضريبة لـ»، اختر بلدك: فيضبط اسم الضريبة ونسبتها وهل الأسعار شاملة لها. فعّل «تفعيل ضريبة القيمة المضافة في الفواتير»، وأضف رقمك الضريبي.',
-        list: ['«شاملة الضريبة»: تُستخرج الضريبة من السعر، فيُفوتر 115 على أنه 100 وضريبة 15.', '«غير شاملة»: تُضاف الضريبة فوق السعر، فيُفوتر 100 على أنه 115.', 'وتتطابق الأرقام دائماً.'],
+        list: ['«شاملة الضريبة»: تُستخرج الضريبة من السعر، فيُفوتر 120 على أنه 100 وضريبة 20.', '«غير شاملة»: تُضاف الضريبة فوق السعر، فيُفوتر 100 على أنه 120.', 'وتتطابق الأرقام دائماً.'],
         links: [{ text: 'تفعيل ضريبة القيمة المضافة' }] },
       { h2: 'لكل طلب فاتورته',
         p: 'يحصل الطلب على رقم فاتورته حين يُنشأ. ويحصل عرض السعر على رقمه حين يُعتمد. ولا علاقة للدفع بذلك. وتبدو الأرقام مثل INV-2026-0001، وتبدأ من 1 من جديد كل يناير.',
@@ -314,9 +314,22 @@ PAGES['filament-inventory'].foot = 'inv';
 PAGES['3d-print-shop-software'].foot = 'soft';
 PAGES['3d-print-pricing'].foot = 'price';
 PAGES['3d-print-vat-invoices'].foot = 'vat';
+// The footer's label is wider than the page's own topic: not every country has VAT.
+PAGES['3d-print-vat-invoices'].footLabel = {
+  en: 'Invoices and tax', ar: 'الفواتير والضريبة', de: 'Rechnungen und Steuern', es: 'Facturas e impuestos', fr: 'Factures et taxes',
+  ja: '請求書と税', 'pt-br': 'Faturas e impostos', tr: 'Faturalar ve vergi', zh: '发票与税',
+};
 // help/cost, help/quote and the Invoices and VAT articles apply to the Mac,
 // Windows and Linux: no iPhone chip on these two.
 PAGES['3d-print-pricing'].noIphone = true;
 PAGES['3d-print-vat-invoices'].noIphone = true;
+
+// Everything Khayt does: /features/. Its words are features-text/<code>.json
+// and its page make-features.js's; here are the title and description only.
+PAGES.features = {};
+for (const l of LOCALES) {
+  const T = require('./features-text/' + l.code + '.json');
+  PAGES.features[l.code] = { title: T.title, desc: T.desc };
+}
 
 module.exports = { LOCALES, CHROME, PAGES };

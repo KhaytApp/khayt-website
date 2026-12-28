@@ -6,7 +6,7 @@
 <html lang="en" data-lang-auto data-langs>
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-bzAEzWtptqRohZouMESkGD24Kg5735cOpbgj7T8Zd4A=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8jZYj3/gQB8oMz5hPOgu9pb3dbub0hmmdTGEVYgnWXI=' 'sha256-+KNrwftdnANjZY5f4nRC1yPS6bINtCXBzmOBtpEePR0=' 'sha256-9A9Q4yXYKOjnQ9M6Zkw0iAQH8kJQeRlio8APvoAin5s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com https://cloud.khaytapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -45,7 +45,7 @@
   data-page-title-tr="Ödeme tamamlanmadı — Khayt"
   data-page-desc-tr="Ödeme sağlayıcısı bu ödemeyi tamamlayamadı. Atölyenin ödeme bağlantısını yeniden deneyin ya da atölyeden başka bir ödeme yolu isteyin."
   data-page-title-zh="付款未完成 — Khayt"
-  data-page-desc-zh="支付服务商无法完成这笔付款。请再次尝试工作室的付款链接，或向工作室询问其他付款方式。"></span>
+  data-page-desc-zh="支付服务商无法完成这笔付款。请再次尝试店铺的付款链接，或向店铺询问其他付款方式。"></span>
 
 <!-- Absolute paths, like 404.html: the payment provider may append its own
      path or query, and a relative href would follow it. -->
@@ -53,12 +53,11 @@
   <div class="nav-in">
     <a href="/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/#features" data-i18n="nav.features">Features</a>
+      <a href="/features/" data-i18n="nav.features">Features</a>
       <a href="/#platforms" data-i18n="nav.platforms">Platforms</a>
       <a href="/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Help</summary><div class="nav-menu-list"><a href="/help/" data-i18n="nav.center">Help centre</a><a href="/beta-thanks/" data-i18n="nav.thanks">Beta thank-you</a></div></details>
       <a href="/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Switch to dark theme</span><span class="sr-only when-dark">Switch to light theme</span></button>
@@ -102,7 +101,7 @@ window.PAGE_STRINGS = {
     'ja': 'このページは、工房が注文の管理に使っているソフトウェアKhaytのものです。Khaytは支払いを受け取らず、預からず、見ることもありません。支払いそのものは、お客様、工房、決済事業者の間で行われます。',
     'pt-br': 'Esta página pertence ao Khayt, o software que a oficina usa para gerenciar os pedidos. O Khayt não recebe, não guarda e não vê pagamentos — o pagamento em si é entre você, a oficina e o provedor de pagamento.',
     'tr': 'Bu sayfa, atölyenin siparişlerini yönettiği yazılım olan Khayt’a aittir. Khayt ödemeleri almaz, tutmaz ve görmez — ödemenin kendisi sizinle atölye ve ödeme sağlayıcısı arasındadır.',
-    'zh': '本页面属于 Khayt，即工作室用来管理订单的软件。Khayt 不收取、不持有、也看不到付款——付款本身是你、工作室和支付服务商之间的事。'
+    'zh': '本页面属于 Khayt，即店铺用来管理订单的软件。Khayt 不收取、不持有、也看不到付款——付款本身是你、店铺和支付服务商之间的事。'
   },
   'pay.close': {
     'en': 'You can close this page.',
@@ -146,11 +145,11 @@ window.PAGE_STRINGS = {
     'ja': '決済事業者が支払いを完了できませんでした。工房から届いた支払いリンクをもう一度試すか、別の支払い方法を工房に尋ねてください。',
     'pt-br': 'O provedor de pagamento não conseguiu concluí-lo. Tente de novo o link de pagamento que a oficina enviou ou peça à oficina outra forma de pagar.',
     'tr': 'Ödeme sağlayıcısı ödemeyi tamamlayamadı. Atölyenin size gönderdiği ödeme bağlantısını yeniden deneyin ya da atölyeden başka bir ödeme yolu isteyin.',
-    'zh': '支付服务商无法完成付款。请再次尝试工作室发给你的付款链接，或向工作室询问其他付款方式。'
+    'zh': '支付服务商无法完成付款。请再次尝试店铺发给你的付款链接，或向店铺询问其他付款方式。'
   }
 };
 </script>
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -52,7 +52,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   "downloadUrl": "https://khaytapp.com/#download",
   "image": "https://khaytapp.com/og-image.png",
   "inLanguage": ["en", "ar", "de", "es", "fr", "pt", "tr", "zh", "ja"],
-  "description": "Kostenlose App, die eine 3D-Druckwerkstatt auf Ihrem eigenen Mac, PC und iPhone f\u00fchrt: Angebote, kalkuliert nach dem, was Ihre Drucker tats\u00e4chlich verbraucht haben, eine Produktionswarteschlange, Filamentbestand, Live-Druckersteuerung und Steuerrechnungen mit MwSt. und einem QR-Code. Ihre Daten bleiben auf Ihrem Ger\u00e4t; kein Konto n\u00f6tig.",
+  "description": "Kostenlose App, die eine 3D-Druckwerkstatt auf Ihrem eigenen Mac, PC und iPhone f\u00fchrt: Angebote, kalkuliert nach dem, was Ihre Drucker tats\u00e4chlich verbraucht haben, eine Produktionswarteschlange, Filamentbestand, Live-Druckersteuerung und Rechnungen mit berechneter Steuer. Ihre Daten bleiben auf Ihrem Ger\u00e4t; kein Konto n\u00f6tig.",
   "license": "https://github.com/KhaytApp/Khayt/blob/main/LICENSE",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -93,7 +93,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 <!-- PRERENDER:faqLd:START --><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Ist Khayt kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Die Apps sind kostenlos nutzbar, ohne Konto. Khayt Cloud ist optional, ihre Tarife stehen auf der Khayt-Cloud-Seite."}},{"@type":"Question","name":"Wo liegen die Daten meiner Werkstatt?","acceptedAnswer":{"@type":"Answer","text":"Auf Ihrem eigenen Computer. Die Daten Ihrer Werkstatt gehen nirgendwohin, außer Sie schalten einen Dienst ein, der sie braucht, etwa Khayt Cloud. Die App sucht nach Updates und sendet einmal am Tag eine anonyme Installationszählung; Absturzberichte und Nutzungsstatistiken nur, wenn Sie es erlauben. Einstellungen ▸ Allgemein ▸ Internetnutzung listet jede Verbindung auf, und „Keine Internetverbindungen herstellen“ stoppt sie. Die Datenschutzerklärung sagt, was jeder Dienst speichert."}},{"@type":"Question","name":"Welche Sprachen spricht es?","acceptedAnswer":{"@type":"Answer","text":"Neun: Englisch, Arabisch, Deutsch, Spanisch, Französisch, Japanisch, Portugiesisch (Brasilien), Türkisch und Chinesisch."}}]}</script><!-- PRERENDER:faqLd:END -->
 </head>
 <body class="home">
@@ -105,12 +105,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   <div class="nav-in">
     <a href="/de/#top" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+      <a href="/de/features/" class="nav-feats" data-i18n="nav.features">Funktionen</a>
       <a href="/de/#platforms" data-i18n="nav.platforms">Plattformen</a>
       <a href="/de/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Hilfe</summary><div class="nav-menu-list"><a href="/de/help/" data-i18n="nav.center">Hilfe-Center</a><a href="/de/beta-thanks/" data-i18n="nav.thanks">Beta-Dankeschön</a></div></details>
       <a href="/de/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/de/#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Zum dunklen Design wechseln</span><span class="sr-only when-dark">Zum hellen Design wechseln</span></button>
@@ -127,7 +126,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
      Above the referral strip, in the same dark band: one link to the beta thank-you page. -->
 <div class="ty-strip" id="tyStrip">
   <div class="wrap">
-    <a class="ty-link" href="/de/beta-thanks/"><span class="ty-tag" data-i18n="ty.tag">Beta-Dankeschön</span><span class="ty-text" data-i18n="ty.text">Die 5 Top-Helfer erhalten Khayt Cloud Creator auf Lebenszeit.</span><span class="ty-go"><span data-i18n="ty.cta">Einen Bericht senden</span> <span class="ref-arrow" aria-hidden="true" data-i18n="ban.arrow">→</span></span></a>
+    <a class="ty-link" href="/de/beta-thanks/"><span class="ty-tag" data-i18n="ty.tag">Beta-Dankeschön</span><span class="ty-text" data-i18n="ty.text">Khayt mittesten: Die 5 Top-Helfer erhalten Khayt Cloud Creator auf Lebenszeit.</span><span class="ty-go"><span data-i18n="ty.cta">Bericht senden</span> <span class="ref-arrow" aria-hidden="true" data-i18n="ban.arrow">→</span></span></a>
   </div>
 </div>
 
@@ -191,6 +190,26 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </section>
 
+<!-- ============ Everything Khayt does: written by scripts/make-features.js ============ -->
+<!-- PRERENDER:everything:START -->
+<section class="section everything" id="everything">
+  <div class="wrap">
+    <h2 class="h2">Alles, was Khayt kann</h2>
+    <p class="lede">Wählen Sie, was Sie tun möchten.</p>
+    <ul class="ev-grid">
+      <li><a class="ev-card" href="/de/features/#quotes"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg><span class="ev-t">Angebote und Preise</span><span class="ev-d">Kalkulator · Angebote · Produktkatalog</span></a></li>
+      <li><a class="ev-card" href="/de/features/#jobs"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="9.5" y="4" width="5" height="11" rx="1"/><rect x="16" y="4" width="5" height="14" rx="1"/></svg><span class="ev-t">Aufträge und Drucker</span><span class="ev-d">Produktionsboard · Drucker live · Zeitplan</span></a></li>
+      <li><a class="ev-card" href="/de/features/#stock"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v6.5M12 14.5V21"/></svg><span class="ev-t">Spulen und Lager</span><span class="ev-d">Filamentspulen · niedriger Bestand · Bestellungen</span></a></li>
+      <li><a class="ev-card" href="/de/features/#invoices"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-2.5-1.7L14 21l-2-1.7L10 21l-2.5-1.7L5 21z"/><path d="M9 8h6M9 12h6"/></svg><span class="ev-t">Rechnungen und Zahlungen</span><span class="ev-d">Rechnungen · Zahlungen · Steuererklärung · Ausgaben</span></a></li>
+      <li><a class="ev-card" href="/de/features/#files"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span class="ev-t">Dateien und Slicer</span><span class="ev-d">OrcaSlicer-Plugin · Modellbibliothek · 3MF-Konverter</span></a></li>
+      <li><a class="ev-card" href="/de/features/#customers"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span class="ev-t">Kunden und Seiten</span><span class="ev-d">Kunden · Auftragsverfolgung · Produktseite</span></a></li>
+      <li><a class="ev-card" href="/de/features/#team"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.95 6 6 0 0 1 11.4 1.2A3.5 3.5 0 0 1 17.5 18z"/></svg><span class="ev-t">Team, Synchronisierung und Berichte</span><span class="ev-d">Teamkonten · Synchronisierung · Berichte · iPhone-App</span></a></li>
+      <li><a class="ev-card ev-all" href="/de/features/"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="ev-t">Alle Funktionen <span aria-hidden="true">→</span></span><span class="ev-d">Die ganze Liste, und welche App was kann</span></a></li>
+    </ul>
+  </div>
+</section>
+<!-- PRERENDER:everything:END -->
+
 <!-- ============ PROOF: money, jobs, invoices ============
      The pictures are the closest current captures until the CI retakes land
      (Dev Hub, 13 Dec): the calculator and the board from the Mac app, and the
@@ -224,7 +243,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="proof-text">
         <p class="proof-k"><span class="proof-n" aria-hidden="true">03</span><span data-i18n="proof.k3">Rechnungen</span></p>
         <h3 data-i18n="proof.t3">Rechnungen, bereit zum Versand</h3>
-        <p data-i18n="proof.d3">Steuerrechnungen mit Mehrwertsteuer und QR-Code, Gutschriften und eine Umsatzsteuervoranmeldung für jeden Monat oder jedes Quartal.</p>
+        <p data-i18n="proof.d3">Rechnungen mit der Steuer, die Sie für Ihr Land festlegen, Gutschriften und die Zahlen für Ihre Umsatzsteuervoranmeldung, monatlich oder vierteljährlich.</p>
         <a class="proof-go" href="/de/3d-print-vat-invoices/"><span data-i18n="proof.go3">Rechnungen und Mehrwertsteuer</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
       <div class="proof-pic flip-wrap">
@@ -239,26 +258,24 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
           <div class="flip-face front">
             <div class="receipt-top">
               <div class="r-brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt</div>
-              <span class="r-tag">TAX INVOICE&nbsp;· #INV-1042</span>
+              <span class="r-tag">INVOICE&nbsp;· INV-2026-0042</span>
             </div>
             <div class="r-row"><span class="k">Material</span><span class="v"><span class="sw"></span>PLA Black</span></div>
             <div class="r-row"><span class="k">Weight</span><span class="v">148 g</span></div>
             <div class="r-row"><span class="k">Print time</span><span class="v">4h 22m</span></div>
-            <div class="r-row"><span class="k">VAT (15%)</span><span class="v">SAR 5.02</span></div>
-            <div class="r-total"><span class="k">Total cost</span><span class="v">SAR 38.50</span></div>
-            <div class="r-qr"><span class="qr"></span><span class="qt">Simplified tax invoice<br>QR code</span></div>
+            <div class="r-row"><span class="k">Tax (20%)</span><span class="v">6.42</span></div>
+            <div class="r-total"><span class="k">Total</span><span class="v">38.50</span></div>
           </div>
           <div class="flip-face back" dir="rtl" lang="ar" aria-hidden="true">
             <div class="receipt-top">
               <div class="r-brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true"><span class="ar" lang="ar">خيط</span></div>
-              <span class="r-tag">فاتورة ضريبية · <bdi dir="ltr">#1042</bdi></span>
+              <span class="r-tag">فاتورة · <bdi dir="ltr">INV-2026-0042</bdi></span>
             </div>
             <div class="r-row"><span class="k">المادة</span><span class="v"><span class="sw"></span>PLA أسود</span></div>
             <div class="r-row"><span class="k">الوزن</span><span class="v">148 غ</span></div>
             <div class="r-row"><span class="k">وقت الطباعة</span><span class="v">4س 22د</span></div>
-            <div class="r-row"><span class="k">ضريبة القيمة المضافة (15٪)</span><span class="v">5.02 ر.س</span></div>
-            <div class="r-total"><span class="k">التكلفة الإجمالية</span><span class="v">38.50 ر.س</span></div>
-            <div class="r-qr"><span class="qr"></span><span class="qt">فاتورة ضريبية مبسّطة<br>برمز QR</span></div>
+            <div class="r-row"><span class="k">الضريبة (20٪)</span><span class="v">6.42</span></div>
+            <div class="r-total"><span class="k">الإجمالي</span><span class="v">38.50</span></div>
           </div>
         </div>
       </div>
@@ -424,13 +441,13 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/de/#top" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager, vollständig offline.</p>
+        <p data-i18n="foot.desc">Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager. Funktioniert offline.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produkt</h2>
-          <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+          <a href="/de/features/" data-i18n="nav.features">Funktionen</a>
           <a href="/de/#platforms" data-i18n="nav.platforms">Plattformen</a>
           <a href="/de/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/de/blog/" data-i18n="nav.blog">Blog</a>
@@ -438,7 +455,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
           <a href="/de/filament-inventory/" data-i18n="foot.inv">Filament-Lager</a>
           <a href="/de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
           <a href="/de/3d-print-pricing/" data-i18n="foot.price">Preise und Angebote</a>
-          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
+          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">Rechnungen und Steuern</a>
           <a href="/de/help/" data-i18n="foot.help">Hilfe-Center</a>
           <a href="/de/beta-thanks/" data-i18n="foot.thanks">Beta-Dankeschön</a>
           <a href="/de/#download" data-i18n="nav.download">Download</a>
@@ -474,10 +491,11 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/de/home-text.js?v=d3fc5f4614"></script>
-<script src="/data.js?v=1cc4488e30"></script>
+<script src="/de/home-text.js?v=ac818bfed8"></script>
+<script src="/data.js?v=79880b2e8a"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=5ffb6fd661"></script>
+<script src="/app.js?v=551f2082b5"></script>
+<script defer src="/menu/de.js?v=2688e1bbeb"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

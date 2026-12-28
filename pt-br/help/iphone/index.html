@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/pt-br/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/pt-br/#features" data-i18n="nav.features">Recursos</a>
+      <a href="/pt-br/features/" class="nav-feats" data-i18n="nav.features">Recursos</a>
       <a href="/pt-br/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/pt-br/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ajuda</summary><div class="nav-menu-list"><a href="/pt-br/help/" data-i18n="nav.center">Central de ajuda</a><a href="/pt-br/beta-thanks/" data-i18n="nav.thanks">Agradecimento beta</a></div></details>
       <a href="/pt-br/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/pt-br/#download" data-i18n="nav.download">Baixar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Mudar para o tema escuro</span><span class="sr-only when-dark">Mudar para o tema claro</span></button>
@@ -120,7 +119,7 @@
         <h2 id="windows-en">Com Windows ou Linux</h2>
         <p>O celular pareia com o app para Windows ou Linux da mesma forma, por número: em Configurações ▸ Conexões, em <strong>API LAN e iCal</strong>, ative as mesmas duas chaves, defina um PIN da LAN de pelo menos 8 caracteres, depois clique em <strong>Parear um celular</strong> e aprove o mesmo número. Um computador Windows ou Linux não dá ao celular uma cópia do livro. Conecte também ao Khayt Cloud o celular de um proprietário ou gerente, e ele recebe a cópia de lá; sem isso, só funciona enquanto consegue alcançar o computador no seu Wi-Fi.</p>
         <h2 id="problems-en">Se não funcionar</h2>
-        <ul class="hc-list"><li><strong>Nada encontrado ainda:</strong> verifique se o celular e o Mac estão no mesmo Wi-Fi e se o Khayt pode usar a rede local (Ajustes do iPhone ▸ Khayt ▸ Rede Local). Ou digite o endereço você mesmo.</li><li><strong>O Mac não respondeu:</strong> o celular pede para verificar se ele está no Wi-Fi da oficina e se o Khayt está aberto no Mac. As duas coisas são necessárias: o Mac só responde enquanto o Khayt está rodando.</li><li><strong>O número expirou:</strong> ninguém aprovou em dois minutos, ou a janela de pareamento do Mac fechou. Clique em Parear um celular no Mac de novo e depois toque em <strong>Começar de novo</strong> no celular.</li><li><strong>Recusado no Mac:</strong> alguém clicou em Negar. Comece de novo se foi um engano.</li><li><strong>Este Mac pareia celulares só por número:</strong> o celular tentou o PIN do proprietário. Ele volta para o número; confira se é igual ao do Mac.</li></ul>
+        <ul class="hc-list"><li><strong>Nada encontrado ainda:</strong> verifique se o celular e o Mac estão no mesmo Wi-Fi e se o Khayt pode usar a rede local (Ajustes do iPhone ▸ Khayt ▸ Rede Local). Ou digite o endereço você mesmo.</li><li><strong>O Mac não respondeu:</strong> o celular pede para verificar se ele está no Wi-Fi da oficina e se o Khayt está aberto no Mac. As duas coisas são necessárias: o Mac só responde enquanto o Khayt está rodando.</li><li><strong>O número expirou:</strong> ninguém aprovou em dois minutos, ou a janela de pareamento do Mac fechou. Clique em Parear um celular no Mac de novo e depois toque em <strong>Começar de novo</strong> no celular.</li><li><strong>Recusado no Mac:</strong> alguém clicou em Negar. Comece de novo se foi um engano.</li><li><strong>Este Mac só pareia telefones por número:</strong> o celular tentou o PIN do proprietário. Ele volta para o número; confira se é igual ao do Mac.</li></ul>
         <div class="hc-foot"><p>Algo errado ou faltando nesta página? Conte para nós em <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou no <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/pt-br/help/">← Todos os tópicos de ajuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Sobre esta página">
@@ -140,20 +139,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/pt-br/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque, totalmente offline.</p>
+        <p data-i18n="foot.desc">A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque. Funciona offline.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produto</h2>
-          <a href="/pt-br/#features" data-i18n="nav.features">Recursos</a>
+          <a href="/pt-br/features/" data-i18n="nav.features">Recursos</a>
           <a href="/pt-br/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/pt-br/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/pt-br/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/pt-br/filament-inventory/" data-i18n="foot.inv">Estoque de filamento</a>
           <a href="/pt-br/3d-print-shop-software/" data-i18n="foot.soft">Software para oficina de impressão 3D</a>
           <a href="/pt-br/3d-print-pricing/" data-i18n="foot.price">Preços e orçamentos</a>
-          <a href="/pt-br/3d-print-vat-invoices/" data-i18n="foot.vat">Faturas com imposto</a>
+          <a href="/pt-br/3d-print-vat-invoices/" data-i18n="foot.vat">Faturas e impostos</a>
           <a href="/pt-br/help/" data-i18n="foot.help">Central de ajuda</a>
           <a href="/pt-br/beta-thanks/" data-i18n="foot.thanks">Agradecimento beta</a>
           <a href="/pt-br/#download" data-i18n="nav.download">Baixar</a>
@@ -189,7 +188,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/pt-br.js?v=168fc7ab1e"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

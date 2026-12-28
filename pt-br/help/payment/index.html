@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/pt-br/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/pt-br/#features" data-i18n="nav.features">Recursos</a>
+      <a href="/pt-br/features/" class="nav-feats" data-i18n="nav.features">Recursos</a>
       <a href="/pt-br/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/pt-br/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ajuda</summary><div class="nav-menu-list"><a href="/pt-br/help/" data-i18n="nav.center">Central de ajuda</a><a href="/pt-br/beta-thanks/" data-i18n="nav.thanks">Agradecimento beta</a></div></details>
       <a href="/pt-br/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/pt-br/#download" data-i18n="nav.download">Baixar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Mudar para o tema escuro</span><span class="sr-only when-dark">Mudar para o tema claro</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">Registre o que um cliente pagou em um trabalho. O Khayt mantém um total acumulado por trabalho, calcula o que ainda falta pagar e marca o trabalho como não pago, parcialmente pago ou pago.</p>
     
-    <div class="hc-applies"><span class="k">Vale para</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows e Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Atualizado em 24 de dezembro de 2026</span></div>
+    <div class="hc-applies"><span class="k">Vale para</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows e Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Atualizado em 28 de dezembro de 2026</span></div>
   </div>
 </section>
 
@@ -91,7 +90,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Nesta página</summary><ul><li><a href="#total-en">Digite este pagamento</a></li><li><a href="#mac-en">No Mac</a></li><li><a href="#windows-en">No Windows e Linux</a></li><li><a href="#iphone-en">No iPhone</a></li><li><a href="#methods-en">Formas de pagamento</a></li><li><a href="#deposit-en">Sinais</a></li><li><a href="#after-en">O que muda depois de salvar</a></li><li><a href="#plan-en">Planos de pagamento</a></li><li><a href="#mistake-en">Se você errou</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Nesta página</summary><ul><li><a href="#total-en">Digite este pagamento</a></li><li><a href="#mac-en">No Mac</a></li><li><a href="#windows-en">No Windows e Linux</a></li><li><a href="#iphone-en">No iPhone</a></li><li><a href="#methods-en">Formas de pagamento</a></li><li><a href="#deposit-en">Sinais</a></li><li><a href="#after-en">O que muda depois de salvar</a></li><li><a href="#change-en">Dividir e alterar trabalhos</a></li><li><a href="#plan-en">Planos de pagamento</a></li><li><a href="#mistake-en">Se você errou</a></li></ul></details>
         <div class="hc-callout" role="note"><h2 id="total-en">Digite este pagamento</h2><p>O campo é <strong>Este pagamento</strong>: o dinheiro que o cliente paga hoje, não tudo o que ele pagou neste trabalho. Se ele pagou 100 na semana passada e paga 50 hoje, digite 50. O Khayt soma isso ao que foi pago antes. Funciona assim no Mac e no Windows e Linux. O iPhone está mais abaixo.</p></div>
         <h2 id="mac-en">No Mac</h2>
         <ol class="hc-steps">
@@ -110,14 +109,18 @@
         <p>Abra o trabalho e pressione <strong>Registrar pagamento</strong> no cartão <strong>Dinheiro</strong> do trabalho, escolha a forma e pressione <strong>Salvar pagamento</strong>. Isso aparece para o proprietário e para as pessoas autorizadas a faturar, enquanto o trabalho não está totalmente pago. Não há data: o celular registra o dia de hoje.</p>
         <p>Em <strong>Este pagamento</strong>, digite o dinheiro recebido hoje ou toque em <strong>Pago integralmente</strong>. O Khayt soma ao que já foi pago. No celular do proprietário, <strong>Corrigir o total pago</strong> muda o total. Se um pagamento for enviar um e-mail ou um webhook, o celular o recusa e pede que você o registre no Mac.</p>
         <p>Se o trabalho mudou em outro aparelho naquele momento, o pagamento pode não ser salvo. O celular avisa, com o valor, até você fechar o aviso: confira o trabalho e digite o pagamento de novo se ele não estiver lá.</p>
-        <p>Se a sua loja online diz que um pedido foi pago, mas não quanto, registre o que foi pago ou toque em <strong>Não foi pago</strong>. Até lá, o celular não envia lembrete, fatura nem pedido de pagamento.</p>
+        <p>Se a sua loja online diz que um pedido foi pago, mas não quanto, registre o que foi pago. Se não foi pago, toque em <strong>Não foi pago</strong> no celular do proprietário. Até lá, o celular não envia lembrete, fatura nem pedido de pagamento.</p>
         <h2 id="methods-en">Formas de pagamento</h2>
-        <p>Os três apps oferecem as mesmas sete: Dinheiro, Mada, Transferência bancária, STC Pay, Apple Pay, Cartão de crédito e Outro.</p>
+        <p>Os três apps oferecem as mesmas sete: Dinheiro, Transferência bancária, Cartão de crédito, Apple Pay, Mada e STC Pay (ambos usados na Arábia Saudita) e Outro.</p>
         <h2 id="deposit-en">Sinais</h2>
         <p>Um sinal é simplesmente um pagamento parcial. Ao criar um trabalho no Mac, ou na calculadora no Windows e Linux, digite-o em <strong>Entrada / adiantamento recebido</strong>. A janela de novo trabalho no Windows e Linux não tem campo para ele: salve o trabalho e depois registre o pagamento. Em um trabalho que já existe, registre-o com Registrar pagamento como qualquer outro pagamento, e registre cada pagamento seguinte da mesma forma quando chegar.</p>
+        <div class="hc-callout" role="note"><p><strong>Defina o preço antes de digitar um sinal.</strong> Trata-se do campo <strong>Entrada / adiantamento recebido</strong>: no Mac (beta.50), em <strong>Novo trabalho</strong> ▸ <strong>Mais opções de preço</strong>; no Windows e Linux (versão 4.17.2 e anteriores), na calculadora. Um sinal maior que o preço do trabalho é salvo ali só até o valor do preço, sem nenhuma mensagem. Se o trabalho ainda não tem preço, nada do sinal é salvo. Se você ainda não sabe o preço, crie o trabalho sem o sinal, defina o preço depois e então use <strong>Registrar pagamento</strong>. Uma versão posterior avisará quando isso acontecer.</p><p>Se você já digitou um sinal dessa forma, abra o trabalho, confira o preço e o valor pago e registre o que falta.</p></div>
         <h2 id="after-en">O que muda depois de salvar</h2>
         <ul class="hc-list"><li>O trabalho aparece como <strong>Não pago</strong>, <strong>Parcial</strong> ou <strong>Pago</strong>, e o que falta pagar diminui. A etapa dele não muda.</li><li>Nenhum recibo é gerado. O cliente recebe um e-mail apenas se você configurou o e-mail com um gatilho de pagamento e o cliente tem um endereço.</li><li>Depois que um trabalho tem um pagamento, o cliente dele não pode ser alterado, e o trabalho pode ser cancelado, mas não excluído.</li></ul>
-        <p><strong>Pagou mais do que o trabalho deve?</strong> No Mac e no Windows e Linux, a janela de pagamento oferece registrar o que é devido e guardar o resto como <strong>Crédito do cliente</strong>. Depois, a página do trabalho mostra isso: registre um reembolso que você fez, ou use <strong>Transportar para um trabalho…</strong> para contá-lo como pago em outro trabalho. Se você baixar o preço de um trabalho abaixo do que foi pago, o Khayt pergunta se deve guardar a diferença como crédito do cliente ou reembolsá-la.</p>
+        <p><strong>Pagou mais do que o trabalho deve?</strong> No Mac e no Windows e Linux, a janela de pagamento oferece registrar o que é devido e guardar o resto como <strong>Crédito do cliente</strong>. Depois, a página do trabalho mostra isso: registre um reembolso que você fez, ou use <strong>Transportar para um trabalho…</strong> para contá-lo como pago em outro trabalho.</p>
+        <h2 id="change-en">Dividir e alterar trabalhos</h2>
+        <p>Confira você mesmo os valores em dois casos:</p>
+        <ul class="hc-list"><li><strong>Antes de dividir um trabalho no Windows ou Linux</strong> (versão 4.17.2 e anteriores; ⋯ <strong>Mais ações</strong> ▸ Operações ▸ <strong>Dividir entre máquinas</strong>): se parte dele foi paga com um vale-presente, os subtrabalhos não levam esse valor e o cobram de novo. Anote o valor antes de dividir e não o cobre duas vezes do seu cliente.</li><li><strong>Depois de baixar um preço para menos do que o valor que o cliente já pagou</strong>: no Windows e Linux (versão 4.17.2 e anteriores), com ⋯ <strong>Mais ações</strong> ▸ Operações ▸ <strong>Alterar pedido</strong>; no Mac (beta.50), em <strong>Editar trabalho</strong>. O Khayt não pergunta aqui o que fazer com a diferença. Ele mantém o pagamento registrado, mas não avisa que você deve devolver a diferença. Compare o preço com o valor pago. No Mac, abra depois <strong>Trabalho ▸ Registrar pagamento</strong> na barra de menus: a janela oferece guardar a diferença como crédito do cliente ou reembolsá-la. No Windows e Linux, deixe o pagamento como está. Se você devolver dinheiro, anote o valor e o dia em <strong>Notas internas (não aparecem para o cliente)</strong>, na janela de edição do trabalho, em “Detalhes”; uma versão posterior permitirá registrar isso. Não use o campo cujo nome não traz essas palavras entre parênteses e mantenha a etiqueta do trabalho na oficina: veja <a href="/pt-br/help/job/#notes-en">Notas de um trabalho</a>.</li></ul>
         <h2 id="plan-en">Planos de pagamento</h2>
         <p>Para parcelas, abra o plano de pagamento do trabalho: <strong>Trabalho ▸ Plano de pagamento / parcelas…</strong> no Mac, o botão <strong>Plano de pagamento</strong> no cartão de dinheiro da página do trabalho no Windows e Linux. No Mac, uma linha só fica paga quando você pressiona o <strong>Registrar pagamento…</strong> dela ou escolhe <strong>Coberto por um pagamento já registrado</strong>; no Windows e Linux, você pressiona <strong>Registrar pagamento</strong> na linha. Os planos ficam ocultos no modo Simples. No iPhone, o proprietário pode abrir <strong>Plano de pagamento…</strong> no trabalho quando o celular guarda o livro da oficina.</p>
         <h2 id="mistake-en">Se você errou</h2>
@@ -125,8 +128,8 @@
         <div class="hc-foot"><p>Algo errado ou faltando nesta página? Conte para nós em <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou no <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/pt-br/help/">← Todos os tópicos de ajuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Sobre esta página">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Nesta página</h2><ul><li><a href="#total-en">Digite este pagamento</a></li><li><a href="#mac-en">No Mac</a></li><li><a href="#windows-en">No Windows e Linux</a></li><li><a href="#iphone-en">No iPhone</a></li><li><a href="#methods-en">Formas de pagamento</a></li><li><a href="#deposit-en">Sinais</a></li><li><a href="#after-en">O que muda depois de salvar</a></li><li><a href="#plan-en">Planos de pagamento</a></li><li><a href="#mistake-en">Se você errou</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">Neste tópico</h2><ul><li><a href="/pt-br/help/job/">Criar um trabalho ou um orçamento</a></li><li><a href="/pt-br/help/quote/">Enviar um orçamento e obter a aprovação</a></li><li><a href="/pt-br/help/payment/" aria-current="page">Registrar um pagamento ou um sinal</a></li><li><a href="/pt-br/help/order-flow/">Do pedido à fila e à entrega</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Nesta página</h2><ul><li><a href="#total-en">Digite este pagamento</a></li><li><a href="#mac-en">No Mac</a></li><li><a href="#windows-en">No Windows e Linux</a></li><li><a href="#iphone-en">No iPhone</a></li><li><a href="#methods-en">Formas de pagamento</a></li><li><a href="#deposit-en">Sinais</a></li><li><a href="#after-en">O que muda depois de salvar</a></li><li><a href="#change-en">Dividir e alterar trabalhos</a></li><li><a href="#plan-en">Planos de pagamento</a></li><li><a href="#mistake-en">Se você errou</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">Neste tópico</h2><ul><li><a href="/pt-br/help/job/">Criar um trabalho ou um orçamento</a></li><li><a href="/pt-br/help/quote/">Enviar um orçamento e obter a aprovação</a></li><li><a href="/pt-br/help/quote-form/">Um formulário de orçamento para o seu site</a></li><li><a href="/pt-br/help/payment/" aria-current="page">Registrar um pagamento ou um sinal</a></li><li><a href="/pt-br/help/order-flow/">Do pedido à fila e à entrega</a></li></ul></nav>
         <div class="hc-stuck"><h2>Ainda com dúvidas?</h2><p>Pergunte em <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou abra uma issue no GitHub. Diga qual app e qual versão você usa.</p></div>
       </aside>
     </div>
@@ -141,20 +144,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/pt-br/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque, totalmente offline.</p>
+        <p data-i18n="foot.desc">A mesa de produção tudo em um para oficinas de impressão 3D — orçamentos, fila, faturamento e estoque. Funciona offline.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produto</h2>
-          <a href="/pt-br/#features" data-i18n="nav.features">Recursos</a>
+          <a href="/pt-br/features/" data-i18n="nav.features">Recursos</a>
           <a href="/pt-br/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/pt-br/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/pt-br/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/pt-br/filament-inventory/" data-i18n="foot.inv">Estoque de filamento</a>
           <a href="/pt-br/3d-print-shop-software/" data-i18n="foot.soft">Software para oficina de impressão 3D</a>
           <a href="/pt-br/3d-print-pricing/" data-i18n="foot.price">Preços e orçamentos</a>
-          <a href="/pt-br/3d-print-vat-invoices/" data-i18n="foot.vat">Faturas com imposto</a>
+          <a href="/pt-br/3d-print-vat-invoices/" data-i18n="foot.vat">Faturas e impostos</a>
           <a href="/pt-br/help/" data-i18n="foot.help">Central de ajuda</a>
           <a href="/pt-br/beta-thanks/" data-i18n="foot.thanks">Agradecimento beta</a>
           <a href="/pt-br/#download" data-i18n="nav.download">Baixar</a>
@@ -190,7 +193,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/pt-br.js?v=168fc7ab1e"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

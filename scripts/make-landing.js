@@ -33,7 +33,12 @@ const { apply: colourScheme } = require('./color-scheme.js');
 const CHROME = { ...C1, ...C2 };
 const PAGES = {};
 for (const slug of Object.keys(P1)) PAGES[slug] = { ...P1[slug], ...(P2[slug] || {}) };
+// /features/ is built here too, for its nav, footer, languages and sitemap
+// entries; its own part comes from make-features.js. The footer's "Features"
+// link is its entry there, so it is not repeated in the list of topics.
+const FEATS = require('./make-features.js');
 const SLUGS = Object.keys(PAGES);
+const TOPICS = SLUGS.filter(s => s !== 'features');
 const check = process.argv.includes('--check');
 
 // ---------- shared parts, from a help article ----------
@@ -43,8 +48,9 @@ const CSP = grab(/<meta http-equiv="Content-Security-Policy"[^>]*>/, 'the CSP');
 const SCHEME = grab(/<script>try\{var c=localStorage[^<]*<\/script>/, 'the colour-scheme script');
 const ASSETS = grab(/<link rel="icon" type="image\/x-icon"[\s\S]*?<link rel="stylesheet" href="\.\.\/\.\.\/styles\.css[^>]*>/, 'the asset links');
 const TAIL = grab(/<script src="\.\.\/\.\.\/site\.js[\s\S]*<\/html>\s*$/, 'the closing scripts');
-// An Arabic page preloads the Arabic face instead, as every ar/ page does.
-const ASSETS_AR = ASSETS.replace('fonts/archivo-latin.woff2', 'fonts/ibm-plex-sans-arabic-arabic-400.woff2');
+// An Arabic page preloads the two Arabic faces instead, as every ar/ page does.
+const ASSETS_AR = ASSETS.replace(/<link rel="preload"[^>]*fonts\/archivo-latin\.woff2[^>]*>/,
+  m => [400, 700].map(w => m.replace('archivo-latin', `ibm-plex-sans-arabic-arabic-${w}`)).join('\n'));
 const ARROW_DL = grab(/<svg width="15" height="15"[^>]*>[\s\S]*?<\/svg>/, 'the download icon');
 
 const SKIP = { en: 'Skip to content', ar: 'تخطّ إلى المحتوى', de: 'Zum Inhalt springen', es: 'Saltar al contenido', fr: 'Aller au contenu', ja: '本文へスキップ', 'pt-br': 'Pular para o conteúdo', tr: 'İçeriğe atla', zh: '跳到正文' };
@@ -67,9 +73,10 @@ function page(slug, loc) {
     return up + hrefIn(L, target).replace(/^\//, '');
   };
   const home = L === 'en' ? up : up + L + '/'; // every language has its own home page
+  const special = slug === 'features';
   // The sections' text comes from this locale; screenshots and link targets
   // from English, so a translation cannot point somewhere else.
-  const sections = en.sections.map((es, i) => {
+  const sections = special ? '' : en.sections.map((es, i) => {
     const s = d.sections[i] || {};
     let h = `        <h2 id="s${i + 1}">${esc(s.h2)}</h2>\n`;
     if (s.p) h += `        <p>${esc(s.p)}</p>\n`;
@@ -77,7 +84,7 @@ function page(slug, loc) {
     if (es.shot) {
       const f = ar ? es.shot.file + '-ar' : es.shot.file;
       const alt = ar ? (PAGES[slug].ar.sections[i].shot || {}).alt : (s.shotAlt || es.shot.alt);
-      h += `        <figure class="cx-shot hc-shot"><img src="${up}${f}.webp" alt="${esc(alt)}" width="${es.shot.w}" height="${es.shot.h}" loading="lazy" decoding="async"></figure>\n`;
+      h += `        <figure class="cx-shot hc-shot"><img src="${up}${f}.webp" alt="${esc(alt)}" width="${es.shot.w}" height="${(ar && es.shot.hAr) || es.shot.h}" loading="lazy" decoding="async"></figure>\n`;
     }
     if (es.links) {
       const texts = s.links ? s.links.map(x => typeof x === 'string' ? x : x.text) : es.links.map(x => x.text);
@@ -86,9 +93,9 @@ function page(slug, loc) {
     return h;
   }).join('');
 
-  const shot = PAGES[slug].shot;
+  const shot = PAGES[slug].shot || {};
   const sbase = shot.file + (ar ? '-ar' : '-en');
-  const srcset = [640, 1080, 1600].map(w => `${up}${sbase}-${w}w.webp ${w}w`).join(', ') + `, ${up}${sbase}.webp ${shot.w}w`;
+  const srcset = special ? '' : [640, 1080, 1600].filter(w => w < shot.w).map(w => `${up}${sbase}-${w}w.webp ${w}w`).join(', ') + `, ${up}${sbase}.webp ${shot.w}w`;
   const cta2 = d.cta2 && typeof d.cta2 === 'object' ? d.cta2.text : d.cta2;
   const alts = LOCALES.map(l => `<link rel="alternate" hreflang="${l.hreflang}" href="${urlOf(l.code, slug)}">`).join('\n')
     + `\n<link rel="alternate" hreflang="x-default" href="${urlOf('en', slug)}">`;
@@ -97,18 +104,19 @@ function page(slug, loc) {
   const ogAlt = ar
     ? 'خيط، «مكتب واحد يدير الورشة كلها»: نافذة «الطلبات» بجانب الشعار — مجاني، ومصدره متاح، لماك وآيفون وويندوز ولينكس.'
     : 'Khayt, “One desk runs the whole shop”: the Jobs window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.';
-  // The same six links, keyed the same way, as every other page's nav
+  // The same links, keyed the same way, as every other page's nav
   // (check-site compares them). site.js leaves the words alone on these pages.
   const svc0 = up + (L === 'en' ? '' : L + '/') + 'cloud/';
   const blog0 = to('blog/');
   const help0 = to('help/');
   const thanks0 = up + (L === 'en' ? '' : L + '/') + 'beta-thanks/';
-  const nav = [['features', home + '#features', c.features], ['platforms', home + '#platforms', c.platforms],
-    ['services', svc0, c.pricing], ['help', help0, c.helpNav], ['blog', blog0, c.blog], ['download', home + '#download', c.download]]
+  const nav = [['features', to('features/'), c.features], ['platforms', home + '#platforms', c.platforms],
+    ['services', svc0, c.pricing], ['help', help0, c.helpNav], ['blog', blog0, c.blog]]
     .map(([k, h, t]) => k === 'help'
       // Help is a small menu: the help centre and the beta thank-you (Dec 19).
       ? `      <details class="nav-menu"><summary data-i18n="nav.help">${esc(t)}</summary><div class="nav-menu-list"><a href="${h}" data-i18n="nav.center">${esc(c.help)}</a><a href="${thanks0}" data-i18n="nav.thanks">${esc(c.thanks)}</a></div></details>`
-      : `      <a href="${h}" data-i18n="nav.${k}">${esc(t)}</a>`).join('\n');
+      // Features becomes a menu when menu/<code>.js runs (make-features.js).
+      : `      <a href="${h}"${k === 'features' ? ` class="nav-feats${special ? ' here' : ''}"${special ? ' aria-current="page"' : ''}` : ''} data-i18n="nav.${k}">${esc(t)}</a>`).join('\n');
   const svc = up + (L === 'en' ? '' : L + '/') + 'cloud/';
   const blog = to('blog/');
 
@@ -159,7 +167,7 @@ ${nav}
 
 <main id="top">
 
-<section class="hc-head">
+${special ? FEATS.body(L, to) : `<section class="hc-head">
   <div class="wrap">
     <span class="eyebrow">${esc(d.eyebrow)}</span>
     <h1>${esc(d.h1)}</h1>
@@ -167,7 +175,7 @@ ${nav}
     <p class="hc-ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-block:24px 18px"><a class="btn btn-accent btn-lg" href="${home}#download">${esc(d.cta1)}</a> <a class="btn btn-ghost btn-lg" href="${to(en.cta2.href)}">${esc(cta2)}</a></p>
     <div class="hc-applies"><span class="k">${esc(c.worksOn)}</span><span class="meta-chip"><span class="dot"></span><span>${esc(c.mac)}</span></span><span class="meta-chip"><span class="dot"></span><span>${esc(c.winLinux)}</span></span>${PAGES[slug].noIphone ? '' : `<span class="meta-chip"><span class="dot"></span><span>${esc(c.iphone)}</span></span>`}</div>
     ${shot.single
-      ? `<figure class="cx-shot hc-shot"><img src="${up}${shot.file}${ar ? '-ar' : ''}.webp" width="${shot.w}" height="${shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></figure>`
+      ? `<figure class="cx-shot hc-shot"><img src="${up}${shot.file}${ar ? '-ar' : ''}.webp" width="${shot.w}" height="${(ar && shot.hAr) || shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></figure>`
       : `<figure class="cx-shot hc-shot"><picture><source type="image/webp" srcset="${srcset}" sizes="(max-width: 1000px) 92vw, 960px"><img src="${up}${sbase}.png" width="${shot.w}" height="${shot.h}" alt="${esc(d.shotAlt)}" fetchpriority="high"></picture></figure>`}
   </div>
 </section>
@@ -186,7 +194,7 @@ ${sections}      </div>
     <p><a class="btn btn-accent btn-lg" href="${home}#download">${esc(d.cta1)}</a></p>
   </div>
 </section>
-
+`}
 </main>
 
 <footer class="footer">
@@ -199,11 +207,11 @@ ${sections}      </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2>${esc(c.product)}</h2>
-          <a href="${home}#features">${esc(c.features)}</a>
+          <a href="${to('features/')}">${esc(c.features)}</a>
           <a href="${svc}">${esc(c.pricing)}</a>
           <a href="${blog}">${esc(c.blog)}</a>
           <a href="${to('connectors/')}" data-i18n="foot.orca">${esc(c.orca)}</a>
-${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s2].foot}">${esc(PAGES[s2][L].eyebrow)}</a>`).join('\n')}
+${TOPICS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s2].foot}">${esc((PAGES[s2].footLabel || {})[L] || PAGES[s2][L].eyebrow)}</a>`).join('\n')}
           <a href="${to('help/')}">${esc(c.help)}</a>
           <a href="${thanks0}" data-i18n="foot.thanks">${esc(c.thanks)}</a>
           <a href="${home}#download">${esc(c.download)}</a>
@@ -237,7 +245,7 @@ ${SLUGS.map(s2 => `          <a href="${to(s2 + '/')}" data-i18n="foot.${PAGES[s
   </div>
 </footer>
 
-${TAIL.replace(/\.\.\/\.\.\//g, up)}`;
+${FEATS.useMenu(TAIL.replace(/\.\.\/\.\.\//g, up), L)}`;
 }
 
 let stale = 0;

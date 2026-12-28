@@ -54,7 +54,7 @@
     'proof.alt2': { en: 'Khayt on Mac: the production board', ar: 'خيط على ماك: لوحة الطلبات' },
     'proof.k3': { en: 'Invoices', ar: 'الفواتير' },
     'proof.t3': { en: 'Invoices ready to send', ar: 'فواتير جاهزة للإرسال' },
-    'proof.d3': { en: 'Tax invoices with VAT and a QR code, credit notes, and a VAT return for each month or quarter.', ar: 'فواتير ضريبية بضريبة القيمة المضافة ورمز QR، وإشعارات دائنة، وإقرار ضريبي لكل شهر أو ربع سنة.' },
+    'proof.d3': { en: 'Invoices with the tax you set for your country, credit notes, and the figures for your VAT return, monthly or quarterly.', ar: 'فواتير بالضريبة التي تضبطها لبلدك، وإشعارات دائنة، وأرقام إقرارك الضريبي لكل شهر أو ربع سنة. وللورش السعودية فاتورة ضريبية برمز QR.' },
     'proof.go3': { en: 'Invoices and VAT', ar: 'الفواتير والضريبة' },
     'plat.eyebrow': { en: 'One book, every device', ar: 'دفتر واحد، كل الأجهزة' },
     'plat.h2': { en: 'Runs on your Mac, your iPhone, your PC.', ar: 'يعمل على ماك وآيفون وحاسوبك الشخصي.' },
@@ -178,7 +178,7 @@
     'ban.cta':{ en: 'See it on Kickstarter', ar: 'شاهده على Kickstarter' },
     'ban.arrow':{ en: '→', ar: '←' },
     'ty.tag':   { en: 'Beta thank-you', ar: 'شكرًا لمختبري خيط' },
-    'ty.text':  { en: 'The top 5 helpers get Khayt Cloud Creator for life.', ar: 'يحصل أفضل 5 مساعدين على خطة المبدع في سحابة خيط مدى الحياة.' },
+    'ty.text':  { en: 'Help us test Khayt: the top 5 helpers get Khayt Cloud Creator for life.', ar: 'ساعدنا في تجربة خيط: يحصل أفضل 5 مساعدين على خطة المبدع في سحابة خيط مدى الحياة.' },
     'ty.cta':   { en: 'Send a report', ar: 'أرسل بلاغًا' },
     'ban.d_sp':{ en: 'Metal 3D printing on your desktop — prints real stainless-steel parts.', ar: 'طباعة ثلاثية الأبعاد بالمعدن على مكتبك، تطبع قطعًا حقيقية من الفولاذ المقاوم للصدأ.' },
     'ban.d_rv':{ en: 'Standalone 3D scanner — scan without a computer.', ar: 'ماسح ضوئي ثلاثي الأبعاد مستقل، يمسح دون حاجة إلى حاسوب.' },
@@ -306,11 +306,11 @@
     // Head-only strings: make-ar.js puts these in /ar/'s share card and its
     // schema.org description. The English stays inline in index.html.
     'meta.ogalt': { en: 'Khayt, “One desk runs the whole shop”: the Jobs window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.', ar: 'خيط، «مكتب واحد يُدير الورشة كاملة»: نافذة «الطلبات» بجانب الشعار — مجاني، والمصدر متاح، لماك وآيفون وويندوز ولينكس.' },
-    'meta.ld':    { en: 'Free app that runs a 3D print shop from your own Mac, PC and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, live printer control and tax invoices with VAT and a QR code. Your data stays on your machine; no account needed.', ar: 'تطبيق مجاني يدير ورشة الطباعة ثلاثية الأبعاد من جهاز ماك أو الحاسوب أو الآيفون: عروض أسعار محسوبة مما استهلكته طابعاتك فعلاً، وقائمة إنتاج، ومخزون الخيوط، وتحكّم مباشر بالطابعات، وفواتير ضريبية بضريبة القيمة المضافة ورمز QR. تبقى بياناتك على جهازك، ولا حاجة إلى حساب.' },
+    'meta.ld':    { en: 'Free app that runs a 3D print shop from your own Mac, PC and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, live printer control and invoices with your tax worked out. Your data stays on your machine; no account needed.', ar: 'تطبيق مجاني يدير ورشة الطباعة ثلاثية الأبعاد من جهاز ماك أو الحاسوب أو الآيفون: عروض أسعار محسوبة مما استهلكته طابعاتك فعلاً، وقائمة إنتاج، ومخزون الخيوط، وتحكّم مباشر بالطابعات، وفواتير تُحسب ضريبتها، مع رمز QR للفواتير الضريبية السعودية. تبقى بياناتك على جهازك، ولا حاجة إلى حساب.' },
     'cl.all':    { en: 'View all →', ar: 'عرض الكل ←' },
     'cl.beta':   { en: 'beta', ar: 'تجريبي' },
 
-    'foot.desc':    { en: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory, entirely offline.', ar: 'مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.' },
+    'foot.desc':    { en: 'The all-in-one production desk for 3D print shops — quoting, queue, invoicing and inventory. Works offline.', ar: 'مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون. يعمل دون اتصال.' },
     'foot.product': { en: 'Product', ar: 'المنتج' },
     'foot.project': { en: 'Project', ar: 'المشروع' },
     'foot.releases':{ en: 'Releases', ar: 'الإصدارات' },
@@ -320,7 +320,7 @@
     'foot.inv':     { en: 'Filament inventory', ar: 'مخزون الخيط' },
     'foot.soft':    { en: '3D print shop software', ar: 'برنامج لورش الطباعة ثلاثية الأبعاد' },
     'foot.price':   { en: 'Pricing and quotes', ar: 'التسعير وعروض الأسعار' },
-    'foot.vat':     { en: 'VAT invoices', ar: 'الفواتير الضريبية' },
+    'foot.vat':     { en: 'Invoices and tax', ar: 'الفواتير والضريبة' },
     'foot.help':     { en: 'Help centre', ar: 'مركز المساعدة' },
     'foot.thanks':   { en: 'Beta thank-you', ar: 'شكرًا لمختبري خيط' },
     'foot.privacy': { en: 'Privacy', ar: 'الخصوصية' },
@@ -434,7 +434,7 @@
       var c = CHANGELOG[i];
       html += '<div class="cl-row">' +
         '<span class="cl-ver' + (c.beta ? ' beta' : '') + '">v' + c.v + '</span>' +
-        '<div class="cl-body"><div class="cd">' + (c.beta ? (t('cl.beta') + ' · ') : '') + c.d[lang] + '</div></div>' +
+        '<div class="cl-body"><div class="cd">' + (c.beta ? (t('cl.beta') + ' · ') : '') + (c.d[lang] || c.d.en) + '</div></div>' +
         '<span class="cl-date">' + c.date + '</span></div>';
     }
     list.innerHTML = html;
@@ -1007,6 +1007,10 @@
     box.classList.add('is-live');
   }
 
+  // Gliding to a section is for clicks on this page, not for arriving on it (styles.css).
+  window.addEventListener('load', function () {
+    setTimeout(function () { document.documentElement.classList.add('ready'); }, 300);
+  });
   document.addEventListener('DOMContentLoaded', function () {
     // An explicit ?lang= in the link beats whatever this browser last chose:
     // someone following an Arabic link wants the Arabic page, even if they

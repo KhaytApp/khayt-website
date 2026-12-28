@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="/fr/features/" class="nav-feats" data-i18n="nav.features">Fonctionnalités</a>
       <a href="/fr/#platforms" data-i18n="nav.platforms">Plateformes</a>
       <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Aide</summary><div class="nav-menu-list"><a href="/fr/help/" data-i18n="nav.center">Centre d’aide</a><a href="/fr/beta-thanks/" data-i18n="nav.thanks">Merci aux testeurs</a></div></details>
       <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Passer au thème sombre</span><span class="sr-only when-dark">Passer au thème clair</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">Enregistrez ce qu’un client a payé sur une tâche. Khayt tient un seul total cumulé par tâche, calcule ce qui reste dû, et marque la tâche comme impayée, partiellement payée ou payée.</p>
     
-    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Mis à jour le 24 décembre 2026</span></div>
+    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Mis à jour le 28 décembre 2026</span></div>
   </div>
 </section>
 
@@ -91,7 +90,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#total-en">Saisissez ce paiement</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#iphone-en">Sur l’iPhone</a></li><li><a href="#methods-en">Moyens de paiement</a></li><li><a href="#deposit-en">Acomptes</a></li><li><a href="#after-en">Ce qui change après l’enregistrement</a></li><li><a href="#plan-en">Plans de paiement</a></li><li><a href="#mistake-en">Si vous vous êtes trompé</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#total-en">Saisissez ce paiement</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#iphone-en">Sur l’iPhone</a></li><li><a href="#methods-en">Moyens de paiement</a></li><li><a href="#deposit-en">Acomptes</a></li><li><a href="#after-en">Ce qui change après l’enregistrement</a></li><li><a href="#change-en">Diviser et modifier une tâche</a></li><li><a href="#plan-en">Plans de paiement</a></li><li><a href="#mistake-en">Si vous vous êtes trompé</a></li></ul></details>
         <div class="hc-callout" role="note"><h2 id="total-en">Saisissez ce paiement</h2><p>Le champ est <strong>Ce paiement</strong> : l’argent que le client paie aujourd’hui, pas tout ce qu’il a payé sur cette tâche. S’il a payé 100 la semaine dernière et paie 50 aujourd’hui, saisissez 50. Khayt l’ajoute à ce qui a été payé avant. C’est ainsi sur le Mac et sous Windows et Linux. Pour l’iPhone, voir plus bas.</p></div>
         <h2 id="mac-en">Sur le Mac</h2>
         <ol class="hc-steps">
@@ -110,14 +109,18 @@
         <p>Ouvrez la tâche et appuyez sur <strong>Enregistrer un paiement</strong> dans sa carte <strong>Argent</strong>, choisissez le moyen et appuyez sur <strong>Enregistrer le paiement</strong>. C’est disponible pour le propriétaire et pour les personnes autorisées à facturer, tant que la tâche n’est pas entièrement payée. Il n’y a pas de date : le téléphone enregistre la date du jour.</p>
         <p>Dans <strong>Ce paiement</strong>, saisissez l’argent encaissé aujourd’hui, ou touchez <strong>Payé en totalité</strong>. Khayt l’ajoute à ce qui a déjà été payé. Sur le téléphone du propriétaire, <strong>Corriger le total payé</strong> modifie plutôt le total. Si un paiement devait envoyer un e-mail ou un webhook, le téléphone le refuse et vous demande de l’enregistrer sur le Mac.</p>
         <p>Si la commande vient de changer sur un autre appareil, le paiement peut ne pas être enregistré. Le téléphone le dit, avec le montant, jusqu’à ce que vous fermiez l’avis : vérifiez la commande et saisissez de nouveau le paiement s’il manque.</p>
-        <p>Si votre boutique en ligne dit qu’une commande est payée sans dire combien, enregistrez ce qui a été payé ou touchez <strong>Non payée</strong>. D’ici là, le téléphone n’envoie ni rappel, ni facture, ni demande de paiement.</p>
+        <p>Si votre boutique en ligne dit qu’une commande est payée sans dire combien, enregistrez ce qui a été payé. Si rien n’a été payé, touchez <strong>Non payée</strong> sur le téléphone du propriétaire. D’ici là, le téléphone n’envoie ni rappel, ni facture, ni demande de paiement.</p>
         <h2 id="methods-en">Moyens de paiement</h2>
-        <p>Les trois apps proposent les sept mêmes moyens : Espèces, Mada, Virement bancaire, STC Pay, Apple Pay, Carte de crédit et Autre.</p>
+        <p>Les trois apps proposent les sept mêmes moyens : Espèces, Virement bancaire, Carte de crédit, Apple Pay, Mada et STC Pay (tous deux utilisés en Arabie saoudite) et Autre.</p>
         <h2 id="deposit-en">Acomptes</h2>
         <p>Un acompte est simplement un paiement partiel. Quand vous créez une tâche sur le Mac, ou dans le calculateur sous Windows et Linux, saisissez-le dans <strong>Acompte / avance reçu</strong>. La fenêtre de nouvelle tâche sous Windows et Linux n’a pas de champ pour cela : enregistrez la tâche, puis enregistrez le paiement. Sur une tâche existante, enregistrez-le avec Enregistrer un paiement comme tout autre paiement, et enregistrez chaque paiement suivant de la même façon dès sa réception.</p>
+        <div class="hc-callout" role="note"><p><strong>Fixez le prix avant de saisir un acompte.</strong> Il s’agit du champ <strong>Acompte / avance reçu</strong> : sur le Mac (beta.50), dans <strong>Nouvelle commande</strong> ▸ <strong>Plus d’options de prix</strong> ; sous Windows et Linux (version 4.17.2 et précédentes), dans le calculateur. Un acompte supérieur au prix de la tâche n’y est enregistré qu’à hauteur du prix, sans message. Si la tâche n’a pas encore de prix, aucune partie de l’acompte n’est enregistrée. Si vous ne connaissez pas encore le prix, créez la tâche sans l’acompte, fixez le prix plus tard, puis utilisez <strong>Enregistrer un paiement</strong>. Une version ultérieure vous préviendra dans ce cas.</p><p>Si vous avez déjà saisi un acompte de cette façon, ouvrez la tâche, vérifiez son prix et le montant payé, et enregistrez ce qui manque.</p></div>
         <h2 id="after-en">Ce qui change après l’enregistrement</h2>
         <ul class="hc-list"><li>La tâche apparaît comme <strong>Impayé</strong>, <strong>Partiel</strong> ou <strong>Payé</strong>, et ce qui est dû diminue. Son étape ne change pas.</li><li>Aucun reçu n’est créé. Le client ne reçoit un e-mail que si vous avez configuré l’e-mail avec un déclencheur de paiement et que le client a une adresse.</li><li>Dès qu’une tâche a un paiement, son client ne peut plus être modifié, et la tâche peut être annulée mais pas supprimée.</li></ul>
-        <p><strong>Payé plus que ce qui est dû sur la tâche ?</strong> Sur le Mac comme sous Windows et Linux, la fenêtre de paiement propose d’enregistrer ce qui est dû et de garder le reste en <strong>Avoir client</strong>. La page de la tâche l’affiche ensuite : enregistrez un remboursement que vous avez fait, ou utilisez <strong>Reporter sur un travail…</strong> pour le compter comme payé sur une autre tâche. Si vous baissez le prix d’une tâche sous ce qui a été payé, Khayt demande s’il faut garder la différence en avoir client ou la rembourser.</p>
+        <p><strong>Payé plus que ce qui est dû sur la tâche ?</strong> Sur le Mac comme sous Windows et Linux, la fenêtre de paiement propose d’enregistrer ce qui est dû et de garder le reste en <strong>Avoir client</strong>. La page de la tâche l’affiche ensuite : enregistrez un remboursement que vous avez fait, ou utilisez <strong>Reporter sur un travail…</strong> pour le compter comme payé sur une autre tâche.</p>
+        <h2 id="change-en">Diviser et modifier une tâche</h2>
+        <p>Vérifiez vous-même les montants dans deux cas :</p>
+        <ul class="hc-list"><li><strong>Avant de diviser une tâche sous Windows ou Linux</strong> (version 4.17.2 et précédentes ; ⋯ <strong>Plus d’actions</strong> ▸ Opérations ▸ <strong>Réparti sur plusieurs machines</strong>) : si une partie a été payée avec une carte cadeau, les sous-tâches ne reprennent pas ce montant et le réclament de nouveau. Notez le montant avant de diviser, et ne le demandez pas deux fois à votre client.</li><li><strong>Après avoir baissé un prix sous ce que le client a déjà payé</strong> : sous Windows et Linux (version 4.17.2 et précédentes), avec ⋯ <strong>Plus d’actions</strong> ▸ Opérations ▸ <strong>Modifier la commande</strong> ; sur le Mac (beta.50), dans <strong>Modifier la commande</strong>. Khayt ne demande pas ici que faire de la différence. Il conserve le paiement enregistré, mais ne signale pas que vous devez rendre la différence. Comparez le prix avec le montant payé. Sur le Mac, ouvrez ensuite <strong>Commande ▸ Enregistrer un paiement</strong> dans la barre des menus : la fenêtre propose de garder la différence en avoir client ou de la rembourser. Sous Windows et Linux, laissez le paiement tel quel. Si vous rendez de l’argent, notez le montant et le jour dans <strong>Notes internes (non visibles par le client)</strong>, dans la fenêtre de modification de la tâche, sous « Détails » ; une version ultérieure vous permettra d’enregistrer ce remboursement. N’utilisez pas le champ dont le nom ne comporte pas ces mots entre parenthèses, et gardez l’étiquette de la tâche à l’atelier : voir <a href="/fr/help/job/#notes-en">Notes d’une tâche</a>.</li></ul>
         <h2 id="plan-en">Plans de paiement</h2>
         <p>Pour des versements échelonnés, ouvrez le plan de paiement de la tâche : <strong>Commande ▸ Plan de paiement / versements…</strong> sur le Mac, le bouton <strong>Échéancier</strong> dans la carte argent de la page de la tâche sous Windows et Linux. Sur le Mac, une ligne n’est marquée payée que si vous appuyez sur son <strong>Enregistrer le paiement…</strong> ou choisissez <strong>Couvert par un paiement déjà enregistré</strong> ; sous Windows et Linux, vous appuyez sur <strong>Enregistrer un paiement</strong> sur la ligne. Les plans sont masqués en mode Simple. Sur l’iPhone, le propriétaire peut ouvrir <strong>Échéancier…</strong> sur la tâche quand le téléphone contient le livre de l’atelier.</p>
         <h2 id="mistake-en">Si vous vous êtes trompé</h2>
@@ -125,8 +128,8 @@
         <div class="hc-foot"><p>Une erreur ou un oubli sur cette page ? Dites-le-nous sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou sur <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/fr/help/">← Tous les sujets d’aide</a></p></div>
       </div>
       <aside class="hc-side" aria-label="À propos de cette page">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#total-en">Saisissez ce paiement</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#iphone-en">Sur l’iPhone</a></li><li><a href="#methods-en">Moyens de paiement</a></li><li><a href="#deposit-en">Acomptes</a></li><li><a href="#after-en">Ce qui change après l’enregistrement</a></li><li><a href="#plan-en">Plans de paiement</a></li><li><a href="#mistake-en">Si vous vous êtes trompé</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/job/">Créer une tâche ou un devis</a></li><li><a href="/fr/help/quote/">Envoyer un devis et le faire approuver</a></li><li><a href="/fr/help/payment/" aria-current="page">Enregistrer un paiement ou un acompte</a></li><li><a href="/fr/help/order-flow/">De la commande à la file, puis à la livraison</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#total-en">Saisissez ce paiement</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#iphone-en">Sur l’iPhone</a></li><li><a href="#methods-en">Moyens de paiement</a></li><li><a href="#deposit-en">Acomptes</a></li><li><a href="#after-en">Ce qui change après l’enregistrement</a></li><li><a href="#change-en">Diviser et modifier une tâche</a></li><li><a href="#plan-en">Plans de paiement</a></li><li><a href="#mistake-en">Si vous vous êtes trompé</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/job/">Créer une tâche ou un devis</a></li><li><a href="/fr/help/quote/">Envoyer un devis et le faire approuver</a></li><li><a href="/fr/help/quote-form/">Un formulaire de devis pour votre site web</a></li><li><a href="/fr/help/payment/" aria-current="page">Enregistrer un paiement ou un acompte</a></li><li><a href="/fr/help/order-flow/">De la commande à la file, puis à la livraison</a></li></ul></nav>
         <div class="hc-stuck"><h2>Toujours bloqué ?</h2><p>Posez la question sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, ou ouvrez un ticket sur GitHub. Indiquez l’app et la version que vous utilisez.</p></div>
       </aside>
     </div>
@@ -141,20 +144,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire, entièrement hors ligne.</p>
+        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire. Fonctionne hors ligne.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produit</h2>
-          <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+          <a href="/fr/features/" data-i18n="nav.features">Fonctionnalités</a>
           <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/fr/connectors/" data-i18n="foot.orca">Plugin OrcaSlicer</a>
           <a href="/fr/filament-inventory/" data-i18n="foot.inv">Inventaire de filament</a>
           <a href="/fr/3d-print-shop-software/" data-i18n="foot.soft">Logiciel d’atelier d’impression 3D</a>
           <a href="/fr/3d-print-pricing/" data-i18n="foot.price">Prix et devis</a>
-          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures avec TVA</a>
+          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures et taxes</a>
           <a href="/fr/help/" data-i18n="foot.help">Centre d’aide</a>
           <a href="/fr/beta-thanks/" data-i18n="foot.thanks">Merci aux testeurs</a>
           <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
@@ -190,7 +193,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/fr.js?v=01e30bff7c"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -39,8 +39,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/khayt-favicon-16.png">
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page" dir="rtl">
 
@@ -56,12 +57,11 @@
   <div class="nav-in">
     <a href="/ar/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/ar/#features" data-i18n="nav.features">المزايا</a>
+      <a href="/ar/features/" class="nav-feats" data-i18n="nav.features">المزايا</a>
       <a href="/ar/#platforms" data-i18n="nav.platforms">الأجهزة</a>
       <a href="/ar/cloud/" data-i18n="nav.services">سحابة خيط</a>
       <details class="nav-menu"><summary data-i18n="nav.help">المساعدة</summary><div class="nav-menu-list"><a href="/ar/help/" data-i18n="nav.center">مركز المساعدة</a><a href="/ar/beta-thanks/" data-i18n="nav.thanks">شكرًا لمختبري خيط</a></div></details>
       <a href="/ar/blog/" data-i18n="nav.blog">المدوّنة</a>
-      <a href="/ar/#download" data-i18n="nav.download">تحميل</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">التبديل إلى المظهر الداكن</span><span class="sr-only when-dark">التبديل إلى المظهر الفاتح</span></button>
@@ -83,7 +83,7 @@
     <h1 data-lang="ar">إرسال ملف مقطَّع من OrcaSlicer</h1>
     <p class="lede" data-lang="en" hidden>Pair OrcaSlicer with Khayt once, on your own network. After that, a plate you export or send goes to the From slicer inbox, and nothing becomes a job until you choose.</p>
     <p class="lede" data-lang="ar">اقرن OrcaSlicer بخيط مرة واحدة، على شبكتك أنت. وبعدها يذهب اللوح الذي تصدّره أو ترسله إلى صندوق «من برنامج التقطيع»، ولا يصبح شيء طلباً حتى تختار.</p>
-    <div class="hc-applies"><span class="k" data-lang="en" hidden>Applies to</span><span class="k" data-lang="ar">ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>Mac</span><span data-lang="ar">ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>Windows and Linux</span><span data-lang="ar">ويندوز ولينكس</span></span><span class="when" data-lang="en" hidden>· Updated 25 December 2026</span><span class="when" data-lang="ar">· آخر تحديث 25 ديسمبر 2026</span></div>
+    <div class="hc-applies"><span class="k" data-lang="en" hidden>Applies to</span><span class="k" data-lang="ar">ينطبق على</span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>Mac</span><span data-lang="ar">ماك</span></span><span class="meta-chip"><span class="dot"></span><span data-lang="en" hidden>Windows and Linux</span><span data-lang="ar">ويندوز ولينكس</span></span><span class="when" data-lang="en" hidden>· Updated 27 December 2026</span><span class="when" data-lang="ar">· آخر تحديث 27 ديسمبر 2026</span></div>
   </div>
 </section>
 
@@ -91,8 +91,17 @@
   <div class="wrap">
   <div class="hc-layout" data-lang="en" hidden>
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>On this page</summary><ul><li><a href="#before-en">Before you start</a></li><li><a href="#steps-en">Set it up, step by step</a></li><li><a href="#differ-en">If the numbers are different</a></li><li><a href="#see-en">What the slicer can see</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-en">Before you start</h2><ul><li>Khayt for Mac 4.0.0-beta.44 or later, or Khayt for Windows or Linux 4.13.0 or later.</li><li>Prices in the slicer need Khayt for Mac 4.0.0-beta.46 or later, or Khayt for Windows or Linux 4.15.0 or later.</li><li>OrcaSlicer 2.5.1 or later, on a computer on the same network as Khayt.</li><li>If your shop uses staff sign-in, sign in as the owner.</li></ul></div>
+        <details class="hc-toc-m"><summary>On this page</summary><ul><li><a href="#before-en">Before you start</a></li><li><a href="#versions-en">Which versions work together</a></li><li><a href="#steps-en">Set it up, step by step</a></li><li><a href="#differ-en">If the numbers are different</a></li><li><a href="#see-en">What the slicer can see</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-en">Before you start</h2><ul><li>Khayt in one of the <a href="#versions-en">versions listed below</a>.</li><li>OrcaSlicer, on a computer on the same network as Khayt.</li><li>If your shop uses staff sign-in, sign in as the owner.</li></ul></div>
+        <h2 id="versions-en">Which versions work together</h2>
+        <p>For the Khayt plugin 0.2.4. Beta.46 on the Mac and 4.15.0 on Windows and Linux do everything in this table.</p>
+        <table class="svc-t hc-t hc-t3" role="table">
+          <thead role="rowgroup"><tr role="row"><td role="cell"></td><th scope="col" role="columnheader">Khayt for Mac</th><th scope="col" role="columnheader">Khayt for Windows and Linux</th></tr></thead>
+          <tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">Send files and see the queue</th><td role="cell"><span class="svc-k">Khayt for Mac</span>4.0.0-beta.44 or later</td><td role="cell"><span class="svc-k">Khayt for Windows and Linux</span>4.13.0 or later</td></tr><tr role="row"><th scope="row" role="rowheader">See prices in the slicer</th><td role="cell"><span class="svc-k">Khayt for Mac</span>4.0.0-beta.46 or later</td><td role="cell"><span class="svc-k">Khayt for Windows and Linux</span>4.15.0 or later</td></tr></tbody>
+        </table>
+        <p>You also need OrcaSlicer 2.5.1 or later.</p>
+        <h3>With an older Khayt</h3>
+        <ul class="hc-list"><li>Before beta.44 on the Mac, or before 4.13.0 on Windows and Linux: pairing doesn’t work. Update Khayt, then pair again.</li><li>With beta.44 or beta.45 on the Mac, or 4.13 or 4.14 on Windows and Linux: everything works except prices. They don’t appear in the slicer, and Khayt has no setting for them.</li></ul>
         <h2 id="steps-en">Set it up, step by step</h2>
         <ol class="hc-steps">
           <li><span class="t">Open Connected apps</span><p>In Khayt, open <strong>Connected apps</strong> in the sidebar. On the Mac it is under Floor.</p></li>
@@ -112,15 +121,24 @@
         <div class="hc-foot"><p>Something wrong or missing on this page? Tell us in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> or on <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/ar/help/">← All help topics</a></p></div>
       </div>
       <aside class="hc-side" aria-label="About this page">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">On this page</h2><ul><li><a href="#before-en">Before you start</a></li><li><a href="#steps-en">Set it up, step by step</a></li><li><a href="#differ-en">If the numbers are different</a></li><li><a href="#see-en">What the slicer can see</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">In this topic</h2><ul><li><a href="/ar/help/printer/">Connect a printer</a></li><li><a href="/ar/help/orcaslicer/" aria-current="page">Send a sliced file from OrcaSlicer</a></li><li><a href="/ar/connectors/help/">Pairing a slicer: everything else</a></li><li><a href="/ar/help/cost/">How printer usage becomes your cost</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">On this page</h2><ul><li><a href="#before-en">Before you start</a></li><li><a href="#versions-en">Which versions work together</a></li><li><a href="#steps-en">Set it up, step by step</a></li><li><a href="#differ-en">If the numbers are different</a></li><li><a href="#see-en">What the slicer can see</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">In this topic</h2><ul><li><a href="/ar/help/printer/">Connect a printer</a></li><li><a href="/ar/help/orcaslicer/" aria-current="page">Send a sliced file from OrcaSlicer</a></li><li><a href="/ar/help/claude-3d-builds/">From a Claude 3D Builds file to a finished print</a></li><li><a href="/ar/connectors/help/">Pairing a slicer: everything else</a></li><li><a href="/ar/help/cost/">How printer usage becomes your cost</a></li></ul></nav>
         <div class="hc-stuck"><h2>Still stuck?</h2><p>Ask in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, or open an issue on GitHub. Say which app and version you use.</p></div>
       </aside>
     </div>
   <div class="hc-layout" data-lang="ar">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>في هذه الصفحة</summary><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#steps-ar">الإعداد خطوة بخطوة</a></li><li><a href="#differ-ar">إن اختلف الرقمان</a></li><li><a href="#see-ar">ما يراه برنامج التقطيع</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-ar">قبل أن تبدأ</h2><ul><li>خيط لماك <bdi dir="ltr">4.0.0-beta.44</bdi> أو أحدث، أو خيط لويندوز أو لينكس <bdi dir="ltr">4.13.0</bdi> أو أحدث.</li><li>تحتاج الأسعار في برنامج التقطيع إلى خيط لماك <bdi dir="ltr">4.0.0-beta.46</bdi> أو أحدث، أو خيط لويندوز أو لينكس <bdi dir="ltr">4.15.0</bdi> أو أحدث.</li><li>OrcaSlicer <bdi dir="ltr">2.5.1</bdi> أو أحدث، على حاسوب على الشبكة نفسها التي عليها خيط.</li><li>إن كانت ورشتك تستخدم تسجيل دخول الموظفين، فسجّل الدخول بصفتك المالك.</li></ul></div>
+        <details class="hc-toc-m"><summary>في هذه الصفحة</summary><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#versions-ar">الإصدارات التي تعمل معاً</a></li><li><a href="#steps-ar">الإعداد خطوة بخطوة</a></li><li><a href="#differ-ar">إن اختلف الرقمان</a></li><li><a href="#see-ar">ما يراه برنامج التقطيع</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-ar">قبل أن تبدأ</h2><ul><li>خيط بأحد <a href="#versions-ar">الإصدارات المذكورة أدناه</a>.</li><li>OrcaSlicer، على حاسوب على الشبكة نفسها التي عليها خيط.</li><li>إن كانت ورشتك تستخدم تسجيل دخول الموظفين، فسجّل الدخول بصفتك المالك.</li></ul></div>
+        <h2 id="versions-ar">الإصدارات التي تعمل معاً</h2>
+        <p>لإضافة خيط <bdi dir="ltr">0.2.4</bdi>. ويقوم <bdi dir="ltr">beta.46</bdi> على ماك و<bdi dir="ltr">4.15.0</bdi> على ويندوز ولينكس بكل ما في هذا الجدول.</p>
+        <table class="svc-t hc-t hc-t3" role="table">
+          <thead role="rowgroup"><tr role="row"><td role="cell"></td><th scope="col" role="columnheader">خيط لماك</th><th scope="col" role="columnheader">خيط لويندوز ولينكس</th></tr></thead>
+          <tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">إرسال الملفات ورؤية الطابور</th><td role="cell"><span class="svc-k">خيط لماك</span><bdi dir="ltr">4.0.0-beta.44</bdi> أو أحدث</td><td role="cell"><span class="svc-k">خيط لويندوز ولينكس</span><bdi dir="ltr">4.13.0</bdi> أو أحدث</td></tr><tr role="row"><th scope="row" role="rowheader">رؤية الأسعار في برنامج التقطيع</th><td role="cell"><span class="svc-k">خيط لماك</span><bdi dir="ltr">4.0.0-beta.46</bdi> أو أحدث</td><td role="cell"><span class="svc-k">خيط لويندوز ولينكس</span><bdi dir="ltr">4.15.0</bdi> أو أحدث</td></tr></tbody>
+        </table>
+        <p>وتحتاج أيضاً إلى <bdi dir="ltr">OrcaSlicer 2.5.1</bdi> أو أحدث.</p>
+        <h3>مع إصدار أقدم من خيط</h3>
+        <ul class="hc-list"><li>قبل <bdi dir="ltr">beta.44</bdi> على ماك، أو قبل <bdi dir="ltr">4.13.0</bdi> على ويندوز ولينكس: لا يعمل الاقتران. حدّث خيط، ثم أقرن من جديد.</li><li>مع <bdi dir="ltr">beta.44</bdi> أو <bdi dir="ltr">beta.45</bdi> على ماك، أو <bdi dir="ltr">4.13</bdi> أو <bdi dir="ltr">4.14</bdi> على ويندوز ولينكس: يعمل كل شيء عدا الأسعار. فهي لا تظهر في برنامج التقطيع، ولا إعداد لها في خيط.</li></ul>
         <h2 id="steps-ar">الإعداد خطوة بخطوة</h2>
         <ol class="hc-steps">
           <li><span class="t">افتح «التطبيقات المتصلة»</span><p>في خيط، افتح <strong>«التطبيقات المتصلة»</strong> في الشريط الجانبي. وعلى ماك تجدها تحت «الورشة».</p></li>
@@ -140,8 +158,8 @@
         <div class="hc-foot"><p>هل في هذه الصفحة خطأ أو نقص؟ أخبرنا في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> أو على <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/ar/help/">كل موضوعات المساعدة →</a></p></div>
       </div>
       <aside class="hc-side" aria-label="عن هذه الصفحة">
-        <nav class="hc-toc" aria-labelledby="toc-ar"><h2 id="toc-ar">في هذه الصفحة</h2><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#steps-ar">الإعداد خطوة بخطوة</a></li><li><a href="#differ-ar">إن اختلف الرقمان</a></li><li><a href="#see-ar">ما يراه برنامج التقطيع</a></li></ul></nav>
-        <nav aria-labelledby="topic-ar"><h2 id="topic-ar">في هذا الموضوع</h2><ul><li><a href="/ar/help/printer/">ربط طابعة</a></li><li><a href="/ar/help/orcaslicer/" aria-current="page">إرسال ملف مقطَّع من OrcaSlicer</a></li><li><a href="/ar/connectors/help/">إقران برنامج التقطيع: كل ما سوى ذلك</a></li><li><a href="/ar/help/cost/">كيف يصبح استخدام الطابعة تكلفتك</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-ar"><h2 id="toc-ar">في هذه الصفحة</h2><ul><li><a href="#before-ar">قبل أن تبدأ</a></li><li><a href="#versions-ar">الإصدارات التي تعمل معاً</a></li><li><a href="#steps-ar">الإعداد خطوة بخطوة</a></li><li><a href="#differ-ar">إن اختلف الرقمان</a></li><li><a href="#see-ar">ما يراه برنامج التقطيع</a></li></ul></nav>
+        <nav aria-labelledby="topic-ar"><h2 id="topic-ar">في هذا الموضوع</h2><ul><li><a href="/ar/help/printer/">ربط طابعة</a></li><li><a href="/ar/help/orcaslicer/" aria-current="page">إرسال ملف مقطَّع من OrcaSlicer</a></li><li><a href="/ar/help/claude-3d-builds/">من ملف Claude 3D Builds إلى طباعة جاهزة</a></li><li><a href="/ar/connectors/help/">إقران برنامج التقطيع: كل ما سوى ذلك</a></li><li><a href="/ar/help/cost/">كيف يصبح استخدام الطابعة تكلفتك</a></li></ul></nav>
         <div class="hc-stuck"><h2>ما زلت عالقاً؟</h2><p>اسأل في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>، أو افتح بلاغاً على GitHub. واذكر التطبيق الذي تستخدمه وإصداره.</p></div>
       </aside>
     </div>
@@ -155,20 +173,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/ar/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون، دون اتصال تماماً.</p>
+        <p data-i18n="foot.desc">مكتب الإنتاج المتكامل لورش الطباعة ثلاثية الأبعاد — التسعير والقائمة والفوترة والمخزون. يعمل دون اتصال.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">المنتج</h2>
-          <a href="/ar/#features" data-i18n="nav.features">المزايا</a>
+          <a href="/ar/features/" data-i18n="nav.features">المزايا</a>
           <a href="/ar/cloud/" data-i18n="nav.services">سحابة خيط</a>
           <a href="/ar/blog/" data-i18n="nav.blog">المدوّنة</a>
           <a href="/ar/connectors/" data-i18n="foot.orca">إضافة OrcaSlicer</a>
           <a href="/ar/filament-inventory/" data-i18n="foot.inv">مخزون الخيط</a>
           <a href="/ar/3d-print-shop-software/" data-i18n="foot.soft">برنامج لورش الطباعة ثلاثية الأبعاد</a>
           <a href="/ar/3d-print-pricing/" data-i18n="foot.price">التسعير وعروض الأسعار</a>
-          <a href="/ar/3d-print-vat-invoices/" data-i18n="foot.vat">الفواتير الضريبية</a>
+          <a href="/ar/3d-print-vat-invoices/" data-i18n="foot.vat">الفواتير والضريبة</a>
           <a href="/ar/help/" data-i18n="foot.help">مركز المساعدة</a>
           <a href="/ar/beta-thanks/" data-i18n="foot.thanks">شكرًا لمختبري خيط</a>
           <a href="/ar/#download" data-i18n="nav.download">تحميل</a>
@@ -204,7 +222,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/ar.js?v=9be78fd58b"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

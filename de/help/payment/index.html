@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/de/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+      <a href="/de/features/" class="nav-feats" data-i18n="nav.features">Funktionen</a>
       <a href="/de/#platforms" data-i18n="nav.platforms">Plattformen</a>
       <a href="/de/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Hilfe</summary><div class="nav-menu-list"><a href="/de/help/" data-i18n="nav.center">Hilfe-Center</a><a href="/de/beta-thanks/" data-i18n="nav.thanks">Beta-Dankeschön</a></div></details>
       <a href="/de/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/de/#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Zum dunklen Design wechseln</span><span class="sr-only when-dark">Zum hellen Design wechseln</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">Erfassen Sie, was ein Kunde für einen Auftrag bezahlt hat. Khayt führt pro Auftrag eine laufende Summe, berechnet, was noch offen ist, und markiert den Auftrag als unbezahlt, teilweise bezahlt oder bezahlt.</p>
     
-    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Aktualisiert am 24. Dezember 2026</span></div>
+    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Aktualisiert am 28. Dezember 2026</span></div>
   </div>
 </section>
 
@@ -91,7 +90,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Auf dieser Seite</summary><ul><li><a href="#total-en">Geben Sie diese Zahlung ein</a></li><li><a href="#mac-en">Auf dem Mac</a></li><li><a href="#windows-en">Unter Windows und Linux</a></li><li><a href="#iphone-en">Auf dem iPhone</a></li><li><a href="#methods-en">Zahlungsmethoden</a></li><li><a href="#deposit-en">Anzahlungen</a></li><li><a href="#after-en">Was sich nach dem Speichern ändert</a></li><li><a href="#plan-en">Zahlungspläne</a></li><li><a href="#mistake-en">Wenn Sie sich vertan haben</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Auf dieser Seite</summary><ul><li><a href="#total-en">Geben Sie diese Zahlung ein</a></li><li><a href="#mac-en">Auf dem Mac</a></li><li><a href="#windows-en">Unter Windows und Linux</a></li><li><a href="#iphone-en">Auf dem iPhone</a></li><li><a href="#methods-en">Zahlungsmethoden</a></li><li><a href="#deposit-en">Anzahlungen</a></li><li><a href="#after-en">Was sich nach dem Speichern ändert</a></li><li><a href="#change-en">Aufträge aufteilen und ändern</a></li><li><a href="#plan-en">Zahlungspläne</a></li><li><a href="#mistake-en">Wenn Sie sich vertan haben</a></li></ul></details>
         <div class="hc-callout" role="note"><h2 id="total-en">Geben Sie diese Zahlung ein</h2><p>Das Feld heißt <strong>Diese Zahlung</strong>: das Geld, das der Kunde heute zahlt, nicht alles, was er für diesen Auftrag bezahlt hat. Hat er letzte Woche 100 bezahlt und zahlt heute 50, geben Sie 50 ein. Khayt addiert es zu dem, was vorher bezahlt wurde. So funktioniert es auf dem Mac und unter Windows und Linux. Zum iPhone siehe unten.</p></div>
         <h2 id="mac-en">Auf dem Mac</h2>
         <ol class="hc-steps">
@@ -103,21 +102,25 @@
         <h2 id="windows-en">Unter Windows und Linux</h2>
         <ol class="hc-steps">
           <li><span class="t">„Zahlung erfassen“ öffnen</span><p>Öffnen Sie den Auftrag und klicken Sie auf <strong>Zahlung erfassen</strong>. In der Tabellenansicht von <strong>Aufträge</strong> können Sie auch in der Zeile des Auftrags auf das Symbol <strong>Als bezahlt markieren</strong> klicken.</p></li>
-          <li><span class="t">Betrag, Methode und Datum eingeben</span><p>Geben Sie unter <strong>Diese Zahlung</strong> das heute erhaltene Geld ein und wählen Sie <strong>Zahlungsmethode</strong> und <strong>Bezahlt am</strong>. Hier lässt sich auch ein Geschenkgutschein anrechnen.</p></li>
+          <li><span class="t">Betrag, Methode und Datum eingeben</span><p>Geben Sie unter <strong>Diese Zahlung</strong> das heute erhaltene Geld ein und wählen Sie <strong>Zahlungsmethode</strong> und <strong>Bezahlt am</strong>. Hier lässt sich auch eine Geschenkkarte anrechnen.</p></li>
           <li><span class="t">Speichern</span><p>Klicken Sie auf <strong>Als bezahlt markieren</strong>. Ist der Betrag höher, als der Auftrag schuldet, bietet Khayt an, den offenen Betrag zu erfassen und den Rest als Kundenguthaben zu behalten (siehe unten).</p></li>
         </ol>
         <h2 id="iphone-en">Auf dem iPhone</h2>
         <p>Öffnen Sie den Auftrag, drücken Sie auf seiner Karte <strong>Geld</strong> auf <strong>Zahlung erfassen</strong>, wählen Sie die Methode und drücken Sie <strong>Zahlung sichern</strong>. Das steht dem Inhaber und Personen zur Verfügung, die Rechnungen stellen dürfen, solange der Auftrag nicht vollständig bezahlt ist. Es gibt kein Datum: Das Telefon erfasst den heutigen Tag.</p>
         <p>Geben Sie unter <strong>Diese Zahlung</strong> das heute erhaltene Geld ein oder tippen Sie auf <strong>Vollständig bezahlt</strong>. Khayt addiert es zu dem, was schon bezahlt wurde. Auf dem Telefon des Inhabers ändert <strong>Gesamtbetrag korrigieren</strong> stattdessen die Summe. Würde eine Zahlung eine E-Mail oder einen Webhook auslösen, lehnt das Telefon sie ab und bittet Sie, sie auf dem Mac zu erfassen.</p>
         <p>Hat sich der Auftrag gerade auf einem anderen Gerät geändert, wird die Zahlung vielleicht nicht gespeichert. Das Telefon meldet das mit dem Betrag, bis Sie den Hinweis schließen: Prüfen Sie den Auftrag und geben Sie die Zahlung erneut ein, wenn sie fehlt.</p>
-        <p>Meldet Ihr Onlineshop eine Bestellung als bezahlt, aber nicht den Betrag, erfassen Sie die Zahlung oder tippen Sie auf <strong>Nicht bezahlt</strong>. Bis dahin sendet das Telefon dafür keine Erinnerung, Rechnung oder Zahlungsaufforderung.</p>
+        <p>Meldet Ihr Onlineshop eine Bestellung als bezahlt, aber nicht den Betrag, erfassen Sie, was bezahlt wurde. Wurde nichts bezahlt, tippen Sie auf dem Telefon des Inhabers auf <strong>Nicht bezahlt</strong>. Bis dahin sendet das Telefon dafür keine Erinnerung, Rechnung oder Zahlungsaufforderung.</p>
         <h2 id="methods-en">Zahlungsmethoden</h2>
-        <p>Alle drei Apps bieten dieselben sieben an: Bargeld, Mada, Banküberweisung, STC Pay, Apple Pay, Kreditkarte und Sonstiges.</p>
+        <p>Alle drei Apps bieten dieselben sieben an: Bargeld, Banküberweisung, Kreditkarte, Apple Pay, Mada und STC Pay (beide in Saudi-Arabien üblich) und Sonstiges.</p>
         <h2 id="deposit-en">Anzahlungen</h2>
         <p>Eine Anzahlung ist einfach eine Teilzahlung. Wenn Sie einen Auftrag auf dem Mac oder im Kalkulator unter Windows und Linux anlegen, geben Sie sie unter <strong>Anzahlung / Vorauszahlung erhalten</strong> ein. Das Fenster für einen neuen Auftrag unter Windows und Linux hat kein Feld dafür: Speichern Sie den Auftrag und erfassen Sie dann die Zahlung. Bei einem bestehenden Auftrag erfassen Sie sie wie jede andere Zahlung mit „Zahlung erfassen“, und jede weitere Zahlung erfassen Sie bei Eingang genauso.</p>
+        <div class="hc-callout" role="note"><p><strong>Legen Sie zuerst den Preis fest, bevor Sie eine Anzahlung eingeben.</strong> Es geht um das Feld <strong>Anzahlung / Vorauszahlung erhalten</strong>: auf dem Mac (beta.50) unter <strong>Neuer Auftrag</strong> ▸ <strong>Weitere Preisoptionen</strong>, unter Windows und Linux (Version 4.17.2 und früher) im Kalkulator. Eine Anzahlung, die höher ist als der Preis des Auftrags, wird dort nur bis zur Höhe des Preises gespeichert, ohne Meldung. Hat der Auftrag noch keinen Preis, wird von der Anzahlung nichts gespeichert. Wenn Sie den Preis noch nicht kennen, legen Sie den Auftrag ohne die Anzahlung an, legen den Preis später fest und verwenden dann <strong>Zahlung erfassen</strong>. Eine spätere Version wird Sie darauf hinweisen, wenn das passiert.</p><p>Wenn Sie schon einmal eine Anzahlung so eingegeben haben, öffnen Sie den Auftrag, prüfen Sie seinen Preis und den bezahlten Betrag und erfassen Sie, was fehlt.</p></div>
         <h2 id="after-en">Was sich nach dem Speichern ändert</h2>
         <ul class="hc-list"><li>Der Auftrag wird als <strong>Unbezahlt</strong>, <strong>Teilweise</strong> oder <strong>Bezahlt</strong> angezeigt, und der offene Betrag sinkt. Seine Stufe ändert sich nicht.</li><li>Es wird keine Quittung erstellt. Der Kunde erhält nur dann eine E-Mail, wenn Sie E-Mail mit einem Zahlungsauslöser eingerichtet haben und der Kunde eine Adresse hat.</li><li>Sobald ein Auftrag eine Zahlung hat, lässt sich sein Kunde nicht mehr ändern, und der Auftrag kann storniert, aber nicht gelöscht werden.</li></ul>
-        <p><strong>Mehr bezahlt, als der Auftrag schuldet?</strong> Auf dem Mac sowie unter Windows und Linux bietet das Zahlungsfenster an, den offenen Betrag zu erfassen und den Rest als <strong>Kundenguthaben</strong> zu behalten. Die Auftragsseite zeigt es dann: Erfassen Sie eine Erstattung, die Sie geleistet haben, oder verwenden Sie <strong>Auf einen Auftrag übertragen…</strong>, damit es bei einem anderen Auftrag als bezahlt zählt. Senken Sie den Preis eines Auftrags unter das bereits Bezahlte, fragt Khayt, ob die Differenz als Kundenguthaben bleibt oder erstattet wird.</p>
+        <p><strong>Mehr bezahlt, als der Auftrag schuldet?</strong> Auf dem Mac sowie unter Windows und Linux bietet das Zahlungsfenster an, den offenen Betrag zu erfassen und den Rest als <strong>Kundenguthaben</strong> zu behalten. Die Auftragsseite zeigt es dann: Erfassen Sie eine Erstattung, die Sie geleistet haben, oder verwenden Sie <strong>Auf einen Auftrag übertragen…</strong>, damit es bei einem anderen Auftrag als bezahlt zählt.</p>
+        <h2 id="change-en">Aufträge aufteilen und ändern</h2>
+        <p>Prüfen Sie in zwei Fällen die Beträge selbst:</p>
+        <ul class="hc-list"><li><strong>Bevor Sie einen Auftrag unter Windows oder Linux aufteilen</strong> (Version 4.17.2 und früher; ⋯ <strong>Weitere Aktionen</strong> ▸ Betrieb ▸ <strong>Auf mehrere Maschinen aufgeteilt</strong>): Wurde ein Teil mit einer Geschenkkarte bezahlt, übernehmen die Teilaufträge diesen Betrag nicht und fordern ihn erneut. Notieren Sie den Betrag vor dem Aufteilen und verlangen Sie ihn nicht zweimal von Ihrem Kunden.</li><li><strong>Nachdem Sie einen Preis unter das gesenkt haben, was der Kunde schon bezahlt hat</strong>: unter Windows und Linux (Version 4.17.2 und früher) mit ⋯ <strong>Weitere Aktionen</strong> ▸ Betrieb ▸ <strong>Auftrag ändern</strong>, auf dem Mac (beta.50) unter <strong>Auftrag bearbeiten</strong>. Khayt fragt hier nicht, was mit der Differenz geschehen soll. Die erfasste Zahlung bleibt unverändert, aber Khayt sagt nicht, dass Sie die Differenz zurückzahlen müssen. Vergleichen Sie den Preis mit dem bezahlten Betrag. Öffnen Sie auf dem Mac danach in der Menüleiste <strong>Auftrag ▸ Zahlung erfassen</strong>: Dort können Sie die Differenz als Kundenguthaben behalten oder erstatten. Lassen Sie die Zahlung unter Windows und Linux unverändert. Wenn Sie Geld zurückgeben, schreiben Sie den Betrag und den Tag in <strong>Interne Notizen (für den Kunden nicht sichtbar)</strong> im Bearbeitungsfenster des Auftrags, unter „Details“; in einer späteren Version können Sie die Rückzahlung erfassen. Verwenden Sie nicht das Feld, in dessen Namen diese Worte in Klammern fehlen, und lassen Sie das Auftragsetikett in der Werkstatt: siehe <a href="/de/help/job/#notes-en">Notizen zu einem Auftrag</a>.</li></ul>
         <h2 id="plan-en">Zahlungspläne</h2>
         <p>Für Raten öffnen Sie den Zahlungsplan des Auftrags: <strong>Auftrag ▸ Zahlungsplan / Raten …</strong> auf dem Mac, die Schaltfläche <strong>Zahlungsplan</strong> auf der Geldkarte der Auftragsseite unter Windows und Linux. Auf dem Mac wird eine Zeile nur als bezahlt markiert, wenn Sie in ihr <strong>Zahlung erfassen…</strong> drücken oder <strong>Durch erfasste Zahlung gedeckt</strong> wählen; unter Windows und Linux drücken Sie <strong>Zahlung erfassen</strong> in der Zeile. Im Modus Einfach sind Zahlungspläne ausgeblendet. Auf dem iPhone kann der Inhaber beim Auftrag <strong>Zahlungsplan…</strong> öffnen, wenn das Telefon das Geschäftsbuch der Werkstatt hat.</p>
         <h2 id="mistake-en">Wenn Sie sich vertan haben</h2>
@@ -125,8 +128,8 @@
         <div class="hc-foot"><p>Stimmt auf dieser Seite etwas nicht oder fehlt etwas? Sagen Sie es uns in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> oder auf <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/de/help/">← Alle Hilfethemen</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Über diese Seite">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Auf dieser Seite</h2><ul><li><a href="#total-en">Geben Sie diese Zahlung ein</a></li><li><a href="#mac-en">Auf dem Mac</a></li><li><a href="#windows-en">Unter Windows und Linux</a></li><li><a href="#iphone-en">Auf dem iPhone</a></li><li><a href="#methods-en">Zahlungsmethoden</a></li><li><a href="#deposit-en">Anzahlungen</a></li><li><a href="#after-en">Was sich nach dem Speichern ändert</a></li><li><a href="#plan-en">Zahlungspläne</a></li><li><a href="#mistake-en">Wenn Sie sich vertan haben</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">In diesem Thema</h2><ul><li><a href="/de/help/job/">Einen Auftrag oder ein Angebot anlegen</a></li><li><a href="/de/help/quote/">Ein Angebot senden und bestätigen lassen</a></li><li><a href="/de/help/payment/" aria-current="page">Eine Zahlung oder Anzahlung erfassen</a></li><li><a href="/de/help/order-flow/">Von der Bestellung über die Warteschlange bis zur Auslieferung</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Auf dieser Seite</h2><ul><li><a href="#total-en">Geben Sie diese Zahlung ein</a></li><li><a href="#mac-en">Auf dem Mac</a></li><li><a href="#windows-en">Unter Windows und Linux</a></li><li><a href="#iphone-en">Auf dem iPhone</a></li><li><a href="#methods-en">Zahlungsmethoden</a></li><li><a href="#deposit-en">Anzahlungen</a></li><li><a href="#after-en">Was sich nach dem Speichern ändert</a></li><li><a href="#change-en">Aufträge aufteilen und ändern</a></li><li><a href="#plan-en">Zahlungspläne</a></li><li><a href="#mistake-en">Wenn Sie sich vertan haben</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">In diesem Thema</h2><ul><li><a href="/de/help/job/">Einen Auftrag oder ein Angebot anlegen</a></li><li><a href="/de/help/quote/">Ein Angebot senden und bestätigen lassen</a></li><li><a href="/de/help/quote-form/">Ein Angebotsformular für Ihre Website</a></li><li><a href="/de/help/payment/" aria-current="page">Eine Zahlung oder Anzahlung erfassen</a></li><li><a href="/de/help/order-flow/">Von der Bestellung über die Warteschlange bis zur Auslieferung</a></li></ul></nav>
         <div class="hc-stuck"><h2>Kommen Sie nicht weiter?</h2><p>Fragen Sie in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> oder eröffnen Sie ein Issue auf GitHub. Nennen Sie die App und die Version, die Sie nutzen.</p></div>
       </aside>
     </div>
@@ -141,20 +144,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/de/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager, vollständig offline.</p>
+        <p data-i18n="foot.desc">Der All-in-one-Produktionsschreibtisch für 3D-Druckwerkstätten — Angebote, Warteschlange, Rechnungen und Lager. Funktioniert offline.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produkt</h2>
-          <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+          <a href="/de/features/" data-i18n="nav.features">Funktionen</a>
           <a href="/de/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/de/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/de/connectors/" data-i18n="foot.orca">OrcaSlicer-Plugin</a>
           <a href="/de/filament-inventory/" data-i18n="foot.inv">Filament-Lager</a>
           <a href="/de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
           <a href="/de/3d-print-pricing/" data-i18n="foot.price">Preise und Angebote</a>
-          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
+          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">Rechnungen und Steuern</a>
           <a href="/de/help/" data-i18n="foot.help">Hilfe-Center</a>
           <a href="/de/beta-thanks/" data-i18n="foot.thanks">Beta-Dankeschön</a>
           <a href="/de/#download" data-i18n="nav.download">Download</a>
@@ -190,7 +193,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/de.js?v=2688e1bbeb"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

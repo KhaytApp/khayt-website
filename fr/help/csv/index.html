@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="/fr/features/" class="nav-feats" data-i18n="nav.features">Fonctionnalités</a>
       <a href="/fr/#platforms" data-i18n="nav.platforms">Plateformes</a>
       <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Aide</summary><div class="nav-menu-list"><a href="/fr/help/" data-i18n="nav.center">Centre d’aide</a><a href="/fr/beta-thanks/" data-i18n="nav.thanks">Merci aux testeurs</a></div></details>
       <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Passer au thème sombre</span><span class="sr-only when-dark">Passer au thème clair</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">Vous quittez un tableur ? Enregistrez-le en fichier CSV et importez vos bobines et vos clients en une seule fois.</p>
     
-    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="when">· Mis à jour le 6 décembre 2026</span></div>
+    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="when">· Mis à jour le 25 décembre 2026</span></div>
   </div>
 </section>
 
@@ -91,8 +90,8 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#start-en">Lancez l’importation</a></li><li><a href="#spools-en">Colonnes pour les bobines</a></li><li><a href="#customers-en">Colonnes pour les clients</a></li><li><a href="#dupes-en">Les enregistrements existants ne sont jamais modifiés</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-en">Avant de commencer</h2><ul><li>Un fichier CSV enregistré en UTF-8, avec une ligne d’en-tête. Nommez les colonnes comme ci-dessous et Khayt les fait correspondre pour vous.</li><li>Des nombres écrits simplement, en chiffres occidentaux et sans séparateur de milliers : <code>1000</code>, et non <code>1,000</code>.</li></ul></div>
+        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#start-en">Lancez l’importation</a></li><li><a href="#spools-en">Colonnes pour les bobines</a></li><li><a href="#customers-en">Colonnes pour les clients</a></li><li><a href="#dupes-en">Les enregistrements existants ne sont jamais modifiés</a></li><li><a href="#export-en">Exporter les factures et les dépenses pour votre comptable</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-en">Avant de commencer</h2><ul><li>Un fichier CSV enregistré en UTF-8, avec une ligne d’en-tête. Nommez les colonnes comme ci-dessous et Khayt les fait correspondre pour vous.</li><li>Des nombres écrits simplement, en chiffres occidentaux et sans séparateur de milliers : <code>1000</code>, et non <code>1,000</code>.</li><li>Des virgules entre les colonnes et un point pour les décimales. Si votre tableur enregistre des points-virgules, choisissez la virgule comme séparateur à l’export, et écrivez <code>12.50</code>, et non <code>12,50</code>.</li></ul></div>
         <h2 id="start-en">Lancez l’importation</h2>
         <ol class="hc-steps">
           <li><span class="t">Sur le Mac</span><p>Choisissez <strong>Fichier ▸ Importer un CSV</strong>, puis bobines ou clients.</p></li>
@@ -106,10 +105,14 @@
         <h2 id="customers-en">Colonnes pour les clients</h2>
         <p>Utilisez ces noms d’en-tête : <code>nameEn</code>, <code>nameAr</code>, <code>phone</code>, <code>email</code>, <code>city</code>, <code>address</code>, <code>vatNumber</code>, <code>company</code>, <code>notes</code>. Seul <code>nameEn</code> est obligatoire.</p>
         <div class="hc-callout" role="note"><h2 id="dupes-en">Les enregistrements existants ne sont jamais modifiés</h2><p>Une ligne qui correspond à un élément déjà présent dans Khayt est ignorée, pas mise à jour. Cela vaut aussi à l’intérieur du fichier : deux lignes pour la même bobine n’en donnent qu’une, alors ajoutez les autres ensuite dans Khayt. Une bobine correspond quand son matériau, sa marque et sa couleur sont identiques ; un client correspond sur le nom anglais, le téléphone ou l’e-mail. Une ligne à laquelle il manque un champ obligatoire est écartée.</p></div>
+        <h2 id="export-en">Exporter les factures et les dépenses pour votre comptable</h2>
+        <p>Sous Windows et Linux, ouvrez <strong>Rapports</strong> et cliquez sur <strong>CSV comptable</strong> (visible dans l’expérience Professionnel). Choisissez les factures ou les dépenses, puis le format : CSV générique, QuickBooks, Xero, Zoho Books, Wafeq ou Daftra.</p>
+        <p>Sur le Mac, choisissez <strong>Livre ▸ Exporter pour le comptable</strong>, puis le format. Khayt crée deux fichiers : un pour les factures et un pour les dépenses.</p>
+        <p>Xero et Zoho Books ont besoin d’un code du compte de ventes et d’un code de taxe sur chaque facture. Pour Wafeq et Daftra, les noms des taxes doivent être écrits exactement comme ils y sont configurés.</p>
         <div class="hc-foot"><p>Une erreur ou un oubli sur cette page ? Dites-le-nous sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou sur <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/fr/help/">← Tous les sujets d’aide</a></p></div>
       </div>
       <aside class="hc-side" aria-label="À propos de cette page">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#start-en">Lancez l’importation</a></li><li><a href="#spools-en">Colonnes pour les bobines</a></li><li><a href="#customers-en">Colonnes pour les clients</a></li><li><a href="#dupes-en">Les enregistrements existants ne sont jamais modifiés</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#start-en">Lancez l’importation</a></li><li><a href="#spools-en">Colonnes pour les bobines</a></li><li><a href="#customers-en">Colonnes pour les clients</a></li><li><a href="#dupes-en">Les enregistrements existants ne sont jamais modifiés</a></li><li><a href="#export-en">Exporter les factures et les dépenses pour votre comptable</a></li></ul></nav>
         <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/spools/">Suivre les bobines de filament</a></li><li><a href="/fr/help/spoolman/">Importer vos bobines depuis Spoolman</a></li><li><a href="/fr/help/csv/" aria-current="page">Importer des bobines et des clients depuis un fichier CSV</a></li></ul></nav>
         <div class="hc-stuck"><h2>Toujours bloqué ?</h2><p>Posez la question sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, ou ouvrez un ticket sur GitHub. Indiquez l’app et la version que vous utilisez.</p></div>
       </aside>
@@ -125,20 +128,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire, entièrement hors ligne.</p>
+        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire. Fonctionne hors ligne.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produit</h2>
-          <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+          <a href="/fr/features/" data-i18n="nav.features">Fonctionnalités</a>
           <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/fr/connectors/" data-i18n="foot.orca">Plugin OrcaSlicer</a>
           <a href="/fr/filament-inventory/" data-i18n="foot.inv">Inventaire de filament</a>
           <a href="/fr/3d-print-shop-software/" data-i18n="foot.soft">Logiciel d’atelier d’impression 3D</a>
           <a href="/fr/3d-print-pricing/" data-i18n="foot.price">Prix et devis</a>
-          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures avec TVA</a>
+          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures et taxes</a>
           <a href="/fr/help/" data-i18n="foot.help">Centre d’aide</a>
           <a href="/fr/beta-thanks/" data-i18n="foot.thanks">Merci aux testeurs</a>
           <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
@@ -174,7 +177,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/fr.js?v=01e30bff7c"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

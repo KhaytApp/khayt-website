@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="/fr/features/" class="nav-feats" data-i18n="nav.features">Fonctionnalités</a>
       <a href="/fr/#platforms" data-i18n="nav.platforms">Plateformes</a>
       <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Aide</summary><div class="nav-menu-list"><a href="/fr/help/" data-i18n="nav.center">Centre d’aide</a><a href="/fr/beta-thanks/" data-i18n="nav.thanks">Merci aux testeurs</a></div></details>
       <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Passer au thème sombre</span><span class="sr-only when-dark">Passer au thème clair</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">Publiez une commande et votre client obtient une page qui la suit : son étape, la facture, un bouton de paiement et les messages échangés avec vous. Elle se met à jour d’elle-même à mesure que la commande avance.</p>
     
-    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="when">· Mis à jour le 24 décembre 2026</span></div>
+    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="when">· Mis à jour le 28 décembre 2026</span></div>
   </div>
 </section>
 
@@ -91,7 +90,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#two-en">Deux liens différents</a></li><li><a href="#sees-en">Ce que voit le client</a></li><li><a href="#portal-en">Le portail client</a></li><li><a href="#changes-en">Quand la commande avance</a></li><li><a href="#unpublish-en">Retirer un lien</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#two-en">Deux liens différents</a></li><li><a href="#sees-en">Ce que voit le client</a></li><li><a href="#portal-en">Le portail client</a></li><li><a href="#changes-en">Quand la commande avance</a></li><li><a href="#campaigns-en">Envoyer une campagne à vos clients</a></li><li><a href="#unpublish-en">Retirer un lien</a></li><li><a href="#pages-en">Voir toutes les pages en ligne</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">Avant de commencer</h2><ul><li>L’atelier connecté à Khayt Cloud : voir <a href="/fr/help/sync/">Synchroniser entre ordinateurs</a>.</li><li>Les liens clients sont gratuits pendant la bêta. Ensuite, la formule gratuite en comprend un essai de 30 jours, et les formules payantes les incluent sans limite de durée : voir <a href="/fr/cloud/">Tarifs</a>.</li></ul></div>
         <h2 id="mac-en">Sur le Mac</h2>
         <ol class="hc-steps">
@@ -105,19 +104,27 @@
         </ol>
         <div class="hc-callout" role="note"><h2 id="two-en">Deux liens différents</h2><p>« Copier le lien de suivi » donne un lien vers votre propre ordinateur, qui ne fonctionne que sur votre Wi-Fi. Le lien Khayt Cloud ci-dessus fonctionne partout. Envoyez aux clients celui de Khayt Cloud.</p></div>
         <h2 id="sees-en">Ce que voit le client</h2>
-        <ul class="hc-list"><li>Le nom de votre atelier, la référence de la commande, son étape sur une frise, et la date d’échéance.</li><li>La facture ou le devis en PDF, le montant et le solde dû, et un bouton pour payer via votre propre page de paiement.</li><li>L’expédition avec le numéro de suivi, ou vos informations de retrait si vous les avez renseignées.</li><li>Jusqu’à six photos de la commande, ajoutées depuis l’app iPhone, et un fil de messages avec vous.</li><li>Pour un devis, des boutons pour l’approuver ou le refuser.</li></ul>
+        <ul class="hc-list"><li>Le nom de votre atelier, la référence de la commande, son étape sur une frise, et la date d’échéance.</li><li>La facture ou le devis en PDF, le montant et le solde dû, et un bouton pour payer via votre propre page de paiement.</li><li>L’expédition avec le numéro de suivi, ou vos informations de retrait si vous les avez renseignées.</li><li>Jusqu’à six photos de la commande, ajoutées depuis l’app iPhone, et un fil de messages avec vous.</li><li>Pour un devis, des boutons pour l’approuver, le refuser ou demander une modification.</li></ul>
         <p>La page est en anglais ou en arabe, selon le navigateur du client. Les noms d’étapes de Khayt suivent la langue de la page. Un nom d’étape que vous avez écrit vous-même apparaît tel que vous l’avez écrit.</p>
         <h2 id="portal-en">Le portail client</h2>
         <p>Les clients peuvent aussi se connecter sur <strong>cloud.khaytapp.com/portal</strong> avec leur adresse e-mail et un code à usage unique, pour voir toutes les commandes qu’un atelier Khayt a partagées avec eux, recommander, noter l’atelier et envoyer des messages. Ils n’ont pas besoin de se connecter simplement pour ouvrir un lien que vous avez envoyé.</p>
         <h2 id="changes-en">Quand la commande avance</h2>
         <p>Khayt met la page à jour de lui-même quand l’étape de la commande change. Si une mise à jour ne peut pas être envoyée, Khayt réessaie de lui-même. Le Mac vous indique aussi que la page affiche encore l’ancienne étape.</p>
+        <h2 id="campaigns-en">Envoyer une campagne à vos clients</h2>
+        <p>Sous Windows et Linux, dans l’onglet <strong>Clients</strong>, ouvrez <strong>Plus d’actions</strong> et choisissez <strong>Campagne</strong> (visible dans l’expérience Professionnel). Elle part par e-mail, SMS ou WhatsApp, selon ce que vous avez configuré dans Réglages. Choisissez les destinataires par étiquette, total dépensé, jours sans commande ou niveau de fidélité.</p>
+        <p>Si votre atelier envoie par WhatsApp Business, la campagne est un modèle approuvé par Meta. Elle ne va qu’aux clients marqués <strong>A accepté de recevoir des offres sur WhatsApp</strong>.</p>
+        <p>Sur le Mac, choisissez <strong>Livre ▸ Campagne marketing</strong>. L’entrée est visible dans l’expérience Professionnel, une fois <strong>Assistant d’atelier</strong> activé dans Réglages.</p>
+        <p>Les clients marqués <strong>Exclure des campagnes marketing</strong> sont toujours ignorés, et Khayt demande confirmation avant l’envoi.</p>
         <h2 id="unpublish-en">Retirer un lien</h2>
         <p>Utilisez <strong>Dépublier</strong> : sur le Mac dans la section lien client de la tâche, sous Windows et Linux dans la fenêtre du lien. Le lien cesse de fonctionner jusqu’à ce que vous publiiez à nouveau la commande. Ce que Khayt Cloud conserve pour une commande publiée, et ce que la dépublication supprime, est expliqué dans la <a href="/fr/privacy/#khayt-cloud-en">politique de confidentialité</a>.</p>
+        <h2 id="pages-en">Voir toutes les pages en ligne</h2>
+        <p>Le propriétaire de l’atelier se connecte sur <a href="https://cloud.khaytapp.com/fr/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/fr/account</bdi></a> et ouvre <strong>Pages clients</strong>. Toutes les pages de commandes et de devis de votre atelier qui sont en ligne y figurent, avec le numéro, le montant et, s’il y en a un, l’e-mail du client. Cherchez par numéro, e-mail ou montant, ouvrez une page ou appuyez sur <strong>Retirer</strong>.</p>
+        <p>N’y retirez une page que si sa commande a été supprimée. Si la commande existe encore, la page revient à sa prochaine modification : utilisez plutôt <strong>Dépublier</strong> dans l’app Khayt. La réponse, le paiement et les messages du client disparaissent avec la page : notez-les d’abord si vous en avez besoin. Une succursale a son propre compte.</p>
         <div class="hc-foot"><p>Une erreur ou un oubli sur cette page ? Dites-le-nous sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou sur <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/fr/help/">← Tous les sujets d’aide</a></p></div>
       </div>
       <aside class="hc-side" aria-label="À propos de cette page">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#two-en">Deux liens différents</a></li><li><a href="#sees-en">Ce que voit le client</a></li><li><a href="#portal-en">Le portail client</a></li><li><a href="#changes-en">Quand la commande avance</a></li><li><a href="#unpublish-en">Retirer un lien</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/sync/">Synchroniser entre ordinateurs</a></li><li><a href="/fr/help/team/">Comptes d’équipe</a></li><li><a href="/fr/help/tracking/" aria-current="page">Liens de suivi de commande pour les clients</a></li><li><a href="/fr/help/vault/">Khayt Vault : conserver et partager vos modèles</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#mac-en">Sur le Mac</a></li><li><a href="#windows-en">Sous Windows et Linux</a></li><li><a href="#two-en">Deux liens différents</a></li><li><a href="#sees-en">Ce que voit le client</a></li><li><a href="#portal-en">Le portail client</a></li><li><a href="#changes-en">Quand la commande avance</a></li><li><a href="#campaigns-en">Envoyer une campagne à vos clients</a></li><li><a href="#unpublish-en">Retirer un lien</a></li><li><a href="#pages-en">Voir toutes les pages en ligne</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/sync/">Synchroniser entre ordinateurs</a></li><li><a href="/fr/help/lost-sync-keys/">Phrase secrète de synchronisation et clé de récupération perdues</a></li><li><a href="/fr/help/team/">Comptes d’équipe</a></li><li><a href="/fr/help/tracking/" aria-current="page">Liens de suivi de commande pour les clients</a></li><li><a href="/fr/help/vault/">Khayt Vault : conserver et partager vos modèles</a></li></ul></nav>
         <div class="hc-stuck"><h2>Toujours bloqué ?</h2><p>Posez la question sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, ou ouvrez un ticket sur GitHub. Indiquez l’app et la version que vous utilisez.</p></div>
       </aside>
     </div>
@@ -132,20 +139,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire, entièrement hors ligne.</p>
+        <p data-i18n="foot.desc">Le bureau de production tout-en-un des ateliers d’impression 3D — devis, file, facturation et inventaire. Fonctionne hors ligne.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produit</h2>
-          <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+          <a href="/fr/features/" data-i18n="nav.features">Fonctionnalités</a>
           <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/fr/connectors/" data-i18n="foot.orca">Plugin OrcaSlicer</a>
           <a href="/fr/filament-inventory/" data-i18n="foot.inv">Inventaire de filament</a>
           <a href="/fr/3d-print-shop-software/" data-i18n="foot.soft">Logiciel d’atelier d’impression 3D</a>
           <a href="/fr/3d-print-pricing/" data-i18n="foot.price">Prix et devis</a>
-          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures avec TVA</a>
+          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures et taxes</a>
           <a href="/fr/help/" data-i18n="foot.help">Centre d’aide</a>
           <a href="/fr/beta-thanks/" data-i18n="foot.thanks">Merci aux testeurs</a>
           <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
@@ -181,7 +188,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/fr.js?v=01e30bff7c"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

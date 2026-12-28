@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Vergi faturası ve QR kodu — Khayt</title>
-<meta name="description" content="Khayt bir işin faturasını ne zaman numaralandırır, Mac, Windows ve Linux’ta nasıl yazdırılır, kaydedilir veya gönderilir ve QR kodu neler içerir.">
-<meta property="og:title" content="Vergi faturası ve QR kodu — Khayt">
-<meta property="og:description" content="Khayt bir işin faturasını ne zaman numaralandırır, Mac, Windows ve Linux’ta nasıl yazdırılır, kaydedilir veya gönderilir ve QR kodu neler içerir.">
+<title>Fatura: yazdırma, kaydetme veya gönderme — Khayt</title>
+<meta name="description" content="Khayt bir işin faturasını ne zaman numaralandırır, Mac, Windows ve Linux’ta nasıl yazdırılır, kaydedilir veya gönderilir ve hangi dilde çıkar.">
+<meta property="og:title" content="Fatura: yazdırma, kaydetme veya gönderme — Khayt">
+<meta property="og:description" content="Khayt bir işin faturasını ne zaman numaralandırır, Mac, Windows ve Linux’ta nasıl yazdırılır, kaydedilir veya gönderilir ve hangi dilde çıkar.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/tr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/tr/#features" data-i18n="nav.features">Özellikler</a>
+      <a href="/tr/features/" class="nav-feats" data-i18n="nav.features">Özellikler</a>
       <a href="/tr/#platforms" data-i18n="nav.platforms">Platformlar</a>
       <a href="/tr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Yardım</summary><div class="nav-menu-list"><a href="/tr/help/" data-i18n="nav.center">Yardım merkezi</a><a href="/tr/beta-thanks/" data-i18n="nav.thanks">Beta teşekkürü</a></div></details>
       <a href="/tr/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/tr/#download" data-i18n="nav.download">İndir</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Koyu temaya geç</span><span class="sr-only when-dark">Açık temaya geç</span></button>
@@ -79,11 +78,11 @@
   <div class="wrap">
     <p class="hc-crumb"><a href="/tr/help/">Yardım merkezi</a><span class="sep" aria-hidden="true">›</span>Faturalar ve KDV</p>
     
-    <h1>Vergi faturası ve QR kodu</h1>
+    <h1>Fatura: yazdırma, kaydetme veya gönderme</h1>
     
     <p class="lede">Fatura oluşturmak için ayrı bir adım yoktur: her işin bir faturası vardır. Suudi vergi faturaları açıkken bu, Arapça ve İngilizce, QR kodlu basitleştirilmiş bir vergi faturasıdır.</p>
     
-    <div class="hc-applies"><span class="k">Geçerli olduğu platformlar</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows ve Linux</span></span><span class="when">· Güncellendi: 24 Aralık 2026</span></div>
+    <div class="hc-applies"><span class="k">Geçerli olduğu platformlar</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows ve Linux</span></span><span class="when">· Güncellendi: 26 Aralık 2026</span></div>
   </div>
 </section>
 
@@ -91,22 +90,22 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Bu sayfada</summary><ul><li><a href="#before-en">Başlamadan önce</a></li><li><a href="#number-en">Bir iş fatura numarasını ne zaman alır</a></li><li><a href="#mac-en">Yazdırın, kaydedin veya gönderin</a></li><li><a href="#qr-en">QR kodu</a></li><li><a href="#noqr-en">Kırmızı kutulu bir faturada QR kodu yoktur</a></li><li><a href="#language-en">Faturanın dili</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-en">Başlamadan önce</h2><ul><li>KDV ve Suudi vergi faturalarının açık olması, işletme adınızın ve KDV numaranızın doldurulmuş olması: bkz. <a href="/tr/help/vat/">KDV’yi açın</a>.</li></ul></div>
+        <details class="hc-toc-m"><summary>Bu sayfada</summary><ul><li><a href="#before-en">Başlamadan önce</a></li><li><a href="#number-en">Bir iş fatura numarasını ne zaman alır</a></li><li><a href="#mac-en">Yazdırın, kaydedin veya gönderin</a></li><li><a href="#qr-en">Suudi Arabistan’da: QR kodu</a></li><li><a href="#noqr-en">Kırmızı kutulu bir faturada QR kodu yoktur</a></li><li><a href="#language-en">Faturanın dili</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-en">Başlamadan önce</h2><ul><li>İşletme adınızın doldurulmuş olması.</li><li>Vergi uyguluyorsanız: KDV’nin açık ve KDV numaranızın doldurulmuş olması, bkz. <a href="/tr/help/vat/">KDV’yi açın</a>. Suudi Arabistan’da kayıtlı bir atölyede Suudi vergi faturalarını da açın.</li></ul></div>
         <h2 id="number-en">Bir iş fatura numarasını ne zaman alır</h2>
         <p>Bir iş, fatura numarasını oluşturulduğunda alır. Bir teklif ise onaylandığında alır. Eşleşmiş bir iPhone’da oluşturulan iş, numarasını telefonun eşleştiği bilgisayara ulaşınca alır ve o zamana kadar faturalanamaz. Ödemenin bununla bir ilgisi yoktur. Numaralar <code>INV-2026-0001</code> gibi görünür ve her ocak ayında yeniden 1’den başlar.</p>
         <h2 id="mac-en">Yazdırın, kaydedin veya gönderin</h2>
         <ul class="hc-list"><li><strong>Mac:</strong> işe sağ tıklayıp <strong>Fatura</strong>’yı ya da <strong>İş ▸ Fatura</strong>’yı (⌥⌘P) seçin. Fatura sayfasında <strong>Paylaş…</strong>, <strong>PDF Kaydet</strong> ve Ödeme bağlantısıyla gönder bulunur. İş sayfasında aynı fatura <strong>Yazdır</strong>, <strong>PDF Kaydet</strong> ve <strong>E-posta</strong> ile yer alır.</li><li><strong>Windows ve Linux:</strong> <strong>İşler</strong>’de <strong>Tablo</strong>’yu seçin, sonra işin satırındaki <strong>Yazdır</strong> veya <strong>PDF</strong>’yi kullanın. ⋯ <strong>Daha fazla</strong> ▸ <strong>Belgeler</strong> altında <strong>WhatsApp’ta paylaş</strong>’ı ya da müşterinin bir e-posta adresi varsa <strong>Faturayı e-postala</strong>’yı kullanabilirsiniz.</li></ul>
-        <h2 id="qr-en">QR kodu</h2>
-        <p>Suudi vergi faturaları açıkken faturanın başlığı <strong>Simplified tax invoice</strong> (basitleştirilmiş vergi faturası) olur ve toplamların yanına, doğrulamak için taranmasını belirten etiketli bir QR kodu basılır. Kod beş bilgi içerir: satıcının adı, KDV numarası, tarih ve saat, KDV dahil toplam ve KDV. Tutarlar riyal cinsindendir.</p>
+        <h2 id="qr-en">Suudi Arabistan’da: QR kodu</h2>
+        <p>Suudi vergi faturaları açıkken faturanın başlığı <strong>Simplified tax invoice</strong> (basitleştirilmiş vergi faturası) olur ve toplamların yanına, doğrulamak için taranmasını belirten etiketli bir QR kodu basılır. Kod beş bilgi içerir: satıcının adı, KDV numarası, tarih ve saat, KDV dahil toplam ve KDV. Tutarlar Suudi riyali cinsindendir.</p>
         <div class="hc-callout" role="note"><h2 id="noqr-en">Kırmızı kutulu bir faturada QR kodu yoktur</h2><p>İşletme adınız veya KDV numaranız eksikse Khayt, faturada QR kodu olmadığını söyleyen ve neyin doldurulması gerektiğini belirten kırmızı bir kutu basar. Döviz kuru kaydedilmemiş, başka bir para biriminde fiyatlanmış bir iş de QR kodu almaz.</p></div>
         <h2 id="language-en">Faturanın dili</h2>
         <p>Ayarlar ▸ Faturalar ve ödemeler ▸ <strong>Belge dili</strong>: Otomatik, Yalnızca kendi dilim veya İki dilli. Suudi vergi faturaları açıkken fatura her zaman Arapça ve İngilizcedir.</p>
         <div class="hc-foot"><p>Bu sayfada yanlış veya eksik bir şey mi var? <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>’ta ya da <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>’da bize bildirin.</p><p><a href="/tr/help/">← Tüm yardım konuları</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Bu sayfa hakkında">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Bu sayfada</h2><ul><li><a href="#before-en">Başlamadan önce</a></li><li><a href="#number-en">Bir iş fatura numarasını ne zaman alır</a></li><li><a href="#mac-en">Yazdırın, kaydedin veya gönderin</a></li><li><a href="#qr-en">QR kodu</a></li><li><a href="#noqr-en">Kırmızı kutulu bir faturada QR kodu yoktur</a></li><li><a href="#language-en">Faturanın dili</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">Bu konuda</h2><ul><li><a href="/tr/help/vat/">KDV’yi açın</a></li><li><a href="/tr/help/invoice/" aria-current="page">Vergi faturası ve QR kodu</a></li><li><a href="/tr/help/credit-note/">Alacak dekontu düzenleyin</a></li><li><a href="/tr/help/vat-return/">KDV beyannameniz için rakamlar</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Bu sayfada</h2><ul><li><a href="#before-en">Başlamadan önce</a></li><li><a href="#number-en">Bir iş fatura numarasını ne zaman alır</a></li><li><a href="#mac-en">Yazdırın, kaydedin veya gönderin</a></li><li><a href="#qr-en">Suudi Arabistan’da: QR kodu</a></li><li><a href="#noqr-en">Kırmızı kutulu bir faturada QR kodu yoktur</a></li><li><a href="#language-en">Faturanın dili</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">Bu konuda</h2><ul><li><a href="/tr/help/vat/">KDV’yi açın</a></li><li><a href="/tr/help/invoice/" aria-current="page">Fatura: yazdırma, kaydetme veya gönderme</a></li><li><a href="/tr/help/credit-note/">Alacak dekontu düzenleyin</a></li><li><a href="/tr/help/vat-return/">KDV beyannameniz için rakamlar</a></li></ul></nav>
         <div class="hc-stuck"><h2>Hâlâ takıldınız mı?</h2><p><a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>’ta soru sorun ya da GitHub’da bir konu (issue) açın. Hangi uygulamayı ve sürümünü kullandığınızı belirtin.</p></div>
       </aside>
     </div>
@@ -121,20 +120,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/tr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">3D baskı atölyeleri için hepsi bir arada üretim masası — teklif, kuyruk, faturalama ve envanter, tamamen çevrimdışı.</p>
+        <p data-i18n="foot.desc">3D baskı atölyeleri için hepsi bir arada üretim masası — teklif, kuyruk, faturalama ve envanter. Çevrimdışı çalışır.</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Ürün</h2>
-          <a href="/tr/#features" data-i18n="nav.features">Özellikler</a>
+          <a href="/tr/features/" data-i18n="nav.features">Özellikler</a>
           <a href="/tr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/tr/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/tr/connectors/" data-i18n="foot.orca">OrcaSlicer eklentisi</a>
           <a href="/tr/filament-inventory/" data-i18n="foot.inv">Filament envanteri</a>
           <a href="/tr/3d-print-shop-software/" data-i18n="foot.soft">3D baskı atölyesi yazılımı</a>
           <a href="/tr/3d-print-pricing/" data-i18n="foot.price">Fiyatlandırma ve teklifler</a>
-          <a href="/tr/3d-print-vat-invoices/" data-i18n="foot.vat">KDV’li faturalar</a>
+          <a href="/tr/3d-print-vat-invoices/" data-i18n="foot.vat">Faturalar ve vergi</a>
           <a href="/tr/help/" data-i18n="foot.help">Yardım merkezi</a>
           <a href="/tr/beta-thanks/" data-i18n="foot.thanks">Beta teşekkürü</a>
           <a href="/tr/#download" data-i18n="nav.download">İndir</a>
@@ -170,7 +169,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/tr.js?v=acee7cba28"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

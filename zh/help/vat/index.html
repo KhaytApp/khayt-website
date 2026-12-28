@@ -7,14 +7,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>为你的打印工作室发票开启增值税 — Khayt</title>
-<meta name="description" content="在 Mac、Windows 或 Linux 上的 Khayt 中开启增值税：税率、含税或不含税的价格、你的增值税号，以及沙特阿拉伯的税务发票。">
-<meta property="og:title" content="为你的打印工作室发票开启增值税 — Khayt">
-<meta property="og:description" content="在 Mac、Windows 或 Linux 上的 Khayt 中开启增值税：税率、含税或不含税的价格、你的增值税号，以及沙特阿拉伯的税务发票。">
+<title>为你的打印店铺发票开启增值税 — Khayt</title>
+<meta name="description" content="在 Mac、Windows 或 Linux 上的 Khayt 中开启增值税：你所在国家的规则、税率、含税或不含税的价格，以及你的增值税号。">
+<meta property="og:title" content="为你的打印店铺发票开启增值税 — Khayt">
+<meta property="og:description" content="在 Mac、Windows 或 Linux 上的 Khayt 中开启增值税：你所在国家的规则、税率、含税或不含税的价格，以及你的增值税号。">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个工作室”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
+<meta property="og:image:alt" content="Khayt，“一张办公桌运营整个店铺”：订单窗口与标语并列 —— 免费、源代码公开，适用于 macOS、iPhone、Windows 和 Linux。">
 <meta property="og:url" content="https://khaytapp.com/zh/help/vat/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=803615f7bb">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/zh/#features" data-i18n="nav.features">功能</a>
+      <a href="/zh/features/" class="nav-feats" data-i18n="nav.features">功能</a>
       <a href="/zh/#platforms" data-i18n="nav.platforms">平台</a>
       <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">帮助</summary><div class="nav-menu-list"><a href="/zh/help/" data-i18n="nav.center">帮助中心</a><a href="/zh/beta-thanks/" data-i18n="nav.thanks">测试版致谢</a></div></details>
       <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
-      <a href="/zh/#download" data-i18n="nav.download">下载</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">切换到深色主题</span><span class="sr-only when-dark">切换到浅色主题</span></button>
@@ -81,9 +80,9 @@
     
     <h1>开启增值税</h1>
     
-    <p class="lede">设置一次增值税，之后每份报价和发票都会带上它。对于在沙特阿拉伯登记的工作室，Khayt 还会打印带 QR 码的简化税务发票。</p>
+    <p class="lede">设置一次增值税，之后每份报价和发票都会带上它。对于在沙特阿拉伯登记的店铺，Khayt 还会打印带 QR 码的简化税务发票。</p>
     
-    <div class="hc-applies"><span class="k">适用于</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows 和 Linux</span></span><span class="when">· 更新于 2026 年 12 月 25 日</span></div>
+    <div class="hc-applies"><span class="k">适用于</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows 和 Linux</span></span><span class="when">· 更新于 2026 年 12 月 26 日</span></div>
   </div>
 </section>
 
@@ -91,33 +90,33 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#known-en">已知问题：发票上的增值税为 0</a></li><li><a href="#before-en">开始之前</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#prices-en">价格含税还是不含税</a></li><li><a href="#setup-en">设置新工作室时</a></li><li><a href="#phase2-en">这不包括把发票发送给税务机关</a></li></ul></details>
-        <div class="hc-callout" role="note"><h2 id="known-en">已知问题：发票上的增值税为 0</h2><p>Windows 和 Linux，Khayt 4.14.0 至 4.17.2：如果你在设置中把货币改为 SAR，并回答已进行增值税登记，新发票上的增值税可能显示为 0。请打开设置，确认增值税已开启且税率正确，然后保存一次。之后检查更改以来开具的发票。这个问题将在下一个版本中修复。在首次设置时回答该问题的新工作室不受影响。</p><p>如果你在 Mac 上使用这样的工作室账本：在设置中关闭增值税并保存，然后按你的税率重新开启并保存。</p></div>
+        <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#known-en">已知问题：发票上的增值税为 0</a></li><li><a href="#before-en">开始之前</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#prices-en">价格含税还是不含税</a></li><li><a href="#setup-en">设置新店铺时</a></li><li><a href="#phase2-en">这不包括把发票发送给税务机关</a></li></ul></details>
+        <div class="hc-callout" role="note"><h2 id="known-en">已知问题：发票上的增值税为 0</h2><p>Windows 和 Linux，Khayt 4.14.0 至 4.17.2：如果你在设置中把货币改为 SAR，并回答已进行增值税登记，新发票上的增值税可能显示为 0。请打开设置，确认增值税已开启且税率正确，然后保存一次。之后检查更改以来开具的发票。这个问题将在下一个版本中修复。在首次设置时回答该问题的新店铺不受影响。</p><p>如果你在 Mac 上使用这样的店铺账本：在设置中关闭增值税并保存，然后按你的税率重新开启并保存。</p></div>
         <div class="hc-before"><h2 id="before-en">开始之前</h2><ul><li>你的增值税登记号码（沙特阿拉伯为 15 位数字）。</li><li>需要专业版体验。在简易版中，Windows 和 Linux 会隐藏增值税号，Mac 会隐藏沙特税务发票设置。</li></ul></div>
         <h2 id="mac-en">在 Mac 上</h2>
         <ol class="hc-steps">
           <li><span class="t">打开定价与税务</span><p>打开设置 ▸ <strong>定价与税务</strong>。</p></li>
-          <li><span class="t">选择你的国家并开启增值税</span><p>在<strong>税务规则适用于</strong>中选择你的国家：它会设定税种名称、税率以及价格是否含税。开启<strong>在发票上启用 VAT</strong>，并检查 <strong>VAT 税率（%）</strong>和<strong>您的价格</strong>。</p></li>
+          <li><span class="t">选择你的国家并开启增值税</span><p>在<strong>税务规则适用于</strong>中选择你的国家：它会设定税种名称、税率以及价格是否含税。开启<strong>在发票上启用 VAT</strong>，并检查 <strong>VAT 税率（%）</strong>和<strong>您的价格</strong>。选择税率已知的国家/地区会自动开启它：如果你不收税，请在保存前关闭。</p></li>
           <li><span class="t">对于沙特阿拉伯，开启沙特税务发票</span><p>开启适用于<strong>沙特阿拉伯</strong>的发票设置（位于同一部分）。</p></li>
           <li><span class="t">添加你的增值税号</span><p>在设置 ▸ <strong>店铺</strong>中的<strong>税务与注册</strong>中，输入你的增值税号。</p></li>
         </ol>
-        <figure class="cx-shot hc-shot hc-shot-phone"><img src="/screenshots/help/mac-vat-mac.webp" alt="设置 ▸ 定价与税务 ▸ 地区与货币" width="640" height="700" loading="lazy" decoding="async"><figcaption>增值税在“定价与税务”中开启。</figcaption></figure>
+        <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-vat-mac-top.webp" alt="设置 ▸ 定价与税务 ▸ 地区与货币" width="640" height="292" loading="lazy" decoding="async"><figcaption>增值税在“定价与税务”中开启。</figcaption></figure>
         <h2 id="windows-en">在 Windows 和 Linux 上</h2>
         <ol class="hc-steps">
           <li><span class="t">添加你的增值税号</span><p>在设置 ▸ <strong>定价与税务</strong> ▸ <strong>税务与注册</strong>中，输入你的<strong>税号</strong>。</p></li>
-          <li><span class="t">开启增值税</span><p>在设置 ▸ <strong>发票与付款</strong> ▸ <strong>发票设置</strong>，选择<strong>税务规则适用于</strong>，开启<strong>在发票上启用 VAT</strong>，并检查税率和<strong>您的价格</strong>。</p></li>
+          <li><span class="t">开启增值税</span><p>在设置 ▸ <strong>发票与付款</strong> ▸ <strong>发票设置</strong>，选择<strong>税务规则适用于</strong>，开启<strong>在发票上启用 VAT</strong>，并检查税率和<strong>您的价格</strong>。选择税率已知的国家/地区会自动开启它：如果你不收税，请在保存前关闭。</p></li>
           <li><span class="t">对于沙特阿拉伯，开启沙特税务发票</span><p>开启适用于<strong>沙特阿拉伯</strong>的发票设置（位于同一位置）。</p></li>
         </ol>
         <h2 id="prices-en">价格含税还是不含税</h2>
-        <p><strong>您的价格</strong>决定 Khayt 如何理解你输入的价格。<strong>含税</strong>：增值税从价格中扣出，所以 115 会开票为 100 加 15 税额。<strong>不含税</strong>：增值税加在价格之上，所以 100 会开票为 115。数字总是精确相加。沙特预设为 15%，价格含税。</p>
-        <h2 id="setup-en">设置新工作室时</h2>
-        <p>使用里亚尔的工作室会在设置时被问到是否已在沙特阿拉伯进行增值税登记。勾选后会开启沙特税务发票和 15% 的增值税；你仍需添加增值税号。</p>
+        <p><strong>您的价格</strong>决定 Khayt 如何理解你输入的价格。<strong>含税</strong>：增值税从价格中扣出，所以 120 会开票为 100 加 20 税额。<strong>不含税</strong>：增值税加在价格之上，所以 100 会开票为 120。数字总是精确相加。选择你的国家后会自动设置，你也可以更改。</p>
+        <h2 id="setup-en">设置新店铺时</h2>
+        <p>使用沙特里亚尔的店铺会在设置时被问到是否已在沙特阿拉伯进行增值税登记。勾选后会开启沙特税务发票和 15% 的增值税；你仍需添加增值税号。</p>
         <div class="hc-callout" role="note"><h2 id="phase2-en">这不包括把发票发送给税务机关</h2><p>Khayt 打印带 QR 码的简化税务发票。它不符合税务机关第二阶段的规定，因此请不要依赖 Khayt 向税务机关上报发票。</p></div>
         <div class="hc-foot"><p>这个页面有错误或遗漏吗？欢迎反馈至 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 或 <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>。</p><p><a href="/zh/help/">← 所有帮助主题</a></p></div>
       </div>
       <aside class="hc-side" aria-label="关于本页">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">本页内容</h2><ul><li><a href="#known-en">已知问题：发票上的增值税为 0</a></li><li><a href="#before-en">开始之前</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#prices-en">价格含税还是不含税</a></li><li><a href="#setup-en">设置新工作室时</a></li><li><a href="#phase2-en">这不包括把发票发送给税务机关</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">本主题内容</h2><ul><li><a href="/zh/help/vat/" aria-current="page">开启增值税</a></li><li><a href="/zh/help/invoice/">税务发票及其 QR 码</a></li><li><a href="/zh/help/credit-note/">开具贷项通知单</a></li><li><a href="/zh/help/vat-return/">增值税申报所需的数字</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">本页内容</h2><ul><li><a href="#known-en">已知问题：发票上的增值税为 0</a></li><li><a href="#before-en">开始之前</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#prices-en">价格含税还是不含税</a></li><li><a href="#setup-en">设置新店铺时</a></li><li><a href="#phase2-en">这不包括把发票发送给税务机关</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">本主题内容</h2><ul><li><a href="/zh/help/vat/" aria-current="page">开启增值税</a></li><li><a href="/zh/help/invoice/">发票：打印、保存或发送</a></li><li><a href="/zh/help/credit-note/">开具贷项通知单</a></li><li><a href="/zh/help/vat-return/">增值税申报所需的数字</a></li></ul></nav>
         <div class="hc-stuck"><h2>仍然没有解决？</h2><p>可在 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 提问，或在 GitHub 上提交 issue。请说明你使用的应用和版本。</p></div>
       </aside>
     </div>
@@ -132,20 +131,20 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
-        <p data-i18n="foot.desc">面向 3D 打印工作室的一体化生产工作台 —— 报价、队列、开票和库存，完全离线。</p>
+        <p data-i18n="foot.desc">面向 3D 打印店铺的一体化生产工作台 —— 报价、队列、开票和库存。可离线使用。</p>
         <p class="ar-sub" lang="ar">خيط — مدير إنتاج الطباعة ثلاثية الأبعاد</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">产品</h2>
-          <a href="/zh/#features" data-i18n="nav.features">功能</a>
+          <a href="/zh/features/" data-i18n="nav.features">功能</a>
           <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
-          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印工作室软件</a>
+          <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
-          <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
+          <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">发票与税</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
           <a href="/zh/beta-thanks/" data-i18n="foot.thanks">测试版致谢</a>
           <a href="/zh/#download" data-i18n="nav.download">下载</a>
@@ -181,7 +180,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=df29845db5"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/zh.js?v=dfccf6e185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

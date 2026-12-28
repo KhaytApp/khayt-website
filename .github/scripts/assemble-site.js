@@ -72,6 +72,8 @@ const DIRS = [
   { dir: '3d-print-shop-software/', ext: ['.html'] },
   { dir: '3d-print-pricing/', ext: ['.html'] },
   { dir: '3d-print-vat-invoices/', ext: ['.html'] },
+  { dir: 'features/', ext: ['.html'] },
+  { dir: 'menu/', ext: ['.js'] },   // the Features menu, one file per language (scripts/make-features.js)
   { dir: 'de/', ext: ['.html', '.js'] },
   { dir: 'es/', ext: ['.html', '.js'] },
   { dir: 'fr/', ext: ['.html', '.js'] },

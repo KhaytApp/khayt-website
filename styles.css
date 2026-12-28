@@ -25,13 +25,13 @@
    500 is matched to Arial Regular), and the webfont's font box divided by
    that size-adjust. Where Arial is not installed (Android) local() finds
    nothing and the stack goes on to system-ui, as before. */
-@font-face { font-family: "Archivo Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 101.49%; ascent-override: 86.51%; descent-override: 20.69%; line-gap-override: 0%; }
-@font-face { font-family: "Archivo Fallback"; font-weight: 800; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 105.4%; ascent-override: 83.3%; descent-override: 19.92%; line-gap-override: 0%; }
-@font-face { font-family: "Archivo Fallback"; font-weight: 900; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 110.87%; ascent-override: 79.19%; descent-override: 18.94%; line-gap-override: 0%; }
-@font-face { font-family: "Hanken Fallback"; font-weight: 400; src: local("Arial"), local("ArialMT"); size-adjust: 100.95%; ascent-override: 99.06%; descent-override: 30.02%; line-gap-override: 0%; }
-@font-face { font-family: "Hanken Fallback"; font-weight: 500; src: local("Arial"), local("ArialMT"); size-adjust: 102.92%; ascent-override: 97.16%; descent-override: 29.44%; line-gap-override: 0%; }
-@font-face { font-family: "Hanken Fallback"; font-weight: 600; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 96.49%; ascent-override: 103.64%; descent-override: 31.4%; line-gap-override: 0%; }
-@font-face { font-family: "Hanken Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 96.93%; ascent-override: 103.17%; descent-override: 31.26%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 101.49%; ascent-override: 86.51%; descent-override: 20.69%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Fallback"; font-weight: 800; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 105.4%; ascent-override: 83.3%; descent-override: 19.92%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Fallback"; font-weight: 900; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 110.87%; ascent-override: 79.19%; descent-override: 18.94%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 400; src: local("Arial"), local("ArialMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 100.95%; ascent-override: 99.06%; descent-override: 30.02%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 500; src: local("Arial"), local("ArialMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 102.92%; ascent-override: 97.16%; descent-override: 29.44%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 600; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 96.49%; ascent-override: 103.64%; descent-override: 31.4%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-058F, U+1E00-2BFF; size-adjust: 96.93%; ascent-override: 103.17%; descent-override: 31.26%; line-gap-override: 0%; }
 
 /* The same for the Arabic face, from Tahoma, which carries Arabic on both
    macOS and Windows. Only the Arabic ranges: Latin in an Arabic page goes on
@@ -62,6 +62,20 @@
 @font-face { font-family: "Plex Latin Fallback"; font-weight: 500; src: local("Arial"), local("ArialMT"); unicode-range: U+0021-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2027, U+2030-205E, U+20AC, U+2122, U+2212; size-adjust: 101.73%; ascent-override: 106.64%; descent-override: 40.78%; line-gap-override: 0%; }
 @font-face { font-family: "Plex Latin Fallback"; font-weight: 600; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0021-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2027, U+2030-205E, U+20AC, U+2122, U+2212; size-adjust: 98.23%; ascent-override: 110.43%; descent-override: 42.24%; line-gap-override: 0%; }
 @font-face { font-family: "Plex Latin Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0021-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2027, U+2030-205E, U+20AC, U+2122, U+2212; size-adjust: 102.50%; ascent-override: 105.83%; descent-override: 40.48%; line-gap-override: 0%; }
+/* Headings and buttons on an Arabic page. Short, large text: the sizes above,
+   taken over body copy, were 2 to 6% off here and a heading could re-wrap when
+   the font arrived. Measured on the Arabic and the Latin runs of every heading
+   and button of every Arabic page. */
+@font-face { font-family: "Plex Arabic Heading Fallback"; font-weight: 600; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 85.58%; ascent-override: 126.78%; descent-override: 48.49%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Arabic Heading Fallback"; font-weight: 700; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 82.01%; ascent-override: 132.29%; descent-override: 50.60%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Arabic Heading Fallback"; font-weight: 800; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 81.98%; ascent-override: 132.35%; descent-override: 50.62%; line-gap-override: 0%; }
+@font-face { font-family: "Plex Arabic Heading Fallback"; font-weight: 900; src: local("Tahoma Bold"), local("Tahoma-Bold"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; size-adjust: 83.00%; ascent-override: 130.72%; descent-override: 50.00%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Arabic-page Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-001F, U+0021-058F, U+1E00-2BFF; size-adjust: 101.98%; ascent-override: 86.10%; descent-override: 20.59%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Arabic-page Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0020; size-adjust: 70.45%; ascent-override: 124.63%; descent-override: 29.81%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Arabic-page Fallback"; font-weight: 800; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-001F, U+0021-058F, U+1E00-2BFF; size-adjust: 109.32%; ascent-override: 80.31%; descent-override: 19.21%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Arabic-page Fallback"; font-weight: 800; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0020; size-adjust: 68.07%; ascent-override: 128.98%; descent-override: 30.85%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Arabic-page Fallback"; font-weight: 900; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0000-001F, U+0021-058F, U+1E00-2BFF; size-adjust: 114.00%; ascent-override: 77.02%; descent-override: 18.41%; line-gap-override: 0%; }
+@font-face { font-family: "Archivo Arabic-page Fallback"; font-weight: 900; src: local("Arial Bold"), local("Arial-BoldMT"); unicode-range: U+0020; size-adjust: 64.80%; ascent-override: 135.50%; descent-override: 32.39%; line-gap-override: 0%; }
 /* ── LIGHT AND DARK ─────────────────────────────────────────────────────
    The site follows the visitor's system scheme, and the moon/sun button in
    the nav (site.js) can pin the other one for this site. The pin lives in a
@@ -193,7 +207,11 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+html { scroll-padding-top: 86px; }
+/* Only once the page has loaded (app.js, site.js): a link from another page,
+   such as /#download, lands on its section at once instead of showing the top
+   and gliding down the whole page. */
+html.ready { scroll-behavior: smooth; }
 body {
   font-family: var(--font-body);
   background: var(--paper); color: var(--ink);
@@ -201,6 +219,17 @@ body {
   line-height: 1.55; overflow-x: hidden;
 }
 body[dir="rtl"] { font-family: var(--font-ar); --ch: 0.5562em; /* IBM Plex Sans Arabic's "0" */ }
+/* The Latin faces hold no Arabic. On an Arabic page every use of them goes on
+   to IBM Plex Sans Arabic instead of a system face: Latin names and numbers
+   keep Archivo and Hanken, the Arabic around them is Plex. The Arial stand-ins
+   above leave the Arabic range alone, or they would take it first. */
+body[dir="rtl"] {
+  --font-display: "Archivo", "Archivo Arabic-page Fallback", "IBM Plex Sans Arabic", "Plex Arabic Heading Fallback", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", "Hanken Fallback", "IBM Plex Sans Arabic", "Plex Arabic Heading Fallback", system-ui, sans-serif;
+}
+/* Arabic letters join, so no tracking; and they need more room below the line. */
+body[dir="rtl"] :is(h1, h2, h3, h4, summary, .btn, .post-note h2, .feed-link, .flip-head .lab, .docs-pager-k) { letter-spacing: 0; }
+body[dir="rtl"] :is(h1, h2) { line-height: 1.25; }
 a { color: inherit; text-decoration: none; }
 img, svg { display: block; max-width: 100%; }
 ::selection { background: var(--brand); color: var(--on-brand); }
@@ -219,7 +248,6 @@ body[dir="rtl"] .eyebrow { letter-spacing: 0; }
   letter-spacing: -0.028em; line-height: 1.02;
   font-size: clamp(31px, 4.6vw, 52px); text-wrap: balance;
 }
-body[dir="rtl"] .h2, body[dir="rtl"] .hero h1 { letter-spacing: -0.01em; }
 .lede { font-size: clamp(16.5px, 1.5vw, 19px); color: var(--muted); max-width: calc(56 * var(--ch)); text-wrap: pretty; }
 
 /* ===================== BUTTONS ===================== */
@@ -230,10 +258,17 @@ body[dir="rtl"] .h2, body[dir="rtl"] .hero h1 { letter-spacing: -0.01em; }
   transition: transform .12s, box-shadow .2s, background .2s, border-color .2s; white-space: nowrap;
 }
 .btn:active { transform: translateY(1px); }
+/* A long label wraps on a narrow phone instead of widening the page. */
+@media (max-width: 420px) { main .btn { white-space: normal; text-align: center; } }
+/* German compounds (Wiederherstellungsschlüssel) are wider than a phone: hyphenate them, never cut them off. */
+@media (max-width: 640px) {
+  main :is(h1, h2, h3) { overflow-wrap: break-word; }
+  main :is(h1, h2, h3):lang(de) { -webkit-hyphens: auto; hyphens: auto; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 4; hyphenate-limit-chars: 14 5 4; }
+}
 .btn-primary { background: var(--ink); color: var(--paper); box-shadow: var(--shadow-sm); }
 .btn-primary:hover { background: #1d242a; box-shadow: var(--shadow-md); }
 .btn-accent { background: var(--brand); color: var(--on-brand); box-shadow: 0 6px 18px rgba(33,109,202,0.30); }
-.btn-accent:hover { background: #16bdd3; }
+.btn-accent:hover { background: #1a5bab; }
 .btn-ghost { border-color: var(--line); color: var(--ink); background: var(--card); }
 .btn-ghost:hover { border-color: var(--muted); box-shadow: var(--shadow-sm); }
 .btn-lg { padding: 14px 24px; font-size: 16px; border-radius: 12px; }
@@ -567,6 +602,20 @@ body[dir="rtl"] .feat p.feat-link .arr { display: inline-block; transform: scale
    .ar-near. The Arabic page needs the font anyway and never waits. */
 body:not([dir="rtl"]) .flip-card:not(.ar-near) .flip-face.back,
 body:not([dir="rtl"]) .flip-card:not(.ar-near) .flip-face.back * { font-family: sans-serif; }
+/* The Saudi riyal symbol, the one place it is drawn: the central bank's own
+   shape (the same path as the app's invoice), as a mask so it takes the text's
+   colour. Always LEFT of the number with a space, in every language, as tall as
+   the digits and never mirrored. The space is its margin, so a struck price's
+   line covers the number only. Use it inside <span class="money" dir="ltr">:
+   <span class="riyal" role="img" aria-label="Saudi riyal"></span>25 */
+.money { white-space: nowrap; }
+.riyal {
+  display: inline-block; margin-right: .26em; height: .7em; aspect-ratio: 1124.14 / 1256.39; background: currentColor;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  -webkit-mask: var(--riyal) no-repeat center / contain; mask: var(--riyal) no-repeat center / contain;
+  --riyal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1124.14 1256.39'%3E%3Cpath d='M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z'/%3E%3Cpath d='M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z'/%3E%3C/svg%3E");
+}
+@media (forced-colors: active) { .riyal { forced-color-adjust: none; background: CanvasText; } }
 .receipt-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px dashed var(--line); margin-bottom: 6px; }
 .receipt-top .r-brand { display: flex; align-items: center; gap: 9px; font-family: var(--font-display); font-weight: 800; }
 .receipt-top .r-brand img { width: 26px; height: 26px; border-radius: 7px; }
@@ -1028,81 +1077,23 @@ body[dir="rtl"] .cmp-hint svg { transform: scaleX(-1); }
   max-width: calc(66 * var(--ch)); background: var(--tint); color: var(--ink); border-radius: var(--radius);
   font-weight: 600; font-size: 16px; line-height: 1.5; }
 .page-head .cloud-free svg { flex: none; margin-top: 2px; }
-#what h2 { margin-top: 14px; }
 #what .feat-grid { margin-top: 32px; }
 .section.tight { padding-block: clamp(28px, 4vw, 48px); }
 .section.alt { background: var(--paper-2); border-block: 1px solid var(--line); }
 .nav-links a.here { color: var(--ink); background: var(--paper-3); }
 
 /* A two-column split that stacks. Used for prose beside a summary panel. */
-.split { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(28px, 4vw, 56px); align-items: start; margin-top: 30px; }
-.split > div > p { color: var(--ink-soft); font-size: 16px; line-height: 1.65; margin-top: 14px; text-wrap: pretty; }
-.split > div > p:first-child { margin-top: 18px; }
-@media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
-
 /* The offline promise — the one claim the whole services page rests on. */
 .promise { display: flex; gap: 20px; align-items: flex-start; background: var(--wash);
   border: 1px solid var(--tint-2); border-radius: var(--radius); padding: clamp(22px, 3vw, 32px); }
 .promise-mark { width: 44px; height: 44px; border-radius: 12px; flex: none; display: grid; place-items: center;
   background: var(--brand); color: var(--on-brand); }
 .promise-mark svg { width: 24px; height: 24px; }
-.promise h2 { font-family: var(--font-display); font-size: clamp(19px, 2.2vw, 24px); font-weight: 800; letter-spacing: -0.02em; }
+.promise :is(h2, h3) { font-family: var(--font-display); font-size: clamp(19px, 2.2vw, 24px); font-weight: 800; letter-spacing: -0.02em; }
 .promise p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; margin-top: 9px; text-wrap: pretty; max-width: calc(74 * var(--ch)); }
 @media (max-width: 560px) { .promise { flex-direction: column; gap: 14px; } }
 
 .fineprint { margin-top: 20px; color: var(--muted); font-size: 13.5px; line-height: 1.6; max-width: calc(88 * var(--ch)); text-wrap: pretty; }
-
-/* The sends table reuses .cmp wholesale — it only needs its own column widths
-   and left-aligned body cells, since .cmp centres its tick columns. */
-/* Why Khayt: four pillars, then the dated comparison, which borrows the
-   services page's text table (.cmp.sends) with five columns, so it scrolls
-   sooner than the services table does. */
-.why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 36px; }
-@media (max-width: 1000px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .why-grid { grid-template-columns: 1fr; } }
-.why-cmp-h { font-family: var(--font-display); font-weight: 800; font-size: 22px; margin: 48px 0 16px; }
-.cmp.sends.vs { min-width: 960px; }
-.cmp.sends.vs col.v-c0 { width: 16%; } .cmp.sends.vs col.v-c { width: 21%; }
-.cmp.sends.vs thead th a { color: inherit; text-decoration: none; border-bottom: 1px dotted var(--line); }
-.cmp.sends.vs thead th a:hover { color: var(--brand-2); }
-.cmp.sends { min-width: 760px; }
-.cmp.sends col.s-c1 { width: 24%; } .cmp.sends col.s-c2 { width: 42%; } .cmp.sends col.s-c3 { width: 34%; }
-.cmp.sends thead th { text-align: start; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em;
-  text-transform: uppercase; color: var(--muted); font-weight: 600; padding: 16px 16px 13px; }
-.cmp.sends tbody th { position: sticky; inset-inline-start: 0; z-index: 2; background: var(--paper);
-  text-align: start; font-weight: 600; color: var(--ink); font-size: 14px; padding: 15px 16px;
-  border-bottom: 1px solid var(--line-soft); vertical-align: top; }
-.cmp.sends tbody th a { color: inherit; text-decoration: none; border-bottom: 1px dotted var(--line); }
-.cmp.sends tbody th a:hover { color: var(--brand-2); border-bottom-color: var(--brand); }
-.cmp.sends tbody td { text-align: start; vertical-align: top; color: var(--ink-soft); font-size: 14px;
-  line-height: 1.55; padding: 15px 16px; text-wrap: pretty; }
-.cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset -1px 0 0 var(--line); }
-body[dir="rtl"] .cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset 1px 0 0 var(--line); }
-@media (max-width: 700px) {
-  /* Three columns of prose cannot fit a phone, and unlike the mode comparison
-     these cells are sentences, not ticks — so this one keeps its scroller and
-     its sticky service name, which is the column you navigate by. */
-  .cmp.sends { min-width: 620px; font-size: 13px; }
-  .cmp.sends col.s-c1 { width: 26%; }
-  .cmp.sends.vs { min-width: 820px; }
-  .cmp.sends tbody th, .cmp.sends tbody td, .cmp.sends thead th { padding: 12px 11px; font-size: 13px; }
-}
-
-/* Key/value panel beside the encryption prose. */
-.enc-list { list-style: none; margin: 18px 0 0; padding: 0; border: 1px solid var(--line);
-  border-radius: var(--radius); background: var(--paper); overflow: hidden; }
-.enc-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
-  padding: 14px 18px; border-bottom: 1px solid var(--line-soft); }
-.enc-list li:last-child { border-bottom: 0; }
-.enc-list .k { font-family: var(--font-mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); flex: none; }
-.enc-list .v { font-size: 14px; font-weight: 600; color: var(--ink); text-align: end; }
-
-.status-card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper);
-  padding: 22px; display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
-.status-row { display: flex; align-items: center; gap: 10px; font-size: 14.5px; color: var(--ink-soft); font-weight: 500; }
-.status-row .dot { width: 9px; height: 9px; border-radius: 50%; background: #e9c46a; flex: none; }
-.status-row .dot.stable { background: var(--live); }
-.status-card .btn { justify-content: center; margin-top: 4px; }
 
 /* ---------- Blog ---------- */
 
@@ -1177,6 +1168,7 @@ body[dir="rtl"] .cmp-frame.is-scrollable .cmp.sends tbody th { box-shadow: inset
 .nf-card { display: block; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 20px 22px; text-decoration: none; color: inherit;
   transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.nf-card.is-wide { grid-column: 1 / -1; }
 .nf-card:hover { transform: translateY(-2px); border-color: var(--tint-2); box-shadow: 0 12px 30px rgba(16,20,23,0.09); }
 .nf-ico { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center;
   background: var(--tint); color: var(--brand-2); margin-bottom: 13px; }
@@ -1293,7 +1285,7 @@ body.deep .section.paper {
 body[dir="rtl"] .seg-btn { font-family: var(--font-ar); font-size: 12.5px; }
 @media (max-width: 360px) { .seg-btn { padding-inline: 11px; } }
 
-.plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; align-items: start; }
+.plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
 .plan {
   background: var(--card); border: 1px solid var(--line); border-radius: 18px;
   padding: 26px 24px; display: flex; flex-direction: column; height: 100%;
@@ -1313,9 +1305,6 @@ body[dir="rtl"] .plan-badge { font-family: var(--font-ar); letter-spacing: 0; te
 .plan-price .amt { font-family: var(--font-display); font-weight: 900; font-size: 40px; letter-spacing: -0.03em; line-height: 1; color: var(--ink); }
 /* Struck through, not hidden: the figure is the point. */
 .plan-price .amt.struck { text-decoration: line-through; text-decoration-thickness: 3px; text-decoration-color: #f2882f; }
-/* The riyal sign after an Arabic price: a unit, not part of the figure.
-   inline-block keeps the struck price's line on the figure alone. */
-.plan-price .amt .cur { display: inline-block; font-family: var(--font-ar); font-size: .5em; font-weight: 700; letter-spacing: 0; margin-inline-start: .25em; }
 .plan-price .per { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
 body[dir="rtl"] .plan-price .per { font-family: var(--font-ar); }
 .plan-now {
@@ -1332,68 +1321,58 @@ body[dir="rtl"] .plan-feats li { padding: 6px 18px 6px 0; }
   content: ""; position: absolute; inset-inline-start: 0; top: 14px;
   width: 6px; height: 6px; border-radius: 50%; background: var(--brand-2);
 }
-.plan-cta { margin-top: auto; padding-top: 0; }
-.plan .plan-cta { margin-top: 20px; justify-content: center; }
+/* The button sits at the foot of the card, so the four line up. */
+.plan-feats { margin-bottom: 20px; }
+.plan-cta { margin-top: auto; }
+.plan .plan-cta { justify-content: center; }
 .plan-cta.is-dead { color: var(--muted); border: 1px solid var(--line); background: transparent; cursor: default; }
 
-/* ---------- The switchboard ---------- */
-.svc-bar { display: flex; align-items: center; gap: 14px; margin-top: 22px; flex-wrap: wrap; }
 .btn-sm { padding: 9px 16px; font-size: 13.5px; }
-.svc-count { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
-body[dir="rtl"] .svc-count { font-family: var(--font-ar); font-size: 13px; }
-.svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 20px; align-items: start; }
-.svc {
-  position: relative; background: var(--card); border: 1px solid var(--line);
-  border-radius: 16px; padding: 20px; transition: border-color .18s;
+/* ---------- The nine services: one table ----------
+   Below 760 px each row is a stack and .svc-k names the cell, so nothing
+   scrolls sideways. */
+.svc-t { width: 100%; margin-top: 26px; border-collapse: separate; border-spacing: 0; table-layout: fixed;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.svc-t th, .svc-t td { text-align: start; vertical-align: top; padding: 15px 18px; border-bottom: 1px solid var(--line-soft); overflow-wrap: break-word; }
+.svc-t tbody tr:last-child > * { border-bottom: 0; }
+.svc-t tbody tr { scroll-margin-top: 90px; }
+.svc-t thead th { font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom-color: var(--line); }
+.svc-t thead th:nth-child(1) { width: 32%; }
+.svc-t thead th:nth-child(2) { width: 38%; }
+.svc-t tbody th { font-family: var(--font-display); font-size: 16px; font-weight: 700; line-height: 1.35; color: var(--ink); }
+.svc-t tbody td { font-size: 14px; line-height: 1.55; color: var(--ink-soft); }
+.svc-d { display: block; margin-top: 4px; font-family: var(--font-body, inherit); font-size: 14px; font-weight: 400; line-height: 1.5; letter-spacing: 0; color: var(--ink-soft); }
+.svc-k { display: none; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.cloud-page .section .h2 { margin-top: 16px; }
+.cloud-page .plans-head .lede { margin-top: 14px; }
+#status { margin-top: 28px; scroll-margin-top: 90px; }
+@media (max-width: 760px) {
+  .svc-t, .svc-t tbody, .svc-t tr, .svc-t tbody th, .svc-t tbody td { display: block; width: auto; }
+  .svc-t thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .svc-t tbody tr { padding: 16px 18px; border-bottom: 1px solid var(--line-soft); }
+  .svc-t tbody tr:last-child { border-bottom: 0; }
+  .svc-t tbody th, .svc-t tbody td { padding: 0; border: 0; }
+  .svc-t tbody td { margin-top: 12px; }
+  .svc-k { display: block; margin-bottom: 2px; }
 }
-.svc.is-on { border-color: rgba(233,196,106,0.42); }
-.svc-head { display: flex; align-items: flex-start; gap: 14px; }
-.svc-ico { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: var(--tint); color: var(--brand-2); flex: none; }
-.svc-ico svg { width: 19px; height: 19px; }
-.svc-text { flex: 1; min-width: 0; }
-.svc-text h3 { font-family: var(--font-display); font-size: 17.5px; font-weight: 700; letter-spacing: -0.015em; margin: 0; color: var(--ink); }
-.svc-text p { color: var(--ink-soft); font-size: 13.5px; margin: 8px 0 0; line-height: 1.55; text-wrap: pretty; }
 
-/* The switch is a preview of the app's own, so it is drawn like the app's own.
-   Knob offset is logical, not left/right — in Arabic the whole page mirrors. */
-.sw {
-  flex: none; width: 44px; height: 25px; border-radius: 100px; cursor: pointer; padding: 0;
-  position: relative; margin-top: 2px;
-  border: 1px solid var(--line); background: rgba(255,255,255,0.06);
-  transition: background .18s, border-color .18s;
-}
-.sw[aria-checked="true"] { border-color: #2fd07a; background: rgba(47,208,122,0.28); }
-.sw-knob {
-  position: absolute; top: 2px; inset-inline-start: 2px; width: 19px; height: 19px;
-  border-radius: 50%; background: var(--muted); display: block;
-  transition: inset-inline-start .18s, background .18s;
-}
-.sw[aria-checked="true"] .sw-knob { inset-inline-start: 21px; background: #2fd07a; }
-
-.svc-sends { margin-top: 16px; padding-top: 14px; border-top: 1px dashed rgba(233,196,106,0.32); }
-.svc-sends-k { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.09em; text-transform: uppercase; color: #e9c46a; }
-body[dir="rtl"] .svc-sends-k { font-family: var(--font-ar); letter-spacing: 0; text-transform: none; font-size: 12px; }
-.svc-sends p { font-size: 13px; color: var(--ink-soft); margin: 6px 0 0; line-height: 1.5; }
-.svc-sends .svc-to { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-top: 8px; }
-body[dir="rtl"] .svc-sends .svc-to { font-family: var(--font-ar); font-size: 12px; }
-
-/* ---------- Status ---------- */
-.status-row .dot.warn { background: #f2882f; }
+.enc-text { max-width: calc(74 * var(--ch)); }
+.enc-text p { color: var(--ink-soft); font-size: 16px; line-height: 1.65; margin-top: 14px; text-wrap: pretty; }
+.enc-text strong { color: var(--ink); }
+.enc-text a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .sw, .sw-knob, .svc, .seg-btn { transition: none; }
+  .seg-btn { transition: none; }
 }
 
 @media (max-width: 980px) {
-  .plan-grid, .svc-grid { grid-template-columns: repeat(2, 1fr); }
+  .plan-grid { grid-template-columns: repeat(2, 1fr); }
   .plans-switches { align-items: flex-start; flex-direction: row; }
 }
 @media (max-width: 640px) {
   /* minmax(0, …): a long German word must not make the card wider than the phone. */
-  .plan-grid, .svc-grid { grid-template-columns: minmax(0, 1fr); }
-  .svc-text h3 { overflow-wrap: break-word; hyphens: auto; }
+  .plan-grid { grid-template-columns: minmax(0, 1fr); }
   .plan-tag { min-height: 0; }
-  .enc-list .k { flex: 0 1 auto; }
 }
 
 /* ============================================================================
@@ -1873,15 +1852,13 @@ body.page .plan-now.free { color: var(--live-ink); background: rgba(27,181,92,0.
 body.page .plan-badge.soon { color: #8a6100; background: rgba(233,196,106,0.18); border-color: rgba(233,196,106,0.5); }
 body.page .seg-btn { color: var(--ink-soft); }
 body.page .seg-btn.is-on { color: #fff; }
-body.page .svc-sends-k { color: #8a6100; }
-body.page .sw { background: var(--paper-3); }
 
 /* In Arabic pages the mono face keeps Latin digits and codes, and any Arabic
    inside a mono label falls through to the Arabic face instead of a system
    monospace that draws each letter on its own. Tracking is dropped: it pulls
    joined letters apart. */
-body[dir="rtl"] { --font-mono: "JetBrains Mono", "IBM Plex Sans Arabic", ui-monospace, monospace; }
-body[dir="rtl"] :is(.post-back, .post-meta, .post-meta *, .tag, .meta-chip, .cl-date, .foot-col h2, .enc-list .k, .cmp.sends thead th, .theme-note, .stat-card .cap, .dl-os .note, .dl-link .b, .cl-head .clt, .lang-chip, .feat .num, .hero-pills span, .bt .tag) { letter-spacing: 0; text-transform: none; }
+body[dir="rtl"] { --font-mono: "JetBrains Mono", "IBM Plex Sans Arabic", "Plex Arabic Fallback", ui-monospace, monospace; }
+body[dir="rtl"] :is(.post-back, .post-meta, .post-meta *, .tag, .meta-chip, .cl-date, .foot-col h2, .svc-t thead th, .svc-k, .theme-note, .stat-card .cap, .dl-os .note, .dl-link .b, .cl-head .clt, .lang-chip, .feat .num, .hero-pills span, .bt .tag) { letter-spacing: 0; text-transform: none; }
 
 /* FAQ — native <details>, so every answer is still found by Find in page and
    read by search engines while folded. One column; the chevron turns with the
@@ -2022,8 +1999,7 @@ body.page .page-head .docs-tabs a[aria-current="page"] { background: var(--on-da
    ========================================================================== */
 .hc-head { padding-block: clamp(96px, 11vw, 140px) clamp(28px, 3.4vw, 44px); background: var(--paper-2); }
 .hc-crumb { font-size: 14.5px; color: var(--muted); }
-.hc-crumb a { color: var(--brand-2); text-decoration: none; }
-.hc-crumb a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
+.hc-crumb a, .hc-more a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
 .hc-crumb .sep { margin-inline: 8px; color: var(--muted); }
 body[dir="rtl"] .hc-crumb .sep { display: inline-block; transform: scaleX(-1); }
 .hc-head h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.035em; line-height: 1.06;
@@ -2047,7 +2023,6 @@ body[dir="rtl"] .hc-group h2 { letter-spacing: 0; }
 .hc-group .soon { margin-top: 14px; font-size: 14.5px; color: var(--muted); }
 .hc-group.is-empty { background: var(--paper-2); }
 .hc-more { margin-top: 34px; color: var(--muted); font-size: 15px; }
-.hc-more a { color: var(--brand-2); }
 @media (max-width: 980px) { .hc-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .hc-groups { grid-template-columns: 1fr; } }
 
@@ -2088,10 +2063,23 @@ body[dir="rtl"] .hc-main h2 { letter-spacing: 0; }
 .hc-main .hc-callout h2 { font-family: var(--font-body); font-size: 16.5px; font-weight: 700; color: var(--callout-ink); margin-top: 0; letter-spacing: 0; }
 .hc-main .hc-callout p { color: var(--callout-ink); font-size: 16px; margin-top: 6px; }
 .hc-main .hc-callout strong { color: inherit; font-weight: 700; }
+/* a small comparison table in an article: the services table, without its card */
+.hc-main .hc-t { margin-top: 14px; background: none; border: 0; border-radius: 0; }
+.hc-main .hc-t th, .hc-main .hc-t td { padding: 12px 18px 12px 0; padding-inline: 0 18px; font-family: var(--font-body); font-size: 16px; line-height: 1.55; letter-spacing: 0; text-transform: none; }
+.hc-main .hc-t thead th { font-weight: 700; color: var(--ink); }
+.hc-main .hc-t thead > tr > :first-child { width: 20%; }
+.hc-main .hc-t thead th { width: 40%; }
+.hc-main .hc-t tbody th { font-weight: 600; color: var(--ink); }
+.hc-main .hc-t3 thead > tr > :first-child { width: 34%; }
+.hc-main .hc-t3 thead th { width: 33%; }
+@media (max-width: 760px) {
+  .hc-main .hc-t th, .hc-main .hc-t td { padding: 0; }
+  .hc-main .hc-t tbody tr { padding: 16px 0; }
+}
 .hc-foot { border-top: 1px solid var(--line); padding-top: 22px; font-size: 15px; color: var(--muted); }
 .hc-main .hc-foot p { font-size: 15px; color: var(--muted); }
 /* Underlined like every other link inside text: colour alone does not mark it. */
-.hc-foot a, .hc-main p a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
+.hc-foot a, .hc-main p a, .hc-main .hc-list a, .hc-before li a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
 .hc-side { position: sticky; top: 100px; display: grid; gap: 30px; }
 .hc-side h2 { font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 body[dir="rtl"] .hc-side h2 { font-family: var(--font-ar); letter-spacing: 0; font-size: 13px; }
@@ -2310,6 +2298,16 @@ body.home .ref-pause { inline-size: 26px; block-size: 26px; }
   body.home .ref-disc { font-size: 12px; }
 }
 
+/* The smallest phones: both strips lower, so the longest headline (German) is whole on the first screen. */
+@media (max-width: 360px) {
+  .ty-link { gap: 8px; padding-block: 4px; }
+  .ty-text { font-size: 12px; line-height: 1.25; }
+  .ty-go { font-size: 12px; }
+  body.home .ref-link { padding-block: 3px; }
+  body.home .ref-text { gap: 0 10px; }
+  body.home .ref-head { gap: 0 8px; }
+}
+
 /* ---- hero ---- */
 .hero .hero-tag { margin-bottom: 0; }
 .hero-meta { margin-top: 14px; font-size: 13.5px; color: var(--on-dark-soft); }
@@ -2436,7 +2434,7 @@ body[dir="rtl"] .gw-card h2, body[dir="rtl"] .gw-rules h2 { font-family: var(--f
   border: 1px solid var(--line); border-radius: 10px; padding: 11px 14px; }
 .gw-field textarea { resize: vertical; min-height: 140px; }
 .gw-field input::placeholder { color: var(--muted); }
-.gw-field input[type="file"] { font: inherit; font-size: 14.5px; color: var(--ink-soft); padding: 12px 14px; border: 1px dashed var(--line); border-radius: 10px; background: var(--paper); }
+.gw-field input[type="file"] { width: 100%; min-width: 0; font: inherit; font-size: 14.5px; color: var(--ink-soft); padding: 12px 14px; border: 1px dashed var(--line); border-radius: 10px; background: var(--paper); }
 .gw-field input:user-invalid, .gw-field textarea:user-invalid { border-color: #c2410c; }
 .gw-hint { font-size: 13.5px; color: var(--muted); }
 .gw-seg { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -2540,3 +2538,115 @@ body[dir="rtl"] .soon-badge, .soon-badge:lang(ar) { letter-spacing: 0; font-fami
 @media (max-width: 600px) { .soon-grid { grid-template-columns: 1fr; } }
 .feat.feat-soon .soon-badge { margin-bottom: 10px; }
 .hc-main p.hc-soon { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; color: var(--ink-soft); font-size: 15.5px; margin-top: 14px; }
+
+/* ============ EVERYTHING KHAYT DOES ============
+   Turki, 27 Dec 2026: nobody should have to reach the footer to learn what the
+   app does. Three places, one list (scripts/make-features.js): the Features
+   menu, the grid after the first screen, and /features/. Figma page 195:828. */
+
+/* The plain link has the menu's arrow from the start, so nothing moves when
+   menu/<lang>.js turns it into the menu. */
+.nav-links a.nav-feats::after { content: "▾"; font-size: 10px; opacity: .7; margin-inline-start: 4px; }
+body:is(.home, .page) .nav-menu > summary.here { color: var(--on-dark); background: rgba(255,255,255,0.12); }
+.fm-in > .fm-g > ul { list-style: none; margin: 0; padding: 0; }
+.fm-h { display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-weight: 700; letter-spacing: -0.01em; }
+body[dir="rtl"] .fm-h { font-family: var(--font-ar); letter-spacing: 0; }
+.fm-h svg { flex: none; }
+.fm-t, .fm-d { display: block; }
+@media (min-width: 901px) {
+  /* The panel spans the bar, not the word it hangs from. */
+  .nav-menu.nav-feats { position: static; }
+  .fm-panel { position: absolute; inset-inline: 0; top: 100%; z-index: 60; background: var(--paper);
+    border-block: 1px solid var(--line); box-shadow: 0 18px 40px rgba(0,0,0,.16);
+    max-height: calc(100vh - var(--nav-h, 64px)); overflow-y: auto; overscroll-behavior: contain; }
+  .fm-in { max-width: var(--maxw); margin: 0 auto; padding: 22px var(--pad) 26px; display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 24px; }
+  .fm-h { font-size: 15.5px; color: var(--ink); padding: 0 8px 4px; }
+  .fm-h svg { color: var(--brand-2); }
+  body .nav-links .fm-panel a { display: block; white-space: normal; padding: 5px 8px; border-radius: 8px; color: var(--ink); }
+  body .nav-links .fm-panel a:is(:hover, :focus-visible) { background: var(--paper-3); color: var(--ink); }
+  .fm-t { font-size: 14px; font-weight: 600; line-height: 1.35; }
+  .fm-d { font-size: 12.5px; font-weight: 400; line-height: 1.4; color: var(--muted); }
+  body .nav-links .fm-panel a.fm-all { align-self: start; padding: 16px; border-radius: 14px; background: var(--wash); }
+  .fm-all .fm-t { font-size: 15.5px; color: var(--brand-2); }
+  .fm-all .fm-d { margin-top: 4px; color: var(--ink-soft); }
+  body:is(.home, .page) .fm-panel :where(a, summary):focus-visible { outline-color: var(--brand); outline-offset: -2px; }
+}
+@media (max-width: 900px) {
+  /* The open menu can be longer than the phone: it scrolls by itself. */
+  .nav.open .nav-links { max-height: calc(100vh - var(--nav-h, 64px)); max-height: calc(100dvh - var(--nav-h, 64px)); overflow-y: auto; overscroll-behavior: contain; }
+  .fm-panel { padding-inline-start: 14px; }
+  .fm-g > summary { list-style: none; cursor: pointer; padding: 12px 14px; font-size: 15px; border-radius: 8px; color: var(--ink); }
+  .fm-g > summary::-webkit-details-marker { display: none; }
+  .fm-g > summary::after { content: "+"; margin-inline-start: auto; font-family: var(--font-mono); font-weight: 400; opacity: .7; }
+  .fm-g[open] > summary::after { content: "−"; }
+  .fm-g > ul { padding-inline-start: 12px; }
+  body .nav.open .nav-links .fm-panel a { display: block; white-space: normal; padding: 9px 14px; }
+  .fm-d { font-size: 13px; font-weight: 400; opacity: .82; }
+  body:is(.home, .page) .fm-g > summary { color: var(--on-dark); }
+  body:is(.home, .page) .fm-all .fm-t { color: var(--on-dark); font-weight: 600; }
+}
+
+/* ---- the grid on the home page ---- */
+.everything { padding-block: clamp(36px, 4.5vw, 60px); }
+.everything .h2 { font-size: clamp(27px, 3.4vw, 40px); }
+.everything .lede { margin-top: 8px; }
+.ev-grid { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.ev-grid > li { display: grid; }
+.ev-card { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border-radius: 14px; border: 1px solid var(--line);
+  background: var(--paper-2); transition: border-color .15s, background .15s; }
+.ev-card:hover { border-color: var(--brand); }
+.ev-card svg { color: var(--brand-2); margin-bottom: 4px; }
+.ev-t { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.012em; font-size: 17px; line-height: 1.3; color: var(--ink); overflow-wrap: break-word; }
+body[dir="rtl"] .ev-t { font-family: var(--font-ar); letter-spacing: 0; }
+.ev-d { font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+.ev-all { background: var(--wash); }
+.ev-all .ev-t { color: var(--brand-2); }
+@media (max-width: 1000px) { .ev-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  .ev-grid { gap: 10px; }
+  .ev-card { padding: 14px; }
+  .ev-t { font-size: 15.5px; -webkit-hyphens: auto; hyphens: auto; }
+  .ev-d { font-size: 13px; line-height: 1.45; }
+}
+
+/* ---- /features/ ---- */
+.ft-head { padding-top: clamp(44px, 5vw, 72px); }
+.ft-legend, .ft-rows, .ft-marks { list-style: none; margin: 0; padding: 0; }
+.ft-legend, .ft-marks { display: flex; flex-wrap: wrap; gap: 6px; }
+.ft-legend { margin-top: 20px; }
+:is(.ft-legend, .ft-marks) li { font-size: 12.5px; font-weight: 500; line-height: 1.35; padding: 4px 10px; border-radius: 999px;
+  color: var(--ink-soft); background: var(--paper-3); }
+.ft-legend li { font-size: 14px; }
+.ft-beta { color: #8a4b00; color: light-dark(#8a4b00, #f2a541); font-weight: 600; }
+.ft-marks li.ft-cloud { background: var(--tint); }
+.ft-marks li.ft-cloud a { color: var(--brand-2); }
+.ft-marks li.ft-cloud a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ft-plans { margin-top: 14px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); max-width: calc(66 * var(--ch)); }
+.ft-plans a, .ft-row h3 a { color: var(--brand-2); text-decoration: underline; text-decoration-color: var(--tint-2); text-underline-offset: 3px; }
+:is(.ft-plans, .ft-row h3) a:hover { text-decoration-color: currentColor; }
+.ft-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.ft-jump a { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 600; padding: 9px 14px; border-radius: 999px;
+  color: var(--ink); background: var(--card); border: 1px solid var(--line); }
+.ft-jump a:hover { border-color: var(--brand); }
+.ft-jump svg { color: var(--brand-2); }
+.ft-list { padding-top: clamp(28px, 3.4vw, 44px); }
+.ft-group { scroll-margin-top: calc(var(--nav-h, 64px) + 20px); }
+.ft-group + .ft-group { margin-top: clamp(38px, 4.6vw, 60px); }
+.ft-group > h2 { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em;
+  font-size: clamp(22px, 2.5vw, 29px); line-height: 1.25; }
+body[dir="rtl"] .ft-group > h2 { font-family: var(--font-ar); letter-spacing: 0; }
+.ft-group > h2 svg { flex: none; color: var(--brand-2); }
+.ft-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; margin-top: 12px; }
+.ft-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, max-content); gap: 6px 16px; align-items: start; padding-block: 13px; border-top: 1px solid var(--line); }
+.ft-row h3 { font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.4; letter-spacing: 0; }
+.ft-row p { font-size: 14.5px; line-height: 1.5; color: var(--ink-soft); }
+.ft-row .ft-marks { justify-content: flex-end; max-width: 250px; }
+.ft-soon { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 18px; }
+@media (max-width: 1000px) { .ft-rows { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .ft-row { grid-template-columns: 1fr; }
+  .ft-row .ft-marks { justify-content: flex-start; max-width: none; }
+  .ft-soon { grid-template-columns: 1fr; }
+}
+@media (pointer: coarse) { .ft-jump a { min-height: 44px; } }
