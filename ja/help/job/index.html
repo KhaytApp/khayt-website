@@ -82,7 +82,7 @@
     
     <p class="lede">ジョブと見積は同じシートで作ります。先に顧客に価格を送るなら見積として保存し、そうでなければジョブを直接キューに入れます。</p>
     
-    <div class="hc-applies"><span class="k">対象</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>WindowsとLinux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· 2026年12月28日更新</span></div>
+    <div class="hc-applies"><span class="k">対象</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>WindowsとLinux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· 2026年12月26日更新</span></div>
   </div>
 </section>
 
@@ -90,7 +90,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#before-en">始める前に</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#file-en">スライス済みファイルから印刷の価格を出す（WindowsとLinux）</a></li><li><a href="#iphone-en">iPhoneの場合</a></li><li><a href="#notes-en">ジョブのメモ：顧客が読めるもの</a></li><li><a href="#price-en">Khaytが価格を計算するしくみ</a></li><li><a href="#next-en">次のステップ</a></li></ul></details>
+        <details class="hc-toc-m"><summary>このページの内容</summary><ul><li><a href="#before-en">始める前に</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#file-en">スライス済みファイルから印刷の価格を出す（WindowsとLinux）</a></li><li><a href="#iphone-en">iPhoneの場合</a></li><li><a href="#price-en">Khaytが価格を計算するしくみ</a></li><li><a href="#next-en">次のステップ</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">始める前に</h2><ul><li>スプールにコストと重さが設定されていること：材料費はそこから計算されます。</li><li>自分のレート（マシンの消耗、電気代、人件費、印刷の失敗）があればそれも。設定するまでは、Khaytは初期値を使います。</li></ul></div>
         <h2 id="mac-en">Macの場合</h2>
         <ol class="hc-steps">
@@ -118,9 +118,6 @@
         <p>Claude 3D Buildsのファイルにはスライサー設定が入っていますが、まだスライスされていません。<a href="/ja/help/claude-3d-builds/">Claude 3D Buildsのファイルから印刷完成まで</a>をご覧ください。</p>
         <h2 id="iphone-en">iPhoneの場合</h2>
         <p>「新規」をタップし、<strong>新規ジョブ</strong>または<strong>ファイルを見積</strong>を選び、<strong>キューに追加</strong>または<strong>見積を作成</strong>で保存します。iPhoneはそれをMacに送ります。Macに接続できないときは、オーナーのiPhoneならMacが戻るまで保持しますが、それ以外のiPhoneではまだ保存できません。「ファイルを見積」には、工房のWi-FiにつながったMacが必要です。ジョブをコピーするには、ジョブを開いて<strong>ジョブを複製</strong>をタップします。コピーは工房のルールで価格が付け直され、パーツ、追加項目、メモは引き継がれますが、支払いと日付は引き継がれません。</p>
-        <h2 id="notes-en">ジョブのメモ：顧客が読めるもの</h2>
-        <p><strong>梱包伝票を荷物に入れる前に、そこに印刷されたメモを読んでください。</strong>ここでは、Mac（beta.50）と、WindowsとLinux（バージョン4.17.2以前）でのメモの扱いを説明します。WindowsとLinuxでは、今後のバージョンでメモを印刷する前に確認するようになります。</p>
-        <ul class="hc-list"><li><strong>梱包伝票：</strong>ジョブの<strong>メモ</strong>が印刷されます。WindowsとLinuxのフルエディターと、Macの<strong>注文の詳細</strong>では、同じ欄が<strong>内部メモ</strong>という名前で、後ろにかっこ書きがありません。顧客に読まれては困ることは、ここに書かないでください。</li><li><strong>WindowsとLinuxのジョブのラベル</strong>（⋯ <strong>その他の操作</strong> ▸ 印刷とラベル ▸ <strong>ラベルを印刷</strong>）：<strong>社内メモ（お客様には表示されません）</strong>の最初の120文字が印刷されます。この欄に文字があるときは、ラベルは工房の中だけで使い、顧客の荷物には貼らないでください。</li><li><strong>顧客に伝えたいこと：</strong><strong>請求書メモ</strong>に書いてください。請求書に表示されます。</li><li><strong>自分だけのメモ</strong>（返金した金額など）：かっこ書きのある欄に書いてください。WindowsとLinuxのジョブの編集画面では<strong>社内メモ（お客様には表示されません）</strong>、Macでは<strong>内部メモ（顧客には非表示）</strong>です。</li><li><strong>顧客から自分のデータを求められたとき：</strong><strong>この顧客のデータを書き出す</strong>で作るファイルにも、ジョブの<strong>メモ</strong>が入ります。渡す前に読んでください。</li></ul>
         <h2 id="price-en">Khaytが価格を計算するしくみ</h2>
         <ul class="hc-list"><li><strong>材料：</strong>スプールのコストをその重さで割り、パーツが使うグラム数を掛けたもの。</li><li><strong>時間と作業：</strong>時間に応じたマシンの消耗、電気代、人件費に、準備、仕上げ、印刷失敗の見込みを加えたもの。自分のレートがKhaytの初期値に代わります。</li><li><strong>価格：</strong>原価に上乗せ率を加えたもの。上乗せ率は原価に対する割合です。</li></ul>
         <h2 id="next-en">次のステップ</h2>
@@ -128,7 +125,7 @@
         <div class="hc-foot"><p>このページに誤りや不足がありますか？<a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>または<a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>でお知らせください。</p><p><a href="/ja/help/">← すべてのヘルプトピック</a></p></div>
       </div>
       <aside class="hc-side" aria-label="このページについて">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">このページの内容</h2><ul><li><a href="#before-en">始める前に</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#file-en">スライス済みファイルから印刷の価格を出す（WindowsとLinux）</a></li><li><a href="#iphone-en">iPhoneの場合</a></li><li><a href="#notes-en">ジョブのメモ：顧客が読めるもの</a></li><li><a href="#price-en">Khaytが価格を計算するしくみ</a></li><li><a href="#next-en">次のステップ</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">このページの内容</h2><ul><li><a href="#before-en">始める前に</a></li><li><a href="#mac-en">Macの場合</a></li><li><a href="#windows-en">WindowsとLinuxの場合</a></li><li><a href="#file-en">スライス済みファイルから印刷の価格を出す（WindowsとLinux）</a></li><li><a href="#iphone-en">iPhoneの場合</a></li><li><a href="#price-en">Khaytが価格を計算するしくみ</a></li><li><a href="#next-en">次のステップ</a></li></ul></nav>
         <nav aria-labelledby="topic-en"><h2 id="topic-en">このトピックの記事</h2><ul><li><a href="/ja/help/job/" aria-current="page">ジョブまたは見積を作成する</a></li><li><a href="/ja/help/quote/">見積を送って承認してもらう</a></li><li><a href="/ja/help/quote-form/">ウェブサイトに置く見積フォーム</a></li><li><a href="/ja/help/payment/">支払いまたはデポジットを記録する</a></li><li><a href="/ja/help/order-flow/">注文からキュー、そして納品まで</a></li></ul></nav>
         <div class="hc-stuck"><h2>まだお困りですか？</h2><p><a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>で質問するか、GitHubでissueを作成してください。使っているアプリとバージョンもお書きください。</p></div>
       </aside>
