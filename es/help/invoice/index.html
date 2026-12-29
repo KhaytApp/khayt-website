@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>La factura fiscal y su código QR — Khayt</title>
-<meta name="description" content="Cuándo numera Khayt la factura de un trabajo, cómo imprimirla, guardarla o enviarla en Mac, Windows y Linux, y qué contiene el código QR.">
-<meta property="og:title" content="La factura fiscal y su código QR — Khayt">
-<meta property="og:description" content="Cuándo numera Khayt la factura de un trabajo, cómo imprimirla, guardarla o enviarla en Mac, Windows y Linux, y qué contiene el código QR.">
+<title>La factura: imprimirla, guardarla o enviarla — Khayt</title>
+<meta name="description" content="Cuándo numera Khayt la factura de un trabajo, cómo imprimirla, guardarla o enviarla en Mac, Windows y Linux, y en qué idioma sale.">
+<meta property="og:title" content="La factura: imprimirla, guardarla o enviarla — Khayt">
+<meta property="og:description" content="Cuándo numera Khayt la factura de un trabajo, cómo imprimirla, guardarla o enviarla en Mac, Windows y Linux, y en qué idioma sale.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+      <a href="/es/features/" class="nav-feats" data-i18n="nav.features">Funciones</a>
       <a href="/es/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ayuda</summary><div class="nav-menu-list"><a href="/es/help/" data-i18n="nav.center">Centro de ayuda</a><a href="/es/beta-thanks/" data-i18n="nav.thanks">Agradecimiento beta</a></div></details>
       <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/es/#download" data-i18n="nav.download">Descargar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Cambiar al tema oscuro</span><span class="sr-only when-dark">Cambiar al tema claro</span></button>
@@ -79,11 +78,11 @@
   <div class="wrap">
     <p class="hc-crumb"><a href="/es/help/">Centro de ayuda</a><span class="sep" aria-hidden="true">›</span>Facturas e IVA</p>
     
-    <h1>La factura fiscal y su código QR</h1>
+    <h1>La factura: imprimirla, guardarla o enviarla</h1>
     
     <p class="lede">No hay ningún paso aparte para crear una factura: cada trabajo tiene la suya. Con las facturas fiscales saudíes activadas, es una factura fiscal simplificada con el código QR, en árabe e inglés.</p>
     
-    <div class="hc-applies"><span class="k">Se aplica a</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span><span class="when">· Actualizado el 24 de diciembre de 2026</span></div>
+    <div class="hc-applies"><span class="k">Se aplica a</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span><span class="when">· Actualizado el 26 de diciembre de 2026</span></div>
   </div>
 </section>
 
@@ -91,22 +90,22 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>En esta página</summary><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#number-en">Cuándo recibe un trabajo su número de factura</a></li><li><a href="#mac-en">Imprímela, guárdala o envíala</a></li><li><a href="#qr-en">El código QR</a></li><li><a href="#noqr-en">Una factura con un recuadro rojo no tiene código QR</a></li><li><a href="#language-en">El idioma de la factura</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-en">Antes de empezar</h2><ul><li>El IVA y las facturas fiscales saudíes activados, y el nombre de tu negocio y tu número de IVA rellenados: consulta <a href="/es/help/vat/">Activa el IVA</a>.</li></ul></div>
+        <details class="hc-toc-m"><summary>En esta página</summary><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#number-en">Cuándo recibe un trabajo su número de factura</a></li><li><a href="#mac-en">Imprímela, guárdala o envíala</a></li><li><a href="#qr-en">En Arabia Saudita: el código QR</a></li><li><a href="#noqr-en">Una factura con un recuadro rojo no tiene código QR</a></li><li><a href="#language-en">El idioma de la factura</a></li></ul></details>
+        <div class="hc-before"><h2 id="before-en">Antes de empezar</h2><ul><li>El nombre de tu negocio rellenado.</li><li>Si cobras impuestos: el IVA activado y tu número de IVA rellenado, consulta <a href="/es/help/vat/">Activa el IVA</a>. Para un taller registrado en Arabia Saudita, activa también las facturas fiscales saudíes.</li></ul></div>
         <h2 id="number-en">Cuándo recibe un trabajo su número de factura</h2>
-        <p>Un trabajo recibe su número de factura cuando se crea. Un presupuesto lo recibe cuando se aprueba. Un trabajo creado en un iPhone vinculado recibe su número al llegar al ordenador con el que está vinculado el teléfono, y no se puede facturar antes. El pago no tiene nada que ver. Los números tienen el aspecto <code>INV-2026-0001</code> y vuelven a empezar en 1 cada enero.</p>
+        <p>Un trabajo recibe su número de factura cuando se crea. Un presupuesto lo recibe cuando se aprueba. Un trabajo creado en un iPhone vinculado recibe su número al llegar al Mac o PC con el que está vinculado el teléfono, y no se puede facturar antes. El pago no tiene nada que ver. Los números tienen el aspecto <code>INV-2026-0001</code> y vuelven a empezar en 1 cada enero.</p>
         <h2 id="mac-en">Imprímela, guárdala o envíala</h2>
         <ul class="hc-list"><li><strong>Mac:</strong> haz clic derecho en el trabajo y elige <strong>Factura</strong>, o <strong>Trabajo ▸ Factura</strong> (⌥⌘P). La hoja de la factura tiene <strong>Compartir…</strong>, <strong>Guardar PDF</strong> y Enviar con enlace de pago. La página del trabajo tiene la misma factura con <strong>Imprimir</strong>, <strong>Guardar PDF</strong> y <strong>Correo electrónico</strong>.</li><li><strong>Windows y Linux:</strong> en <strong>Trabajos</strong>, elige <strong>Tabla</strong> y usa <strong>Imprimir</strong> o <strong>PDF</strong> en la fila del trabajo. En ⋯ <strong>Más acciones</strong> ▸ <strong>Documentos</strong> puedes usar <strong>Compartir por WhatsApp</strong>, o <strong>Enviar factura por correo</strong> cuando el cliente tiene dirección de correo electrónico.</li></ul>
-        <h2 id="qr-en">El código QR</h2>
-        <p>Con las facturas fiscales saudíes activadas, la factura se titula <strong>Simplified tax invoice</strong> (factura fiscal simplificada) y lleva impreso un código QR junto a los totales, con una leyenda para escanearlo y verificarlo. Contiene cinco datos: el nombre del vendedor, el número de IVA, la fecha y la hora, el total con IVA y el IVA. Los importes están en riales.</p>
+        <h2 id="qr-en">En Arabia Saudita: el código QR</h2>
+        <p>Con las facturas fiscales saudíes activadas, la factura se titula <strong>Simplified tax invoice</strong> (factura fiscal simplificada) y lleva impreso un código QR junto a los totales, con una leyenda para escanearlo y verificarlo. Contiene cinco datos: el nombre del vendedor, el número de IVA, la fecha y la hora, el total con IVA y el IVA. Los importes están en riales saudíes.</p>
         <div class="hc-callout" role="note"><h2 id="noqr-en">Una factura con un recuadro rojo no tiene código QR</h2><p>Si falta el nombre de tu negocio o tu número de IVA, Khayt imprime un recuadro rojo que indica que la factura no tiene código QR, con lo que hay que rellenar. Un trabajo con precio en otra moneda sin un tipo de cambio guardado tampoco recibe código QR.</p></div>
         <h2 id="language-en">El idioma de la factura</h2>
         <p>Ajustes ▸ Facturas y pagos ▸ <strong>Idioma del documento</strong>: Automático, Solo mi idioma o Bilingüe. Mientras las facturas fiscales saudíes estén activadas, la factura siempre está en árabe e inglés.</p>
         <div class="hc-foot"><p>¿Hay algo mal o falta algo en esta página? Cuéntanoslo en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o en <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/es/help/">← Todos los temas de ayuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Acerca de esta página">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">En esta página</h2><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#number-en">Cuándo recibe un trabajo su número de factura</a></li><li><a href="#mac-en">Imprímela, guárdala o envíala</a></li><li><a href="#qr-en">El código QR</a></li><li><a href="#noqr-en">Una factura con un recuadro rojo no tiene código QR</a></li><li><a href="#language-en">El idioma de la factura</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">En este tema</h2><ul><li><a href="/es/help/vat/">Activa el IVA</a></li><li><a href="/es/help/invoice/" aria-current="page">La factura fiscal y su código QR</a></li><li><a href="/es/help/credit-note/">Emite una nota de crédito</a></li><li><a href="/es/help/vat-return/">Cifras para tu declaración del IVA</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">En esta página</h2><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#number-en">Cuándo recibe un trabajo su número de factura</a></li><li><a href="#mac-en">Imprímela, guárdala o envíala</a></li><li><a href="#qr-en">En Arabia Saudita: el código QR</a></li><li><a href="#noqr-en">Una factura con un recuadro rojo no tiene código QR</a></li><li><a href="#language-en">El idioma de la factura</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">En este tema</h2><ul><li><a href="/es/help/vat/">Activa el IVA</a></li><li><a href="/es/help/invoice/" aria-current="page">La factura: imprimirla, guardarla o enviarla</a></li><li><a href="/es/help/credit-note/">Emite una nota de crédito</a></li><li><a href="/es/help/vat-return/">Cifras para tu declaración del IVA</a></li></ul></nav>
         <div class="hc-stuck"><h2>¿Sigues atascado?</h2><p>Pregunta en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o abre una incidencia en GitHub. Di qué app y qué versión usas.</p></div>
       </aside>
     </div>
@@ -127,14 +126,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Producto</h2>
-          <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+          <a href="/es/features/" data-i18n="nav.features">Funciones</a>
           <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/es/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/es/filament-inventory/" data-i18n="foot.inv">Inventario de filamento</a>
           <a href="/es/3d-print-shop-software/" data-i18n="foot.soft">Software para talleres de impresión 3D</a>
           <a href="/es/3d-print-pricing/" data-i18n="foot.price">Precios y presupuestos</a>
-          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas con IVA</a>
+          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas e impuestos</a>
           <a href="/es/help/" data-i18n="foot.help">Centro de ayuda</a>
           <a href="/es/beta-thanks/" data-i18n="foot.thanks">Agradecimiento beta</a>
           <a href="/es/#download" data-i18n="nav.download">Descargar</a>
@@ -170,7 +169,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/es.js?v=b17f2ef185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+      <a href="/es/features/" class="nav-feats" data-i18n="nav.features">Funciones</a>
       <a href="/es/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ayuda</summary><div class="nav-menu-list"><a href="/es/help/" data-i18n="nav.center">Centro de ayuda</a><a href="/es/beta-thanks/" data-i18n="nav.thanks">Agradecimiento beta</a></div></details>
       <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/es/#download" data-i18n="nav.download">Descargar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Cambiar al tema oscuro</span><span class="sr-only when-dark">Cambiar al tema claro</span></button>
@@ -97,7 +96,7 @@
     <div class="cx-grid cx-2">
       <div class="cx-card">
         <h3>Envía una placa laminada a Khayt</h3>
-        <p>Envía la placa que acabas de laminar a la bandeja <strong>Desde el laminador</strong> del ordenador de tu taller, con el tiempo de impresión y los gramos. Khayt lee los dos datos del propio archivo G-code. Nada se convierte en un trabajo y no empieza ninguna impresión hasta que abres la bandeja y decides qué es.</p>
+        <p>Envía la placa que acabas de laminar a la bandeja <strong>Desde el laminador</strong> del Mac o PC de tu taller, con el tiempo de impresión y los gramos. Khayt lee los dos datos del propio archivo G-code. Nada se convierte en un trabajo y no empieza ninguna impresión hasta que abres la bandeja y decides qué es.</p>
       </div>
       <div class="cx-card">
         <h3>Tu cola, en una pestaña de Khayt</h3>
@@ -147,21 +146,23 @@
         </div>
         <p class="cx-p">Necesita OrcaSlicer 2.5.1 o posterior, y Khayt para Mac, Windows o Linux en la misma red. El plugin es de código abierto con la licencia MIT: <a href="https://github.com/KhaytApp/khayt-orca">github.com/KhaytApp/khayt-orca</a>.</p>
         <ol class="cx-install">
-            <li>Descarga el archivo del plugin (.whl) de abajo.</li>
-            <li>En OrcaSlicer, abre <strong>Archivo ▸ Plugins</strong>, instálalo con <strong>Instalar plugin local</strong> y actívalo con <strong>Activar</strong>. Orca pregunta una vez si el plugin puede crear hilos (tareas en segundo plano): elige <strong>Sí</strong>. El plugin envía archivos y se comunica con Khayt en segundo plano, así que si eliges No, se queda desactivado, y Orca vuelve a preguntar la próxima vez que lo actives.</li>
+            <li>Descarga el plugin (.zip) de abajo y ábrelo. En Windows, extráelo primero. Si tu navegador ya lo descomprimió, abre la carpeta <strong><bdi dir="ltr">khayt-orca-0.2.4</bdi></strong>.</li>
+            <li>En OrcaSlicer, abre <strong>Archivo ▸ Plugins</strong>, pulsa <strong>Instalar plugin local</strong> y elige <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong>. No cambies el nombre del archivo. Este Mac o PC necesita internet para la instalación: OrcaSlicer descarga una biblioteca que usa el plugin. Después, actívalo con <strong>Activar</strong>. Orca pregunta una vez si el plugin puede crear hilos (tareas en segundo plano): elige <strong>Sí</strong>. El plugin envía archivos y se comunica con Khayt en segundo plano, así que si eliges No, se queda desactivado, y Orca vuelve a preguntar la próxima vez que lo actives.</li>
             <li>Activa el envío: en <strong>Preparar</strong>, abre los ajustes del proceso, activa <strong>Avanzado</strong> y, en <strong>Otros</strong>, junto a <strong>Plugin de la canalización de laminado</strong>, pulsa <strong>Añadir plugin</strong> y elige <strong>Khayt: send to inbox</strong>. Hasta que lo hagas, no se envía nada. Exporta el G-code y la pestaña de Khayt muestra el precio del taller.</li>
-            <li>Emparéjalo con Khayt: los tres pasos de arriba, empezando por el interruptor Aceptar archivos de laminadores. En el primer emparejamiento, Orca pide una vez permiso para acceder por red a la dirección de tu ordenador con Khayt. Elige <strong>Allow</strong>, no Full access: el plugin solo necesita esa dirección.</li>
+            <li>Emparéjalo con Khayt: los tres pasos de arriba, empezando por el interruptor Aceptar archivos de laminadores. En el primer emparejamiento, Orca pide una vez permiso para acceder por red a la dirección de tu Mac o PC con Khayt. Elige <strong>Allow</strong>, no Full access: el plugin solo necesita esa dirección.</li>
         </ol>
-        <p class="cx-p">La pestaña Khayt está en inglés o en árabe, según el idioma de tu ordenador. La propia lista de idiomas de OrcaSlicer no tiene árabe, así que la pestaña no la sigue.</p>
+        <p class="cx-p">La pestaña Khayt está en inglés o en árabe, según el idioma de tu dispositivo. La propia lista de idiomas de OrcaSlicer no tiene árabe, así que la pestaña no la sigue.</p>
+        <p class="cx-p">Actualizar desde la 0.2.3 o una versión anterior requiere algunos pasos más: <a href="/es/blog/khayt-for-orcaslicer-0-2-4.html">consulta la entrada sobre la 0.2.4</a>.</p>
         <!-- DOWNLOAD:en:START -->
         <div class="cx-get">
-          <p class="cx-get-row"><a class="cx-dl" href="/connectors/com.khaytapp.orca/khayt_orca-0.2.3-py3-none-any.whl" download>Descargar el plugin</a><span class="cx-get-meta">Versión <bdi dir="ltr">0.2.3</bdi> · <bdi dir="ltr">43 KB</bdi></span></p>
-          <p class="cx-get-k">Archivo: <bdi dir="ltr">khayt_orca-0.2.3-py3-none-any.whl</bdi></p>
+          <p class="cx-get-row"><a class="cx-dl" href="/connectors/com.khaytapp.orca/khayt-orca-0.2.4.zip" download>Descargar el plugin</a><span class="cx-get-meta">Versión <bdi dir="ltr">0.2.4</bdi> · <bdi dir="ltr">58 KB</bdi></span></p>
+          <p class="cx-get-k">Archivo: <bdi dir="ltr">khayt-orca-0.2.4.zip</bdi></p>
           <p class="cx-get-k">Necesita: OrcaSlicer 2.5.1 o posterior; Khayt para Mac 4.0.0-beta.44 o posterior; Khayt para Windows o Linux 4.13.0 o posterior.</p>
-          <div class="cx-sha"><span class="cx-sha-k">SHA-256, de la lista que firma Khayt</span><code dir="ltr"><span>4d07e19f</span><span>1757885a</span><span>e3c9f100</span><span>9c659cf5</span><span>c4084826</span><span>b87c9662</span><span>101c8337</span><span>391ea060</span></code></div>
+          <div class="cx-sha"><span class="cx-sha-k">SHA-256, de la lista que firma Khayt</span><code dir="ltr"><span>5080118f</span><span>c7a38d5e</span><span>bf7ff49d</span><span>973e37ca</span><span>ee728581</span><span>46699a64</span><span>a3eb236c</span><span>d28533b4</span></code></div>
           <p class="cx-get-k">OrcaSlicer no comprueba por sí mismo el archivo de un plugin. Para comprobar el tuyo, compara este número con el SHA-256 del archivo que descargaste.</p>
         </div>
         <!-- DOWNLOAD:en:END -->
+        <p class="cx-p cx-note">El SHA-256 de arriba corresponde al .zip. Si tu navegador lo descomprimió, compara <strong><bdi dir="ltr">khayt_orca.whl</bdi></strong> con <a href="https://github.com/KhaytApp/khayt-orca/releases/tag/v0.2.4"><bdi dir="ltr">SHA256SUMS</bdi></a> en GitHub.</p>
       </div>
       <div class="cx-never">
         <span class="eyebrow">Lo que nunca llega al laminador</span>
@@ -171,7 +172,7 @@
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Títulos de trabajos, precios y costes de trabajos, y notas</span></li>
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Tu libro y tu PIN de LAN</span></li>
         </ul>
-        <p class="cx-note">Khayt guarda la clave del plugin en el ordenador que emparejaste, en el almacenamiento protegido del sistema. Lo que envía el laminador se queda en ese ordenador, en una carpeta Desde el laminador fuera de tu libro, y nada de ello va a Khayt Cloud.</p>
+        <p class="cx-note">Khayt guarda la clave del plugin en el Mac o PC que emparejaste, en el almacenamiento protegido del sistema. Lo que envía el laminador se queda en ese Mac o PC, en una carpeta Desde el laminador fuera de tu libro, y nada de ello va a Khayt Cloud.</p>
       </div>
     </div>
   </div>
@@ -192,14 +193,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Producto</h2>
-          <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+          <a href="/es/features/" data-i18n="nav.features">Funciones</a>
           <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/es/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/es/filament-inventory/" data-i18n="foot.inv">Inventario de filamento</a>
           <a href="/es/3d-print-shop-software/" data-i18n="foot.soft">Software para talleres de impresión 3D</a>
           <a href="/es/3d-print-pricing/" data-i18n="foot.price">Precios y presupuestos</a>
-          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas con IVA</a>
+          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas e impuestos</a>
           <a href="/es/help/" data-i18n="foot.help">Centro de ayuda</a>
           <a href="/es/beta-thanks/" data-i18n="foot.thanks">Agradecimiento beta</a>
           <a href="/es/#download" data-i18n="nav.download">Descargar</a>
@@ -235,7 +236,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/es.js?v=b17f2ef185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

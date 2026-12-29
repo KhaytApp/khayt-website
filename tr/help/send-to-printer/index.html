@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/tr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/tr/#features" data-i18n="nav.features">Özellikler</a>
+      <a href="/tr/features/" class="nav-feats" data-i18n="nav.features">Özellikler</a>
       <a href="/tr/#platforms" data-i18n="nav.platforms">Platformlar</a>
       <a href="/tr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Yardım</summary><div class="nav-menu-list"><a href="/tr/help/" data-i18n="nav.center">Yardım merkezi</a><a href="/tr/beta-thanks/" data-i18n="nav.thanks">Beta teşekkürü</a></div></details>
       <a href="/tr/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/tr/#download" data-i18n="nav.download">İndir</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Koyu temaya geç</span><span class="sr-only when-dark">Açık temaya geç</span></button>
@@ -134,14 +133,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Ürün</h2>
-          <a href="/tr/#features" data-i18n="nav.features">Özellikler</a>
+          <a href="/tr/features/" data-i18n="nav.features">Özellikler</a>
           <a href="/tr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/tr/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/tr/connectors/" data-i18n="foot.orca">OrcaSlicer eklentisi</a>
           <a href="/tr/filament-inventory/" data-i18n="foot.inv">Filament envanteri</a>
           <a href="/tr/3d-print-shop-software/" data-i18n="foot.soft">3D baskı atölyesi yazılımı</a>
           <a href="/tr/3d-print-pricing/" data-i18n="foot.price">Fiyatlandırma ve teklifler</a>
-          <a href="/tr/3d-print-vat-invoices/" data-i18n="foot.vat">KDV’li faturalar</a>
+          <a href="/tr/3d-print-vat-invoices/" data-i18n="foot.vat">Faturalar ve vergi</a>
           <a href="/tr/help/" data-i18n="foot.help">Yardım merkezi</a>
           <a href="/tr/beta-thanks/" data-i18n="foot.thanks">Beta teşekkürü</a>
           <a href="/tr/#download" data-i18n="nav.download">İndir</a>
@@ -177,7 +176,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/tr.js?v=acee7cba28"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

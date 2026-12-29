@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/zh/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/zh/#features" data-i18n="nav.features">功能</a>
+      <a href="/zh/features/" class="nav-feats" data-i18n="nav.features">功能</a>
       <a href="/zh/#platforms" data-i18n="nav.platforms">平台</a>
       <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">帮助</summary><div class="nav-menu-list"><a href="/zh/help/" data-i18n="nav.center">帮助中心</a><a href="/zh/beta-thanks/" data-i18n="nav.thanks">测试版致谢</a></div></details>
       <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
-      <a href="/zh/#download" data-i18n="nav.download">下载</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">切换到深色主题</span><span class="sr-only when-dark">切换到浅色主题</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">记录客户在一个作业上已支付的金额。Khayt 为每个作业保留一个累计总额，计算仍欠的金额，并把作业标记为未付款、部分付款或已付款。</p>
     
-    <div class="hc-applies"><span class="k">适用于</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows 和 Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· 更新于 2026 年 12 月 24 日</span></div>
+    <div class="hc-applies"><span class="k">适用于</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows 和 Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· 更新于 2026 年 12 月 28 日</span></div>
   </div>
 </section>
 
@@ -91,7 +90,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#total-en">输入本次付款</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#iphone-en">在 iPhone 上</a></li><li><a href="#methods-en">付款方式</a></li><li><a href="#deposit-en">定金</a></li><li><a href="#after-en">保存后会发生什么变化</a></li><li><a href="#plan-en">付款计划</a></li><li><a href="#mistake-en">如果你弄错了</a></li></ul></details>
+        <details class="hc-toc-m"><summary>本页内容</summary><ul><li><a href="#total-en">输入本次付款</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#iphone-en">在 iPhone 上</a></li><li><a href="#methods-en">付款方式</a></li><li><a href="#deposit-en">定金</a></li><li><a href="#after-en">保存后会发生什么变化</a></li><li><a href="#change-en">拆分和修改作业</a></li><li><a href="#plan-en">付款计划</a></li><li><a href="#mistake-en">如果你弄错了</a></li></ul></details>
         <div class="hc-callout" role="note"><h2 id="total-en">输入本次付款</h2><p>输入框是<strong>本次付款</strong>：客户今天支付的钱，而不是客户在这个作业上已支付的全部款项。如果客户上周付了 100，今天付 50，请输入 50。Khayt 会把它加到之前已付的金额上。在 Mac 以及 Windows 和 Linux 上都是如此。iPhone 见下文。</p></div>
         <h2 id="mac-en">在 Mac 上</h2>
         <ol class="hc-steps">
@@ -110,12 +109,16 @@
         <p>打开作业，点按<strong>记录付款</strong>（位于<strong>金额</strong>卡片中），选择付款方式，然后点按<strong>存储付款</strong>。所有者和有开票权限的人可以使用它，前提是该作业尚未全额付款。没有日期：手机记录的是今天。</p>
         <p>在<strong>本次付款</strong>中输入今天收到的钱，或轻点<strong>全额付清</strong>。Khayt 会把它加到之前已付的金额上。在所有者的手机上，<strong>更正已付总额</strong>则会修改总额。如果某笔付款会触发电子邮件或 webhook，手机会拒绝它，并请你在 Mac 上记录。</p>
         <h2 id="methods-en">付款方式</h2>
-        <p>三个应用都提供同样的七种：现金、Mada、银行转账、STC Pay、Apple Pay、信用卡和其他。</p>
+        <p>三个应用都提供同样的七种：现金、银行转账、信用卡、Apple Pay、Mada 和 STC Pay（两者用于沙特阿拉伯），以及其他。</p>
         <h2 id="deposit-en">定金</h2>
         <p>定金就是部分付款。在 Mac 上创建作业时，或在 Windows 和 Linux 的计算器中创建时，把它输入到<strong>已收定金 / 预付款</strong>中。Windows 和 Linux 的新建作业窗口没有这一栏：先保存作业，再记录付款。对于已经存在的作业，像其他付款一样用“记录付款”记录它，之后每笔付款到账时也用同样的方式记录。</p>
+        <div class="hc-callout" role="note"><p><strong>请先设定价格，再输入定金。</strong>这里说的是<strong>已收定金 / 预付款</strong>一栏：在 Mac（beta.50）上位于<strong>新建订单</strong> ▸ <strong>更多定价选项</strong>，在 Windows 和 Linux（4.17.2 及之前的版本）上位于计算器中。如果在这里输入的定金高于作业的价格，则只会保存到与价格相等的金额，而且没有任何提示。如果作业还没有价格，定金完全不会被保存。如果你还不知道价格，请先创建不含定金的作业，之后再设定价格，然后使用<strong>记录付款</strong>。以后的版本会在出现这种情况时提示你。</p><p>如果你以前这样输入过定金，请打开该作业，检查它的价格和已付金额，并补记缺少的部分。</p></div>
         <h2 id="after-en">保存后会发生什么变化</h2>
         <ul class="hc-list"><li>作业显示为<strong>未付款</strong>、<strong>部分付款</strong>或<strong>已付款</strong>，欠款随之减少。它的阶段不会改变。</li><li>不会生成收据。只有在你设置了带付款触发条件的电子邮件，并且客户有邮箱地址时，客户才会收到电子邮件。</li><li>作业一旦有了付款，就不能再更改其客户，并且该作业可以取消，但不能删除。</li></ul>
-        <p><strong>付款超过作业欠款？</strong>在 Mac 以及 Windows 和 Linux 上，付款窗口会提出只记录欠款部分，其余部分保留为<strong>客户余额</strong>。之后作业页面会显示这笔余额：你可以记录已经退还的款项，或使用<strong>转入订单…</strong>把它算作另一项作业的付款。如果你把作业价格降到低于已付金额，Khayt 会询问差额是保留为客户余额还是退款。</p>
+        <p><strong>付款超过作业欠款？</strong>在 Mac 以及 Windows 和 Linux 上，付款窗口会提出只记录欠款部分，其余部分保留为<strong>客户余额</strong>。之后作业页面会显示这笔余额：你可以记录已经退还的款项，或使用<strong>转入订单…</strong>把它算作另一项作业的付款。</p>
+        <h2 id="change-en">拆分和修改作业</h2>
+        <p>有三种情况请自行核对金额：</p>
+        <ul class="hc-list"><li><strong>在 Windows 或 Linux 上拆分作业之前</strong>（4.17.2 及之前的版本；⋯ <strong>更多操作</strong> ▸ 运营 ▸ <strong>分配到多台设备</strong>）：如果其中一部分是用礼品卡支付的，子任务不会带上这笔金额，而会再次要求支付这笔金额。请在拆分前记下金额，不要向客户收取两次。如果作业有客户页面，请在拆分前用<strong>取消发布</strong><a href="/zh/help/tracking/#unpublish-en">撤下该页面</a>，然后为每个子任务分别发布页面。</li><li><strong>拆分一个已用客户余额（来自之前的作业）支付部分款项的作业时</strong>，在 Windows 和 Linux（4.17.2 及之前的版本）上：子任务不会带上这笔余额，因此显示的应付金额会偏高。最好先拆分，再使用余额。已经拆分了？请打开被拆分的原作业（在<strong>订单日志</strong>中，标有<strong>拆分为 … 个</strong>），点击<strong>转自 …</strong>旁边的<strong>移除</strong>。这笔钱会重新成为之前那个作业上的客户余额。然后打开之前的那个作业，点击<strong>转入订单…</strong>，选择其中一个子任务，不要选择被拆分的原作业，即使列表把它排在最前面。如果该子任务的欠款少于余额，只转入不超过其欠款的金额，其余的转入下一个子任务。之后，请先核对每个子任务还欠多少，再向客户收款。以后的版本会自动带上这笔余额。</li><li><strong>把价格降到低于客户已付金额之后</strong>：在 Windows 和 Linux（4.17.2 及之前的版本）上通过 ⋯ <strong>更多操作</strong> ▸ 运营 ▸ <strong>修改订单</strong>，在 Mac（beta.50）上通过<strong>编辑订单</strong>。Khayt 在这里不会询问如何处理差额。它会保留付款记录，但不会提示你需要退还差额。请将价格与已付金额进行比较。在 Mac 上，之后请打开菜单栏中的<strong>订单 ▸ 记录付款</strong>：它会让你选择把差额保留为客户余额或退款。在 Windows 和 Linux 上，请保留付款记录不变。如果你退了款，请把金额和日期写在作业编辑窗口“详情”下的<strong>内部备注（客户不可见）</strong>中；在以后的版本中，你将可以记录退款。不要使用名称后面没有这段括号说明的那一栏，作业标签也请只留在店铺内：参见<a href="/zh/help/job/#notes-en">作业的备注</a>。</li></ul>
         <h2 id="plan-en">付款计划</h2>
         <p>如需分期付款，请打开作业的付款计划：Mac 上为<strong>订单 ▸ 付款计划/分期…</strong>，Windows 和 Linux 上为作业页面金额卡片中的<strong>付款计划</strong>按钮。在 Mac 上，只有点按该行的<strong>记录付款…</strong>或选择<strong>已由已记录的付款抵扣</strong>，该行才会标记为已付；在 Windows 和 Linux 上，点按该行的<strong>记录付款</strong>。付款计划在简易模式中是隐藏的。在 iPhone 上，如果手机保存着店铺的账本，所有者可以在订单中打开<strong>付款计划…</strong>。</p>
         <h2 id="mistake-en">如果你弄错了</h2>
@@ -123,8 +126,8 @@
         <div class="hc-foot"><p>这个页面有错误或遗漏吗？欢迎反馈至 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 或 <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>。</p><p><a href="/zh/help/">← 所有帮助主题</a></p></div>
       </div>
       <aside class="hc-side" aria-label="关于本页">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">本页内容</h2><ul><li><a href="#total-en">输入本次付款</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#iphone-en">在 iPhone 上</a></li><li><a href="#methods-en">付款方式</a></li><li><a href="#deposit-en">定金</a></li><li><a href="#after-en">保存后会发生什么变化</a></li><li><a href="#plan-en">付款计划</a></li><li><a href="#mistake-en">如果你弄错了</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">本主题内容</h2><ul><li><a href="/zh/help/job/">创建作业或报价</a></li><li><a href="/zh/help/quote/">发送报价并获得批准</a></li><li><a href="/zh/help/payment/" aria-current="page">记录付款或定金</a></li><li><a href="/zh/help/order-flow/">从订单到队列再到交付</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">本页内容</h2><ul><li><a href="#total-en">输入本次付款</a></li><li><a href="#mac-en">在 Mac 上</a></li><li><a href="#windows-en">在 Windows 和 Linux 上</a></li><li><a href="#iphone-en">在 iPhone 上</a></li><li><a href="#methods-en">付款方式</a></li><li><a href="#deposit-en">定金</a></li><li><a href="#after-en">保存后会发生什么变化</a></li><li><a href="#change-en">拆分和修改作业</a></li><li><a href="#plan-en">付款计划</a></li><li><a href="#mistake-en">如果你弄错了</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">本主题内容</h2><ul><li><a href="/zh/help/job/">创建作业或报价</a></li><li><a href="/zh/help/quote/">发送报价并获得批准</a></li><li><a href="/zh/help/quote-form/">放在你网站上的报价表单</a></li><li><a href="/zh/help/payment/" aria-current="page">记录付款或定金</a></li><li><a href="/zh/help/order-flow/">从订单到队列再到交付</a></li></ul></nav>
         <div class="hc-stuck"><h2>仍然没有解决？</h2><p>可在 <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> 提问，或在 GitHub 上提交 issue。请说明你使用的应用和版本。</p></div>
       </aside>
     </div>
@@ -145,14 +148,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">产品</h2>
-          <a href="/zh/#features" data-i18n="nav.features">功能</a>
+          <a href="/zh/features/" data-i18n="nav.features">功能</a>
           <a href="/zh/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/zh/blog/" data-i18n="nav.blog">博客</a>
           <a href="/zh/connectors/" data-i18n="foot.orca">OrcaSlicer 插件</a>
           <a href="/zh/filament-inventory/" data-i18n="foot.inv">耗材库存</a>
           <a href="/zh/3d-print-shop-software/" data-i18n="foot.soft">3D 打印店铺软件</a>
           <a href="/zh/3d-print-pricing/" data-i18n="foot.price">定价与报价</a>
-          <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">增值税发票</a>
+          <a href="/zh/3d-print-vat-invoices/" data-i18n="foot.vat">发票与税</a>
           <a href="/zh/help/" data-i18n="foot.help">帮助中心</a>
           <a href="/zh/beta-thanks/" data-i18n="foot.thanks">测试版致谢</a>
           <a href="/zh/#download" data-i18n="nav.download">下载</a>
@@ -188,7 +191,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/zh.js?v=dfccf6e185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

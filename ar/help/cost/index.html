@@ -39,8 +39,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/khayt-favicon-16.png">
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page" dir="rtl">
 
@@ -56,12 +57,11 @@
   <div class="nav-in">
     <a href="/ar/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/ar/#features" data-i18n="nav.features">المزايا</a>
+      <a href="/ar/features/" class="nav-feats" data-i18n="nav.features">المزايا</a>
       <a href="/ar/#platforms" data-i18n="nav.platforms">الأجهزة</a>
       <a href="/ar/cloud/" data-i18n="nav.services">سحابة خيط</a>
       <details class="nav-menu"><summary data-i18n="nav.help">المساعدة</summary><div class="nav-menu-list"><a href="/ar/help/" data-i18n="nav.center">مركز المساعدة</a><a href="/ar/beta-thanks/" data-i18n="nav.thanks">شكرًا لمختبري خيط</a></div></details>
       <a href="/ar/blog/" data-i18n="nav.blog">المدوّنة</a>
-      <a href="/ar/#download" data-i18n="nav.download">تحميل</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">التبديل إلى المظهر الداكن</span><span class="sr-only when-dark">التبديل إلى المظهر الفاتح</span></button>
@@ -107,7 +107,7 @@
       </div>
       <aside class="hc-side" aria-label="About this page">
         <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">On this page</h2><ul><li><a href="#parts-en">What goes into it</a></li><li><a href="#where-en">Where each rate is set</a></li><li><a href="#defaults-en">The defaults are plain numbers</a></li><li><a href="#overhead-en">Your fixed costs (optional)</a></li><li><a href="#actuals-en">After the print</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">In this topic</h2><ul><li><a href="/ar/help/printer/">Connect a printer</a></li><li><a href="/ar/help/orcaslicer/">Send a sliced file from OrcaSlicer</a></li><li><a href="/ar/connectors/help/">Pairing a slicer: everything else</a></li><li><a href="/ar/help/cost/" aria-current="page">How printer usage becomes your cost</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">In this topic</h2><ul><li><a href="/ar/help/printer/">Connect a printer</a></li><li><a href="/ar/help/orcaslicer/">Send a sliced file from OrcaSlicer</a></li><li><a href="/ar/help/claude-3d-builds/">From a Claude 3D Builds file to a finished print</a></li><li><a href="/ar/connectors/help/">Pairing a slicer: everything else</a></li><li><a href="/ar/help/cost/" aria-current="page">How printer usage becomes your cost</a></li></ul></nav>
         <div class="hc-stuck"><h2>Still stuck?</h2><p>Ask in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, or open an issue on GitHub. Say which app and version you use.</p></div>
       </aside>
     </div>
@@ -129,7 +129,7 @@
       </div>
       <aside class="hc-side" aria-label="عن هذه الصفحة">
         <nav class="hc-toc" aria-labelledby="toc-ar"><h2 id="toc-ar">في هذه الصفحة</h2><ul><li><a href="#parts-ar">ما يدخل فيها</a></li><li><a href="#where-ar">أين يُضبط كل سعر</a></li><li><a href="#defaults-ar">القيم الافتراضية أرقام مجرّدة</a></li><li><a href="#overhead-ar">تكاليفك الثابتة (اختيارية)</a></li><li><a href="#actuals-ar">بعد الطباعة</a></li></ul></nav>
-        <nav aria-labelledby="topic-ar"><h2 id="topic-ar">في هذا الموضوع</h2><ul><li><a href="/ar/help/printer/">ربط طابعة</a></li><li><a href="/ar/help/orcaslicer/">إرسال ملف مقطَّع من OrcaSlicer</a></li><li><a href="/ar/connectors/help/">إقران برنامج التقطيع: كل ما سوى ذلك</a></li><li><a href="/ar/help/cost/" aria-current="page">كيف يصبح استخدام الطابعة تكلفتك</a></li></ul></nav>
+        <nav aria-labelledby="topic-ar"><h2 id="topic-ar">في هذا الموضوع</h2><ul><li><a href="/ar/help/printer/">ربط طابعة</a></li><li><a href="/ar/help/orcaslicer/">إرسال ملف مقطَّع من OrcaSlicer</a></li><li><a href="/ar/help/claude-3d-builds/">من ملف Claude 3D Builds إلى طباعة جاهزة</a></li><li><a href="/ar/connectors/help/">إقران برنامج التقطيع: كل ما سوى ذلك</a></li><li><a href="/ar/help/cost/" aria-current="page">كيف يصبح استخدام الطابعة تكلفتك</a></li></ul></nav>
         <div class="hc-stuck"><h2>ما زلت عالقاً؟</h2><p>اسأل في <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>، أو افتح بلاغاً على GitHub. واذكر التطبيق الذي تستخدمه وإصداره.</p></div>
       </aside>
     </div>
@@ -149,14 +149,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">المنتج</h2>
-          <a href="/ar/#features" data-i18n="nav.features">المزايا</a>
+          <a href="/ar/features/" data-i18n="nav.features">المزايا</a>
           <a href="/ar/cloud/" data-i18n="nav.services">سحابة خيط</a>
           <a href="/ar/blog/" data-i18n="nav.blog">المدوّنة</a>
           <a href="/ar/connectors/" data-i18n="foot.orca">إضافة OrcaSlicer</a>
           <a href="/ar/filament-inventory/" data-i18n="foot.inv">مخزون الخيط</a>
           <a href="/ar/3d-print-shop-software/" data-i18n="foot.soft">برنامج لورش الطباعة ثلاثية الأبعاد</a>
           <a href="/ar/3d-print-pricing/" data-i18n="foot.price">التسعير وعروض الأسعار</a>
-          <a href="/ar/3d-print-vat-invoices/" data-i18n="foot.vat">الفواتير الضريبية</a>
+          <a href="/ar/3d-print-vat-invoices/" data-i18n="foot.vat">الفواتير والضريبة</a>
           <a href="/ar/help/" data-i18n="foot.help">مركز المساعدة</a>
           <a href="/ar/beta-thanks/" data-i18n="foot.thanks">شكرًا لمختبري خيط</a>
           <a href="/ar/#download" data-i18n="nav.download">تحميل</a>
@@ -192,7 +192,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/ar.js?v=9be78fd58b"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

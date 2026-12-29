@@ -153,6 +153,7 @@ function build(code) {
 
   // The prerendered blocks, in this language.
   const blocks = {
+    everything: () => require('./make-features.js').grid(code),
     faqLd: () => RENDER.faqLd([1, 2, 3].map(n => [tr('fq.q' + n), tr('fq.a' + n)]), loc.hreflang === 'ar' ? 'ar' : loc.hreflang)
   };
   for (const [id, fn] of Object.entries(blocks)) {
@@ -176,6 +177,23 @@ function build(code) {
     return tag.replace(/\bsrc="[^"]*"/, `src="${base}-${sl}.png"`)
       .replace(/\balt="[^"]*"/, key ? `alt="${attr(tr(key))}"` : '$&');
   });
+  // The invoice preview: a neutral invoice in eight languages; the Arabic page
+  // shows the Saudi one, with 15% VAT, the riyal symbol and the QR code.
+  if (isAr) {
+    const sar = (n, name) => `<span class="money" dir="ltr"><span class="riyal" role="img" aria-label="${name}"></span>${n}</span>`;
+    const qr = text => `\n            <div class="r-qr"><span class="qr"></span><span class="qt">${text}</span></div>`;
+    for (const [from, to] of [
+      ['<span class="r-tag">INVOICE&nbsp;', '<span class="r-tag">TAX INVOICE&nbsp;'],
+      ['Tax (20%)</span><span class="v">6.42</span>', `VAT (15%)</span><span class="v">${sar('5.02', 'Saudi riyal')}</span>`],
+      ['<span class="k">Total</span><span class="v">38.50</span></div>', `<span class="k">Total</span><span class="v">${sar('38.50', 'Saudi riyal')}</span></div>` + qr('Simplified tax invoice<br>QR code')],
+      ['<span class="r-tag">فاتورة · ', '<span class="r-tag">فاتورة ضريبية · '],
+      ['الضريبة (20٪)</span><span class="v">6.42</span>', `ضريبة القيمة المضافة (15٪)</span><span class="v">${sar('5.02', 'ريال سعودي')}</span>`],
+      ['<span class="k">الإجمالي</span><span class="v">38.50</span></div>', `<span class="k">الإجمالي</span><span class="v">${sar('38.50', 'ريال سعودي')}</span></div>` + qr('فاتورة ضريبية مبسّطة<br>برمز QR')]
+    ]) {
+      if (html.split(from).length !== 2) throw new Error('make-ar: invoice preview: not found once: ' + from);
+      html = html.replace(from, () => to);
+    }
+  }
   if (isAr) {
     html = html.replace(/(<source\b[^>]*\bsrcset=")screenshots\/iphone\/([a-z]+)-([a-z]+)-en-/g, '$1screenshots/iphone/$2-$3-ar-')
       .replace(/screenshots\/iphone\/([a-z]+)-([a-z]+)-en(-\d+w)?\.(webp|png)/g, 'screenshots/iphone/$1-$2-ar$3.$4');
@@ -210,9 +228,10 @@ function build(code) {
   html = one(html, /  "description": "[^"]*",\n  "license"/g, () => '  "description": ' + JSON.stringify(tr('meta.ld')).replace(/[\u0080-￿]/g, c => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0')) + ',\n  "license"', 'ld description');
   if (isAr) {
     // Fonts: the Arabic page's first paint is Arabic text, so preload that face
-    // (the body weight: the largest first paint is the hero paragraph) instead of the Latin one.
+    // (the body weight: the largest first paint is the hero paragraph) instead of the Latin one,
+    // and the bold one, so the heading doesn't re-wrap when it arrives.
     html = one(html, /<link rel="preload" href="\/?fonts\/archivo-latin.woff2" as="font" type="font\/woff2" crossorigin>/g,
-      () => '<link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-400.woff2" as="font" type="font/woff2" crossorigin>', 'font preload');
+      () => [400, 700].map(w => `<link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-${w}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n'), 'font preload');
   }
   const ogLocale = loc.hreflang === 'pt-BR' ? 'pt_BR' : loc.hreflang === 'zh-Hans' ? 'zh_CN' : loc.hreflang;
   html = one(html, /<meta property="og:locale" content="en">\n<meta property="og:locale:alternate" content="ar">/g,
@@ -231,6 +250,7 @@ function build(code) {
   html = html.replace(prefix, (m, a, url) => a + pages.hrefIn(code, url) + '"');
   // The language menu, after the link rewriting: its links are already final.
   html = one(html, MENU_RE, () => langMenu(code), 'language menu');
+  html = require('./make-features.js').useMenu(html, code);
   // The strings app.js and render.js need for this language, before data.js.
   if (!isAr) {
     html = one(html, /<script src="\/data\.js\?v=/g, m => `<script src="${homeUrl(code)}home-text.js?v=${stampOf(textJs(code))}"></script>\n` + m, 'data.js');

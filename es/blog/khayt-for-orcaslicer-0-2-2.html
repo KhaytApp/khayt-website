@@ -41,13 +41,13 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Khayt para OrcaSlicer 0.2.2: tus precios en el laminador",
-  "description": "La pestaña de Khayt en OrcaSlicer ya puede mostrar el precio de tu taller para la placa que acabas de exportar, calculado por Khayt en el propio ordenador del taller. Los precios siguen apagados hasta que el dueño los activa y elige qué laminadores pueden verlos.",
+  "description": "La pestaña de Khayt en OrcaSlicer ya puede mostrar el precio de tu taller para la placa que acabas de exportar, calculado por Khayt en el propio Mac o PC del taller. Los precios siguen apagados hasta que el dueño los activa y elige qué laminadores pueden verlos.",
   "datePublished": "2026-12-17",
   "dateModified": "2026-12-17",
   "inLanguage": "es",
@@ -86,12 +86,11 @@
   <div class="nav-in">
     <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+      <a href="/es/features/" class="nav-feats" data-i18n="nav.features">Funciones</a>
       <a href="/es/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ayuda</summary><div class="nav-menu-list"><a href="/es/help/" data-i18n="nav.center">Centro de ayuda</a><a href="/es/beta-thanks/" data-i18n="nav.thanks">Agradecimiento beta</a></div></details>
       <a href="/es/blog/" class="here" data-i18n="nav.blog">Blog</a>
-      <a href="/es/#download" data-i18n="nav.download">Descargar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Cambiar al tema oscuro</span><span class="sr-only when-dark">Cambiar al tema claro</span></button>
@@ -118,15 +117,15 @@
         <p>El complemento de Khayt para OrcaSlicer llega a la versión 0.2.2. Después de exportar una placa, la pestaña de Khayt ya puede mostrar lo que tu taller cobraría por ella.</p>
 
         <h2>Novedades</h2>
-        <p><strong>El precio de tu taller, dentro de OrcaSlicer.</strong> Khayt calcula la cifra en el propio ordenador del taller, con las mismas reglas que usa un trabajo. El complemento solo muestra la respuesta y nunca guarda un precio.</p>
+        <p><strong>El precio de tu taller, dentro de OrcaSlicer.</strong> Khayt calcula la cifra en el propio Mac o PC del taller, con las mismas reglas que usa un trabajo. El complemento solo muestra la respuesta y nunca guarda un precio.</p>
         <p><strong>Un selector de cantidad, de 1 a 999.</strong> El total es el que tendría el trabajo. Cuando no se reparte por igual entre la cantidad, la pestaña dice “about … each” (unos … cada uno) en lugar de un precio por pieza que se desvía un céntimo.</p>
         <p><strong>Cada moneda con sus propios decimales:</strong> tres para los dinares, ninguno para el yen y el won, dos para las demás.</p>
-        <p><strong>El coste y el margen van aparte.</strong> Solo los ve un ordenador al que se le haya concedido <strong>Precio y coste</strong>.</p>
-        <p><strong>Elige el idioma de la pestaña.</strong> Un menú en la parte superior de la pestaña de Khayt ofrece Auto, English y العربية; la pestaña está en inglés y árabe. Auto sigue el idioma de tu ordenador, y tu elección se guarda para la próxima vez.</p>
+        <p><strong>El coste y el margen van aparte.</strong> Solo los ve un Mac o PC al que se le haya concedido <strong>Precio y coste</strong>.</p>
+        <p><strong>Elige el idioma de la pestaña.</strong> Un menú en la parte superior de la pestaña de Khayt ofrece Auto, English y العربية; la pestaña está en inglés y árabe. Auto sigue el idioma de tu dispositivo, y tu elección se guarda para la próxima vez.</p>
         <p><strong>Los cambios se ven al momento.</strong> Si cambias en Khayt lo que puede ver un OrcaSlicer emparejado, la pestaña actualiza el precio de la placa que exportaste, sin volver a exportar. Un archivo exportado dos veces sin cambios ahora dice “Same file as …, already in the inbox” (el mismo archivo que …, ya en la bandeja de entrada): Khayt guarda una sola copia.</p>
 
         <h2>Tú tienes el control</h2>
-        <p>Los precios están apagados hasta que los actives. En Khayt, abre <strong>Apps conectadas</strong> y activa <strong>Mostrar precios en OrcaSlicer</strong>. Después elige, para cada OrcaSlicer emparejado, <strong>Ninguno</strong> (la opción predeterminada), <strong>Precio</strong> o <strong>Precio y coste</strong>. Probando muchas placas distintas, un ordenador que ve los precios podría estimar el coste de tus materiales, así que concédelo solo a ordenadores de confianza.</p>
+        <p>Los precios están apagados hasta que los actives. En Khayt, abre <strong>Apps conectadas</strong> y activa <strong>Mostrar precios en OrcaSlicer</strong>. Después elige, para cada OrcaSlicer emparejado, <strong>Ninguno</strong> (la opción predeterminada), <strong>Precio</strong> o <strong>Precio y coste</strong>. Probando muchas placas distintas, un Mac o PC que ve los precios podría estimar el coste de tus materiales, así que concédelo solo a dispositivos de confianza.</p>
         <p>Emparejar por sí solo sigue permitiendo únicamente enviar archivos a la bandeja de entrada y leer la cola. La pestaña nunca muestra nombres, teléfonos ni direcciones de clientes.</p>
 
         <h2>Antes de actualizar</h2>
@@ -157,14 +156,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Producto</h2>
-          <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+          <a href="/es/features/" data-i18n="nav.features">Funciones</a>
           <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/es/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/es/filament-inventory/" data-i18n="foot.inv">Inventario de filamento</a>
           <a href="/es/3d-print-shop-software/" data-i18n="foot.soft">Software para talleres de impresión 3D</a>
           <a href="/es/3d-print-pricing/" data-i18n="foot.price">Precios y presupuestos</a>
-          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas con IVA</a>
+          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas e impuestos</a>
           <a href="/es/help/" data-i18n="foot.help">Centro de ayuda</a>
           <a href="/es/beta-thanks/" data-i18n="foot.thanks">Agradecimiento beta</a>
           <a href="/es/#download" data-i18n="nav.download">Descargar</a>
@@ -205,7 +204,8 @@ window.PAGE_STRINGS = {
   'post.dl': { en: 'Download Khayt', ar: 'حمّل خيط' }
 };
 </script>
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/es.js?v=b17f2ef185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

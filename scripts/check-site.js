@@ -675,8 +675,52 @@ check('Every page carries the same nav', () => {
   });
   if (wrong.length) throw new Error('marks a nav link aria-current that is not this page: ' + wrong.join(', '));
   // Seven is what was measured to fit down to 901px. Eight has not been.
+  // (Six since 27 Dec 2026: Download is the button beside them.)
   if (count > 7) throw new Error(count + ' nav links — only seven have been measured to fit; re-measure before adding another');
   return count + ' links, identical everywhere';
+});
+
+check('The Features menu, the grid and /features/ lead somewhere, in every language', () => {
+  // The menu is written by a script (menu/<code>.js), so the link checks on
+  // the pages themselves never see its lines. Every line must go to a page of
+  // that language that exists, and to a section that is on it.
+  execFileSync(process.execPath, ['scripts/make-features.js', '--check'], { stdio: 'pipe' });
+  const F = require('./make-features.js');
+  const bad = [], ids = new Map();
+  let n = 0;
+  const hold = (code, href, from) => {
+    n++;
+    const [p, hash] = href.split('#');
+    const file = p.slice(1) + (p.endsWith('/') ? 'index.html' : '');
+    if (code !== 'en' && !p.startsWith('/' + code + '/')) bad.push(`${from}: ${href} leaves the language`);
+    if (!fs.existsSync(file)) { bad.push(`${from}: ${href} has no page`); return; }
+    if (!hash) return;
+    if (!ids.has(file)) ids.set(file, new Set([...fs.readFileSync(file, 'utf8').matchAll(/\bid="([^"]+)"/g)].map(m => m[1])));
+    if (!ids.get(file).has(hash)) bad.push(`${from}: ${href}: no such section`);
+  };
+  const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+  for (const { code } of pages.LOCALES) {
+    const M = F.menuData(code), dir = code === 'en' ? '' : code + '/';
+    for (const g of M.groups) for (const l of g.l) hold(code, l[0], 'menu/' + code + '.js');
+    hold(code, M.all[0], 'menu/' + code + '.js');
+    for (const [, h] of F.grid(code).matchAll(/href="([^"]+)"/g)) hold(code, h, dir + 'index.html');
+    if (!fs.readFileSync(dir + 'index.html', 'utf8').includes('class="ev-grid"')) bad.push(dir + 'index.html: no grid');
+    if (!sitemap.includes(`<loc>https://khaytapp.com/${dir}features/</loc>`)) bad.push(`sitemap.xml: no /${dir}features/`);
+  }
+  // At most six words under a name in the menu (Turki, 27 Dec 2026).
+  for (const g of F.menuData('en').groups) for (const l of g.l) if (l[2].split(/\s+/).length > 6) bad.push(`menu: "${l[2]}" is over six words`);
+  // The link and its script on every page; the 404 and the three payment
+  // pages change language in place, so they keep the plain link.
+  for (const p of pages()) {
+    if (pages.REDIRECTS.includes(p)) continue;
+    const html = fs.readFileSync(p, 'utf8'), { code } = pages.localeOf(p);
+    if (/href="[^"]*#features"/.test(html.replace(/<!--[\s\S]*?-->/g, ''))) bad.push(p + ': links to #features, not to /features/');
+    if (pages.NOINDEX.has(p)) continue;
+    if (!/<a href="[^"]*features\/" class="nav-feats[ "]/.test(html)) bad.push(p + ': no plain Features link in the nav');
+    if (!new RegExp(`<script defer src="[^"]*menu/${code}\\.js\\?v=`).test(html)) bad.push(p + `: does not load menu/${code}.js`);
+  }
+  if (bad.length) throw new Error(bad.slice(0, 20).join('\n'));
+  return n + ' lines';
 });
 
 // In right-to-left text a menu path reads from the right, so the arrow to the
@@ -861,7 +905,7 @@ check('Every page loads the same self-hosted fonts', () => {
   // beside the first. Every page must load fonts/fonts.css and preload the
   // heading face, and nothing from fonts.googleapis.com.
   const want = 'preload=fonts/archivo-latin.woff2 css=fonts/fonts.css';
-  const WANT_AR = 'preload=fonts/ibm-plex-sans-arabic-arabic-400.woff2 css=fonts/fonts.css';
+  const WANT_AR = 'preload=fonts/ibm-plex-sans-arabic-arabic-400.woff2 preload=fonts/ibm-plex-sans-arabic-arabic-700.woff2 css=fonts/fonts.css';
   const bad = [];
   for (const p of pages().concat(['scripts/post-template.html'])) {
     const html = fs.readFileSync(p, 'utf8');

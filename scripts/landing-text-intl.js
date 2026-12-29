@@ -146,7 +146,7 @@ D.es = {
     { h2: 'Etiquetas, etiquetas NFC y cabezales',
       list: ['Imprime una etiqueta QR para una bobina. El iPhone la escanea para abrir la bobina.', 'El iPhone puede escribir una bobina en una etiqueta NFC.', 'Vincula una bobina a un cabezal de la máquina; una bobina está en un solo cabezal a la vez. En una Snapmaker U1, Khayt lee la etiqueta RFID de la bobina.'] },
     { h2: 'Una parte de todo el taller',
-      p: 'Las bobinas son una parte de Khayt, una app gratuita que lleva un taller de impresión 3D: presupuestos, trabajos, facturas y pagos, en tu propio Mac y iPhone, o en Windows y Linux. Tu taller se guarda en un archivo en tu ordenador, y Khayt no necesita cuenta.',
+      p: 'Las bobinas son una parte de Khayt, una app gratuita que lleva un taller de impresión 3D: presupuestos, trabajos, facturas y pagos, en tu propio Mac y iPhone, o en Windows y Linux. Tu taller se guarda en un archivo en tu dispositivo, y Khayt no necesita cuenta.',
       links: ['Todo lo que Khayt hace por un taller de impresión'] },
   ],
   end: { h2: 'Lleva tus bobinas a Khayt', p: 'Descarga gratuita para Mac, Windows y Linux. La app para iPhone está en beta en TestFlight.' },
@@ -324,7 +324,7 @@ A.es = {
   desc: 'Un taller de impresión 3D en una app gratuita: presupuestos, cola con impresoras en vivo, stock de filamento, facturas y pagos. Mac, Windows, Linux, iPhone.',
   eyebrow: 'Software para talleres de impresión 3D',
   h1: 'Lleva tu taller de impresión 3D desde un solo escritorio',
-  lede: 'Khayt es una app gratuita para talleres de impresión 3D. Lleva un trabajo desde el primer presupuesto hasta el dinero en el banco, en tu propio Mac y iPhone, o en Windows y Linux, sin cuenta y con tus datos en tu ordenador.',
+  lede: 'Khayt es una app gratuita para talleres de impresión 3D. Lleva un trabajo desde el primer presupuesto hasta el dinero en el banco, en tu propio Mac y iPhone, o en Windows y Linux, sin cuenta y con tus datos en tu dispositivo.',
   cta1: 'Descarga Khayt gratis', cta2: 'Prueba el taller de ejemplo',
   shotAlt: 'Khayt en Mac: Hoy, en el taller de ejemplo',
   sections: [
@@ -345,7 +345,7 @@ A.es = {
       p: 'La app para iPhone está en beta en TestFlight. Muestra tu cola y tus impresoras, y puede pausar, reanudar o detener una impresión.',
       links: ['Emparejar el iPhone con el Mac'] },
     { h2: 'Tuyo, sin conexión y gratis',
-      p: 'Tu taller se guarda en un archivo en tu propio ordenador. Khayt funciona sin conexión y no necesita cuenta. Khayt Cloud es opcional, para sincronizar entre dispositivos, miembros del equipo y páginas para clientes.',
+      p: 'Tu taller se guarda en un archivo en tu propio dispositivo. Khayt funciona sin conexión y no necesita cuenta. Khayt Cloud es opcional, para sincronizar entre dispositivos, miembros del equipo y páginas para clientes.',
       links: ['Khayt Cloud'] },
   ],
   end: { h2: 'Monta tu taller en dos minutos', p: 'Descarga Khayt para Mac, Windows o Linux, o recorre primero el taller de ejemplo.' },
@@ -539,7 +539,7 @@ B.de = {
       p: 'Drucker mit Moonraker oder Duet melden die verbrauchten Gramm, und Khayt trägt sie ein. Die tatsächliche Zeit und die tatsächlich verbrauchten Gramm ändern, wie viel Filament von den Spulen abgebucht wird, und die Stunden der Maschine und damit den Verschleißsatz in späteren Angeboten. Die Kosten des Auftrags selbst bleiben, wie sie geschätzt wurden.' },
     { h2: 'Das Angebot senden und bestätigen lassen',
       p: 'Senden Sie dem Kunden Ihren Preis als PDF oder Link. Bestätigt er, wird das Angebot zu einem Auftrag mit Rechnungsnummer in der Warteschlange.',
-      list: ['Als PDF, verschickt, wie Sie möchten.', 'Als Link in Ihrem WLAN, ohne Khayt Cloud.', 'Als Link, der überall funktioniert, mit Khayt Cloud. Sie können eine Anzahlung verlangen und einen Zahlungslink hinzufügen.', 'Ein Angebot gilt 7 Tage, sofern Sie in den Einstellungen keine andere Gültigkeit festlegen.', 'Ein Angebotsformular für Ihre eigene Website kalkuliert die Datei eines Kunden und sendet Ihnen die Anfrage, die Khayt automatisch in ein Angebot umwandeln kann, wenn Sie das einschalten.'],
+      list: ['Als PDF, verschickt, wie Sie möchten.', 'Als Link in Ihrem WLAN, ohne Khayt Cloud.', 'Als Link, der überall funktioniert, mit Khayt Cloud. Sie können eine Anzahlung verlangen und einen Zahlungslink hinzufügen. Der Kunde kann auch um eine Änderung bitten.', 'Ein Angebot gilt 7 Tage, sofern Sie in den Einstellungen keine andere Gültigkeit festlegen.', 'Ein Angebotsformular für Ihre eigene Website kalkuliert die Datei eines Kunden und sendet Ihnen die Anfrage, die Khayt automatisch in ein Angebot umwandeln kann, wenn Sie das einschalten.'],
       shotAlt: 'Die Seite eines Angebots, mit „Angebot“ und „Angebotslink kopieren“ unter „Finanzen“',
       links: ['Ein Angebot senden und bestätigen lassen'] },
     { h2: 'Ein Teil der ganzen Werkstatt',
@@ -551,7 +551,7 @@ B.de = {
 
 C.de = {
   title: 'MwSt.-Rechnungen für eine 3D-Druckwerkstatt — Khayt',
-  desc: 'MwSt. einmal festlegen, und jedes Angebot und jede Rechnung enthält sie. Gutschriften, Zahlen für die Voranmeldung und in Saudi-Arabien der QR-Code. Kostenlos.',
+  desc: 'MwSt. einmal festlegen, und jedes Angebot und jede Rechnung enthält sie. Gutschriften und die Zahlen für die Voranmeldung. Kostenlos für Mac, Windows und Linux.',
   eyebrow: 'MwSt.-Rechnungen',
   h1: 'MwSt. auf jedem Angebot und jeder Rechnung Ihrer Werkstatt',
   lede: 'Legen Sie Ihre MwSt. einmal fest, und jedes Angebot und jede Rechnung enthält sie. Für eine Rechnung gibt es keinen eigenen Schritt: Jeder Auftrag hat eine.',
@@ -560,7 +560,7 @@ C.de = {
   sections: [
     { h2: 'MwSt. einmal einschalten',
       p: 'Wählen Sie unter „Steuerregeln für“ Ihr Land: Es legt Namen und Satz der Steuer fest und ob die Preise sie enthalten. Schalten Sie „MwSt. auf Rechnungen aktivieren“ ein und tragen Sie Ihre Steuernummer ein.',
-      list: ['„Inklusive Steuer“: Die MwSt. wird aus dem Preis herausgerechnet, 115 wird also als 100 plus 15 Steuer in Rechnung gestellt.', '„Zzgl. Steuer“: Die MwSt. wird aufgeschlagen, 100 wird also als 115 in Rechnung gestellt.', 'Die Zahlen gehen immer genau auf.'],
+      list: ['„Inklusive Steuer“: Die MwSt. wird aus dem Preis herausgerechnet, 120 wird also als 100 plus 20 Steuer in Rechnung gestellt.', '„Zzgl. Steuer“: Die MwSt. wird aufgeschlagen, 100 wird also als 120 in Rechnung gestellt.', 'Die Zahlen gehen immer genau auf.'],
       links: ['MwSt. einschalten'] },
     { h2: 'Jeder Auftrag hat seine Rechnung',
       p: 'Ein Auftrag erhält seine Rechnungsnummer, wenn er angelegt wird. Ein Angebot erhält eine, wenn es bestätigt wird. Mit der Zahlung hat das nichts zu tun. Die Nummern sehen aus wie INV-2026-0001 und beginnen jeden Januar wieder bei 1.',
@@ -608,7 +608,7 @@ B.es = {
       p: 'Las impresoras con Moonraker o Duet informan de los gramos que usaron, y Khayt los rellena. El tiempo y los gramos reales cambian cuánto filamento se descuenta de las bobinas y las horas de la máquina, y con ello la tasa de desgaste en los presupuestos posteriores. El coste del propio trabajo se mantiene tal como se estimó.' },
     { h2: 'Envía el presupuesto y consigue su aprobación',
       p: 'Envía tu precio al cliente como PDF o como enlace. Cuando lo aprueba, el presupuesto se convierte en un trabajo, con número de factura, en la cola.',
-      list: ['Como PDF, enviado como quieras.', 'Como enlace en tu Wi-Fi, sin Khayt Cloud.', 'Como enlace que funciona en cualquier lugar, con Khayt Cloud. Puedes pedir un anticipo y añadir un enlace de pago.', 'Un presupuesto es válido 7 días salvo que fijes otra validez en Ajustes.', 'Un formulario de presupuesto para tu propio sitio web calcula el precio del archivo de un cliente y te envía la solicitud, que Khayt puede convertir en presupuesto automáticamente si lo activas.'],
+      list: ['Como PDF, enviado como quieras.', 'Como enlace en tu Wi-Fi, sin Khayt Cloud.', 'Como enlace que funciona en cualquier lugar, con Khayt Cloud. Puedes pedir un anticipo y añadir un enlace de pago. El cliente también puede pedir un cambio.', 'Un presupuesto es válido 7 días salvo que fijes otra validez en Ajustes.', 'Un formulario de presupuesto para tu propio sitio web calcula el precio del archivo de un cliente y te envía la solicitud, que Khayt puede convertir en presupuesto automáticamente si lo activas.'],
       shotAlt: 'La página de un presupuesto, con «Presupuesto» y «Copiar enlace del presupuesto» en «Finanzas»',
       links: ['Enviar un presupuesto y conseguir su aprobación'] },
     { h2: 'Una parte de todo el taller',
@@ -620,7 +620,7 @@ B.es = {
 
 C.es = {
   title: 'Facturas con IVA para un taller de impresión 3D — Khayt',
-  desc: 'Configura tu IVA una vez y cada presupuesto y factura lo lleva. Notas de crédito, cifras para tu declaración de IVA y, en Arabia Saudita, el código QR. Gratis.',
+  desc: 'Configura tu IVA una vez y cada presupuesto y factura lo lleva. Notas de crédito y cifras para tu declaración de IVA. Gratis para Mac, Windows y Linux.',
   eyebrow: 'Facturas con IVA',
   h1: 'IVA en cada presupuesto y factura que envía tu taller',
   lede: 'Configura tu IVA una vez y cada presupuesto y factura lo lleva. No hay un paso aparte para hacer una factura: cada trabajo tiene la suya.',
@@ -629,7 +629,7 @@ C.es = {
   sections: [
     { h2: 'Activa el IVA una vez',
       p: 'En «Reglas fiscales de», elige tu país: fija el nombre del impuesto, su tasa y si los precios lo incluyen. Activa «Activar VAT en facturas» y añade tu número de IVA.',
-      list: ['«Impuesto incluido»: el IVA se extrae del precio, así que 115 se factura como 100 más 15 de impuesto.', '«Sin impuesto»: el IVA se suma encima, así que 100 se factura como 115.', 'Las cifras siempre cuadran exactamente.'],
+      list: ['«Impuesto incluido»: el IVA se extrae del precio, así que 120 se factura como 100 más 20 de impuesto.', '«Sin impuesto»: el IVA se suma encima, así que 100 se factura como 120.', 'Las cifras siempre cuadran exactamente.'],
       links: ['Activar el IVA'] },
     { h2: 'Cada trabajo tiene su factura',
       p: 'Un trabajo recibe su número de factura cuando se crea. Un presupuesto lo recibe cuando se aprueba. El pago no tiene nada que ver. Los números tienen la forma INV-2026-0001 y vuelven a empezar en 1 cada enero.',
@@ -677,7 +677,7 @@ B.fr = {
       p: 'Les imprimantes sous Moonraker ou Duet indiquent les grammes utilisés, et Khayt les renseigne. Le temps et les grammes réels changent la quantité de filament retirée des bobines et les heures de la machine, et donc le taux d’usure des devis suivants. Le coût de la tâche elle-même reste tel qu’il a été estimé.' },
     { h2: 'Envoyez le devis et faites-le accepter',
       p: 'Envoyez votre prix au client en PDF ou par lien. Quand il l’accepte, le devis devient une tâche, avec un numéro de facture, dans la file.',
-      list: ['En PDF, envoyé comme vous le souhaitez.', 'En lien sur votre Wi-Fi, sans Khayt Cloud.', 'En lien qui fonctionne partout, avec Khayt Cloud. Vous pouvez demander un acompte et ajouter un lien de paiement.', 'Un devis est valable 7 jours, sauf si vous fixez une autre validité dans les Réglages.', 'Un formulaire de devis pour votre propre site calcule le prix du fichier d’un client et vous envoie la demande, que Khayt peut transformer automatiquement en devis si vous l’activez.'],
+      list: ['En PDF, envoyé comme vous le souhaitez.', 'En lien sur votre Wi-Fi, sans Khayt Cloud.', 'En lien qui fonctionne partout, avec Khayt Cloud. Vous pouvez demander un acompte et ajouter un lien de paiement. Le client peut aussi demander une modification.', 'Un devis est valable 7 jours, sauf si vous fixez une autre validité dans les Réglages.', 'Un formulaire de devis pour votre propre site calcule le prix du fichier d’un client et vous envoie la demande, que Khayt peut transformer automatiquement en devis si vous l’activez.'],
       shotAlt: 'La page d’un devis, avec « Devis » et « Copier le lien du devis » sous « Finances »',
       links: ['Envoyer un devis et le faire accepter'] },
     { h2: 'Une partie de tout l’atelier',
@@ -689,7 +689,7 @@ B.fr = {
 
 C.fr = {
   title: 'Factures avec TVA pour un atelier d’impression 3D — Khayt',
-  desc: 'Réglez votre TVA une fois et chaque devis et facture la porte. Avoirs, chiffres pour votre déclaration de TVA et, en Arabie saoudite, le QR code. Gratuit.',
+  desc: 'Réglez votre TVA une fois et chaque devis et facture la porte. Avoirs et chiffres pour votre déclaration de TVA. Gratuit pour Mac, Windows et Linux.',
   eyebrow: 'Factures avec TVA',
   h1: 'La TVA sur chaque devis et chaque facture de votre atelier',
   lede: 'Réglez votre TVA une fois et chaque devis et facture la porte. Il n’y a pas d’étape à part pour faire une facture : chaque tâche a la sienne.',
@@ -698,7 +698,7 @@ C.fr = {
   sections: [
     { h2: 'Activez la TVA une fois',
       p: 'Dans « Règles fiscales de », choisissez votre pays : il fixe le nom de la taxe, son taux et si les prix l’incluent. Activez « Activer la TVA sur les factures » et ajoutez votre numéro de TVA.',
-      list: ['« Taxe incluse » : la TVA est retirée du prix, donc 115 est facturé 100 plus 15 de taxe.', '« Hors taxe » : la TVA est ajoutée au prix, donc 100 est facturé 115.', 'Les chiffres tombent toujours juste.'],
+      list: ['« Taxe incluse » : la TVA est retirée du prix, donc 120 est facturé 100 plus 20 de taxe.', '« Hors taxe » : la TVA est ajoutée au prix, donc 100 est facturé 120.', 'Les chiffres tombent toujours juste.'],
       links: ['Activer la TVA'] },
     { h2: 'Chaque tâche a sa facture',
       p: 'Une tâche reçoit son numéro de facture à sa création. Un devis le reçoit quand il est accepté. Le paiement n’y est pour rien. Les numéros ont la forme INV-2026-0001 et repartent de 1 chaque mois de janvier.',
@@ -746,7 +746,7 @@ B.ja = {
       p: 'MoonrakerやDuetで動くプリンターは使ったグラム数を報告し、Khaytがそれを入力します。実際の時間とグラム数によって、スプールから差し引かれるフィラメントの量とマシンの稼働時間が変わり、それによって以後の見積の消耗単価も変わります。ジョブ自体の原価は見積もった時のままです。' },
     { h2: '見積を送って承認をもらう',
       p: '価格をPDFまたはリンクで顧客に送ります。顧客が承認すると、見積は請求書番号の付いたジョブとしてキューに入ります。',
-      list: ['PDFで、好きな方法で送る。', 'Wi-Fi内のリンクで、Khayt Cloudなしで。', 'どこからでも開けるリンクで、Khayt Cloudを使って。前払い金を求めたり、支払いリンクを加えたりできます。', '見積の有効期間は、設定で別の期間を決めない限り7日間です。', '自分のウェブサイト用の見積フォームが顧客のファイルの価格を出してリクエストを送り、オンにしておけば、Khaytがそれを自動で見積に変えます。'],
+      list: ['PDFで、好きな方法で送る。', 'Wi-Fi内のリンクで、Khayt Cloudなしで。', 'どこからでも開けるリンクで、Khayt Cloudを使って。前払い金を求めたり、支払いリンクを加えたりできます。顧客は変更を依頼することもできます。', '見積の有効期間は、設定で別の期間を決めない限り7日間です。', '自分のウェブサイト用の見積フォームが顧客のファイルの価格を出してリクエストを送り、オンにしておけば、Khaytがそれを自動で見積に変えます。'],
       shotAlt: '見積のページ。「会計」の下に「見積書」と「見積リンクをコピー」',
       links: ['見積を送って承認をもらう'] },
     { h2: '工房全体の一部として',
@@ -758,7 +758,7 @@ B.ja = {
 
 C.ja = {
   title: '3Dプリント工房のためのVAT請求書 — Khayt',
-  desc: 'VATを一度設定すれば、すべての見積と請求書に反映。クレジットノート、消費税申告の数字、サウジアラビアではQRコードも。無料。',
+  desc: 'VATを一度設定すれば、すべての見積と請求書に反映。クレジットノートと消費税申告の数字も。Mac、Windows、Linuxで無料。',
   eyebrow: 'VAT請求書',
   h1: '工房が送るすべての見積と請求書にVATを',
   lede: 'VATを一度設定すれば、すべての見積と請求書に反映されます。請求書を作るための別の手順はありません。すべてのジョブに請求書があります。',
@@ -767,7 +767,7 @@ C.ja = {
   sections: [
     { h2: 'VATを一度だけ有効にする',
       p: '「税ルールの国」で国を選びます。税の名称、税率、価格が税込かどうかが決まります。「請求書にVATを有効にする」をオンにし、VAT登録番号を入力します。',
-      list: ['「税込」：VATは価格から取り出されるので、115は100と税15として請求されます。', '「税抜」：VATは上乗せされるので、100は115として請求されます。', '数字は常にぴったり合います。'],
+      list: ['「税込」：VATは価格から取り出されるので、120は100と税20として請求されます。', '「税抜」：VATは上乗せされるので、100は120として請求されます。', '数字は常にぴったり合います。'],
       links: ['VATを有効にする'] },
     { h2: 'すべてのジョブに請求書がある',
       p: 'ジョブは作成されたときに請求書番号を受け取ります。見積は承認されたときに受け取ります。支払いとは関係ありません。番号はINV-2026-0001のような形で、毎年1月に1からやり直します。',
@@ -815,7 +815,7 @@ B['pt-br'] = {
       p: 'Impressoras com Moonraker ou Duet informam os gramas usados, e o Khayt os preenche. O tempo e os gramas reais mudam quanto filamento sai dos carretéis e as horas da máquina, e com isso a taxa de desgaste nos orçamentos seguintes. O custo do próprio trabalho fica como foi estimado.' },
     { h2: 'Envie o orçamento e obtenha aprovação',
       p: 'Envie o seu preço ao cliente como PDF ou link. Quando ele aprova, o orçamento vira um trabalho, com número de fatura, na fila.',
-      list: ['Como PDF, enviado como você quiser.', 'Como link no seu Wi-Fi, sem Khayt Cloud.', 'Como link que funciona em qualquer lugar, com Khayt Cloud. Você pode pedir um sinal e adicionar um link de pagamento.', 'Um orçamento vale por 7 dias, a menos que você defina outra validade nas Configurações.', 'Um formulário de orçamento para o seu próprio site precifica o arquivo de um cliente e envia para você o pedido, que o Khayt pode transformar em orçamento automaticamente, se você ativar isso.'],
+      list: ['Como PDF, enviado como você quiser.', 'Como link no seu Wi-Fi, sem Khayt Cloud.', 'Como link que funciona em qualquer lugar, com Khayt Cloud. Você pode pedir um sinal e adicionar um link de pagamento. O cliente também pode pedir uma alteração.', 'Um orçamento vale por 7 dias, a menos que você defina outra validade nas Configurações.', 'Um formulário de orçamento para o seu próprio site precifica o arquivo de um cliente e envia para você o pedido, que o Khayt pode transformar em orçamento automaticamente, se você ativar isso.'],
       shotAlt: 'A página de um orçamento, com “Orçamento” e “Copiar link do orçamento” em “Financeiro”',
       links: ['Enviar um orçamento e obter aprovação'] },
     { h2: 'Uma parte da oficina inteira',
@@ -827,7 +827,7 @@ B['pt-br'] = {
 
 C['pt-br'] = {
   title: 'Faturas com imposto para oficinas de impressão 3D — Khayt',
-  desc: 'Defina o imposto uma vez e todo orçamento e fatura o inclui. Notas de crédito, números para a sua declaração e, na Arábia Saudita, o código QR. Grátis.',
+  desc: 'Defina o imposto uma vez e todo orçamento e fatura o inclui. Notas de crédito e números para a sua declaração. Grátis para Mac, Windows e Linux.',
   eyebrow: 'Faturas com imposto',
   h1: 'Imposto em todo orçamento e fatura que a sua oficina envia',
   lede: 'Defina o imposto uma vez e todo orçamento e fatura o inclui. Não há uma etapa separada para fazer uma fatura: todo trabalho tem a sua.',
@@ -836,7 +836,7 @@ C['pt-br'] = {
   sections: [
     { h2: 'Ative o imposto uma vez',
       p: 'Em “Regras fiscais de”, escolha o seu país: ele define o nome do imposto, a alíquota e se os preços o incluem. Ative “Ativar imposto nas notas” e adicione o seu número de inscrição fiscal.',
-      list: ['“Imposto incluso”: o imposto é retirado do preço, então 115 é faturado como 100 mais 15 de imposto.', '“Sem imposto”: o imposto é somado por cima, então 100 é faturado como 115.', 'Os números sempre fecham exatamente.'],
+      list: ['“Imposto incluso”: o imposto é retirado do preço, então 120 é faturado como 100 mais 20 de imposto.', '“Sem imposto”: o imposto é somado por cima, então 100 é faturado como 120.', 'Os números sempre fecham exatamente.'],
       links: ['Ativar o imposto'] },
     { h2: 'Todo trabalho tem a sua fatura',
       p: 'Um trabalho recebe o número da fatura quando é criado. Um orçamento recebe o seu quando é aprovado. O pagamento não tem nada a ver com isso. Os números têm a forma INV-2026-0001 e recomeçam em 1 a cada janeiro.',
@@ -884,7 +884,7 @@ B.tr = {
       p: 'Moonraker veya Duet çalıştıran yazıcılar kullandıkları gramı bildirir ve Khayt bunu doldurur. Gerçek süre ve gram, makaralardan ne kadar filament düşüleceğini ve makinenin saatlerini, dolayısıyla sonraki tekliflerdeki aşınma oranını değiştirir. İşin kendi maliyeti tahmin edildiği gibi kalır.' },
     { h2: 'Teklifi gönderin ve onaylatın',
       p: 'Fiyatınızı müşteriye PDF ya da bağlantı olarak gönderin. Müşteri onayladığında teklif, fatura numarasıyla kuyrukta bir işe dönüşür.',
-      list: ['PDF olarak, istediğiniz şekilde gönderilir.', 'Wi-Fi ağınızda bir bağlantı olarak, Khayt Cloud olmadan.', 'Her yerde çalışan bir bağlantı olarak, Khayt Cloud ile. Kapora isteyebilir ve ödeme bağlantısı ekleyebilirsiniz.', 'Ayarlar’da başka bir geçerlilik belirlemediğiniz sürece teklif 7 gün geçerlidir.', 'Kendi web siteniz için bir teklif formu, müşterinin dosyasını fiyatlandırır ve talebi size gönderir; açarsanız Khayt bunu otomatik olarak teklife dönüştürebilir.'],
+      list: ['PDF olarak, istediğiniz şekilde gönderilir.', 'Wi-Fi ağınızda bir bağlantı olarak, Khayt Cloud olmadan.', 'Her yerde çalışan bir bağlantı olarak, Khayt Cloud ile. Kapora isteyebilir ve ödeme bağlantısı ekleyebilirsiniz. Müşteri değişiklik de isteyebilir.', 'Ayarlar’da başka bir geçerlilik belirlemediğiniz sürece teklif 7 gün geçerlidir.', 'Kendi web siteniz için bir teklif formu, müşterinin dosyasını fiyatlandırır ve talebi size gönderir; açarsanız Khayt bunu otomatik olarak teklife dönüştürebilir.'],
       shotAlt: 'Bir teklifin sayfası: “Para” altında “Teklif” ve “Teklif bağlantısını kopyala”',
       links: ['Teklif gönderme ve onaylatma'] },
     { h2: 'Atölyenin bütününün bir parçası',
@@ -896,7 +896,7 @@ B.tr = {
 
 C.tr = {
   title: '3D baskı atölyesi için KDV’li faturalar — Khayt',
-  desc: 'KDV’nizi bir kez ayarlayın, her teklif ve fatura onu taşısın. İade dekontları, KDV beyannameniz için rakamlar ve Suudi Arabistan’da QR kod. Ücretsiz.',
+  desc: 'KDV’nizi bir kez ayarlayın, her teklif ve fatura onu taşısın. İade dekontları ve KDV beyannameniz için rakamlar. Mac, Windows ve Linux için ücretsiz.',
   eyebrow: 'KDV’li faturalar',
   h1: 'Atölyenizin gönderdiği her teklif ve faturada KDV',
   lede: 'KDV’nizi bir kez ayarlayın, her teklif ve fatura onu taşır. Fatura oluşturmak için ayrı bir adım yoktur: her işin bir faturası vardır.',
@@ -905,7 +905,7 @@ C.tr = {
   sections: [
     { h2: 'KDV’yi bir kez açın',
       p: '“Vergi kuralları” bölümünde ülkenizi seçin: verginin adını, oranını ve fiyatların vergiyi içerip içermediğini belirler. “Faturalarda KDV\'yi etkinleştir” seçeneğini açın ve KDV numaranızı ekleyin.',
-      list: ['“Vergi dahil”: KDV fiyatın içinden çıkarılır, yani 115, 100 artı 15 vergi olarak faturalanır.', '“Vergi hariç”: KDV fiyatın üstüne eklenir, yani 100, 115 olarak faturalanır.', 'Rakamlar her zaman tam olarak tutar.'],
+      list: ['“Vergi dahil”: KDV fiyatın içinden çıkarılır, yani 120, 100 artı 20 vergi olarak faturalanır.', '“Vergi hariç”: KDV fiyatın üstüne eklenir, yani 100, 120 olarak faturalanır.', 'Rakamlar her zaman tam olarak tutar.'],
       links: ['KDV’yi açın'] },
     { h2: 'Her işin faturası vardır',
       p: 'Bir iş, oluşturulduğunda fatura numarasını alır. Bir teklif, onaylandığında alır. Ödemenin bununla ilgisi yoktur. Numaralar INV-2026-0001 gibi görünür ve her ocak ayında yeniden 1’den başlar.',
@@ -953,7 +953,7 @@ B.zh = {
       p: '运行 Moonraker 或 Duet 的打印机会报告用掉的克数，Khayt 会自动填入。实际的时间和克数会改变从线轴扣除的耗材量和机器的工时，从而改变之后报价中的损耗费率。作业本身的成本保持估算时的数值。' },
     { h2: '发送报价并获得批准',
       p: '把价格以 PDF 或链接发给客户。客户批准后，报价会变成队列中带发票号的作业。',
-      list: ['以 PDF 形式，用你喜欢的方式发送。', '以你 Wi-Fi 内的链接发送，无需 Khayt Cloud。', '以在任何地方都能打开的链接发送，需要 Khayt Cloud。你可以要求定金并添加付款链接。', '除非你在设置中设定其他有效期，报价有效期为 7 天。', '为你自己网站准备的报价表单会为客户的文件定价并把请求发给你，如果你开启该功能，Khayt 可以自动把它转成报价。'],
+      list: ['以 PDF 形式，用你喜欢的方式发送。', '以你 Wi-Fi 内的链接发送，无需 Khayt Cloud。', '以在任何地方都能打开的链接发送，需要 Khayt Cloud。你可以要求定金并添加付款链接。客户也可以请求修改。', '除非你在设置中设定其他有效期，报价有效期为 7 天。', '为你自己网站准备的报价表单会为客户的文件定价并把请求发给你，如果你开启该功能，Khayt 可以自动把它转成报价。'],
       shotAlt: '报价页面，“财务”下有“报价单”和“复制报价链接”',
       links: ['发送报价并获得批准'] },
     { h2: '整个店铺的一部分',
@@ -965,7 +965,7 @@ B.zh = {
 
 C.zh = {
   title: '3D 打印店铺的增值税发票 — Khayt',
-  desc: '增值税只需设置一次，每份报价和发票都会带上它。贷记单、增值税申报数字，以及在沙特阿拉伯的QR 码。免费。',
+  desc: '增值税只需设置一次，每份报价和发票都会带上它。还有贷记单和增值税申报数字。支持 Mac、Windows 和 Linux，免费。',
   eyebrow: '增值税发票',
   h1: '店铺发出的每份报价和发票都带增值税',
   lede: '增值税只需设置一次，每份报价和发票都会带上它。开发票没有单独的步骤：每个作业都有自己的发票。',
@@ -974,7 +974,7 @@ C.zh = {
   sections: [
     { h2: '一次开启增值税',
       p: '在“税务规则适用于”中选择你的国家：它会设定税的名称、税率以及价格是否含税。打开“在发票上启用 VAT”，并填写你的税号。',
-      list: ['“含税”：增值税从价格中扣出，所以 115 开票为 100 加 15 税。', '“不含税”：增值税加在价格之上，所以 100 开票为 115。', '数字总是精确相符。'],
+      list: ['“含税”：增值税从价格中扣出，所以 120 开票为 100 加 20 税。', '“不含税”：增值税加在价格之上，所以 100 开票为 120。', '数字总是精确相符。'],
       links: ['开启增值税'] },
     { h2: '每个作业都有发票',
       p: '作业在创建时获得发票号。报价在获批时获得发票号。这与付款无关。编号形如 INV-2026-0001，每年一月从 1 重新开始。',

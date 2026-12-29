@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/fr/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="/fr/features/" class="nav-feats" data-i18n="nav.features">Fonctionnalités</a>
       <a href="/fr/#platforms" data-i18n="nav.platforms">Plateformes</a>
       <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Aide</summary><div class="nav-menu-list"><a href="/fr/help/" data-i18n="nav.center">Centre d’aide</a><a href="/fr/beta-thanks/" data-i18n="nav.thanks">Merci aux testeurs</a></div></details>
       <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Passer au thème sombre</span><span class="sr-only when-dark">Passer au thème clair</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">Envoyez votre prix au client en PDF ou par lien. Quand il approuve, le devis devient une tâche, avec un numéro de facture, dans la file.</p>
     
-    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="when">· Mis à jour le 24 décembre 2026</span></div>
+    <div class="hc-applies"><span class="k">S’applique à</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows et Linux</span></span><span class="when">· Mis à jour le 28 décembre 2026</span></div>
   </div>
 </section>
 
@@ -91,26 +90,32 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#ways-en">Trois façons de l’envoyer</a></li><li><a href="#approve-en">Quand le client approuve</a></li><li><a href="#byhand-en">L’approuver vous-même</a></li><li><a href="#expiry-en">Les devis expirent</a></li><li><a href="#other-en">Relancer, réviser ou rejeter</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Sur cette page</summary><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#ways-en">Trois façons de l’envoyer</a></li><li><a href="#approve-en">Quand le client approuve</a></li><li><a href="#change-en">Quand le client demande une modification</a></li><li><a href="#byhand-en">L’approuver vous-même</a></li><li><a href="#expiry-en">Les devis expirent</a></li><li><a href="#other-en">Relancer, réviser ou rejeter</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">Avant de commencer</h2><ul><li>Un devis enregistré dans Khayt : voir <a href="/fr/help/job/">Créer une tâche ou un devis</a>.</li></ul></div>
         <h2 id="ways-en">Trois façons de l’envoyer</h2>
         <ul class="hc-list"><li><strong>En PDF.</strong> Sur le Mac, <strong>Devis</strong> ; sous Windows et Linux, <strong>Partager le PDF</strong>. Envoyez-le comme vous voulez, puis approuvez vous-même le devis quand le client dit oui.</li><li><strong>Par un lien sur votre Wi-Fi</strong> (sans Khayt Cloud). Sur le Mac, <strong>Copier le lien du devis</strong> ; sous Windows et Linux, le <strong>Lien d’approbation</strong>, avec un bouton pour le partager sur WhatsApp. Le client doit être sur le même Wi-Fi, et le serveur réseau de Khayt doit être activé. La page du client est en anglais, avec un bouton Approve.</li><li><strong>Par un lien qui fonctionne partout</strong>, avec Khayt Cloud. Sur le Mac, <strong>Publier le lien du devis…</strong> ; envoyez-le ensuite par WhatsApp ou e-mail depuis le même endroit. Sous Windows et Linux, <strong>Publier un lien public (Khayt Cloud)</strong>. Dans les deux cas, vous pouvez demander un acompte et ajouter un lien de paiement.</li></ul>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-quote-ways.webp" alt="La page d’un devis, avec Devis et Copier le lien du devis sous Argent" width="1024" height="674" loading="lazy" decoding="async"><figcaption>Envoyez un devis sous forme de lien que le client peut approuver.</figcaption></figure>
         <h2 id="approve-en">Quand le client approuve</h2>
         <p>Avec un lien Khayt Cloud, Khayt vérifie la réponse de lui-même, toutes les 15 minutes et chaque fois que vous le ramenez au premier plan. Sous Windows et Linux, vous pouvez aussi appuyer sur <strong>Vérifier la réponse</strong>. Dans les deux cas, un devis approuvé passe dans la file comme tâche en attente et reçoit un numéro de facture, et un acompte payé via le lien est enregistré.</p>
+        <h2 id="change-en">Quand le client demande une modification</h2>
+        <p>Sur un devis envoyé par lien Khayt Cloud, le client peut appuyer sur <strong>Request changes</strong> (demander une modification) et écrire ce qui devrait changer. Le devis reste ouvert : il peut toujours l’approuver tel quel ou le refuser. La page du client existe en anglais et en arabe.</p>
+        <p>La demande vous parvient sous forme de message commençant par « Change requested: », et le propriétaire de l’atelier reçoit un e-mail. Sur Mac, ouvrez <strong>Messages du client</strong> dans le devis. Sous Windows et Linux, ouvrez ⋯ <strong>Plus d’actions</strong> ▸ Suivi ▸ <strong>Messages du portail</strong>. Sur l’iPhone, regardez sous <strong>Page du client</strong> dans la commande.</p>
+        <p>Pour proposer un nouveau prix au client :</p>
+        <ul class="hc-list"><li>Sur Mac, modifiez le prix et enregistrez. Tant que Khayt Cloud est connecté, la page du client l’affiche au même lien.</li><li>Sous Windows et Linux, modifiez le prix et enregistrez, puis ouvrez ⋯ <strong>Plus d’actions</strong> ▸ Suivi ▸ <strong>Lien de suivi de commande</strong>, cliquez sur <strong>☁ Publier un lien public (Khayt Cloud)</strong>, puis sur <strong>Publier le lien</strong>. Le lien reste le même.</li></ul>
+        <p>La page affiche le total, pas les pièces, les couleurs ni les quantités. Si vous changez l’un de ces éléments, répondez au message du client et indiquez ce qui est inclus désormais. Une approbation vaut pour la version affichée sur la page.</p>
         <h2 id="byhand-en">L’approuver vous-même</h2>
         <ol class="hc-steps">
-          <li><span class="t">Sur le Mac</span><p>Utilisez <strong>Accepter le devis</strong>, ou sur la page du devis, <strong>Prendre la commande</strong>.</p></li>
+          <li><span class="t">Sur le Mac</span><p>Utilisez <strong>Accepter le devis</strong>, ou sur la page du devis, <strong>Prendre le travail</strong>.</p></li>
           <li><span class="t">Sous Windows et Linux</span><p>Dans <strong>Commandes</strong>, trouvez le devis dans la colonne <strong>Devis</strong> (<strong>En attente d’approbation</strong> dans la vue Liste) et cliquez sur <strong>Approuver</strong>. Khayt le déplace dans la file « En attente ».</p></li>
         </ol>
-        <div class="hc-callout" role="note"><h2 id="expiry-en">Les devis expirent</h2><p>Un devis est valable 7 jours sauf si vous fixez une autre validité dans Réglages. Passé ce délai, le client ne peut plus l’approuver depuis le lien : révisez-le et renvoyez-le.</p></div>
+        <div class="hc-callout" role="note"><h2 id="expiry-en">Les devis expirent</h2><p>Un devis est valable 7 jours sauf si vous fixez une autre validité dans Réglages. Passé ce délai, le client ne peut plus l’approuver depuis le lien. Réviser le devis ne change pas son dernier jour de validité.</p><p>Si le client a dit oui, <a href="#byhand-en">approuvez-le vous-même</a>. Sinon, envoyez un nouveau devis : choisissez <strong>Dupliquer</strong> sur l’ancien, vérifiez la copie, cliquez sur <strong>Enregistrer comme devis</strong> et envoyez le nouveau lien au client. Vérifiez d’abord le prix : Khayt le recalcule, et un prix saisi à la main n’est pas conservé. Vérifiez ensuite la remise, puis saisissez à nouveau la date d’échéance et l’acompte avant d’envoyer le lien. Les fichiers joints ne sont pas copiés.</p></div>
         <h2 id="other-en">Relancer, réviser ou rejeter</h2>
         <p>Depuis le devis, vous pouvez aussi réviser le prix ou le rejeter. Pour relancer sur WhatsApp, passez par le devis sur le Mac, ou par <strong>Relancer</strong> dans Aujourd’hui sous Windows et Linux. Il faut le numéro de téléphone du client.</p>
         <div class="hc-foot"><p>Une erreur ou un oubli sur cette page ? Dites-le-nous sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou sur <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/fr/help/">← Tous les sujets d’aide</a></p></div>
       </div>
       <aside class="hc-side" aria-label="À propos de cette page">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#ways-en">Trois façons de l’envoyer</a></li><li><a href="#approve-en">Quand le client approuve</a></li><li><a href="#byhand-en">L’approuver vous-même</a></li><li><a href="#expiry-en">Les devis expirent</a></li><li><a href="#other-en">Relancer, réviser ou rejeter</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/job/">Créer une tâche ou un devis</a></li><li><a href="/fr/help/quote/" aria-current="page">Envoyer un devis et le faire approuver</a></li><li><a href="/fr/help/payment/">Enregistrer un paiement ou un acompte</a></li><li><a href="/fr/help/order-flow/">De la commande à la file, puis à la livraison</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Sur cette page</h2><ul><li><a href="#before-en">Avant de commencer</a></li><li><a href="#ways-en">Trois façons de l’envoyer</a></li><li><a href="#approve-en">Quand le client approuve</a></li><li><a href="#change-en">Quand le client demande une modification</a></li><li><a href="#byhand-en">L’approuver vous-même</a></li><li><a href="#expiry-en">Les devis expirent</a></li><li><a href="#other-en">Relancer, réviser ou rejeter</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">Dans ce sujet</h2><ul><li><a href="/fr/help/job/">Créer une tâche ou un devis</a></li><li><a href="/fr/help/quote/" aria-current="page">Envoyer un devis et le faire approuver</a></li><li><a href="/fr/help/quote-form/">Un formulaire de devis pour votre site web</a></li><li><a href="/fr/help/payment/">Enregistrer un paiement ou un acompte</a></li><li><a href="/fr/help/order-flow/">De la commande à la file, puis à la livraison</a></li></ul></nav>
         <div class="hc-stuck"><h2>Toujours bloqué ?</h2><p>Posez la question sur <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a>, ou ouvrez un ticket sur GitHub. Indiquez l’app et la version que vous utilisez.</p></div>
       </aside>
     </div>
@@ -131,14 +136,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produit</h2>
-          <a href="/fr/#features" data-i18n="nav.features">Fonctionnalités</a>
+          <a href="/fr/features/" data-i18n="nav.features">Fonctionnalités</a>
           <a href="/fr/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/fr/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/fr/connectors/" data-i18n="foot.orca">Plugin OrcaSlicer</a>
           <a href="/fr/filament-inventory/" data-i18n="foot.inv">Inventaire de filament</a>
           <a href="/fr/3d-print-shop-software/" data-i18n="foot.soft">Logiciel d’atelier d’impression 3D</a>
           <a href="/fr/3d-print-pricing/" data-i18n="foot.price">Prix et devis</a>
-          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures avec TVA</a>
+          <a href="/fr/3d-print-vat-invoices/" data-i18n="foot.vat">Factures et taxes</a>
           <a href="/fr/help/" data-i18n="foot.help">Centre d’aide</a>
           <a href="/fr/beta-thanks/" data-i18n="foot.thanks">Merci aux testeurs</a>
           <a href="/fr/#download" data-i18n="nav.download">Télécharger</a>
@@ -174,7 +179,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/fr.js?v=01e30bff7c"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

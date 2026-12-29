@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
 <title>Haz una copia de seguridad de tu taller y restáurala — Khayt</title>
-<meta name="description" content="Cómo hace Khayt copias de seguridad del libro de tu taller en Mac, Windows y Linux, cómo restaurar una y cómo guardar una copia cifrada fuera del ordenador.">
+<meta name="description" content="Cómo hace Khayt copias de seguridad del libro de tu taller en Mac, Windows y Linux, cómo restaurar una y cómo guardar una copia cifrada fuera del Mac o PC.">
 <meta property="og:title" content="Haz una copia de seguridad de tu taller y restáurala — Khayt">
-<meta property="og:description" content="Cómo hace Khayt copias de seguridad del libro de tu taller en Mac, Windows y Linux, cómo restaurar una y cómo guardar una copia cifrada fuera del ordenador.">
+<meta property="og:description" content="Cómo hace Khayt copias de seguridad del libro de tu taller en Mac, Windows y Linux, cómo restaurar una y cómo guardar una copia cifrada fuera del Mac o PC.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+      <a href="/es/features/" class="nav-feats" data-i18n="nav.features">Funciones</a>
       <a href="/es/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ayuda</summary><div class="nav-menu-list"><a href="/es/help/" data-i18n="nav.center">Centro de ayuda</a><a href="/es/beta-thanks/" data-i18n="nav.thanks">Agradecimiento beta</a></div></details>
       <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/es/#download" data-i18n="nav.download">Descargar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Cambiar al tema oscuro</span><span class="sr-only when-dark">Cambiar al tema claro</span></button>
@@ -81,7 +80,7 @@
     
     <h1>Haz una copia de seguridad de tu taller y restáurala</h1>
     
-    <p class="lede">Khayt guarda cada día una copia de seguridad del libro de tu taller en el ordenador. Añade una copia de seguridad externa y, además, cada noche sale del ordenador una copia cifrada.</p>
+    <p class="lede">Khayt guarda cada día una copia de seguridad del libro de tu taller en el Mac o PC. Añade una copia de seguridad externa y, además, cada noche sale del Mac o PC una copia cifrada.</p>
     
     <div class="hc-applies"><span class="k">Se aplica a</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span><span class="when">· Actualizado el 25 de diciembre de 2026</span></div>
   </div>
@@ -91,12 +90,12 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>En esta página</summary><ul><li><a href="#what-en">Qué contiene una copia de seguridad</a></li><li><a href="#daily-en">La copia de seguridad diaria</a></li><li><a href="#restore-mac-en">Restaura una copia de seguridad</a></li><li><a href="#restore-what-en">Qué hace una restauración</a></li><li><a href="#offsite-en">Guarda una copia fuera del ordenador</a></li><li><a href="#exports-en">Una exportación no es una copia de seguridad</a></li></ul></details>
+        <details class="hc-toc-m"><summary>En esta página</summary><ul><li><a href="#what-en">Qué contiene una copia de seguridad</a></li><li><a href="#daily-en">La copia de seguridad diaria</a></li><li><a href="#restore-mac-en">Restaura una copia de seguridad</a></li><li><a href="#restore-what-en">Qué hace una restauración</a></li><li><a href="#offsite-en">Guarda una copia fuera del Mac o PC</a></li><li><a href="#exports-en">Una exportación no es una copia de seguridad</a></li></ul></details>
         <div class="hc-callout" role="note"><h2 id="what-en">Qué contiene una copia de seguridad</h2><p>Una copia de seguridad es el libro de tu taller: trabajos, presupuestos, facturas, clientes, stock, precios y ajustes. Los archivos de modelos y las fotos de la biblioteca se guardan en sus propias carpetas y no están en ella.</p></div>
         <h2 id="daily-en">La copia de seguridad diaria</h2>
         <ul class="hc-list"><li><strong>Mac:</strong> una copia de seguridad al día, que se hace sola cuando se abre el libro; se conservan las 30 más recientes. <strong>Libro ▸ Respaldar ahora</strong> hace una en cualquier momento, y <strong>Libro ▸ Mostrar copias de seguridad</strong> muestra la carpeta.</li><li><strong>Windows y Linux:</strong> <strong>Copia de seguridad automática diaria</strong> en Ajustes ▸ Khayt Cloud, en <strong>Copias de seguridad</strong>, activada salvo que la desactives; se conservan las 30 más recientes. <strong>Mostrar carpeta de copias de seguridad</strong> las muestra.</li></ul>
         <h2 id="restore-mac-en">Restaura una copia de seguridad</h2>
-        <p><strong>Un ordenador perdido o averiado:</strong> en un taller que sincroniza no necesitas una copia de seguridad para eso. Inicia sesión en Khayt Cloud en el ordenador nuevo con tu correo, tu contraseña y tu frase de sincronización, y descarga el libro del taller. Vuelve todo lo que se había sincronizado. Los pasos están en <a href="/es/help/sync/">Sincronización entre ordenadores</a>.</p>
+        <p><strong>Un Mac o PC perdido o averiado:</strong> en un taller que sincroniza no necesitas una copia de seguridad para eso. Inicia sesión en Khayt Cloud en el Mac o PC nuevo con tu correo, tu contraseña y tu frase de sincronización, y descarga el libro del taller. Vuelve todo lo que se había sincronizado. Los pasos están en <a href="/es/help/sync/">Sincronización entre dispositivos</a>.</p>
         <h3>En el Mac</h3>
         <ol class="hc-steps">
           <li><span class="t">Elige la copia de seguridad</span><p>Elige <strong>Libro ▸ Restaurar desde copia de seguridad…</strong> y escoge una de las copias más recientes.</p></li>
@@ -109,22 +108,22 @@
         </ol>
         <p>Windows y Linux también tienen <strong>Puntos de restauración…</strong>: una copia con nombre que haces tú antes de un cambio grande, como una importación, y que restauras más tarde. Se conservan hasta 50.</p>
         <h2 id="restore-what-en">Qué hace una restauración</h2>
-        <ul class="hc-list"><li><strong>En un taller que sincroniza, una restauración no dura:</strong> en la siguiente sincronización vuelven los cambios más recientes y los borrados desde Khayt Cloud. Es así con una copia de seguridad, un punto de restauración y un archivo importado. Si has borrado o restablecido un taller así, lee <a href="/es/help/sync/">Sincronización entre ordenadores</a> antes de restaurar nada.</li><li>Se sustituye el libro entero. Un archivo que no es un libro de Khayt, o que está dañado, se rechaza, y tu libro se queda como estaba.</li><li>Las contraseñas y claves que la copia de seguridad no contiene se toman de tu libro actual. Las que no se pueden tomar se quedan vacías, y Windows y Linux indican cuáles hay que volver a introducir en Ajustes.</li><li>Mientras el bloqueo del taller está activado, solo el propietario puede restaurar.</li></ul>
-        <h2 id="offsite-en">Guarda una copia fuera del ordenador</h2>
-        <p>La copia de seguridad externa envía cada noche una copia cifrada del libro a Google Drive, a una carpeta (como iCloud Drive, Dropbox u OneDrive) o a un bucket de almacenamiento. Solo funciona mientras Khayt está abierto y Khayt Cloud está desbloqueado. En Windows y Linux, pulsa <strong>Desbloquear</strong> en Ajustes ▸ Khayt Cloud cada vez que inicies Khayt; si no, no se envía ninguna copia. Conserva los últimos 30 días y una al mes del año anterior. Necesita una cuenta gratuita de Khayt Cloud: la copia se cifra con tu clave de Khayt Cloud antes de salir del ordenador.</p>
+        <ul class="hc-list"><li><strong>En un taller que sincroniza, una restauración no dura:</strong> en la siguiente sincronización vuelven los cambios más recientes y los borrados desde Khayt Cloud. Es así con una copia de seguridad, un punto de restauración y un archivo importado. Si has borrado o restablecido un taller así, lee <a href="/es/help/sync/">Sincronización entre dispositivos</a> antes de restaurar nada.</li><li>Se sustituye el libro entero. Un archivo que no es un libro de Khayt, o que está dañado, se rechaza, y tu libro se queda como estaba.</li><li>Las contraseñas y claves que la copia de seguridad no contiene se toman de tu libro actual. Las que no se pueden tomar se quedan vacías, y Windows y Linux indican cuáles hay que volver a introducir en Ajustes.</li><li>Mientras el bloqueo del taller está activado, solo el propietario puede restaurar.</li></ul>
+        <h2 id="offsite-en">Guarda una copia fuera del Mac o PC</h2>
+        <p>La copia de seguridad externa envía cada noche una copia cifrada del libro a Google Drive, a una carpeta (como iCloud Drive, Dropbox u OneDrive) o a un bucket de almacenamiento. Solo funciona mientras Khayt está abierto y Khayt Cloud está desbloqueado. En Windows y Linux, pulsa <strong>Desbloquear</strong> en Ajustes ▸ Khayt Cloud cada vez que inicies Khayt; si no, no se envía ninguna copia. Conserva los últimos 30 días y una al mes del año anterior. Necesita una cuenta gratuita de Khayt Cloud: la copia se cifra con tu clave de Khayt Cloud antes de salir del Mac o PC.</p>
         <ol class="hc-steps">
-          <li><span class="t">Inicia sesión en Khayt Cloud</span><p>Inicia sesión en Khayt Cloud en este ordenador, si no lo has hecho.</p></li>
+          <li><span class="t">Inicia sesión en Khayt Cloud</span><p>Inicia sesión en Khayt Cloud en este Mac o PC, si no lo has hecho.</p></li>
           <li><span class="t">Actívala</span><p>En el Mac, en Ajustes ▸ <strong>Khayt Cloud</strong>, activa <strong>Respaldar el libro fuera de este Mac cada noche</strong>. En Windows y Linux, en Ajustes ▸ Khayt Cloud, en Copias de seguridad, activa <strong>Respaldar el libro fuera de este equipo cada noche</strong>.</p></li>
           <li><span class="t">Elige dónde</span><p>En <strong>Dónde</strong>, elige Google Drive, una carpeta o el bucket. Google Drive tiene que estar conectado antes, en los ajustes de almacenamiento en línea.</p></li>
         </ol>
-        <p>Para recuperar una copia, usa <strong>Restaurar desde copia externa…</strong> en el mismo lugar y elige una fecha. En un ordenador nuevo, inicia sesión antes en Khayt Cloud con tu frase de contraseña. Las contraseñas y claves guardadas en Windows o Linux están bloqueadas en ese ordenador, así que, tras restaurar en otro, tienes que volver a introducirlas.</p>
+        <p>Para recuperar una copia, usa <strong>Restaurar desde copia externa…</strong> en el mismo lugar y elige una fecha. En un Mac o PC nuevo, inicia sesión antes en Khayt Cloud con tu frase de contraseña. Las contraseñas y claves guardadas en Windows o Linux están bloqueadas en ese Mac o PC, así que, tras restaurar en otro, tienes que volver a introducirlas.</p>
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/mac-backup-offsite.webp" alt="Ajustes ▸ Khayt Cloud, con «Respaldar el libro fuera de este Mac cada noche»" width="620" height="425" loading="lazy" decoding="async"><figcaption>En el Mac, la copia de seguridad externa está en Ajustes ▸ Khayt Cloud. Sigue desactivada hasta que el Mac inicie sesión en Khayt Cloud y se elija un lugar.</figcaption></figure>
         <h2 id="exports-en">Una exportación no es una copia de seguridad</h2>
         <p><strong>Exportar una copia…</strong> en el Mac y <strong>Exportar todos los datos (JSON)</strong> en Windows y Linux dejan fuera tus claves y contraseñas, y la copia recibe nuevos enlaces de seguimiento de pedidos y de presupuestos. Úsalas para compartir o revisar tus datos, y las copias de seguridad de arriba para mantenerlos a salvo.</p>
         <div class="hc-foot"><p>¿Hay algo mal o falta algo en esta página? Cuéntanoslo en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o en <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/es/help/">← Todos los temas de ayuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Acerca de esta página">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">En esta página</h2><ul><li><a href="#what-en">Qué contiene una copia de seguridad</a></li><li><a href="#daily-en">La copia de seguridad diaria</a></li><li><a href="#restore-mac-en">Restaura una copia de seguridad</a></li><li><a href="#restore-what-en">Qué hace una restauración</a></li><li><a href="#offsite-en">Guarda una copia fuera del ordenador</a></li><li><a href="#exports-en">Una exportación no es una copia de seguridad</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">En esta página</h2><ul><li><a href="#what-en">Qué contiene una copia de seguridad</a></li><li><a href="#daily-en">La copia de seguridad diaria</a></li><li><a href="#restore-mac-en">Restaura una copia de seguridad</a></li><li><a href="#restore-what-en">Qué hace una restauración</a></li><li><a href="#offsite-en">Guarda una copia fuera del Mac o PC</a></li><li><a href="#exports-en">Una exportación no es una copia de seguridad</a></li></ul></nav>
         <nav aria-labelledby="topic-en"><h2 id="topic-en">En este tema</h2><ul><li><a href="/es/help/backup/" aria-current="page">Haz una copia de seguridad de tu taller y restáurala</a></li><li><a href="/es/help/move-to-mac/">Pasa de la app para Windows o Linux a la app para Mac</a></li><li><a href="/es/help/updates/">Actualizaciones</a></li></ul></nav>
         <div class="hc-stuck"><h2>¿Sigues atascado?</h2><p>Pregunta en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o abre una incidencia en GitHub. Di qué app y qué versión usas.</p></div>
       </aside>
@@ -146,14 +145,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Producto</h2>
-          <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+          <a href="/es/features/" data-i18n="nav.features">Funciones</a>
           <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/es/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/es/filament-inventory/" data-i18n="foot.inv">Inventario de filamento</a>
           <a href="/es/3d-print-shop-software/" data-i18n="foot.soft">Software para talleres de impresión 3D</a>
           <a href="/es/3d-print-pricing/" data-i18n="foot.price">Precios y presupuestos</a>
-          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas con IVA</a>
+          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas e impuestos</a>
           <a href="/es/help/" data-i18n="foot.help">Centro de ayuda</a>
           <a href="/es/beta-thanks/" data-i18n="foot.thanks">Agradecimiento beta</a>
           <a href="/es/#download" data-i18n="nav.download">Descargar</a>
@@ -189,7 +188,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/es.js?v=b17f2ef185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

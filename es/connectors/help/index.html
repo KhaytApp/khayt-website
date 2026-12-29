@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+      <a href="/es/features/" class="nav-feats" data-i18n="nav.features">Funciones</a>
       <a href="/es/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ayuda</summary><div class="nav-menu-list"><a href="/es/help/" data-i18n="nav.center">Centro de ayuda</a><a href="/es/beta-thanks/" data-i18n="nav.thanks">Agradecimiento beta</a></div></details>
       <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/es/#download" data-i18n="nav.download">Descargar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Cambiar al tema oscuro</span><span class="sr-only when-dark">Cambiar al tema claro</span></button>
@@ -95,14 +94,14 @@
       <ul>
         <li>Khayt para Mac 4.0.0-beta.44 o posterior, o Khayt para Windows o Linux 4.13.0 o posterior.</li>
         <li>Los precios en el laminador necesitan Khayt para Mac 4.0.0-beta.46 o posterior, o Khayt para Windows o Linux 4.15.0 o posterior.</li>
-        <li>OrcaSlicer 2.5.1 o posterior, en un ordenador de la misma red que el que ejecuta Khayt.</li>
+        <li>OrcaSlicer 2.5.1 o posterior, en un Mac o PC de la misma red que el que ejecuta Khayt.</li>
         <li>Si tu taller usa el inicio de sesión del personal, el propietario activa <strong>Aceptar archivos de laminadores</strong>. En el Mac, solo el propietario puede emparejar o quitar un laminador. En Windows y Linux, un gerente también puede.</li>
       </ul>
 
       <h2>Configúralo paso a paso</h2>
       <ol>
         <li>En Khayt, abre <strong>Apps conectadas</strong> en la barra lateral (en el Mac está en el grupo Taller).</li>
-        <li>Activa <strong>Aceptar archivos de laminadores</strong>. Khayt pone en marcha su servidor de red para que un laminador pueda llegar a él, crea un PIN de LAN de 8 dígitos si tu taller no tiene ninguno y muestra la dirección de este ordenador. Ese PIN nunca lo escribes en el laminador.</li>
+        <li>Activa <strong>Aceptar archivos de laminadores</strong>. Khayt pone en marcha su servidor de red para que un laminador pueda llegar a él, crea un PIN de LAN de 8 dígitos si tu taller no tiene ninguno y muestra la dirección de este Mac o PC. Ese PIN nunca lo escribes en el laminador.</li>
         <li>En OrcaSlicer, <a href="/es/connectors/#get-en">instala el plugin y activa el envío</a>.</li>
         <li>En Khayt, haz clic en <strong>Emparejar un laminador</strong>. Durante los dos minutos siguientes, un laminador de tu red puede pedir emparejarse.</li>
         <li>En OrcaSlicer, abre la pestaña <strong>Khayt</strong>. Escribe exactamente la dirección que muestra Khayt y haz clic en <strong>Pair</strong>. En Windows y Linux es como <span dir="ltr">http://&lt;IP&gt;:3219</span>. En el Mac es el nombre del Mac, como <span dir="ltr">http://Workshop-Mac.local:3219</span>; si no funciona, usa la que está junto a <strong>O, por IP</strong>.</li>
@@ -117,11 +116,11 @@
       <p>Activarlo pone en marcha el servidor de red de Khayt si no estaba funcionando. Desactivarlo impide que los laminadores envíen archivos, y nada más: Khayt mantiene su servidor de red en marcha si lo usan tus teléfonos emparejados, las solicitudes de presupuesto en línea, los webhooks de tiendas o de transportistas, o los tokens de API. El servidor solo se detiene si lo puso en marcha este interruptor y nada más lo usa.</p>
 
       <h2 id="accept-files-en">Envía archivos sin el plugin</h2>
-      <p>Un laminador que pueda subir archivos a un host de impresión OctoPrint puede enviar a la misma bandeja sin el plugin. Solo envía archivos: no muestra ninguna cola. Con <strong>Aceptar archivos de laminadores</strong> activado, Khayt muestra la dirección de este ordenador y una clave de OctoPrint: los dos datos que pide un laminador cuando le indicas un host OctoPrint.</p>
+      <p>Un laminador que pueda subir archivos a un host de impresión OctoPrint puede enviar a la misma bandeja sin el plugin. Solo envía archivos: no muestra ninguna cola. Con <strong>Aceptar archivos de laminadores</strong> activado, Khayt muestra la dirección de este Mac o PC y una clave de OctoPrint: los dos datos que pide un laminador cuando le indicas un host OctoPrint.</p>
       <p>Khayt solo acepta archivos laminados (G-code, G-code binario y una placa laminada .gcode.3mf), de 1 GB como máximo, y nunca inicia una impresión, aunque el laminador pida imprimir después de la subida.</p>
 
       <h2>Qué puede ver y qué no un laminador emparejado</h2>
-      <p>Puede enviar placas laminadas a la bandeja Desde el laminador y ver la cola de trabajos: solo los números de trabajo, las etapas y las máquinas, nunca los títulos ni los clientes. Junto a los trabajos ve tus máquinas y si cada una está activa o en mantenimiento, el nombre del taller y cuántos archivos esperan en la bandeja. Nunca puede leer tu libro, tus clientes, los precios de tus trabajos ni tus ajustes, y nunca ve tu PIN de LAN. Si activas los precios en Apps conectadas y permites este laminador, también recibe el precio que Khayt calcula para una placa que exportes, y el coste y el margen de esa placa solo si eliges «Precio y coste». Su clave abre las rutas propias del laminador y nada más. Khayt guarda esa clave en este ordenador, en el almacenamiento protegido del sistema (el Llavero en el Mac), no en tu libro.</p>
+      <p>Puede enviar placas laminadas a la bandeja Desde el laminador y ver la cola de trabajos: solo los números de trabajo, las etapas y las máquinas, nunca los títulos ni los clientes. Junto a los trabajos ve tus máquinas y si cada una está activa o en mantenimiento, el nombre del taller y cuántos archivos esperan en la bandeja. Nunca puede leer tu libro, tus clientes, los precios de tus trabajos ni tus ajustes, y nunca ve tu PIN de LAN. Si activas los precios en Apps conectadas y permites este laminador, también recibe el precio que Khayt calcula para una placa que exportes, y el coste y el margen de esa placa solo si eliges «Precio y coste». Su clave abre las rutas propias del laminador y nada más. Khayt guarda esa clave en este Mac o PC, en el almacenamiento protegido del sistema (el Llavero en el Mac), no en tu libro.</p>
 
       <h2>La bandeja Desde el laminador</h2>
       <p>Lo que envía un laminador espera en la bandeja Desde el laminador de la pantalla Apps conectadas, con el peso y el tiempo de impresión del propio laminador, qué laminador lo envió y qué pidió el laminador (un presupuesto, un trabajo, una impresión). Para cada archivo eliges:</p>
@@ -130,19 +129,19 @@
         <li><strong>Descartar</strong>, para tirarlo.</li>
       </ul>
       <p>En los dos casos el archivo sale de la bandeja. Nada se convierte en un trabajo y no empieza ninguna impresión hasta que eliges: lo que pidió un laminador es solo una sugerencia. El mismo archivo enviado dos veces se guarda una sola vez: lo indica la pestaña Khayt de OrcaSlicer, y también Khayt en el Mac. En Windows y Linux, un archivo G-code binario (.bgcode) todavía no se puede aceptar desde la bandeja, solo descartar: envía G-code normal en su lugar. No hay límite de tiempo: un archivo espera hasta que lo aceptas o lo descartas. Pueden esperar hasta 100 archivos; a partir de ahí, al laminador se le dice que la bandeja está llena hasta que quites algunos. Un archivo puede ocupar hasta 1 GB.</p>
-      <p>La bandeja es una carpeta de este ordenador, fuera de tu libro: junto al libro en el Mac, y en la propia carpeta de datos de Khayt en Windows y Linux. Khayt no la sincroniza ni la envía a ningún sitio.</p>
+      <p>La bandeja es una carpeta de este Mac o PC, fuera de tu libro: junto al libro en el Mac, y en la propia carpeta de datos de Khayt en Windows y Linux. Khayt no la sincroniza ni la envía a ningún sitio.</p>
 
       <h2>Quita un laminador emparejado</h2>
-      <p>En la pantalla Apps conectadas, haz clic en <strong>Cerrar sesión…</strong> junto al laminador y confirma. Deja de enviar a este ordenador al instante. Para volver a usarlo, emparéjalo de nuevo. Los archivos que ya envió se quedan en tu bandeja. Cambiar el PIN de LAN no cierra la sesión de un laminador; cierra la de los teléfonos que se emparejaron con el PIN.</p>
+      <p>En la pantalla Apps conectadas, haz clic en <strong>Cerrar sesión…</strong> junto al laminador y confirma. Deja de enviar a este Mac o PC al instante. Para volver a usarlo, emparéjalo de nuevo. Los archivos que ya envió se quedan en tu bandeja. Cambiar el PIN de LAN no cierra la sesión de un laminador; cierra la de los teléfonos que se emparejaron con el PIN.</p>
 
       <h2>Solución de problemas</h2>
       <h3>Emparejar un laminador aparece atenuado</h3>
       <p>Activa <strong>Aceptar archivos de laminadores</strong> en la parte superior de Apps conectadas. Si ya está activado, puede que tu rol no permita emparejar: pídeselo al propietario.</p>
       <h3>El laminador dice que Khayt está desactivado</h3>
-      <p>Aceptar archivos de laminadores está desactivado en el ordenador que ejecuta Khayt, o ese Khayt es anterior a las versiones de arriba. Activa el interruptor o actualiza Khayt.</p>
+      <p>Aceptar archivos de laminadores está desactivado en el Mac o PC que ejecuta Khayt, o ese Khayt es anterior a las versiones de arriba. Activa el interruptor o actualiza Khayt.</p>
       <h3>El laminador no llega a Khayt</h3>
       <ul>
-        <li>Pon los dos ordenadores en la misma Wi‑Fi o red. Una red de invitados suele mantener los dispositivos separados.</li>
+        <li>Pon los dos dispositivos en la misma Wi‑Fi o red. Una red de invitados suele mantener los dispositivos separados.</li>
         <li>Escribe la dirección exactamente como la muestra Khayt, puerto incluido.</li>
         <li>Si hay un cortafuegos activado, permite que Khayt acepte conexiones entrantes: en el Mac, Ajustes del Sistema → Red → Firewall.</li>
       </ul>
@@ -173,14 +172,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Producto</h2>
-          <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+          <a href="/es/features/" data-i18n="nav.features">Funciones</a>
           <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/es/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/es/filament-inventory/" data-i18n="foot.inv">Inventario de filamento</a>
           <a href="/es/3d-print-shop-software/" data-i18n="foot.soft">Software para talleres de impresión 3D</a>
           <a href="/es/3d-print-pricing/" data-i18n="foot.price">Precios y presupuestos</a>
-          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas con IVA</a>
+          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas e impuestos</a>
           <a href="/es/help/" data-i18n="foot.help">Centro de ayuda</a>
           <a href="/es/beta-thanks/" data-i18n="foot.thanks">Agradecimiento beta</a>
           <a href="/es/#download" data-i18n="nav.download">Descargar</a>
@@ -216,7 +215,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/es.js?v=b17f2ef185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

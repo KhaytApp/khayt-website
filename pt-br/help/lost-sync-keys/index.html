@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/pt-br/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/pt-br/#features" data-i18n="nav.features">Recursos</a>
+      <a href="/pt-br/features/" class="nav-feats" data-i18n="nav.features">Recursos</a>
       <a href="/pt-br/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/pt-br/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ajuda</summary><div class="nav-menu-list"><a href="/pt-br/help/" data-i18n="nav.center">Central de ajuda</a><a href="/pt-br/beta-thanks/" data-i18n="nav.thanks">Agradecimento beta</a></div></details>
       <a href="/pt-br/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/pt-br/#download" data-i18n="nav.download">Baixar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Mudar para o tema escuro</span><span class="sr-only when-dark">Mudar para o tema claro</span></button>
@@ -97,12 +96,12 @@
         <h2 id="keep-en">O que fica e o que se perde</h2>
         <ul class="hc-list"><li><strong>Fica com você</strong> tudo o que está no livro nos seus computadores: trabalhos, faturas, clientes, estoque e preços.</li><li><strong>Perdem-se</strong> a cópia no Khayt Cloud e as versões anteriores dela, os modelos que estão só no Khayt Vault e os backups externos feitos com a conta antiga. Tudo isso está trancado com a mesma chave. Os backups na pasta de backups do seu computador não são afetados.</li></ul>
         <h2 id="before-en">Antes de começar</h2>
-        <ul class="hc-list"><li><strong>Solicitações</strong> enviadas pelo seu link antigo continuam chegando à conta antiga, não ao seu aplicativo. Normalmente você recebe um e-mail sobre elas no endereço antigo até pedir a exclusão da oficina antiga, então fique de olho nessa caixa de entrada.</li><li><strong>As páginas de clientes</strong> também pertencem à conta antiga, e a nova não consegue atualizá-las. Se houver poucos trabalhos abertos, tire primeiro as páginas deles do ar (passo 3) e publique-as de novo no passo 7: os links continuam os mesmos. As outras páginas continuam mostrando a situação antiga, e o Khayt não avisa, então escreva você mesmo para esses clientes. Quando a oficina antiga é excluída, os links dela ficam livres, e o Khayt publica a página de novo na próxima vez que você alterar o trabalho, no mesmo endereço.</li><li><strong>Se um cliente pediu que você apague os dados dele,</strong> apague-os antes de desconectar. Se você apagar depois da mudança, a página dele na conta antiga continua no ar, mesmo que o Khayt diga que foi feito. Se você já mudou, peça a exclusão da oficina antiga: a página ainda pode ser aberta por 14 dias e depois some. Se isso não puder esperar tanto, escreva para <a href="mailto:support@khaytapp.com">support@khaytapp.com</a>.</li><li><strong>Faturas:</strong> até todos os computadores estarem na conta nova e sincronizados, faça as faturas novas em um só computador. Se mesmo assim dois documentos receberem o mesmo número, o Khayt avisa depois da próxima sincronização. Clique em <strong>Revisar</strong> e depois em <strong>Número novo</strong> ao lado de um deles, mas não do que o cliente já tem. Se os dois clientes já tiverem o seu, mude o mais recente e envie o documento novo a esse cliente.</li><li><strong>O nome da sua oficina na web</strong> fica com a conta antiga. Escolha outro na conta nova.</li><li><strong>Um plano pago</strong> pertence à conta antiga, e a nova começa no plano gratuito. Escreva primeiro para <a href="mailto:support@khaytapp.com">support@khaytapp.com</a> e diremos o que é possível.</li><li><strong>Escreva para nós em vez de seguir os passos</strong> se o seu livro mais recente estiver em um Mac, se você só tiver Macs ou se a sua oficina tiver filiais.</li></ul>
+        <ul class="hc-list"><li><strong>Solicitações</strong> enviadas pelo seu link antigo continuam chegando à conta antiga, não ao seu aplicativo. Normalmente você recebe um e-mail sobre elas no endereço antigo até pedir a exclusão da oficina antiga, então fique de olho nessa caixa de entrada.</li><li><strong>As páginas de clientes</strong> também pertencem à conta antiga, e a nova não consegue atualizá-las. Se houver poucos trabalhos abertos, tire primeiro as páginas deles do ar (passo 3) e publique-as de novo no passo 7: os links continuam os mesmos. As outras páginas continuam mostrando a situação antiga, e o Khayt não avisa, então escreva você mesmo para esses clientes. Quando a oficina antiga é excluída, os links dela ficam livres, e o Khayt publica a página de novo na próxima vez que você alterar o trabalho, no mesmo endereço.</li><li><strong>Se um cliente pediu que você apague os dados dele,</strong> apague-os antes de desconectar. Se você apagar depois da mudança, a página dele na conta antiga continua no ar, mesmo que o Khayt diga que foi feito. Se você já mudou, exclua primeiro o cliente no Khayt com <strong>Apagar completamente</strong>. Depois entre na conta antiga em <a href="https://cloud.khaytapp.com/pt-br/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/pt-br/account</bdi></a>, retire as páginas desse cliente em <strong>Páginas de clientes</strong> e peça a exclusão da oficina antiga. As páginas somem na hora; o resto, após 14 dias. Os backups são guardados pelos prazos indicados na <a href="/pt-br/privacy/#backups-en">política de privacidade</a>. Não publique esses trabalhos de novo.</li><li><strong>Faturas:</strong> até todos os computadores estarem na conta nova e sincronizados, faça as faturas novas em um só computador. Se mesmo assim dois documentos receberem o mesmo número, o Khayt avisa depois da próxima sincronização. Clique em <strong>Revisar</strong> e depois em <strong>Número novo</strong> ao lado de um deles, mas não do que o cliente já tem. Se os dois clientes já tiverem o seu, mude o mais recente e envie o documento novo a esse cliente.</li><li><strong>O nome da sua oficina na web</strong> fica com a conta antiga. Escolha outro na conta nova.</li><li><strong>Um plano pago</strong> pertence à conta antiga, e a nova começa no plano gratuito. Escreva primeiro para <a href="mailto:support@khaytapp.com">support@khaytapp.com</a> e diremos o que é possível.</li><li><strong>Escreva para nós em vez de seguir os passos</strong> se o seu livro mais recente estiver em um Mac, se você só tiver Macs ou se a sua oficina tiver filiais.</li></ul>
         <h2 id="move-en">Passe a sua oficina para uma conta nova</h2>
         <ol class="hc-steps">
           <li><span class="t">Escolha o computador com o livro mais recente</span><p>Compare os últimos trabalhos e pagamentos em cada um. Por enquanto, deixe os outros computadores como estão.</p></li>
           <li><span class="t">Faça um backup nele</span><p>Em Configurações ▸ Khayt Cloud, em Backups, clique em <strong>Pontos de restauração…</strong>, digite um nome e clique em <strong>Criar</strong>. Depois clique em <strong>Mostrar pasta de backups</strong> e copie o arquivo mais recente para um pen drive. Confira no pen drive se o arquivo está lá e não está vazio.</p></li>
-          <li><span class="t">Tire do ar as páginas dos trabalhos abertos, se forem poucas</span><p>Veja primeiro cada trabalho e anote qualquer resposta ou mensagem nova do cliente: elas são excluídas com a página. Depois abra o link do cliente do trabalho e clique em <strong>Despublicar</strong> (veja <a href="/pt-br/help/tracking/">Links de acompanhamento de pedido para clientes</a>). O link para de funcionar até você publicá-lo de novo (passo 7). <strong>Faça isso antes de desconectar.</strong> Depois da mudança, o Khayt até a versão 4.17.2 pode dizer “Link despublicado” mesmo com a página antiga ainda no ar. Uma página assim só some quando a oficina antiga é excluída. Para conferir um link, abra-o em um navegador.</p></li>
+          <li><span class="t">Tire do ar as páginas dos trabalhos abertos, se forem poucas</span><p>Veja primeiro cada trabalho e anote qualquer resposta ou mensagem nova do cliente: elas são excluídas com a página. Depois abra o link do cliente do trabalho e clique em <strong>Despublicar</strong> (veja <a href="/pt-br/help/tracking/">Links de acompanhamento de pedido para clientes</a>). O link para de funcionar até você publicá-lo de novo (passo 7). <strong>Faça isso antes de desconectar.</strong> Depois da mudança, o Khayt até a versão 4.17.2 pode dizer “Link despublicado” mesmo com a página antiga ainda no ar. Uma página assim continua no ar até você retirá-la em <strong>Páginas de clientes</strong>, na conta antiga (<a href="https://cloud.khaytapp.com/pt-br/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/pt-br/account</bdi></a>), ou até a oficina antiga ser excluída. Para conferir um link, abra-o em um navegador.</p></li>
           <li><span class="t">Desconecte</span><p>Em Configurações ▸ Khayt Cloud, clique em <strong>Desconectar</strong>. O livro continua no computador.</p></li>
           <li><span class="t">Crie uma conta nova</span><p>No mesmo lugar, digite <strong>outro endereço de e-mail</strong>, uma senha de conta e uma nova senha de sincronização, e clique em <strong>Criar conta</strong>. O endereço antigo continua em uso pela conta antiga.</p></li>
           <li><span class="t">Guarde a nova chave de recuperação</span><p>A janela <strong>Guarde sua chave de recuperação</strong> a mostra uma única vez. Guarde-a em dois lugares e clique em <strong>Guardei</strong>.</p></li>
@@ -112,7 +111,7 @@
           <li><span class="t">Traga de volta a equipe e os celulares</span><p>Convide a sua equipe de novo e entre nos celulares com a conta nova.</p></li>
         </ol>
         <h2 id="old-en">A conta antiga</h2>
-        <p>Você pode deixá-la como está. Para excluí-la, abra <a href="https://cloud.khaytapp.com/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/account</bdi></a> em um navegador, entre com o e-mail e a senha da conta antiga e escolha <strong>Delete shop</strong> (a página está em inglês). Ela é excluída depois de 14 dias, e até lá você pode cancelar. Faça isso por último, quando tudo estiver na conta nova: a partir do momento em que você pede, os clientes não conseguem enviar nada para lá, e você não consegue mais tirar páginas do ar.</p>
+        <p>Você pode deixá-la como está. Para excluí-la, abra <a href="https://cloud.khaytapp.com/pt-br/account" target="_blank" rel="noopener"><bdi>cloud.khaytapp.com/pt-br/account</bdi></a> em um navegador, entre com o e-mail e a senha da conta antiga e escolha <strong>Excluir a oficina</strong>. Ela é excluída depois de 14 dias, e até lá você pode cancelar. Faça isso por último, quando tudo estiver na conta nova: a partir do momento em que você pede, os clientes não conseguem enviar nada para lá, e você não consegue mais tirar páginas do ar.</p>
         <div class="hc-foot"><p>Algo errado ou faltando nesta página? Conte para nós em <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> ou no <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/pt-br/help/">← Todos os tópicos de ajuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Sobre esta página">
@@ -138,14 +137,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produto</h2>
-          <a href="/pt-br/#features" data-i18n="nav.features">Recursos</a>
+          <a href="/pt-br/features/" data-i18n="nav.features">Recursos</a>
           <a href="/pt-br/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/pt-br/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/pt-br/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/pt-br/filament-inventory/" data-i18n="foot.inv">Estoque de filamento</a>
           <a href="/pt-br/3d-print-shop-software/" data-i18n="foot.soft">Software para oficina de impressão 3D</a>
           <a href="/pt-br/3d-print-pricing/" data-i18n="foot.price">Preços e orçamentos</a>
-          <a href="/pt-br/3d-print-vat-invoices/" data-i18n="foot.vat">Faturas com imposto</a>
+          <a href="/pt-br/3d-print-vat-invoices/" data-i18n="foot.vat">Faturas e impostos</a>
           <a href="/pt-br/help/" data-i18n="foot.help">Central de ajuda</a>
           <a href="/pt-br/beta-thanks/" data-i18n="foot.thanks">Agradecimento beta</a>
           <a href="/pt-br/#download" data-i18n="nav.download">Baixar</a>
@@ -181,7 +180,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/pt-br.js?v=168fc7ab1e"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

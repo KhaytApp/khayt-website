@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <script>try{var c=localStorage.getItem('khayt-color-scheme');if(c==='light'||c==='dark')document.querySelector('meta[name="color-scheme"]').content=c}catch(e){}</script>
-<title>Sincronización entre ordenadores — Khayt</title>
-<meta name="description" content="Mantén al día el libro de tu taller en tus ordenadores con Khayt Cloud, cifrado antes en tu ordenador: inicio de sesión, qué se sincroniza y qué guardar bien.">
-<meta property="og:title" content="Sincronización entre ordenadores — Khayt">
-<meta property="og:description" content="Mantén al día el libro de tu taller en tus ordenadores con Khayt Cloud, cifrado antes en tu ordenador: inicio de sesión, qué se sincroniza y qué guardar bien.">
+<title>Sincronización entre dispositivos — Khayt</title>
+<meta name="description" content="Mantén al día el libro de tu taller en tus dispositivos con Khayt Cloud, cifrado antes de salir: inicio de sesión, qué se sincroniza y qué guardar bien.">
+<meta property="og:title" content="Sincronización entre dispositivos — Khayt">
+<meta property="og:description" content="Mantén al día el libro de tu taller en tus dispositivos con Khayt Cloud, cifrado antes de salir: inicio de sesión, qué se sincroniza y qué guardar bien.">
 <meta property="og:image" content="https://khaytapp.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+      <a href="/es/features/" class="nav-feats" data-i18n="nav.features">Funciones</a>
       <a href="/es/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ayuda</summary><div class="nav-menu-list"><a href="/es/help/" data-i18n="nav.center">Centro de ayuda</a><a href="/es/beta-thanks/" data-i18n="nav.thanks">Agradecimiento beta</a></div></details>
       <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/es/#download" data-i18n="nav.download">Descargar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Cambiar al tema oscuro</span><span class="sr-only when-dark">Cambiar al tema claro</span></button>
@@ -79,11 +78,11 @@
   <div class="wrap">
     <p class="hc-crumb"><a href="/es/help/">Centro de ayuda</a><span class="sep" aria-hidden="true">›</span>Khayt Cloud (opcional)</p>
     
-    <h1>Sincronización entre ordenadores</h1>
+    <h1>Sincronización entre dispositivos</h1>
     
-    <p class="lede">Khayt Cloud mantiene al día el libro de tu taller en cada ordenador en el que inicies sesión. El libro se cifra en tu ordenador antes de salir, con una frase de contraseña que solo tú conoces.</p>
+    <p class="lede">Khayt Cloud mantiene al día el libro de tu taller en cada dispositivo en el que inicies sesión. El libro se cifra en tu dispositivo antes de salir, con una frase de contraseña que solo tú conoces.</p>
     
-    <div class="hc-applies"><span class="k">Se aplica a</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span><span class="when">· Actualizado el 25 de diciembre de 2026</span></div>
+    <div class="hc-applies"><span class="k">Se aplica a</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows y Linux</span></span><span class="when">· Actualizado el 27 de diciembre de 2026</span></div>
   </div>
 </section>
 
@@ -91,16 +90,23 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>En esta página</summary><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#passphrase-en">Guarda bien tu frase de contraseña de sincronización</a></li><li><a href="#clear-en">Dos botones que no debes usar en un taller que sincroniza</a></li><li><a href="#windows-en">En Windows y Linux</a></li><li><a href="#mac-en">En el Mac</a></li><li><a href="#what-en">Qué se sincroniza</a></li><li><a href="#when-en">Cuándo se sincroniza</a></li><li><a href="#conflicts-en">Cuando dos ordenadores cambian lo mismo</a></li><li><a href="#versions-en">Versiones anteriores y cierre de sesión</a></li></ul></details>
+        <details class="hc-toc-m"><summary>En esta página</summary><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#passphrase-en">Guarda bien tu frase de contraseña de sincronización</a></li><li><a href="#clear-en">Dos botones que no debes usar en un taller que sincroniza</a></li><li><a href="#start-en">Activa Khayt Cloud</a></li><li><a href="#windows-en">En Windows y Linux</a></li><li><a href="#mac-en">En el Mac</a></li><li><a href="#what-en">Qué se sincroniza</a></li><li><a href="#when-en">Cuándo se sincroniza</a></li><li><a href="#conflicts-en">Cuando dos dispositivos cambian lo mismo</a></li><li><a href="#versions-en">Versiones anteriores y cierre de sesión</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">Antes de empezar</h2><ul><li>Una cuenta de Khayt Cloud. La sincronización está incluida con una cuenta gratuita; consulta <a href="/es/cloud/">Precios</a>. La cuenta se crea en la app para Windows o Linux; la app para Mac inicia sesión en una que ya exista.</li></ul></div>
-        <div class="hc-callout" role="note"><h2 id="passphrase-en">Guarda bien tu frase de contraseña de sincronización</h2><p>Tu libro se cifra con tu frase de contraseña de sincronización, que nunca sale de tu ordenador. Khayt no puede verla ni restablecerla. Si la olvidas, abre Ajustes ▸ <strong>Khayt Cloud</strong> (en el Mac, la ventana de inicio de sesión) y pulsa <strong>¿Olvidó la frase de sincronización? Use su clave de recuperación</strong>: la clave de recuperación que guardaste al registrarte abre tus datos y eliges una frase nueva. El Mac puede usar esa clave, pero no la crea, y el código de recuperación para los PIN del personal no abre la sincronización. Sin la frase ni la clave de recuperación, la copia en Khayt Cloud no se puede abrir. El libro de tus propios ordenadores no se ve afectado. «¿Olvidaste la contraseña?» restablece la contraseña de la cuenta, no la frase. Si has perdido las dos, mira <a href="/es/help/lost-sync-keys/">qué hacer</a>.</p></div>
-        <div class="hc-callout" role="note"><h2 id="clear-en">Dos botones que no debes usar en un taller que sincroniza</h2><p><strong>Trabajos ▸ Borrar todos los registros borra los trabajos en todos los dispositivos.</strong> Windows y Linux, todas las versiones hasta la 4.17.2: si tu taller sincroniza, este botón borra todos los trabajos en todos los dispositivos, y una copia de seguridad no puede devolverlos al taller sincronizado. <strong>No lo uses en un taller que sincroniza.</strong> La próxima versión lo desactiva en esos talleres.</p><p><strong>Ajustes ▸ Restablecer todos los datos… puede hacer lo mismo.</strong> Windows y Linux, todas las versiones hasta la 4.17.2: en un taller que sincroniza, el borrado también puede llegar a todos los dispositivos. <strong>Hasta la próxima versión, no lo uses en un taller que sincroniza.</strong> Para configurar un ordenador desde cero, deja que termine de sincronizar y usa después <strong>Borrado total…</strong> en Ajustes. Solo elimina los datos de ese ordenador, incluidas sus fotos, facturas y copias de seguridad.</p><p><strong>Si ya has borrado o restablecido un taller que sincroniza:</strong> si alguno de tus dispositivos aún muestra los trabajos, no abras Khayt en él, o mantenlo sin conexión. Cierra la sesión de Khayt Cloud en todos los demás ordenadores y escríbenos a <a href="mailto:support@khaytapp.com">support@khaytapp.com</a> antes de restaurar nada.</p></div>
+        <div class="hc-callout" role="note"><h2 id="passphrase-en">Guarda bien tu frase de contraseña de sincronización</h2><p>Tu libro se cifra con tu frase de contraseña de sincronización, que nunca sale de tu dispositivo. Khayt no puede verla ni restablecerla. Si la olvidas, abre Ajustes ▸ <strong>Khayt Cloud</strong> (en el Mac, la ventana de inicio de sesión) y pulsa <strong>¿Olvidó la frase de sincronización? Use su clave de recuperación</strong>: la clave de recuperación que guardaste al registrarte abre tus datos y eliges una frase nueva. El Mac puede usar esa clave, pero no la crea, y el código de recuperación para los PIN del personal no abre la sincronización. Sin la frase ni la clave de recuperación, la copia en Khayt Cloud no se puede abrir. El libro de tus propios dispositivos no se ve afectado. «¿Olvidaste la contraseña?» restablece la contraseña de la cuenta, no la frase. Si has perdido las dos, mira <a href="/es/help/lost-sync-keys/">qué hacer</a>.</p></div>
+        <div class="hc-callout" role="note"><h2 id="clear-en">Dos botones que no debes usar en un taller que sincroniza</h2><p><strong>Trabajos ▸ Borrar todos los registros borra los trabajos en todos los dispositivos.</strong> Windows y Linux, todas las versiones hasta la 4.17.2: si tu taller sincroniza, este botón borra todos los trabajos en todos los dispositivos, y una copia de seguridad no puede devolverlos al taller sincronizado. <strong>No lo uses en un taller que sincroniza.</strong> La próxima versión lo desactiva en esos talleres.</p><p><strong>Ajustes ▸ Restablecer todos los datos… puede hacer lo mismo.</strong> Windows y Linux, todas las versiones hasta la 4.17.2: en un taller que sincroniza, el borrado también puede llegar a todos los dispositivos. <strong>Hasta la próxima versión, no lo uses en un taller que sincroniza.</strong> Para configurar un Mac o PC desde cero, deja que termine de sincronizar y usa después <strong>Borrado total…</strong> en Ajustes. Solo elimina los datos de ese Mac o PC, incluidas sus fotos, facturas y copias de seguridad.</p><p><strong>Si ya has borrado o restablecido un taller que sincroniza:</strong> si alguno de tus dispositivos aún muestra los trabajos, no abras Khayt en él, o mantenlo sin conexión. Cierra la sesión de Khayt Cloud en todos los demás dispositivos y escríbenos a <a href="mailto:support@khaytapp.com">support@khaytapp.com</a> antes de restaurar nada.</p></div>
+        <h2 id="start-en">Activa Khayt Cloud</h2>
+        <ol class="hc-steps">
+          <li><span class="t">Crea la cuenta en Windows o Linux</span><p>Solo la app para Windows y Linux puede crear una cuenta nueva. Abre Ajustes ▸ <strong>Khayt Cloud</strong>, escribe tu correo, una contraseña para la cuenta y una <strong>Frase de sincronización</strong>, y pulsa <strong>Crear cuenta</strong>. Guarda la clave de recuperación que te muestra.</p></li>
+          <li><span class="t">Inicia sesión en el Mac</span><p>Abre Ajustes ▸ <strong>Khayt Cloud</strong> y pulsa <strong>Iniciar sesión en la nube…</strong>, con el mismo correo, la misma contraseña y la misma frase.</p></li>
+          <li><span class="t">Inicia sesión en el iPhone</span><p>Abre Ajustes ▸ <strong>Khayt Cloud</strong> y toca <strong>Iniciar sesión en Khayt Cloud</strong>. La <strong>Frase de contraseña del taller</strong> que pide es tu frase de sincronización.</p></li>
+          <li><span class="t">Elige un plan</span><p>Empiezas con el plan gratuito. El propietario puede elegir otro en Ajustes ▸ <strong>Khayt Cloud</strong>, en el Mac, Windows o Linux.</p></li>
+        </ol>
         <h2 id="windows-en">En Windows y Linux</h2>
         <ol class="hc-steps">
           <li><span class="t">Abre Khayt Cloud</span><p>Abre Ajustes ▸ <strong>Khayt Cloud</strong>.</p></li>
-          <li><span class="t">Crea la cuenta o inicia sesión</span><p>Escribe tu correo, una contraseña para la cuenta y una <strong>Frase de sincronización</strong>. En tu primer ordenador pulsa <strong>Crear cuenta</strong>; en los demás, <strong>Iniciar sesión (existente)</strong> con los mismos tres datos.</p></li>
-          <li><span class="t">Descarga el libro</span><p>En un segundo ordenador, pulsa <strong>Restaurar desde la nube</strong> para descargar el libro del taller.</p></li>
-          <li><span class="t">Desbloquéalo cada vez</span><p>Windows y Linux nunca guardan la frase de contraseña. Cada vez que abras Khayt, pulsa <strong>Desbloquear</strong> y escríbela. <strong>Sincronizar ahora</strong> trae los cambios de tus otros ordenadores.</p></li>
+          <li><span class="t">Crea la cuenta o inicia sesión</span><p>Escribe tu correo, una contraseña para la cuenta y una <strong>Frase de sincronización</strong>. En tu primer Mac o PC pulsa <strong>Crear cuenta</strong>; en los demás, <strong>Iniciar sesión (existente)</strong> con los mismos tres datos.</p></li>
+          <li><span class="t">Descarga el libro</span><p>En un segundo Mac o PC, pulsa <strong>Restaurar desde la nube</strong> para descargar el libro del taller.</p></li>
+          <li><span class="t">Desbloquéalo cada vez</span><p>Windows y Linux nunca guardan la frase de contraseña. Cada vez que abras Khayt, pulsa <strong>Desbloquear</strong> y escríbela. Eso también trae los cambios de tus otros dispositivos. Para traerlos más tarde, cierra Khayt y vuelve a abrirlo (hasta la 4.17.2, <strong>Sincronizar ahora</strong> puede que solo envíe).</p></li>
         </ol>
         <h2 id="mac-en">En el Mac</h2>
         <ol class="hc-steps">
@@ -108,18 +114,18 @@
           <li><span class="t">Sigue desbloqueado si quieres</span><p><strong>Recordarme en este Mac</strong>, activado salvo que lo desactives, guarda la clave en el Llavero de este Mac, para que no tengas que escribir la frase de contraseña cada vez.</p></li>
         </ol>
         <h2 id="what-en">Qué se sincroniza</h2>
-        <ul class="hc-list"><li><strong>Se sincroniza:</strong> el libro: trabajos, presupuestos, facturas, clientes, stock y todo lo demás, cifrado antes de salir de tu ordenador.</li><li><strong>No se sincroniza:</strong> los ajustes de cada ordenador, ni tus claves y contraseñas, que se quedan en el ordenador en el que se escribieron. Los archivos de modelos viajan por separado, a través del almacenamiento en línea de la biblioteca.</li></ul>
+        <ul class="hc-list"><li><strong>Se sincroniza:</strong> el libro: trabajos, presupuestos, facturas, clientes, stock y todo lo demás, cifrado antes de salir de tu dispositivo.</li><li><strong>No se sincroniza:</strong> los ajustes de cada Mac o PC, ni tus claves y contraseñas, que se quedan en el Mac o PC en el que se escribieron. Los archivos de modelos viajan por separado, a través del almacenamiento en línea de la biblioteca.</li></ul>
         <h2 id="when-en">Cuándo se sincroniza</h2>
-        <p>Un cambio se envía un par de segundos después de guardarlo, y se vuelve a intentar si se corta la conexión. En el Mac, desde la beta.49, los cambios de tus otros ordenadores llegan solos cada cinco minutos aproximadamente, mientras Khayt esté abierto y la frase de contraseña esté escrita o guardada. Para traerlos al momento, abre Ajustes ▸ Khayt Cloud, pulsa <strong>Comprobar la nube…</strong>, escribe la frase de contraseña y pulsa <strong>Comprobar</strong>; después pulsa <strong>Bajar lo que solo está allí</strong>. En Windows y Linux, usa Sincronizar ahora.</p>
-        <h2 id="conflicts-en">Cuando dos ordenadores cambian lo mismo</h2>
+        <p>Un cambio se envía un par de segundos después de guardarlo, y se vuelve a intentar si se corta la conexión. En el Mac, desde la beta.49, los cambios de tus otros dispositivos llegan solos cada cinco minutos aproximadamente, mientras Khayt esté abierto y la frase de contraseña esté escrita o guardada. Para traerlos al momento, abre Ajustes ▸ Khayt Cloud, pulsa <strong>Comprobar la nube…</strong>, escribe la frase de contraseña y pulsa <strong>Comprobar</strong>; después pulsa <strong>Bajar lo que solo está allí</strong>. En Windows y Linux, cierra Khayt, vuelve a abrirlo y desbloquéalo (hasta la 4.17.2, Sincronizar ahora puede que solo envíe).</p>
+        <h2 id="conflicts-en">Cuando dos dispositivos cambian lo mismo</h2>
         <p>Khayt decide registro por registro: gana el cambio más reciente en un trabajo o un cliente. A los registros históricos, como los de desperdicio y mantenimiento, solo se les añaden entradas, así que no se pierde nada de ellos. Una eliminación prevalece sobre una edición. Khayt te avisa cuando tu cambio se ha sobrescrito o se ha dejado aparte. En Windows y Linux, desde Khayt 4.17.1, también guarda la copia reemplazada durante 60 días e indica el importe de un pago o reembolso reemplazado. Revisa el trabajo antes de volver a introducir el pago o el reembolso. En el Mac, desde la beta.49, también guarda la copia reemplazada e indica cualquier pago o reembolso que contenga con su trabajo.</p>
         <h2 id="versions-en">Versiones anteriores y cierre de sesión</h2>
-        <ul class="hc-list"><li>En Windows y Linux, <strong>Historial de instantáneas</strong> muestra las versiones anteriores del libro guardadas en Khayt Cloud (hasta 20). Restaurar una sustituye los datos de este ordenador. <strong>En un taller que sincroniza, eso no dura:</strong> en la siguiente sincronización vuelven los cambios más recientes y los borrados desde Khayt Cloud. Lo mismo ocurre con una copia de seguridad, un punto de restauración o un archivo importado. También sustituye los ajustes de este ordenador por los de esa copia, igual que <strong>Restaurar desde la nube</strong>.</li><li>Al cerrar sesión (<strong>Desconectar</strong> en Windows y Linux, <strong>Cerrar sesión en la nube…</strong> en el Mac), el libro se queda en el ordenador y se conserva la copia de Khayt Cloud.</li></ul>
+        <ul class="hc-list"><li>En Windows y Linux, <strong>Historial de instantáneas</strong> muestra las versiones anteriores del libro guardadas en Khayt Cloud (hasta 20). Restaurar una sustituye los datos de este Mac o PC. <strong>En un taller que sincroniza, eso no dura:</strong> en la siguiente sincronización vuelven los cambios más recientes y los borrados desde Khayt Cloud. Lo mismo ocurre con una copia de seguridad, un punto de restauración o un archivo importado. También sustituye los ajustes de este Mac o PC por los de esa copia, igual que <strong>Restaurar desde la nube</strong>.</li><li>Al cerrar sesión (<strong>Desconectar</strong> en Windows y Linux, <strong>Cerrar sesión en la nube…</strong> en el Mac), el libro se queda en el Mac o PC y se conserva la copia de Khayt Cloud.</li></ul>
         <div class="hc-foot"><p>¿Hay algo mal o falta algo en esta página? Cuéntanoslo en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o en <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/es/help/">← Todos los temas de ayuda</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Acerca de esta página">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">En esta página</h2><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#passphrase-en">Guarda bien tu frase de contraseña de sincronización</a></li><li><a href="#clear-en">Dos botones que no debes usar en un taller que sincroniza</a></li><li><a href="#windows-en">En Windows y Linux</a></li><li><a href="#mac-en">En el Mac</a></li><li><a href="#what-en">Qué se sincroniza</a></li><li><a href="#when-en">Cuándo se sincroniza</a></li><li><a href="#conflicts-en">Cuando dos ordenadores cambian lo mismo</a></li><li><a href="#versions-en">Versiones anteriores y cierre de sesión</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">En este tema</h2><ul><li><a href="/es/help/sync/" aria-current="page">Sincronización entre ordenadores</a></li><li><a href="/es/help/lost-sync-keys/">Si has perdido la frase de sincronización y la clave de recuperación</a></li><li><a href="/es/help/team/">Cuentas de equipo</a></li><li><a href="/es/help/tracking/">Enlaces de seguimiento de pedidos para clientes</a></li><li><a href="/es/help/vault/">Khayt Vault: guarda y comparte tus modelos</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">En esta página</h2><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#passphrase-en">Guarda bien tu frase de contraseña de sincronización</a></li><li><a href="#clear-en">Dos botones que no debes usar en un taller que sincroniza</a></li><li><a href="#start-en">Activa Khayt Cloud</a></li><li><a href="#windows-en">En Windows y Linux</a></li><li><a href="#mac-en">En el Mac</a></li><li><a href="#what-en">Qué se sincroniza</a></li><li><a href="#when-en">Cuándo se sincroniza</a></li><li><a href="#conflicts-en">Cuando dos dispositivos cambian lo mismo</a></li><li><a href="#versions-en">Versiones anteriores y cierre de sesión</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">En este tema</h2><ul><li><a href="/es/help/sync/" aria-current="page">Sincronización entre dispositivos</a></li><li><a href="/es/help/lost-sync-keys/">Si has perdido la frase de sincronización y la clave de recuperación</a></li><li><a href="/es/help/team/">Cuentas de equipo</a></li><li><a href="/es/help/tracking/">Enlaces de seguimiento de pedidos para clientes</a></li><li><a href="/es/help/vault/">Khayt Vault: guarda y comparte tus modelos</a></li></ul></nav>
         <div class="hc-stuck"><h2>¿Sigues atascado?</h2><p>Pregunta en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o abre una incidencia en GitHub. Di qué app y qué versión usas.</p></div>
       </aside>
     </div>
@@ -140,14 +146,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Producto</h2>
-          <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+          <a href="/es/features/" data-i18n="nav.features">Funciones</a>
           <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/es/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/es/filament-inventory/" data-i18n="foot.inv">Inventario de filamento</a>
           <a href="/es/3d-print-shop-software/" data-i18n="foot.soft">Software para talleres de impresión 3D</a>
           <a href="/es/3d-print-pricing/" data-i18n="foot.price">Precios y presupuestos</a>
-          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas con IVA</a>
+          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas e impuestos</a>
           <a href="/es/help/" data-i18n="foot.help">Centro de ayuda</a>
           <a href="/es/beta-thanks/" data-i18n="foot.thanks">Agradecimiento beta</a>
           <a href="/es/#download" data-i18n="nav.download">Descargar</a>
@@ -183,7 +189,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/es.js?v=b17f2ef185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

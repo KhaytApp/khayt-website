@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/es/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+      <a href="/es/features/" class="nav-feats" data-i18n="nav.features">Funciones</a>
       <a href="/es/#platforms" data-i18n="nav.platforms">Plataformas</a>
       <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Ayuda</summary><div class="nav-menu-list"><a href="/es/help/" data-i18n="nav.center">Centro de ayuda</a><a href="/es/beta-thanks/" data-i18n="nav.thanks">Agradecimiento beta</a></div></details>
       <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/es/#download" data-i18n="nav.download">Descargar</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Cambiar al tema oscuro</span><span class="sr-only when-dark">Cambiar al tema claro</span></button>
@@ -92,20 +91,20 @@
   <div class="hc-layout">
       <div class="hc-main">
         <details class="hc-toc-m"><summary>En esta página</summary><ul><li><a href="#before-en">Antes de empezar</a></li><li><a href="#same-mac-en">¿Ya usas el Khayt anterior en este Mac?</a></li><li><a href="#cloud-en">Con la sincronización de Khayt Cloud</a></li><li><a href="#offsite-en">O con una copia de seguridad externa</a></li><li><a href="#keys-en">Vuelve a introducir tus claves y contraseñas</a></li><li><a href="#files-en">Archivos de modelos</a></li></ul></details>
-        <div class="hc-before"><h2 id="before-en">Antes de empezar</h2><ul><li>Una cuenta gratuita de Khayt Cloud, con la sesión iniciada en el ordenador Windows o Linux, y su frase de contraseña.</li><li>En el Mac, tu propio taller y no el taller de ejemplo: el taller de ejemplo no se puede modificar.</li></ul></div>
+        <div class="hc-before"><h2 id="before-en">Antes de empezar</h2><ul><li>Una cuenta gratuita de Khayt Cloud, con la sesión iniciada en el PC con Windows o Linux, y su frase de contraseña.</li><li>En el Mac, tu propio taller y no el taller de ejemplo: el taller de ejemplo no se puede modificar.</li></ul></div>
         <h2 id="same-mac-en">¿Ya usas el Khayt anterior en este Mac?</h2>
         <p>Entonces no hay nada que trasladar. La app para Mac abre el mismo libro, y las mismas copias de seguridad, que el Khayt multiplataforma que usabas en este Mac.</p>
         <h2 id="cloud-en">Con la sincronización de Khayt Cloud</h2>
         <ol class="hc-steps">
-          <li><span class="t">Sincroniza en el ordenador anterior</span><p>Asegúrate de que Khayt en Windows o Linux se ha sincronizado con Khayt Cloud.</p></li>
+          <li><span class="t">Sincroniza en el Mac o PC anterior</span><p>Asegúrate de que Khayt en Windows o Linux se ha sincronizado con Khayt Cloud.</p></li>
           <li><span class="t">Inicia sesión en el Mac</span><p>En el Mac, abre Ajustes ▸ <strong>Khayt Cloud</strong> e inicia sesión con la misma cuenta y la misma frase de contraseña. Después elige <strong>Comprobar la nube…</strong>, escribe la frase de contraseña, pulsa <strong>Comprobar</strong> y luego <strong>Bajar lo que solo está allí</strong>. Los ajustes del taller no se bajan: vuelve a poner su nombre, su moneda y el IVA en el Mac.</p></li>
         </ol>
         <h2 id="offsite-en">O con una copia de seguridad externa</h2>
         <ol class="hc-steps">
-          <li><span class="t">Haz una copia desde el ordenador anterior</span><p>En Windows o Linux, haz una copia de seguridad fuera del ordenador en Google Drive, una carpeta compartida o el bucket, y pulsa Respaldar ahora. Consulta <a href="/es/help/backup/">Haz una copia de seguridad de tu taller y restáurala</a>.</p></li>
+          <li><span class="t">Haz una copia desde el Mac o PC anterior</span><p>En Windows o Linux, haz una copia de seguridad fuera del Mac o PC en Google Drive, una carpeta compartida o el bucket, y pulsa Respaldar ahora. Consulta <a href="/es/help/backup/">Haz una copia de seguridad de tu taller y restáurala</a>.</p></li>
           <li><span class="t">Restaura en el Mac</span><p>En el Mac, inicia sesión en Khayt Cloud, elige el mismo lugar en Dónde, luego <strong>Restaurar desde copia externa…</strong> y elige la copia más reciente.</p></li>
         </ol>
-        <div class="hc-callout" role="note"><h2 id="keys-en">Vuelve a introducir tus claves y contraseñas</h2><p>Las claves y contraseñas guardadas en Windows o Linux están bloqueadas en ese ordenador, así que no se trasladan. Después del traslado, vuelve a introducirlas en los Ajustes del Mac: códigos de acceso de las impresoras, claves de pago y de mensajería, y similares.</p></div>
+        <div class="hc-callout" role="note"><h2 id="keys-en">Vuelve a introducir tus claves y contraseñas</h2><p>Las claves y contraseñas guardadas en Windows o Linux están bloqueadas en ese Mac o PC, así que no se trasladan. Después del traslado, vuelve a introducirlas en los Ajustes del Mac: códigos de acceso de las impresoras, claves de pago y de mensajería, y similares.</p></div>
         <h2 id="files-en">Archivos de modelos</h2>
         <p>El libro lleva las entradas de tu biblioteca, no los archivos de los modelos. Trae los archivos con el almacenamiento en línea de la biblioteca, o añádelos en el Mac: consulta <a href="/es/help/library/">Añade tus modelos a la biblioteca</a>.</p>
         <div class="hc-foot"><p>¿Hay algo mal o falta algo en esta página? Cuéntanoslo en <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> o en <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/es/help/">← Todos los temas de ayuda</a></p></div>
@@ -133,14 +132,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Producto</h2>
-          <a href="/es/#features" data-i18n="nav.features">Funciones</a>
+          <a href="/es/features/" data-i18n="nav.features">Funciones</a>
           <a href="/es/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/es/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/es/connectors/" data-i18n="foot.orca">Plugin para OrcaSlicer</a>
           <a href="/es/filament-inventory/" data-i18n="foot.inv">Inventario de filamento</a>
           <a href="/es/3d-print-shop-software/" data-i18n="foot.soft">Software para talleres de impresión 3D</a>
           <a href="/es/3d-print-pricing/" data-i18n="foot.price">Precios y presupuestos</a>
-          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas con IVA</a>
+          <a href="/es/3d-print-vat-invoices/" data-i18n="foot.vat">Facturas e impuestos</a>
           <a href="/es/help/" data-i18n="foot.help">Centro de ayuda</a>
           <a href="/es/beta-thanks/" data-i18n="foot.thanks">Agradecimiento beta</a>
           <a href="/es/#download" data-i18n="nav.download">Descargar</a>
@@ -176,7 +175,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/es.js?v=b17f2ef185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

@@ -40,7 +40,7 @@
 <link rel="apple-touch-icon" href="/khayt-apple-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=e213bdab35">
-<link rel="stylesheet" href="/styles.css?v=8520faff42">
+<link rel="stylesheet" href="/styles.css?v=9d32002acb">
 </head>
 <body class="page">
 
@@ -56,12 +56,11 @@
   <div class="nav-in">
     <a href="/de/" class="brand"><img src="/khayt-icon-128.png" width="128" height="128" alt="" aria-hidden="true">Khayt <span class="ar" lang="ar">خيط</span></a>
     <nav class="nav-links" id="navLinks">
-      <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+      <a href="/de/features/" class="nav-feats" data-i18n="nav.features">Funktionen</a>
       <a href="/de/#platforms" data-i18n="nav.platforms">Plattformen</a>
       <a href="/de/cloud/" data-i18n="nav.services">Khayt Cloud</a>
       <details class="nav-menu"><summary data-i18n="nav.help">Hilfe</summary><div class="nav-menu-list"><a href="/de/help/" data-i18n="nav.center">Hilfe-Center</a><a href="/de/beta-thanks/" data-i18n="nav.thanks">Beta-Dankeschön</a></div></details>
       <a href="/de/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="/de/#download" data-i18n="nav.download">Download</a>
     </nav>
     <div class="nav-right">
       <button class="theme-toggle" id="navTheme" type="button"><svg class="when-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="when-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span class="sr-only when-light">Zum dunklen Design wechseln</span><span class="sr-only when-dark">Zum hellen Design wechseln</span></button>
@@ -83,7 +82,7 @@
     
     <p class="lede">Ein Auftrag und ein Angebot entstehen im selben Fenster. Speichern Sie es als Angebot, um dem Kunden zuerst einen Preis zu senden, oder nehmen Sie den Auftrag direkt in die Warteschlange.</p>
     
-    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Aktualisiert am 25. Dezember 2026</span></div>
+    <div class="hc-applies"><span class="k">Gilt für</span><span class="meta-chip"><span class="dot"></span><span>Mac</span></span><span class="meta-chip"><span class="dot"></span><span>Windows und Linux</span></span><span class="meta-chip"><span class="dot"></span><span>iPhone</span></span><span class="when">· Aktualisiert am 28. Dezember 2026</span></div>
   </div>
 </section>
 
@@ -91,7 +90,7 @@
   <div class="wrap">
   <div class="hc-layout">
       <div class="hc-main">
-        <details class="hc-toc-m"><summary>Auf dieser Seite</summary><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#mac-en">Auf dem Mac</a></li><li><a href="#windows-en">Unter Windows und Linux</a></li><li><a href="#file-en">Einen Druck aus einer geslicten Datei kalkulieren (Windows und Linux)</a></li><li><a href="#iphone-en">Auf dem iPhone</a></li><li><a href="#price-en">Wie Khayt den Preis berechnet</a></li><li><a href="#next-en">Als Nächstes</a></li></ul></details>
+        <details class="hc-toc-m"><summary>Auf dieser Seite</summary><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#mac-en">Auf dem Mac</a></li><li><a href="#windows-en">Unter Windows und Linux</a></li><li><a href="#file-en">Einen Druck aus einer geslicten Datei kalkulieren (Windows und Linux)</a></li><li><a href="#iphone-en">Auf dem iPhone</a></li><li><a href="#notes-en">Notizen zu einem Auftrag: Was Ihr Kunde lesen kann</a></li><li><a href="#price-en">Wie Khayt den Preis berechnet</a></li><li><a href="#next-en">Als Nächstes</a></li></ul></details>
         <div class="hc-before"><h2 id="before-en">Bevor Sie beginnen</h2><ul><li>Ihre Spulen haben Kosten und ein Gewicht: Daraus ergeben sich die Materialkosten.</li><li>Ihre eigenen Sätze, falls Sie welche haben (Maschinenverschleiß, Strom, Arbeit, Fehldrucke). Bis Sie sie festlegen, verwendet Khayt seine Standardwerte.</li></ul></div>
         <h2 id="mac-en">Auf dem Mac</h2>
         <ol class="hc-steps">
@@ -112,12 +111,16 @@
         <figure class="cx-shot hc-shot"><img src="/screenshots/help/job-new-order-form.webp" alt="Das Formular für einen neuen Auftrag" width="1440" height="940" loading="lazy" decoding="async"><figcaption>Ein neuer Auftrag unter Windows und Linux.</figcaption></figure>
         <h2 id="file-en">Einen Druck aus einer geslicten Datei kalkulieren (Windows und Linux)</h2>
         <ol class="hc-steps">
-          <li><span class="t">Den Kalkulator öffnen und die Datei hinzufügen</span><p>Legen Sie eine STL-, OBJ-, 3MF- oder G-Code-Datei auf dem Kalkulator ab oder verwenden Sie <strong>Aus Datei einlesen</strong>. Ein G-Code oder ein geslictes 3MF trägt Gewicht und Druckzeit ein; bei einem Projekt mit mehreren Platten wählen Sie die Platte. Eine STL- oder OBJ-Datei ist nur eine Schätzung.</p></li>
+          <li><span class="t">Den Kalkulator öffnen und die Datei hinzufügen</span><p>Legen Sie eine STL-, OBJ-, 3MF- oder G-Code-Datei auf dem Kalkulator ab oder verwenden Sie <strong>Aus Datei einlesen</strong>. Ein G-Code oder ein geslictes 3MF trägt Gewicht und Druckzeit ein; bei einem Projekt mit mehreren Platten wählen Sie die Platte. Eine Datei, die nie gesliced wurde, etwa eine STL- oder OBJ-Datei, ergibt nur eine Schätzung. Bis Khayt 4.17.2 kann sie weit danebenliegen: etwa die Hälfte des wirklichen Gewichts und der Zeit bei kleinen oder dünnen Teilen, zu hoch bei großen. Slicen Sie die Datei, bevor Sie ein Angebot machen. Die Schätzung enthält auch den Reinigungsturm und die Farbwechsel nicht; sie können mehr Filament brauchen als ein kleines Teil selbst.</p></li>
           <li><span class="t">Für genaue Werte slicen</span><p><strong>Für genaues Angebot slicen</strong> slict eine STL- oder OBJ-Datei für Sie. Dafür muss Ihr Slicer in den Einstellungen eingerichtet sein. Ab Khayt 4.17.2 geht das nicht mit Bambu Studio und nicht für einen Drucker von Bambu Lab: Slicen Sie diese Dateien in Bambu Studio. Für andere Drucker lesen Sie zuerst die <a href="/de/blog/khayt-4-17-2.html">bekannten Probleme</a>. Wählen Sie zuerst Drucker und Füllung und slicen Sie zuletzt: Bis Khayt 4.17.2 bringt eine spätere Änderung die grobe Schätzung zurück.</p></li>
           <li><span class="t">Den Auftrag oder das Angebot erstellen</span><p>Legen Sie das Teil in den Warenkorb, dann <strong>Auftrag erstellen und zu den Aufträgen hinzufügen</strong> oder <strong>Als Angebot speichern</strong>.</p></li>
         </ol>
+        <p>Eine Datei aus Claude 3D Builds enthält Slicer-Einstellungen, ist aber noch nicht gesliced: siehe <a href="/de/help/claude-3d-builds/">Von der Claude-3D-Builds-Datei zum fertigen Druck</a>.</p>
         <h2 id="iphone-en">Auf dem iPhone</h2>
         <p>Tippen Sie auf „Neu“, dann auf <strong>Neuer Auftrag</strong> oder <strong>Datei bepreisen</strong>, und speichern Sie mit <strong>Zur Warteschlange hinzufügen</strong> oder <strong>Angebot erstellen</strong>. Das Telefon sendet es an den Mac. Ist der Mac nicht erreichbar, behält das Telefon des Inhabers es, bis der Mac wieder da ist; ein anderes Telefon kann es noch nicht speichern. „Datei bepreisen“ braucht den Mac im WLAN der Werkstatt. Um einen Auftrag zu kopieren, öffnen Sie ihn und tippen auf <strong>Auftrag duplizieren</strong>: Die Kopie wird nach den Regeln der Werkstatt neu bepreist und übernimmt Teile, Extras und Notizen, aber keine Zahlungen oder Termine.</p>
+        <h2 id="notes-en">Notizen zu einem Auftrag: Was Ihr Kunde lesen kann</h2>
+        <p><strong>Bevor Sie einen Lieferschein in ein Paket legen, lesen Sie seine Notizen.</strong> So funktionieren die Notizen auf dem Mac (beta.50) und unter Windows und Linux (Version 4.17.2 und früher). Eine spätere Version wird nachfragen, bevor sie Notizen druckt.</p>
+        <ul class="hc-list"><li><strong>Lieferschein:</strong> Darauf stehen die <strong>Notizen</strong> des Auftrags, also der Inhalt des Feldes, das einfach nur <strong>Notizen</strong> heißt. Schreiben Sie dort nichts hinein, was Ihr Kunde nicht lesen soll.</li><li><strong>Auftragsetikett unter Windows und Linux</strong> (⋯ <strong>Weitere Aktionen</strong> ▸ Druck &amp; Etiketten ▸ <strong>Etikett drucken</strong>): Darauf stehen die ersten 120 Zeichen aus <strong>Interne Notizen (für den Kunden nicht sichtbar)</strong>. Wenn in diesem Feld Text steht, verwenden Sie das Etikett in der Werkstatt, nicht auf dem Paket des Kunden.</li><li><strong>Für Ihren Kunden:</strong> Schreiben Sie es in die <strong>Rechnungsnotizen</strong>. Diese stehen auf der Rechnung.</li><li><strong>Nur für Sie,</strong> zum Beispiel zurückgegebenes Geld: Schreiben Sie es in <strong>Interne Notizen (für den Kunden nicht sichtbar)</strong>, das Feld mit den Worten in Klammern.</li><li><strong>Wenn ein Kunde seine Daten verlangt:</strong> Die Datei, die Sie mit <strong>Daten dieses Kunden exportieren</strong> erstellen, enthält auch die <strong>Notizen</strong>. Lesen Sie sie, bevor Sie sie weitergeben.</li></ul>
         <h2 id="price-en">Wie Khayt den Preis berechnet</h2>
         <ul class="hc-list"><li><strong>Material:</strong> die Kosten der Spule geteilt durch ihr Gewicht, mal die Gramm, die das Teil verbraucht.</li><li><strong>Zeit und Arbeit:</strong> Maschinenverschleiß, Strom und Arbeit für die Stunden, dazu Vorbereitung, Nachbearbeitung und ein Puffer für Fehldrucke. Ihre eigenen Sätze ersetzen die Standardwerte von Khayt.</li><li><strong>Preis:</strong> die Kosten mit Ihrem Aufschlag obendrauf. Der Aufschlag ist ein Prozentsatz der Kosten.</li></ul>
         <h2 id="next-en">Als Nächstes</h2>
@@ -125,8 +128,8 @@
         <div class="hc-foot"><p>Stimmt auf dieser Seite etwas nicht oder fehlt etwas? Sagen Sie es uns in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> oder auf <a href="https://github.com/KhaytApp/Khayt/issues" target="_blank" rel="noopener">GitHub</a>.</p><p><a href="/de/help/">← Alle Hilfethemen</a></p></div>
       </div>
       <aside class="hc-side" aria-label="Über diese Seite">
-        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Auf dieser Seite</h2><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#mac-en">Auf dem Mac</a></li><li><a href="#windows-en">Unter Windows und Linux</a></li><li><a href="#file-en">Einen Druck aus einer geslicten Datei kalkulieren (Windows und Linux)</a></li><li><a href="#iphone-en">Auf dem iPhone</a></li><li><a href="#price-en">Wie Khayt den Preis berechnet</a></li><li><a href="#next-en">Als Nächstes</a></li></ul></nav>
-        <nav aria-labelledby="topic-en"><h2 id="topic-en">In diesem Thema</h2><ul><li><a href="/de/help/job/" aria-current="page">Einen Auftrag oder ein Angebot anlegen</a></li><li><a href="/de/help/quote/">Ein Angebot senden und bestätigen lassen</a></li><li><a href="/de/help/payment/">Eine Zahlung oder Anzahlung erfassen</a></li><li><a href="/de/help/order-flow/">Von der Bestellung über die Warteschlange bis zur Auslieferung</a></li></ul></nav>
+        <nav class="hc-toc" aria-labelledby="toc-en"><h2 id="toc-en">Auf dieser Seite</h2><ul><li><a href="#before-en">Bevor Sie beginnen</a></li><li><a href="#mac-en">Auf dem Mac</a></li><li><a href="#windows-en">Unter Windows und Linux</a></li><li><a href="#file-en">Einen Druck aus einer geslicten Datei kalkulieren (Windows und Linux)</a></li><li><a href="#iphone-en">Auf dem iPhone</a></li><li><a href="#notes-en">Notizen zu einem Auftrag: Was Ihr Kunde lesen kann</a></li><li><a href="#price-en">Wie Khayt den Preis berechnet</a></li><li><a href="#next-en">Als Nächstes</a></li></ul></nav>
+        <nav aria-labelledby="topic-en"><h2 id="topic-en">In diesem Thema</h2><ul><li><a href="/de/help/job/" aria-current="page">Einen Auftrag oder ein Angebot anlegen</a></li><li><a href="/de/help/quote/">Ein Angebot senden und bestätigen lassen</a></li><li><a href="/de/help/quote-form/">Ein Angebotsformular für Ihre Website</a></li><li><a href="/de/help/payment/">Eine Zahlung oder Anzahlung erfassen</a></li><li><a href="/de/help/order-flow/">Von der Bestellung über die Warteschlange bis zur Auslieferung</a></li></ul></nav>
         <div class="hc-stuck"><h2>Kommen Sie nicht weiter?</h2><p>Fragen Sie in <a href="https://www.reddit.com/r/khayt" target="_blank" rel="noopener">r/khayt</a> oder eröffnen Sie ein Issue auf GitHub. Nennen Sie die App und die Version, die Sie nutzen.</p></div>
       </aside>
     </div>
@@ -147,14 +150,14 @@
       <div class="foot-links">
         <div class="foot-col">
           <h2 data-i18n="foot.product">Produkt</h2>
-          <a href="/de/#features" data-i18n="nav.features">Funktionen</a>
+          <a href="/de/features/" data-i18n="nav.features">Funktionen</a>
           <a href="/de/cloud/" data-i18n="nav.services">Khayt Cloud</a>
           <a href="/de/blog/" data-i18n="nav.blog">Blog</a>
           <a href="/de/connectors/" data-i18n="foot.orca">OrcaSlicer-Plugin</a>
           <a href="/de/filament-inventory/" data-i18n="foot.inv">Filament-Lager</a>
           <a href="/de/3d-print-shop-software/" data-i18n="foot.soft">Software für 3D-Druckwerkstätten</a>
           <a href="/de/3d-print-pricing/" data-i18n="foot.price">Preise und Angebote</a>
-          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">MwSt.-Rechnungen</a>
+          <a href="/de/3d-print-vat-invoices/" data-i18n="foot.vat">Rechnungen und Steuern</a>
           <a href="/de/help/" data-i18n="foot.help">Hilfe-Center</a>
           <a href="/de/beta-thanks/" data-i18n="foot.thanks">Beta-Dankeschön</a>
           <a href="/de/#download" data-i18n="nav.download">Download</a>
@@ -190,7 +193,8 @@
   </div>
 </footer>
 
-<script src="/site.js?v=5af6c8c0aa"></script>
+<script src="/site.js?v=434ca6d2d7"></script>
+<script defer src="/menu/de.js?v=2688e1bbeb"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
 </html>

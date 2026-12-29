@@ -26,7 +26,7 @@
     },
     {
       what: { en: 'Only what you publish: the products, prices and promo codes you put on the page', ar: 'فقط ما تنشره: المنتجات والأسعار ورموز الخصم التي تضعها' },
-      to:   { en: 'Khayt Cloud, which hosts it readably, and anyone with the shop page link — it is a public page', ar: 'سحابة خيط التي تستضيفها بصيغة مقروءة، وأي شخص لديه رابط صفحة المتجر — فهي صفحة عامة' }
+      to:   { en: 'Khayt Cloud, which hosts it readably, and anyone with the shop page link — it is a public page', ar: 'سحابة خيط التي تستضيفها بصيغة مقروءة، وأي شخص لديه رابط الصفحة — فهي صفحة عامة' }
     },
     {
       what: { en: 'One order’s details and stage — received, printing, finishing, ready — with the customer’s email, the payment link and any messages', ar: 'تفاصيل طلب واحد ومرحلته — مُستلم، قيد الطباعة، التشطيب، جاهز — مع بريد العميل ورابط الدفع وأي رسائل' },
@@ -34,7 +34,7 @@
     },
     {
       what: { en: 'A star rating and a comment, written by the customer', ar: 'تقييم بالنجوم وتعليق، يكتبهما العميل' },
-      to:   { en: 'Back to you, and onto the storefront as an average', ar: 'إليك، وإلى واجهة المتجر كمتوسط' }
+      to:   { en: 'Back to you, and onto the product page as an average', ar: 'إليك، وإلى صفحة المنتجات كمتوسط' }
     },
     {
       what: { en: 'The order update, and the customer’s phone number', ar: 'تحديث الطلب، ورقم هاتف العميل' },
@@ -55,6 +55,7 @@
   ];
 
   window.PAGE_STRINGS = {
+    'sv.riyal': { en: 'Saudi riyal', ar: 'ريال سعودي' },
     'sv.free': { en: 'The app is free, and always will be. Nothing is charged today either: every Cloud plan is free while the Cloud is in beta.', ar: 'التطبيق مجاني، وسيبقى كذلك. ولا يُحصَّل شيء اليوم أيضاً: كل خطط السحابة مجانية ما دامت تجريبية.' },
     'sv.what.eyebrow': { en: 'What it does', ar: 'ما تقدّمه' },
     'sv.what.h2': { en: 'What you get when you switch it on', ar: 'ما تحصل عليه حين تشغّلها' },
@@ -71,7 +72,7 @@
     'sv.c4.d': { en: 'An encrypted copy of your book leaves every night, to Google Drive, a folder or a storage bucket. Free with an account.', ar: 'نسخة مشفّرة من دفترك تغادر الحاسوب كل ليلة، إلى Google Drive أو مجلد أو حاوية تخزين. مجانية مع الحساب.' },
     'sv.c4.go': { en: 'Backups', ar: 'النسخ الاحتياطي' },
     'sv.c5.t': { en: 'Pages for your customers', ar: 'صفحات لعملائك' },
-    'sv.c5.d': { en: 'A storefront, a tracking link for each order, and reviews, so customers can see their order without calling you.', ar: 'متجر، ورابط تتبّع لكل طلب، وتقييمات، فيرى العميل طلبه دون أن يتصل بك.' },
+    'sv.c5.d': { en: 'A public product page, a tracking link for each order, quotes your customer can approve or ask to change, and reviews, so customers can see their order without calling you.', ar: 'صفحة منتجات عامة، ورابط تتبّع لكل طلب، وعروض أسعار يستطيع عميلك الموافقة عليها أو طلب تعديلها، وتقييمات، فيرى العميل طلبه دون أن يتصل بك.' },
     'sv.c5.go': { en: 'Order tracking', ar: 'تتبّع الطلبات' },
     'sv.c6.t': { en: 'Your printers’ cameras, from anywhere', ar: 'كاميرات طابعاتك من أي مكان' },
     'sv.c6.d': { en: 'Watch a printer from your iPhone, through Khayt Cloud, while the shop’s computer is on. Khayt Cloud can’t see the picture.', ar: 'شاهد الطابعة من الآيفون عبر سحابة خيط، ما دام حاسوب الورشة يعمل. ولا تستطيع سحابة خيط رؤية الصورة.' },
@@ -87,10 +88,12 @@
     'sv.faq.a5': { en: 'No. It is encrypted on your machine with a passphrase that never leaves it, so Khayt can’t reset it for you. The recovery key you saved at sign-up lets you choose a new one, on Windows, Linux or the Mac.', ar: 'لا. تُشفَّر على جهازك بعبارة مرور لا تغادره أبداً، فلا يستطيع خيط إعادة تعيينها نيابةً عنك. ويتيح لك مفتاح الاسترداد الذي حفظته عند التسجيل اختيار عبارة جديدة، على ويندوز أو لينكس أو ماك.' },
     'sv.faq.q6': { en: 'Can I watch my printer’s camera from away?', ar: 'هل أشاهد كاميرا الطابعة وأنا بعيد عن الورشة؟' },
     'sv.faq.a6': { en: 'Yes, on the iPhone. The shop’s computer sends a still every few seconds, only while you watch. It has to be on, with Khayt open and signed in to Khayt Cloud, and unlocked on Windows and Linux. The picture is sealed with your shop’s key, so Khayt Cloud can’t see it. Cameras that need the printer’s own key, and RTSP cameras, don’t show on the phone.', ar: 'نعم، على الآيفون. يرسل حاسوب الورشة صورة كل بضع ثوانٍ، أثناء مشاهدتك فقط. ويجب أن يكون مشغّلاً، وخيط مفتوحاً عليه ومسجّل الدخول إلى سحابة خيط، وغير مقفل على ويندوز ولينكس. والصورة مختومة بمفتاح ورشتك، فلا تراها سحابة خيط. ولا تظهر على الهاتف الكاميرات التي تحتاج مفتاح الطابعة نفسها، ولا كاميرات RTSP.' },
+    'sv.faq.q9': { en: 'Can I see all the customer pages I’ve published?', ar: 'هل يمكنني رؤية كل صفحات العملاء التي نشرتها؟' },
+    'sv.faq.a9': { en: 'Yes. The shop’s owner signs in at cloud.khaytapp.com/account and opens “Customer pages”: it lists every order and quote page your shop has online. Search by number, email or amount, open a page, or take it down. A page stays down for good only if its job was deleted. Otherwise it comes back at the job’s next change, unless you unpublish it in the Khayt app. A branch has its own account.', ar: 'نعم. يسجّل مالك الورشة الدخول في ⁨cloud.khaytapp.com/ar/account⁩ ويفتح «صفحات العملاء»: تعرض كل صفحات الطلبات وعروض الأسعار المنشورة لورشتك. ابحث بالرقم أو البريد الإلكتروني أو المبلغ، وافتح صفحة أو أزلها. لا تبقى الصفحة مُزالة نهائياً إلا إذا حُذف طلبها، وإلا فإنها تعود عند أول تغيير في الطلب، ما لم تُلغِ نشرها من تطبيق خيط. ولكل فرع حسابه.' },
     'sv.faq.q7': { en: 'What happens if I turn it off?', ar: 'ماذا يحدث إن أوقفتها؟' },
     'sv.faq.a7': { en: 'Khayt goes back to working offline. Your book stays on your computer.', ar: 'يعود خيط إلى العمل دون اتصال، ويبقى دفترك على حاسوبك.' },
     'sv.faq.q8': { en: 'Which currency am I charged in?', ar: 'بأي عملة أدفع؟' },
-    'sv.faq.a8': { en: 'Riyals. Dollar prices are the riyal price ÷ 3.75, rounded up, before VAT.', ar: 'بالريال. أسعار الدولار هي سعر الريال مقسوماً على 3.75 ومقرّباً للأعلى، قبل ضريبة القيمة المضافة.' },
+    'sv.faq.a8': { en: 'Saudi riyals. Dollar prices are the Saudi riyal price ÷ 3.75, rounded up, before VAT.', ar: 'بالريال السعودي. أسعار الدولار هي السعر بالريال السعودي مقسوماً على 3.75 ومقرّباً إلى الأعلى، قبل ضريبة القيمة المضافة.' },
     'sv.plans.eyebrow': { en: 'Plans', ar: 'الخطط' },
     'sv.plans.h2': { en: 'Plans and prices', ar: 'الخطط والأسعار' },
     'sv.plans.sub': { en: 'Only the hosted Cloud has paid plans. The crossed-out prices are not charged during the beta.', ar: 'الخطط المدفوعة لسحابة خيط المستضافة وحدها. ولا تُحصَّل الأسعار المشطوبة أثناء التجربة.' },
@@ -105,8 +108,8 @@
     'sv.plans.soon': { en: 'Not built yet', ar: 'لم يُبنَ بعد' },
     'sv.plans.fees': { en: 'Selling files (Creator and Studio): Khayt takes 0% commission. Buyers pay at your own Stripe, Lemon Squeezy or Gumroad checkout and the money goes to you; only that provider’s own fees apply. For comparison, as each site states it, checked on 6 November 2026: Cults3D pays designers 80% of the price before VAT; Printables Store takes a 20% fee; MakerWorld takes 10% of commercial-licence memberships, plus PayPal’s fees, and sells no single paid models. They can change these at any time.',
                        ar: 'بيع الملفات (المبدع والاستوديو): لا يأخذ خيط أي عمولة (0%). يدفع المشتري في صفحة الدفع الخاصة بك لدى Stripe أو Lemon Squeezy أو Gumroad ويصلك المال؛ ولا تنطبق إلا رسوم ذلك المزوّد نفسه. وللمقارنة، كما يذكر كل موقع، بتاريخ 6 نوفمبر 2026: يدفع Cults3D للمصمّمين 80% من السعر قبل الضريبة، ويأخذ متجر Printables رسماً قدره 20%، ويأخذ MakerWorld ‏10% من اشتراكات الترخيص التجاري إضافةً إلى رسوم PayPal، ولا يبيع نماذج مدفوعة منفردة. ويمكنهم تغيير ذلك في أي وقت.' },
-    'sv.plans.peg': { en: 'Prices are before VAT. VAT is added at checkout only where Khayt has to charge it, by your billing country; Khayt is not registered for VAT anywhere today, so none is added. Monthly dollar prices are the riyal price ÷ 3.75, rounded up, and the annual dollar price is ten times that. You are charged in riyals.',
-                      ar: 'الأسعار قبل ضريبة القيمة المضافة. وتُضاف الضريبة عند الدفع فقط حيث يلزم خيطاً تحصيلها، بحسب دولة الفوترة لديك؛ وخيط غير مسجّل فيها في أي دولة اليوم، فلا يُضاف شيء. وسعر الدولار الشهري هو سعر الريال ÷ 3.75، مقرّباً إلى الأعلى، وسعر الدولار السنوي عشرة أضعافه. والتحصيل بالريال.' },
+    'sv.plans.peg': { en: 'Prices are before VAT. VAT is added at checkout only where Khayt has to charge it, by your billing country; Khayt is not registered for VAT anywhere today, so none is added. Monthly dollar prices are the Saudi riyal price ÷ 3.75, rounded up, and the annual dollar price is ten times that. You are charged in Saudi riyals.',
+                      ar: 'الأسعار قبل ضريبة القيمة المضافة. وتُضاف الضريبة عند الدفع فقط حيث يلزم خيطاً تحصيلها، بحسب دولة الفوترة لديك؛ وخيط غير مسجّل فيها في أي دولة اليوم، فلا يُضاف شيء. وسعر الدولار الشهري هو السعر بالريال السعودي ÷ 3.75، مقرّباً إلى الأعلى، وسعر الدولار السنوي عشرة أضعافه. والتحصيل بالريال السعودي.' },
 
     'sv.eyebrow': { en: 'Opt-in · Beta', ar: 'اختياري · تجريبي' },
     'sv.h1': { en: 'Khayt Cloud', ar: 'سحابة خيط' },
@@ -155,12 +158,11 @@
      publishing it is that nobody meets it as a surprise later. */
   V.plans = function (D, L, cycle, cur) {
     var annual = cycle === 'annual';
-    // One way to write a riyal price in Arabic, the way the app and the
-    // invoice preview on the home page do: the figure, then «ر.س». English
-    // keeps "SAR 25".
+    // Riyals: the official symbol, left of the figure in every language
+    // (.riyal in styles.css).
     var money = function (n) {
       if (cur !== 'SAR') return esc('$' + n);
-      return L === 'ar' ? esc(n) + '<span class="cur">ر.س</span>' : esc('SAR ' + n);
+      return '<span class="money" dir="ltr"><span class="riyal" role="img" aria-label="' + esc(str('sv.riyal', L)) + '"></span>' + esc(n) + '</span>';
     };
     var html = '';
 
@@ -196,7 +198,7 @@
         '<ul class="plan-feats">' + feats + '</ul>' +
         (p.soon
           ? '<span class="btn btn-ghost plan-cta is-dead" aria-disabled="true">' + esc(p.cta[L]) + '</span>'
-          : '<a class="btn ' + (p.featured ? 'btn-accent' : 'btn-ghost') + ' plan-cta" href="' + esc(p.href) + '">' + esc(p.cta[L]) + '</a>') +
+          : '<a class="btn ' + (p.featured ? 'btn-accent' : 'btn-ghost') + ' plan-cta" href="' + esc(p.href.replace(/#start$/, L === 'ar' ? '#start-ar' : '#start-en')) + '">' + esc(p.cta[L]) + '</a>') +
         '</article>';
     }
     return html;

@@ -164,7 +164,7 @@ PAGES['3d-print-shop-software'] = {
 
 // B and C (approved by Turki, Dec 11, to #223's outlines). Every money and tax
 // sentence restates help/cost, help/quote, help/vat, help/invoice,
-// help/credit-note or help/vat-return. No figures but the 115 = 100 + 15
+// help/credit-note or help/vat-return. No figures but the 120 = 100 + 20
 // example help/vat gives; no margin advice; nothing about e-invoicing Phase 2
 // but help/vat's own statement that Khayt does not do it. ZATCA is named in
 // the Arabic only (Turki, 12 Dec 2026).
@@ -191,7 +191,7 @@ PAGES['3d-print-pricing'] = {
         p: 'Printers running Moonraker or Duet report the grams they used, and Khayt fills them in. The actual time and grams change how much filament comes off the spools and the machine’s hours, and so the wear rate on later quotes. The job’s own cost stays as it was estimated.' },
       { h2: 'Send the quote and get it approved',
         p: 'Send the customer your price as a PDF or a link. When they approve, the quote becomes a job, with an invoice number, in the queue.',
-        list: ['As a PDF, sent however you like.', 'As a link on your Wi-Fi, with no Khayt Cloud.', 'As a link that works anywhere, with Khayt Cloud. You can ask for a deposit and add a payment link.', 'A quote is valid for 7 days unless you set another validity in Settings.', 'A quote form for your own website prices a customer’s file and sends you the request, which Khayt can turn into a quote automatically, if you switch that on.'],
+        list: ['As a PDF, sent however you like.', 'As a link on your Wi-Fi, with no Khayt Cloud.', 'As a link that works anywhere, with Khayt Cloud. You can ask for a deposit and add a payment link. The customer can also ask for a change.', 'A quote is valid for 7 days unless you set another validity in Settings.', 'A quote form for your own website prices a customer’s file and sends you the request, which Khayt can turn into a quote automatically, if you switch that on.'],
         shot: { file: 'screenshots/help/mac-quote-ways', w: 1024, h: 674, alt: 'A quote’s page, with Quotation and Copy quote link under Money' },
         links: [{ text: 'Send a quote and get it approved', href: 'help/quote/' }] },
       { h2: 'One part of the whole shop',
@@ -221,7 +221,7 @@ PAGES['3d-print-pricing'] = {
         p: 'الطابعات التي تعمل بـ Moonraker أو Duet تُبلغ بالغرامات التي استهلكتها، ويملؤها خيط. والوقت والغرامات الفعلية تغيّر مقدار الخيط المخصوم من البكرات وساعات الآلة، ومن ثَمّ معدل الاهتلاك في عروض الأسعار اللاحقة. أمّا تكلفة الطلب نفسه فتبقى كما قُدّرت.' },
       { h2: 'أرسل عرض السعر واحصل على اعتماده',
         p: 'أرسل سعرك إلى العميل ملفَّ PDF أو رابطاً. وحين يعتمده، يصبح عرض السعر طلباً برقم فاتورة في «الطلبات».',
-        list: ['ملفَّ PDF، ترسله كما تشاء.', 'رابطاً على شبكة Wi-Fi لديك، دون سحابة خيط.', 'رابطاً يعمل من أي مكان، بسحابة خيط. ويمكنك طلب عربون وإضافة رابط دفع.', 'عرض السعر صالح لمدة 7 أيام ما لم تضبط مدة أخرى في الإعدادات.', 'نموذج لطلب عروض الأسعار على موقعك يسعّر ملف العميل ويرسل إليك الطلب، ويستطيع خيط تحويله إلى عرض سعر تلقائياً إذا فعّلت ذلك.'],
+        list: ['ملفَّ PDF، ترسله كما تشاء.', 'رابطاً على شبكة Wi-Fi لديك، دون سحابة خيط.', 'رابطاً يعمل من أي مكان، بسحابة خيط. ويمكنك طلب عربون وإضافة رابط دفع. ويستطيع العميل أيضاً طلب تعديل.', 'عرض السعر صالح لمدة 7 أيام ما لم تضبط مدة أخرى في الإعدادات.', 'نموذج لطلب عروض الأسعار على موقعك يسعّر ملف العميل ويرسل إليك الطلب، ويستطيع خيط تحويله إلى عرض سعر تلقائياً إذا فعّلت ذلك.'],
         shot: { alt: 'صفحة عرض سعر، وفيها «عرض سعر» و«نسخ رابط عرض السعر» تحت المال' },
         links: [{ text: 'إرسال عرض سعر واعتماده' }] },
       { h2: 'جزء من الورشة كلها',
@@ -237,7 +237,7 @@ PAGES['3d-print-vat-invoices'] = {
   shot: { file: 'screenshots/help/invoice-tax-qr', w: 1440, h: 668, hAr: 831, single: true },
   en: {
     title: 'VAT invoices for a 3D print shop — Khayt',
-    desc: 'Set your VAT once and every quote and invoice carries it. Credit notes, figures for your VAT return and, in Saudi Arabia, the QR code. Free.',
+    desc: 'Set your VAT once and every quote and invoice carries it. Credit notes, and the figures for your VAT return. Free for Mac, Windows and Linux.',
     eyebrow: 'VAT invoices',
     h1: 'VAT on every quote and invoice your shop sends',
     lede: 'Set your VAT once and every quote and invoice carries it. There is no separate step to make an invoice: every job has one.',
@@ -246,7 +246,7 @@ PAGES['3d-print-vat-invoices'] = {
     sections: [
       { h2: 'Turn VAT on once',
         p: 'In Tax rules for, pick your country: it sets the tax’s name, rate and whether prices include it. Turn on Enable VAT on invoices, and add your VAT number.',
-        list: ['Include tax: the VAT is taken out of the price, so 115 is invoiced as 100 plus 15 tax.', 'Exclude tax: the VAT is added on top, so 100 is invoiced as 115.', 'The figures always add up exactly.'],
+        list: ['Include tax: the VAT is taken out of the price, so 120 is invoiced as 100 plus 20 tax.', 'Exclude tax: the VAT is added on top, so 100 is invoiced as 120.', 'The figures always add up exactly.'],
         links: [{ text: 'Turn on VAT', href: 'help/vat/' }] },
       { h2: 'Every job has its invoice',
         p: 'A job gets its invoice number when it is created. A quote gets one when it is approved. Payment has nothing to do with it. Numbers look like INV-2026-0001 and start again at 1 each January.',
@@ -282,7 +282,7 @@ PAGES['3d-print-vat-invoices'] = {
     sections: [
       { h2: 'فعّل الضريبة مرة واحدة',
         p: 'في «قواعد الضريبة لـ»، اختر بلدك: فيضبط اسم الضريبة ونسبتها وهل الأسعار شاملة لها. فعّل «تفعيل ضريبة القيمة المضافة في الفواتير»، وأضف رقمك الضريبي.',
-        list: ['«شاملة الضريبة»: تُستخرج الضريبة من السعر، فيُفوتر 115 على أنه 100 وضريبة 15.', '«غير شاملة»: تُضاف الضريبة فوق السعر، فيُفوتر 100 على أنه 115.', 'وتتطابق الأرقام دائماً.'],
+        list: ['«شاملة الضريبة»: تُستخرج الضريبة من السعر، فيُفوتر 120 على أنه 100 وضريبة 20.', '«غير شاملة»: تُضاف الضريبة فوق السعر، فيُفوتر 100 على أنه 120.', 'وتتطابق الأرقام دائماً.'],
         links: [{ text: 'تفعيل ضريبة القيمة المضافة' }] },
       { h2: 'لكل طلب فاتورته',
         p: 'يحصل الطلب على رقم فاتورته حين يُنشأ. ويحصل عرض السعر على رقمه حين يُعتمد. ولا علاقة للدفع بذلك. وتبدو الأرقام مثل INV-2026-0001، وتبدأ من 1 من جديد كل يناير.',
@@ -314,9 +314,22 @@ PAGES['filament-inventory'].foot = 'inv';
 PAGES['3d-print-shop-software'].foot = 'soft';
 PAGES['3d-print-pricing'].foot = 'price';
 PAGES['3d-print-vat-invoices'].foot = 'vat';
+// The footer's label is wider than the page's own topic: not every country has VAT.
+PAGES['3d-print-vat-invoices'].footLabel = {
+  en: 'Invoices and tax', ar: 'الفواتير والضريبة', de: 'Rechnungen und Steuern', es: 'Facturas e impuestos', fr: 'Factures et taxes',
+  ja: '請求書と税', 'pt-br': 'Faturas e impostos', tr: 'Faturalar ve vergi', zh: '发票与税',
+};
 // help/cost, help/quote and the Invoices and VAT articles apply to the Mac,
 // Windows and Linux: no iPhone chip on these two.
 PAGES['3d-print-pricing'].noIphone = true;
 PAGES['3d-print-vat-invoices'].noIphone = true;
+
+// Everything Khayt does: /features/. Its words are features-text/<code>.json
+// and its page make-features.js's; here are the title and description only.
+PAGES.features = {};
+for (const l of LOCALES) {
+  const T = require('./features-text/' + l.code + '.json');
+  PAGES.features[l.code] = { title: T.title, desc: T.desc };
+}
 
 module.exports = { LOCALES, CHROME, PAGES };
