@@ -184,11 +184,11 @@ function build(code) {
     const qr = text => `\n            <div class="r-qr"><span class="qr"></span><span class="qt">${text}</span></div>`;
     for (const [from, to] of [
       ['<span class="r-tag">INVOICE&nbsp;', '<span class="r-tag">TAX INVOICE&nbsp;'],
-      ['Tax (20%)</span><span class="v">6.42</span>', `VAT (15%)</span><span class="v">${sar('5.02', 'Saudi riyal')}</span>`],
-      ['<span class="k">Total</span><span class="v">38.50</span></div>', `<span class="k">Total</span><span class="v">${sar('38.50', 'Saudi riyal')}</span></div>` + qr('Simplified tax invoice<br>QR code')],
+      ['Tax (20%)</span><span class="v"><bdi dir="ltr">€6.42</bdi></span>', `VAT (15%)</span><span class="v">${sar('5.02', 'Saudi riyal')}</span>`],
+      ['<span class="k">Total</span><span class="v"><bdi dir="ltr">€38.50</bdi></span></div>', `<span class="k">Total</span><span class="v">${sar('38.50', 'Saudi riyal')}</span></div>` + qr('Simplified tax invoice<br>QR code')],
       ['<span class="r-tag">فاتورة · ', '<span class="r-tag">فاتورة ضريبية · '],
-      ['الضريبة (20٪)</span><span class="v">6.42</span>', `ضريبة القيمة المضافة (15٪)</span><span class="v">${sar('5.02', 'ريال سعودي')}</span>`],
-      ['<span class="k">الإجمالي</span><span class="v">38.50</span></div>', `<span class="k">الإجمالي</span><span class="v">${sar('38.50', 'ريال سعودي')}</span></div>` + qr('فاتورة ضريبية مبسّطة<br>برمز QR')]
+      ['الضريبة (20٪)</span><span class="v"><bdi dir="ltr">€6.42</bdi></span>', `ضريبة القيمة المضافة (15٪)</span><span class="v">${sar('5.02', 'ريال سعودي')}</span>`],
+      ['<span class="k">الإجمالي</span><span class="v"><bdi dir="ltr">€38.50</bdi></span></div>', `<span class="k">الإجمالي</span><span class="v">${sar('38.50', 'ريال سعودي')}</span></div>` + qr('فاتورة ضريبية مبسّطة<br>برمز QR')]
     ]) {
       if (html.split(from).length !== 2) throw new Error('make-ar: invoice preview: not found once: ' + from);
       html = html.replace(from, () => to);
@@ -200,7 +200,7 @@ function build(code) {
     html = html.replace(/(screenshots\/mac\/calculator)-en(-\d+w)?\.webp/g, '$1-ar$2.webp');
     html = html.replace(/(screenshots\/site\/board)-en(-\d+w)?\.webp/g, '$1-ar$2.webp');
     // Policy links: the Arabic section. An -en anchor opens /privacy in English.
-    html = html.replace(/(href="[^"]*(?:privacy|terms)\/#[a-z-]+)-en"/g, '$1-ar"');
+    html = html.replace(/(href="[^"]*(?:(?:privacy|terms)\/|blog\/[a-z0-9-]+\.html)#[a-z-]+)-en"/g, '$1-ar"');
   }
   // The hero: the Mac's Today screen (the Arabic capture on the Arabic page) and its alt.
   for (const id of ['heroSrc', 'heroShot']) {
