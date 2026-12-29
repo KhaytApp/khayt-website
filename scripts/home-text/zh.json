@@ -257,7 +257,7 @@
  "Platforms": "平台",
  "Help": "帮助",
  "Free · Source available · No account": "免费 · 源代码公开 · 无需账户",
- "Quotes, jobs, invoices and filament for 3D print shops. On your Mac, with your iPhone beside it.": "为3D打印店铺提供报价、任务、发票和耗材管理。在你的Mac上，iPhone就在手边。",
+ "Quotes, jobs, invoices and filament for 3D print shops. On Mac, Windows, Linux and iPhone.": "为3D打印店铺提供报价、任务、发票和耗材管理。支持 Mac、Windows、Linux 和 iPhone。",
  "macOS 26 or later · Apple silicon · beta": "macOS 26 或更高版本 · Apple 芯片 · 测试版",
  "Windows 10 or 11 · x64": "Windows 10 或 11 · x64",
  "AppImage or .deb · x64": "AppImage 或 .deb · x64",
@@ -310,5 +310,7 @@
  "Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.": "Khayt 会找出同一件打印品的零散部件，在你检查之后把它们合并为一个模型。不会移动或删除任何文件。关联文件夹中的新文件会自动出现在一份清单中，你可以在那里更正。",
  "The library on the iPhone, in its own tab": "iPhone 上的模型库，有自己的标签页",
  "Search your models, look at the parts of each one, and check what was added.": "搜索你的模型，查看每个模型的部件，并检查新添加的内容。",
- "Khayt Store": "Khayt Store"
+ "Khayt Store": "Khayt Store",
+ "Known issues in this version": "此版本的已知问题",
+ "The Mac app and the app for Windows and Linux have separate version numbers. Each card shows the newest version.": "Mac 应用与 Windows 和 Linux 应用使用各自独立的版本号。每张卡片显示的都是最新版本。"
 }

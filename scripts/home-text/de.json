@@ -257,7 +257,7 @@
  "Platforms": "Plattformen",
  "Help": "Hilfe",
  "Free · Source available · No account": "Kostenlos · Quelltext verfügbar · Kein Konto",
- "Quotes, jobs, invoices and filament for 3D print shops. On your Mac, with your iPhone beside it.": "Angebote, Aufträge, Rechnungen und Filament für 3D-Druckwerkstätten. Auf Ihrem Mac, mit Ihrem iPhone daneben.",
+ "Quotes, jobs, invoices and filament for 3D print shops. On Mac, Windows, Linux and iPhone.": "Angebote, Aufträge, Rechnungen und Filament für 3D-Druckwerkstätten. Für Mac, Windows, Linux und iPhone.",
  "macOS 26 or later · Apple silicon · beta": "macOS 26 oder neuer · Apple Silicon · Beta",
  "Windows 10 or 11 · x64": "Windows 10 oder 11 · x64",
  "AppImage or .deb · x64": "AppImage oder .deb · x64",
@@ -310,5 +310,7 @@
  "Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.": "Khayt findet die losen Teile eines Drucks und macht daraus ein Modell, sobald Sie sie geprüft haben. Keine Datei wird verschoben oder gelöscht. Neue Dateien in Ihren verknüpften Ordnern erscheinen von selbst, in einer Liste, die Sie korrigieren können.",
  "The library on the iPhone, in its own tab": "Die Bibliothek auf dem iPhone, in einem eigenen Tab",
  "Search your models, look at the parts of each one, and check what was added.": "Durchsuchen Sie Ihre Modelle, sehen Sie sich die Teile jedes Modells an und prüfen Sie, was hinzugekommen ist.",
- "Khayt Store": "Khayt Store"
+ "Khayt Store": "Khayt Store",
+ "Known issues in this version": "Bekannte Probleme in dieser Version",
+ "The Mac app and the app for Windows and Linux have separate version numbers. Each card shows the newest version.": "Die Mac-App und die App für Windows und Linux haben getrennte Versionsnummern. Jede Karte zeigt die neueste Version."
 }
