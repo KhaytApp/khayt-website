@@ -2001,7 +2001,6 @@ body.page .page-head .docs-tabs a[aria-current="page"] { background: var(--on-da
 .hc-crumb { font-size: 14.5px; color: var(--muted); }
 .hc-crumb a, .hc-more a { color: var(--brand-2); text-decoration: underline; text-underline-offset: 3px; }
 .hc-crumb .sep { margin-inline: 8px; color: var(--muted); }
-body[dir="rtl"] .hc-crumb .sep { display: inline-block; transform: scaleX(-1); }
 .hc-head h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -0.035em; line-height: 1.06;
   font-size: clamp(32px, 4.6vw, 54px); color: var(--ink); margin-top: 14px; text-wrap: balance; }
 body[dir="rtl"] .hc-head h1 { letter-spacing: 0; line-height: 1.3; }
@@ -2378,6 +2377,7 @@ body[dir="rtl"] .plat-t { font-family: var(--font-ar); font-weight: 700; letter-
 .dl-pc.is-lead h3 { font-size: clamp(24px, 3vw, 32px); }
 body[dir="rtl"] .dl-pc h3 { font-family: var(--font-ar); font-weight: 700; }
 .dl-pc-m { font-size: 13.5px; color: var(--on-dark-soft); }
+body[dir="rtl"] .dl-pc-m[dir="ltr"] { text-align: right; }
 .dl-you { display: none; font: 600 12px/1.4 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--thread); }
 body[dir="rtl"] .dl-you { font: 700 13px/1.4 var(--font-ar); letter-spacing: 0; }
 .dl-pc.is-you .dl-you { display: block; }
@@ -2389,6 +2389,8 @@ body[dir="rtl"] .dl-you { font: 700 13px/1.4 var(--font-ar); letter-spacing: 0; 
 .btn-dl { background: transparent; color: var(--on-dark); border-color: rgba(255,255,255,0.32); }
 .btn-dl:hover { border-color: var(--on-dark); }
 .dl :is(.btn, .plat-card):focus-visible { outline: 2px solid var(--thread); outline-offset: 2px; }
+.dl-known { font-size: 14px; color: #9cc2f2; text-decoration: underline; text-underline-offset: 3px; justify-self: start; }
+.dl-notes { max-width: 68ch; margin: 28px auto 0; display: grid; gap: 8px; text-align: center; font-size: 14px; line-height: 1.6; color: var(--on-dark-soft); }
 .dl-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 28px; font-size: 14px; color: var(--on-dark-soft); }
 .dl-links a { color: #9cc2f2; }
 .dl-links a:hover { text-decoration: underline; text-underline-offset: 3px; }

@@ -310,5 +310,7 @@
  "Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.": "Khayt trouve les pièces éparses d’une même impression et en fait un seul modèle, une fois que vous les avez vérifiées. Aucun fichier n’est déplacé ni supprimé. Les nouveaux fichiers de vos dossiers liés apparaissent d’eux-mêmes, dans une liste que vous pouvez corriger.",
  "The library on the iPhone, in its own tab": "La bibliothèque sur l’iPhone, dans son propre onglet",
  "Search your models, look at the parts of each one, and check what was added.": "Cherchez vos modèles, regardez les pièces de chacun et vérifiez ce qui a été ajouté.",
- "Khayt Store": "Khayt Store"
+ "Khayt Store": "Khayt Store",
+ "Known issues in this version": "Problèmes connus de cette version",
+ "The Mac app and the app for Windows and Linux have separate version numbers. Each card shows the newest version.": "L’app Mac et l’app pour Windows et Linux ont des numéros de version distincts. Chaque carte indique la version la plus récente."
 }
