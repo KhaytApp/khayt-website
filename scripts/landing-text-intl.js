@@ -203,7 +203,7 @@ D.ja = {
       p: 'スプールはKhaytの一部です。Khaytは3Dプリント工房を運営する無料のアプリで、見積、ジョブ、請求書、支払いを、自分のMacとiPhone、またはWindowsとLinuxで扱えます。工房のデータはコンピューター上のファイルに保存され、Khaytにアカウントは不要です。',
       links: ['Khaytがプリント工房のためにできること'] },
   ],
-  end: { h2: 'スプールをKhaytに登録', p: 'Mac、Windows、Linux向けに無料でダウンロードできます。iPhoneアプリはTestFlightでベータ版です。' },
+  end: { h2: 'スプールをKhaytに登録', p: 'Mac、Windows、Linux向けに無料でダウンロードできます。iPhoneアプリはTestFlightでベータ版を公開中です。' },
 };
 
 D['pt-br'] = {
@@ -310,7 +310,7 @@ A.de = {
       p: 'Nummerieren Sie die Rechnung eines Auftrags, und drucken, speichern oder senden Sie sie. Erfassen Sie, was der Kunde bezahlt hat, Anzahlungen eingeschlossen. Rechnungen und Ausgaben lassen sich als CSV für Ihre Buchhaltung exportieren.',
       links: ['Die Rechnung', 'Eine Zahlung oder Anzahlung erfassen'] },
     { h2: 'Die Werkstatt auf Ihrem iPhone',
-      p: 'Die iPhone-App ist als Beta auf TestFlight verfügbar. Sie zeigt Ihre Warteschlange und Ihre Drucker und kann einen Druck pausieren, fortsetzen oder abbrechen.',
+      p: 'Die iPhone-App ist als Beta auf TestFlight verfügbar. Sie zeigt Ihre Warteschlange und Ihre Drucker und kann einen Druck pausieren, fortsetzen oder abbrechen. Auf dem iPhone können Sie auch eine Zahlung erfassen und in der Werkstatt Bestellungen bei Lieferanten bearbeiten sowie eine Datei an einen Drucker senden.',
       links: ['Das iPhone mit dem Mac koppeln'] },
     { h2: 'Gehört Ihnen, offline und kostenlos',
       p: 'Ihre Werkstatt liegt in einer Datei auf Ihrem eigenen Computer. Khayt funktioniert offline und braucht kein Konto. Khayt Cloud ist optional, für die Synchronisierung zwischen Geräten sowie für Teammitglieder und Kundenseiten.',
@@ -342,7 +342,7 @@ A.es = {
       p: 'Numera la factura de un trabajo y luego imprímela, guárdala o envíala. Registra lo que ha pagado el cliente, anticipos incluidos. Las facturas y los gastos se exportan en CSV para tu contable.',
       links: ['La factura', 'Registrar un pago o un anticipo'] },
     { h2: 'El taller en tu iPhone',
-      p: 'La app para iPhone está en beta en TestFlight. Muestra tu cola y tus impresoras, y puede pausar, reanudar o detener una impresión.',
+      p: 'La app para iPhone está en beta en TestFlight. Muestra la cola de impresión y tus impresoras, y puede pausar, reanudar o detener una impresión. En el iPhone también puedes registrar un pago y, en el taller, gestionar órdenes de compra y enviar un archivo a una impresora.',
       links: ['Emparejar el iPhone con el Mac'] },
     { h2: 'Tuyo, sin conexión y gratis',
       p: 'Tu taller se guarda en un archivo en tu propio dispositivo. Khayt funciona sin conexión y no necesita cuenta. Khayt Cloud es opcional, para sincronizar entre dispositivos, miembros del equipo y páginas para clientes.',
@@ -374,7 +374,7 @@ A.fr = {
       p: 'Numérotez la facture d’une tâche, puis imprimez-la, enregistrez-la ou envoyez-la. Enregistrez ce que le client a payé, acomptes compris. Les factures et les dépenses s’exportent en CSV pour votre comptable.',
       links: ['La facture', 'Enregistrer un paiement ou un acompte'] },
     { h2: 'L’atelier sur votre iPhone',
-      p: 'L’app iPhone est en bêta sur TestFlight. Elle montre votre file et vos imprimantes, et peut mettre en pause, reprendre ou arrêter une impression.',
+      p: 'L’app iPhone est en bêta sur TestFlight. Elle affiche votre file d’attente et vos imprimantes, et peut mettre en pause, reprendre ou arrêter une impression. Sur l’iPhone, vous pouvez aussi enregistrer un paiement et, à l’atelier, gérer les bons de commande et envoyer un fichier à une imprimante.',
       links: ['Associer l’iPhone au Mac'] },
     { h2: 'À vous, hors ligne et gratuit',
       p: 'Votre atelier est conservé dans un fichier sur votre propre ordinateur. Khayt fonctionne hors ligne et n’a besoin d’aucun compte. Khayt Cloud est facultatif, pour la synchronisation entre appareils, les membres de l’équipe et les pages clients.',
@@ -406,7 +406,7 @@ A.ja = {
       p: 'ジョブの請求書に番号を付け、印刷、保存、送信します。顧客が支払った額を、前払い金も含めて記録します。請求書と経費は会計担当者向けにCSVで書き出せます。',
       links: ['請求書', '支払いや前払い金を記録する'] },
     { h2: 'iPhoneで工房を',
-      p: 'iPhoneアプリはTestFlightでベータ版です。キューとプリンターを表示し、プリントを一時停止、再開、停止できます。',
+      p: 'iPhoneアプリはTestFlightでベータ版を公開中です。キューとプリンターを表示し、プリントを一時停止、再開、停止できます。iPhoneでは支払いの記録もでき、工房にいるときは、iPhoneから購買注文の管理やプリンターへのファイル送信もできます。',
       links: ['iPhoneをMacとペアリングする'] },
     { h2: 'あなたのもの、オフライン、無料',
       p: '工房のデータは自分のコンピューター上のファイルに保存されます。Khaytはオフラインで動き、アカウントは不要です。Khayt Cloudは任意で、デバイス間の同期、チームメンバーとの共有、顧客向けページに使えます。',
@@ -438,7 +438,7 @@ A['pt-br'] = {
       p: 'Numere a fatura de um trabalho e depois imprima, salve ou envie. Registre o que o cliente pagou, sinais incluídos. Faturas e despesas são exportadas em CSV para o seu contador.',
       links: ['A fatura', 'Registrar um pagamento ou sinal'] },
     { h2: 'A oficina no seu iPhone',
-      p: 'O app para iPhone está em beta no TestFlight. Ele mostra sua fila e suas impressoras, e pode pausar, retomar ou parar uma impressão.',
+      p: 'O app para iPhone está em beta no TestFlight. Ele mostra sua fila e suas impressoras, e pode pausar, retomar ou parar uma impressão. No iPhone, você também pode registrar um pagamento e, na oficina, gerenciar pedidos de compra e enviar um arquivo para uma impressora.',
       links: ['Parear o iPhone com o Mac'] },
     { h2: 'Seu, offline e gratuito',
       p: 'Sua oficina fica em um arquivo no seu próprio computador. O Khayt funciona offline e não precisa de conta. O Khayt Cloud é opcional, para sincronizar entre dispositivos, membros da equipe e páginas para clientes.',
@@ -470,7 +470,7 @@ A.tr = {
       p: 'Bir işin faturasına numara verin, sonra yazdırın, kaydedin veya gönderin. Müşterinin ödediğini, kaporalar dahil kaydedin. Faturalar ve giderler muhasebeciniz için CSV olarak dışa aktarılır.',
       links: ['Fatura', 'Ödeme veya kapora kaydetme'] },
     { h2: 'Atölye iPhone’unuzda',
-      p: 'iPhone uygulaması TestFlight’ta beta aşamasında. Kuyruğunuzu ve yazıcılarınızı gösterir; bir baskıyı duraklatabilir, sürdürebilir veya durdurabilir.',
+      p: 'iPhone uygulaması TestFlight’ta beta aşamasında. Baskı kuyruğunuzu ve yazıcılarınızı gösterir; bir baskıyı duraklatabilir, sürdürebilir veya durdurabilir. iPhone’da ödeme de kaydedebilir, atölyedeyken satın alma siparişlerini yönetebilir ve yazıcıya dosya gönderebilirsiniz.',
       links: ['iPhone’u Mac ile eşleme'] },
     { h2: 'Sizin, çevrimdışı ve ücretsiz',
       p: 'Atölyeniz kendi bilgisayarınızdaki bir dosyada tutulur. Khayt çevrimdışı çalışır ve hesap gerektirmez. Khayt Cloud isteğe bağlıdır; cihazlar arası eşitleme, ekip üyeleri ve müşteri sayfaları içindir.',
@@ -502,7 +502,7 @@ A.zh = {
       p: '为作业的发票编号，然后打印、保存或发送。记录客户已支付的款项，包括定金。发票和支出可导出为 CSV，交给你的会计。',
       links: ['发票', '记录付款或定金'] },
     { h2: '把店铺装进 iPhone',
-      p: 'iPhone 应用正在 TestFlight 上进行 Beta 测试。它显示你的队列和打印机，还可以暂停、继续或停止打印。',
+      p: 'iPhone 应用正在 TestFlight 上进行 Beta 测试。它显示你的队列和打印机，还可以暂停、继续或停止打印。在 iPhone 上，你还可以记录付款；在店铺里时，还能用它处理采购订单并将文件发送到打印机。',
       links: ['将 iPhone 与 Mac 配对'] },
     { h2: '属于你，离线可用，免费',
       p: '你的店铺数据保存在你自己电脑上的一个文件里。Khayt 可离线使用，无需账户。Khayt Cloud 是可选的，用于设备间同步、团队协作和客户页面。',
@@ -753,7 +753,7 @@ B.ja = {
       p: '価格設定はKhaytの一部です。Khaytは3Dプリント工房を運営する無料のアプリで、見積、ジョブ、請求書、支払いを、自分のMacとiPhone、またはWindowsとLinuxで扱えます。',
       links: ['Khaytがプリント工房のためにできること'] },
   ],
-  end: { h2: '次のプリントの価格をKhaytで', p: 'Mac、Windows、Linux向けに無料でダウンロードできます。iPhoneアプリはTestFlightでベータ版です。' },
+  end: { h2: '次のプリントの価格をKhaytで', p: 'Mac、Windows、Linux向けに無料でダウンロードできます。iPhoneアプリはTestFlightでベータ版を公開中です。' },
 };
 
 C.ja = {
@@ -790,7 +790,7 @@ C.ja = {
       p: '請求書はKhaytの一部です。Khaytは3Dプリント工房を運営する無料のアプリで、見積、ジョブ、請求書、支払いを、自分のMacとiPhone、またはWindowsとLinuxで扱えます。',
       links: ['Khaytがプリント工房のためにできること'] },
   ],
-  end: { h2: '次の請求書をKhaytから', p: 'Mac、Windows、Linux向けに無料でダウンロードできます。iPhoneアプリはTestFlightでベータ版です。' },
+  end: { h2: '次の請求書をKhaytから', p: 'Mac、Windows、Linux向けに無料でダウンロードできます。iPhoneアプリはTestFlightでベータ版を公開中です。' },
 };
 
 /* ───────────────────────── pt-br ───────────────────────── */

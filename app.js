@@ -33,7 +33,7 @@
     'nav.center':    { en: 'Help centre', ar: 'مركز المساعدة' },
     'nav.thanks':    { en: 'Beta thank-you', ar: 'شكرًا لمختبري خيط' },
     'hero.eye': { en: 'Free · Source available · No account', ar: 'مجاني · المصدر متاح · بلا حساب' },
-    'hero.lede': { en: 'Quotes, jobs, invoices and filament for 3D print shops. On your Mac, with your iPhone beside it.', ar: 'عروض الأسعار والطلبات والفواتير ومخزون الخيوط لورش الطباعة ثلاثية الأبعاد. على ماك، وآيفونك إلى جانبه.' },
+    'hero.lede': { en: 'Quotes, jobs, invoices and filament for 3D print shops. On Mac, Windows, Linux and iPhone.', ar: 'عروض الأسعار والطلبات والفواتير ومخزون الخيوط لورش الطباعة ثلاثية الأبعاد. على ماك وويندوز ولينكس وآيفون.' },
     'hero.meta.mac': { en: 'macOS 26 or later · Apple silicon · beta', ar: 'macOS 26 أو أحدث · معالجات آبل · تجريبي' },
     'hero.meta.win': { en: 'Windows 10 or 11 · x64', ar: 'ويندوز 10 أو 11 · x64' },
     'hero.meta.linux': { en: 'AppImage or .deb · x64', ar: 'AppImage أو ‎.deb · x64' },
