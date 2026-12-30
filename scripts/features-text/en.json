@@ -173,6 +173,8 @@
  "languages": "Nine languages",
  "languages.d": "In light and dark",
  "badge": "Coming soon",
+ "s.store": "Khayt Store",
+ "s.store.d": "Your own online store, connected to Khayt: your listings, orders arriving as jobs, paid through your own payment provider, and an optional AI assistant that uses your own AI account. You choose the look of your store.",
  "s.library": "A library that tidies itself",
  "s.library.d": "Khayt finds the loose parts of one print and makes them one model, once you have checked them. No file is moved or deleted. New files in your linked folders appear by themselves, in a list where you can correct them.",
  "s.iphone": "The library on the iPhone, in its own tab",

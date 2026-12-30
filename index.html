@@ -384,7 +384,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="dl-pc" id="windows" data-os="win">
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">Your computer</span>
-          <h3>Windows</h3>
+          <h3 data-i18n="dl.os.win">Windows</h3>
           <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · Windows 10/11</p>
           <a class="dl-known" href="blog/khayt-4-17-2.html#known-issues-en" data-i18n="dl.known">Known issues in this version</a>
         </div>
@@ -396,7 +396,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="dl-pc" id="linux" data-os="linux">
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">Your computer</span>
-          <h3>Linux</h3>
+          <h3 data-i18n="dl.os.linux">Linux</h3>
           <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · AppImage / deb</p>
           <a class="dl-known" href="blog/khayt-4-17-2.html#known-issues-en" data-i18n="dl.known">Known issues in this version</a>
         </div>
@@ -497,7 +497,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 
 <script src="data.js?v=79880b2e8a"></script>
 <script src="render.js?v=44b68a9040"></script>
-<script src="app.js?v=8b039bef75"></script>
+<script src="app.js?v=4f6f682e6b"></script>
 <script defer src="menu/en.js?v=2a444c6726"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>

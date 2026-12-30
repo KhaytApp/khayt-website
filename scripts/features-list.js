@@ -93,6 +93,6 @@ const GROUPS = [
 
 // Being built, as on the home page ("What's coming"). A line moves up into its
 // group in the release that has it.
-const SOON = ['s.library', 's.iphone'];
+const SOON = ['s.store', 's.library', 's.iphone'];
 
 module.exports = { GROUPS, SOON };

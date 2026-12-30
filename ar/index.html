@@ -325,7 +325,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
     <h2 class="h2" data-i18n="soon.h2">قيد البناء الآن.</h2>
     <p class="soon-lede" data-i18n="soon.lede">بلا مواعيد: يبقى كل بند هنا حتى يصدر، ثم ينتقل إلى التطبيق ويخرج من هذه القائمة.</p>
     <div class="soon-grid">
-      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">قريبًا</span><h3 data-i18n="soon.c5.t">متجر خيط</h3><p data-i18n="soon.c5.d">متجرك الإلكتروني الخاص، متصل بخيط: منتجاتك، وطلبات العملاء تدخل قائمة طلبات الورشة في خيط، والدفع عبر مزوّد الدفع الخاص بك، ومساعد ذكاء اصطناعي اختياري يستخدم حسابك الخاص. وتختار مظهر متجرك بنفسك.</p></article>
+      <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">قريبًا</span><h3 data-i18n="soon.c5.t">متجر خيط</h3><p data-i18n="soon.c5.d">متجرك الإلكتروني الخاص، متصل بخيط: منتجاتك، وطلبات العملاء تدخل قائمة طلبات الورشة في خيط، والدفع عبر مزوّد الدفع الخاص بك، ومساعد ذكاء اصطناعي اختياري يستخدم حساب الذكاء الاصطناعي الخاص بك. وتختار مظهر متجرك بنفسك.</p></article>
       <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">قريبًا</span><h3 data-i18n="soon.c6.t">مكتبة ترتّب نفسها</h3><p data-i18n="soon.c6.d">يجد خيط القطع المتفرقة لطباعة واحدة ويجعلها نموذجاً واحداً بعد أن تراجعها. لا يُنقل أي ملف ولا يُحذف. وتظهر الملفات الجديدة في مجلداتك المرتبطة من تلقاء نفسها، في قائمة يمكنك تصحيحها.</p></article>
       <article class="soon-card"><span class="soon-badge" data-i18n="soon.badge">قريبًا</span><h3 data-i18n="soon.c7.t">المكتبة على الآيفون، في تبويب خاص بها</h3><p data-i18n="soon.c7.d">ابحث في نماذجك، وانظر إلى أجزاء كل نموذج، وراجع ما أُضيف.</p></article>
     </div>
@@ -389,7 +389,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="dl-pc" id="windows" data-os="win">
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">حاسوبك</span>
-          <h3>Windows</h3>
+          <h3 data-i18n="dl.os.win">ويندوز</h3>
           <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · Windows 10/11</p>
           <a class="dl-known" href="/ar/blog/khayt-4-17-2.html#known-issues-ar" data-i18n="dl.known">المشكلات المعروفة في هذا الإصدار</a>
         </div>
@@ -401,7 +401,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="dl-pc" id="linux" data-os="linux">
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">حاسوبك</span>
-          <h3>Linux</h3>
+          <h3 data-i18n="dl.os.linux">لينكس</h3>
           <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · AppImage / deb</p>
           <a class="dl-known" href="/ar/blog/khayt-4-17-2.html#known-issues-ar" data-i18n="dl.known">المشكلات المعروفة في هذا الإصدار</a>
         </div>
@@ -502,7 +502,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
 
 <script src="/data.js?v=79880b2e8a"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=8b039bef75"></script>
+<script src="/app.js?v=4f6f682e6b"></script>
 <script defer src="/menu/ar.js?v=9be78fd58b"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>
