@@ -96,7 +96,7 @@
     'sv.faq.a8': { en: 'Saudi riyals. Dollar prices are the Saudi riyal price ÷ 3.75, rounded up, before VAT.', ar: 'بالريال السعودي. أسعار الدولار هي السعر بالريال السعودي مقسوماً على 3.75 ومقرّباً إلى الأعلى، قبل ضريبة القيمة المضافة.' },
     'sv.plans.eyebrow': { en: 'Plans', ar: 'الخطط' },
     'sv.plans.h2': { en: 'Plans and prices', ar: 'الخطط والأسعار' },
-    'sv.plans.sub': { en: 'Only the hosted Cloud has paid plans. The crossed-out prices are not charged during the beta. Create the account or join a team in Khayt for Windows or Linux. The Vault is turned on from the Mac app.', ar: 'الخطط المدفوعة لسحابة خيط المستضافة وحدها. ولا تُحصَّل الأسعار المشطوبة أثناء التجربة. وأنشئ الحساب أو انضم إلى فريق في خيط لويندوز أو لينكس. أما الخزنة فتُفعَّل من تطبيق الماك.' },
+    'sv.plans.sub': { en: 'Only the hosted Cloud has paid plans. The crossed-out prices are not charged during the beta. Create the account or join a team in Khayt for Windows or Linux. The Vault is turned on from the Mac app.', ar: 'الخطط المدفوعة لسحابة خيط المستضافة وحدها. ولا تُحصَّل الأسعار المشطوبة أثناء الفترة التجريبية. وأنشئ الحساب أو انضم إلى فريق في خيط لويندوز أو لينكس. أما الخزنة فتُفعَّل من تطبيق الماك.' },
     'sv.plans.monthly': { en: 'Monthly', ar: 'شهري' },
     'sv.plans.annual': { en: 'Annual', ar: 'سنوي' },
     'sv.plans.perMonth': { en: 'per shop / month', ar: 'لكل ورشة / شهرياً' },
