@@ -178,7 +178,7 @@
  "latest": "la más reciente",
  "No shop data sent by default": "No se envían datos del taller por defecto",
  "All releases on GitHub →": "Todas las versiones en GitHub →",
- "Release history": "Historial de versiones",
+ "Release history": "Historial de versiones (en inglés)",
  "Khayt, “One desk runs the whole shop”: the Jobs window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.": "Khayt, «Un solo escritorio lleva todo el taller»: la ventana Trabajos junto al lema — gratis, código fuente disponible, para macOS, iPhone, Windows y Linux.",
  "Free app that runs a 3D print shop from your own Mac, PC and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, live printer control and invoices with your tax worked out. Your data stays on your machine; no account needed.": "App gratuita que lleva un taller de impresión 3D desde tu propio Mac, PC e iPhone: presupuestos calculados con lo que usaron tus impresoras, cola de producción, stock de filamento, control de impresoras en vivo y facturas con el impuesto calculado. Tus datos se quedan en tu dispositivo; sin cuenta.",
  "View all →": "Ver todo →",
@@ -312,5 +312,7 @@
  "Search your models, look at the parts of each one, and check what was added.": "Busca tus modelos, mira las piezas de cada uno y revisa lo que se ha añadido.",
  "Khayt Store": "Khayt Store",
  "Known issues in this version": "Problemas conocidos de esta versión",
- "The Mac app and the app for Windows and Linux have separate version numbers. Each card shows the newest version.": "La app para Mac y la app para Windows y Linux tienen números de versión distintos. Cada tarjeta muestra la versión más reciente."
+ "The Mac app and the app for Windows and Linux have separate version numbers. Each card shows the newest version.": "La app para Mac y la app para Windows y Linux tienen números de versión distintos. Cada tarjeta muestra la versión más reciente.",
+ "Windows": "Windows",
+ "Linux": "Linux"
 }

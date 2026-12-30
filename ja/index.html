@@ -223,7 +223,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="proof-text">
         <p class="proof-k"><span class="proof-n" aria-hidden="true">01</span><span data-i18n="proof.k1">お金</span></p>
         <h3 data-i18n="proof.t1">ジョブごとの利益がわかる</h3>
-        <p data-i18n="proof.d1">各ジョブは材料、プリンターの稼働時間、電気代、作業、失敗の見込みから価格が決まり、支払い済みの額と未払いの額が表示されます。</p>
+        <p data-i18n="proof.d1">各ジョブは材料費、プリンターの稼働時間、電気代、作業費、失敗に備えた予備費から価格が決まり、支払い済みの額と未払いの額が表示されます。</p>
         <a class="proof-go" href="/ja/3d-print-pricing/"><span data-i18n="proof.go1">価格の決まり方</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
       <div class="proof-pic frame"><div class="frame-img-wrap"><picture><source type="image/webp" srcset="/screenshots/mac/calculator-en-640w.webp 640w, /screenshots/mac/calculator-en-1080w.webp 1080w, /screenshots/mac/calculator-en-1600w.webp 1600w, /screenshots/mac/calculator-en.webp 2160w" sizes="(max-width: 900px) 92vw, 640px"><img class="shot" src="/screenshots/mac/calculator-en.png" width="2160" height="1243" alt="Mac版Khayt：計算機" data-shot="screenshots/mac/calculator" data-alt="proof.alt1" loading="lazy" decoding="async"></picture></div></div>
@@ -386,7 +386,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="dl-pc" id="windows" data-os="win">
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">お使いのコンピュータ</span>
-          <h3>Windows</h3>
+          <h3 data-i18n="dl.os.win">Windows</h3>
           <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · Windows 10/11</p>
           <a class="dl-known" href="/ja/blog/khayt-4-17-2.html#known-issues-en" data-i18n="dl.known">このバージョンの既知の問題</a>
         </div>
@@ -398,7 +398,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="dl-pc" id="linux" data-os="linux">
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">お使いのコンピュータ</span>
-          <h3>Linux</h3>
+          <h3 data-i18n="dl.os.linux">Linux</h3>
           <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · AppImage / deb</p>
           <a class="dl-known" href="/ja/blog/khayt-4-17-2.html#known-issues-en" data-i18n="dl.known">このバージョンの既知の問題</a>
         </div>
@@ -431,7 +431,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
     <!-- changelog -->
     <details class="changelog" id="changelog">
       <summary class="cl-head">
-        <span class="clt" data-i18n="cl.title">リリース履歴</span>
+        <span class="clt" data-i18n="cl.title">リリース履歴（英語）</span>
       </summary>
       <div id="clList" lang="en" dir="ltr"></div>
       <p class="cl-foot"><a href="https://github.com/khaytapp/Khayt/releases" target="_blank" rel="noopener" data-i18n="cl.all">すべて見る →</a></p>
@@ -497,10 +497,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/ja/home-text.js?v=2e2201abcf"></script>
+<script src="/ja/home-text.js?v=015fe6e9ab"></script>
 <script src="/data.js?v=79880b2e8a"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=8b039bef75"></script>
+<script src="/app.js?v=86d21945d8"></script>
 <script defer src="/menu/ja.js?v=15677bbee5"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>

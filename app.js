@@ -302,6 +302,8 @@
     'dl.latest': { en: 'latest', ar: 'الأحدث' },
     'dl.srcavail':{ en: 'Source available', ar: 'المصدر متاح' },
     'dl.notel':  { en: 'No shop data sent by default', ar: 'لا تُرسل بيانات ورشتك افتراضياً' },
+    'dl.os.win': { en: 'Windows', ar: 'ويندوز' },
+    'dl.os.linux': { en: 'Linux', ar: 'لينكس' },
     'dl.allrel': { en: 'All releases on GitHub →', ar: 'كل الإصدارات على GitHub ←' },
 
     'cl.title':  { en: 'Release history', ar: 'سجل الإصدارات (بالإنجليزية)' },

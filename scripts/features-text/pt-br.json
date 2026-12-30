@@ -173,6 +173,8 @@
  "languages": "Nove idiomas",
  "languages.d": "No claro e no escuro",
  "badge": "Em breve",
+ "s.store": "Khayt Store",
+ "s.store.d": "Sua própria loja online, conectada ao Khayt: seus anúncios, pedidos que chegam como trabalhos, pagos pelo seu próprio provedor de pagamento, e um assistente de IA opcional que usa sua própria conta de IA. Você escolhe o visual da sua loja.",
  "s.library": "Uma biblioteca que se organiza sozinha",
  "s.library.d": "O Khayt encontra as peças soltas de uma mesma impressão e as transforma em um só modelo, depois que você as confere. Nenhum arquivo é movido nem apagado. Os arquivos novos das suas pastas vinculadas aparecem sozinhos, em uma lista que você pode corrigir.",
  "s.iphone": "A biblioteca no iPhone, em uma aba própria",

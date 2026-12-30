@@ -243,7 +243,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="proof-text">
         <p class="proof-k"><span class="proof-n" aria-hidden="true">03</span><span data-i18n="proof.k3">发票</span></p>
         <h3 data-i18n="proof.t3">可直接发送的发票</h3>
-        <p data-i18n="proof.d3">按你所在国家设置税率的发票、贷记单，以及按月或按季度的增值税申报数字。</p>
+        <p data-i18n="proof.d3">按你所在国家设置税率的发票、贷项通知单，以及按月或按季度的增值税申报数字。</p>
         <a class="proof-go" href="/zh/3d-print-vat-invoices/"><span data-i18n="proof.go3">发票与增值税</span> <span aria-hidden="true" data-i18n="ban.arrow">→</span></a>
       </div>
       <div class="proof-pic flip-wrap">
@@ -386,7 +386,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="dl-pc" id="windows" data-os="win">
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">你的电脑</span>
-          <h3>Windows</h3>
+          <h3 data-i18n="dl.os.win">Windows</h3>
           <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · Windows 10/11</p>
           <a class="dl-known" href="/zh/blog/khayt-4-17-2.html#known-issues-en" data-i18n="dl.known">此版本的已知问题</a>
         </div>
@@ -398,7 +398,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
       <div class="dl-pc" id="linux" data-os="linux">
         <div class="dl-pc-text">
           <span class="dl-you" data-i18n="dl.you">你的电脑</span>
-          <h3>Linux</h3>
+          <h3 data-i18n="dl.os.linux">Linux</h3>
           <p class="dl-pc-m" dir="ltr"><span class="ver-tag">v4.17.2</span> · x64 · AppImage / deb</p>
           <a class="dl-known" href="/zh/blog/khayt-4-17-2.html#known-issues-en" data-i18n="dl.known">此版本的已知问题</a>
         </div>
@@ -431,7 +431,7 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
     <!-- changelog -->
     <details class="changelog" id="changelog">
       <summary class="cl-head">
-        <span class="clt" data-i18n="cl.title">版本历史</span>
+        <span class="clt" data-i18n="cl.title">版本历史（英文）</span>
       </summary>
       <div id="clList" lang="en" dir="ltr"></div>
       <p class="cl-foot"><a href="https://github.com/khaytapp/Khayt/releases" target="_blank" rel="noopener" data-i18n="cl.all">查看全部 →</a></p>
@@ -497,10 +497,10 @@ try{var L=/^(ar|de|es|fr|ja|pt-br|tr|zh)$/;if(!/^\/(ar|de|es|fr|ja|pt-br|tr|zh)(
   </div>
 </footer>
 
-<script src="/zh/home-text.js?v=cf1b151db9"></script>
+<script src="/zh/home-text.js?v=0d88347b3f"></script>
 <script src="/data.js?v=79880b2e8a"></script>
 <script src="/render.js?v=44b68a9040"></script>
-<script src="/app.js?v=8b039bef75"></script>
+<script src="/app.js?v=86d21945d8"></script>
 <script defer src="/menu/zh.js?v=dfccf6e185"></script>
 <script>(function(){var m=document.querySelector('meta[name="color-scheme"]'),b=document.getElementById('navTheme'),K='khayt-color-scheme';if(!m||!b)return;var q=matchMedia('(prefers-color-scheme: dark)');function sys(){return q.matches?'dark':'light'}function shown(){var v=m.content;return v==='light'||v==='dark'?v:sys()}b.addEventListener('click',function(){var t=shown()==='dark'?'light':'dark',p=t===sys()?null:t;m.content=p||'light dark';try{p?localStorage.setItem(K,p):localStorage.removeItem(K)}catch(e){}});addEventListener('storage',function(e){if(e.key===K)m.content=e.newValue==='light'||e.newValue==='dark'?e.newValue:'light dark'})})();</script>
 </body>

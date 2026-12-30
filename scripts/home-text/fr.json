@@ -178,7 +178,7 @@
  "latest": "dernière",
  "No shop data sent by default": "Aucune donnée d’atelier envoyée par défaut",
  "All releases on GitHub →": "Toutes les versions sur GitHub →",
- "Release history": "Historique des versions",
+ "Release history": "Historique des versions (en anglais)",
  "Khayt, “One desk runs the whole shop”: the Jobs window beside the tagline — free, source available, for macOS, iPhone, Windows and Linux.": "Khayt, « Un seul bureau fait tourner tout l’atelier » : la fenêtre Commandes à côté du slogan — gratuit, source disponible, pour macOS, iPhone, Windows et Linux.",
  "Free app that runs a 3D print shop from your own Mac, PC and iPhone: quotes costed from what your printers actually used, a production queue, filament stock, live printer control and invoices with your tax worked out. Your data stays on your machine; no account needed.": "App gratuite qui fait tourner un atelier d’impression 3D depuis votre propre Mac, PC et iPhone : des devis calculés d’après ce que vos imprimantes ont réellement utilisé, une file de production, le stock de filament, le contrôle des imprimantes en direct et des factures avec la taxe calculée. Vos données restent sur votre machine ; aucun compte nécessaire.",
  "View all →": "Tout voir →",
@@ -277,7 +277,7 @@
  "Khayt on Mac: the production board": "Khayt sur Mac : le tableau de production",
  "Invoices": "Factures",
  "Invoices ready to send": "Des factures prêtes à envoyer",
- "Invoices with the tax you set for your country, credit notes, and the figures for your VAT return, monthly or quarterly.": "Des factures avec la taxe que vous réglez pour votre pays, des avoirs et les chiffres de votre déclaration de TVA, chaque mois ou chaque trimestre.",
+ "Invoices with the tax you set for your country, credit notes, and the figures for your VAT return, monthly or quarterly.": "Des factures avec la taxe que vous définissez pour votre pays, des avoirs et les chiffres de votre déclaration de TVA, chaque mois ou chaque trimestre.",
  "Invoices and VAT": "Factures et TVA",
  "One book, every device": "Un registre, tous les appareils",
  "Runs on your Mac, your iPhone, your PC.": "Fonctionne sur votre Mac, votre iPhone, votre PC.",
@@ -312,5 +312,7 @@
  "Search your models, look at the parts of each one, and check what was added.": "Cherchez vos modèles, regardez les pièces de chacun et vérifiez ce qui a été ajouté.",
  "Khayt Store": "Khayt Store",
  "Known issues in this version": "Problèmes connus de cette version",
- "The Mac app and the app for Windows and Linux have separate version numbers. Each card shows the newest version.": "L’app Mac et l’app pour Windows et Linux ont des numéros de version distincts. Chaque carte indique la version la plus récente."
+ "The Mac app and the app for Windows and Linux have separate version numbers. Each card shows the newest version.": "L’app Mac et l’app pour Windows et Linux ont des numéros de version distincts. Chaque carte indique la version la plus récente.",
+ "Windows": "Windows",
+ "Linux": "Linux"
 }
